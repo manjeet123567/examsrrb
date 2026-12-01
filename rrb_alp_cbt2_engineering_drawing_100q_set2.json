@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "RRB ALP CBT-2 Basic Science & Engineering - Engineering Drawing (Set 2 - 100Q)",
+    "date": "2026-12-01",
+    "shift": "Practice Set 2",
+    "time": "90 Minutes",
+    "subject": "Engineering Drawing (Instruments, Conventions, Lines & Lettering, Geometry & Solids, Projections)",
+    "total_questions": 100,
+    "total_time_minutes": 90,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ज्यामितीय इंजीनियरिंग ड्राइंग (Geometrical Engineering Drawing) के दो प्रकार कौन-से हैं और इंजीनियरिंग ड्राइंग को सामान्यतः किस नाम से जाना जाता है?",
+        "options": [
+          "समतल ज्यामितीय ड्राइंग (2D आकृतियाँ) व ठोस ज्यामितीय ड्राइंग (3D आकृतियाँ); इंजीनियरिंग ड्राइंग को 'इंजीनियरों की सार्वभौमिक भाषा' कहा जाता है",
+          "मुक्त-हस्त ड्राइंग व कलात्मक ड्राइंग; इसे 'केवल स्केचिंग' कहा जाता है",
+          "रेखीय ड्राइंग व कोणीय ड्राइंग; इसे 'व्यावसायिक भाषा' कहा जाता है",
+          "यांत्रिक ड्राइंग व सिविल ड्राइंग; इसे 'स्थापत्य लिपि' कहा जाता है"
+        ],
+        "solution_text": "चरण 1: ज्यामितीय इंजीनियरिंग ड्राइंग दो प्रकार की होती है—समतल ज्यामितीय ड्राइंग (वर्ग, आयत, षट्भुज जैसी 2D आकृतियाँ) और ठोस ज्यामितीय ड्राइंग (गोला, शंकु, बेलन, पिरामिड जैसी 3D आकृतियाँ)।\nचरण 2: सटीक विमांकन व चित्रात्मक प्रस्तुति के कारण इंजीनियरिंग ड्राइंग को 'इंजीनियरों की सार्वभौमिक भाषा' (Universal language of engineers) कहा जाता है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What are the two branches of Geometrical Engineering Drawing, and what is Engineering Drawing universally known as?",
+        "options": [
+          "Plane Geometrical Drawing (2D objects) and Solid Geometrical Drawing (3D objects); universally known as the 'Universal language of engineers'",
+          "Freehand drawing and Artistic drawing; known as 'Sketching language'",
+          "Linear drawing and Angular drawing; known as 'Commercial script'",
+          "Mechanical drawing and Civil drawing; known as 'Structural code'"
+        ],
+        "solution_text": "Step 1: Geometrical Engineering Drawing is classified into Plane G.D. (2D shapes like square, hexagon, rectangle) and Solid G.D. (3D solids like sphere, cone, cylinder, pyramid).\nStep 2: Engineering drawing is universally known as the 'universal language of engineers'.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "IS: 1444-1989 के अनुसार ड्राइंग बोर्ड के सबसे बड़े (Antiquarian, D₀) और सबसे छोटे (Quarter Imperial, D₄) आकार क्रमशः कितने होते हैं, तथा किसी भी ड्राइंग बोर्ड की चौड़ाई किस सीमा से अधिक नहीं होनी चाहिए?",
+        "options": [
+          "1000 × 700 × 25 mm और 500 × 350 × 15 mm; अधिकतम चौड़ाई 1000 mm",
+          "1200 × 800 × 25 mm और 300 × 200 × 10 mm; अधिकतम चौड़ाई 1500 mm",
+          "1500 × 1000 × 25 mm और 350 × 250 × 15 mm; अधिकतम चौड़ाई 1220 mm",
+          "700 × 500 × 15 mm और 210 × 297 × 15 mm; अधिकतम चौड़ाई 841 mm"
+        ],
+        "solution_text": "चरण 1: IS: 1444-1989 में 'D' श्रृंखला के 5 मानक ड्राइंग बोर्ड निर्दिष्ट हैं (IS: 46-1988 में 'B' श्रृंखला)।\nचरण 2: सबसे बड़ा D₀ (Antiquarian) = 1500 × 1000 × 25 mm और सबसे छोटा D₄ (Quarter Imperial) = 350 × 250 × 15 mm होता है।\nचरण 3: मानक के अनुसार किसी ड्राइंग बोर्ड की चौड़ाई 1220 mm से अधिक नहीं होनी चाहिए और मोटाई 15 से 25 mm के बीच होती है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "According to IS: 1444-1989, what are the sizes of the largest (D₀ Antiquarian) and smallest (D₄ Quarter Imperial) drawing boards respectively, and what is the maximum permissible width of any drawing board?",
+        "options": [
+          "1000 × 700 × 25 mm and 500 × 350 × 15 mm; max width 1000 mm",
+          "1200 × 800 × 25 mm and 300 × 200 × 10 mm; max width 1500 mm",
+          "1500 × 1000 × 25 mm and 350 × 250 × 15 mm; max width 1220 mm",
+          "700 × 500 × 15 mm and 210 × 297 × 15 mm; max width 841 mm"
+        ],
+        "solution_text": "Step 1: Under IS: 1444-1989, D₀ (Antiquarian) = 1500 × 1000 × 25 mm and D₄ (Quarter Imperial) = 350 × 250 × 15 mm.\nStep 2: The width of any drawing board should not exceed 1220 mm (thickness ranges from 15 to 25 mm).\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ड्राइंग बोर्ड और टी-स्क्वायर के एक संयुक्त सेट में कुल कितने आबनूस किनारे (Ebony edges) होते हैं, तथा टी-स्क्वायर का स्टॉक ड्राइंग बोर्ड के किस किनारे पर फिसलता है?",
+        "options": [
+          "कुल 1 आबनूस किनारा; निचले किनारे पर",
+          "कुल 2 आबनूस किनारे (एक बोर्ड पर और एक टी-स्क्वायर के हेड/कार्यकारी किनारे पर); स्टॉक बोर्ड के बाएँ कार्यकारी आबनूस किनारे पर फिसलता है",
+          "कुल 4 आबनूस किनारे; ऊपरी किनारे पर",
+          "कुल 3 आबनूस किनारे; दाएँ किनारे पर"
+        ],
+        "solution_text": "चरण 1: ड्राइंग बोर्ड के एक किनारे पर सीधा घिसाव-रोधी आबनूस (Ebony) किनारा लगा होता है और टी-स्क्वायर के हेड में भी आबनूस किनारा होता है—अतः दोनों के सेट में कुल 2 आबनूस किनारे होते हैं।\nचरण 2: टी-स्क्वायर का स्टॉक बोर्ड के आबनूस कार्यकारी किनारे पर सटाकर फिसलाया जाता है और ब्लेड बोर्ड की लंबाई के समानांतर चलती है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "How many total ebony edges are present in a combined set of a drawing board and a T-square, and against which edge does the stock of the T-square slide?",
+        "options": [
+          "1 ebony edge; slides along the bottom edge",
+          "2 ebony edges (one on the board and one on the T-square head); stock slides against the ebony working edge of the board",
+          "4 ebony edges; slides along the top edge",
+          "3 ebony edges; slides along the right edge"
+        ],
+        "solution_text": "Step 1: A drawing board and T-square set has 2 ebony edges in total.\nStep 2: The stock of the T-square slides smoothly along the straight ebony working edge of the drawing board.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "केवल टी-स्क्वायर (अकेले, बिना सेट-स्क्वायर के) की सहायता से ड्राइंग शीट पर किस प्रकार की रेखाएँ खींची जा सकती हैं, और किस प्रकार की रेखाएँ नहीं खींची जा सकतीं?",
+        "options": [
+          "केवल ऊर्ध्वाधर रेखाएँ खींची जा सकती हैं; क्षैतिज नहीं",
+          "केवल झुकी हुई रेखाएँ खींची जा सकती हैं; क्षैतिज नहीं",
+          "वृत्त और चाप खींचे जा सकते हैं; सीधी रेखाएँ नहीं",
+          "केवल क्षैतिज समानांतर रेखाएँ खींची जा सकती हैं; झुकी हुई, ऊर्ध्वाधर या वक्र रेखाएँ अकेले टी-स्क्वायर से नहीं खींची जा सकतीं"
+        ],
+        "solution_text": "चरण 1: अकेला टी-स्क्वायर केवल क्षैतिज समानांतर रेखाएँ (Horizontal parallel lines) खींचने के काम आता है।\nचरण 2: ऊर्ध्वाधर और झुकी हुई (Inclined) रेखाएँ खींचने के लिए टी-स्क्वायर के साथ सेट-स्क्वायर का उपयोग करना आवश्यक होता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "Which type of lines can be drawn using a T-square ALONE (without set-squares), and which cannot?",
+        "options": [
+          "Only vertical lines; horizontal lines cannot be drawn",
+          "Only inclined lines; horizontal lines cannot be drawn",
+          "Circles and arcs; straight lines cannot be drawn",
+          "Only horizontal parallel lines; inclined, vertical, or curved lines cannot be drawn with a T-square alone"
+        ],
+        "solution_text": "Step 1: A T-square used alone draws only horizontal parallel lines.\nStep 2: Drawing vertical or inclined lines requires using set-squares resting on the T-square blade.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "अर्धवृत्ताकार प्रोट्रैक्टर (Semi-circular protractor) का सामान्य व्यास और अल्पतमांक (Least count) कितना होता है, तथा 0° से 360° तक कोण मापने वाले वृत्ताकार प्रोट्रैक्टर को क्या कहा जाता है?",
+        "options": [
+          "व्यास 100 mm, अल्पतमांक 1° (दोनों दिशाओं से पठनीय); वृत्ताकार प्रोट्रैक्टर को 'सर्कल मास्टर' (Circle master) कहते हैं",
+          "व्यास 250 mm, अल्पतमांक 5°; इसे 'स्केल मास्टर' कहते हैं",
+          "व्यास 50 mm, अल्पतमांक 0.01°; इसे 'क्लाइनोमीटर' कहते हैं",
+          "व्यास 150 mm, अल्पतमांक 10°; इसे 'पैंटोग्राफ' कहते हैं"
+        ],
+        "solution_text": "चरण 1: अर्धवृत्ताकार प्रोट्रैक्टर का व्यास सामान्यतः 100 mm होता है और इसकी परिधि पर 1° के अंतराल पर (0° से 180°, दोनों ओर से पढ़ने योग्य) अंशांकन होता है।\nचरण 2: 0° से 360° तक कोण मापने व खींचने वाले पूर्ण वृत्ताकार प्रोट्रैक्टर को 'सर्कल मास्टर' (Circle master) कहा जाता है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What are the typical diameter and least count of a semi-circular protractor, and what is a full circular protractor (0° to 360°) called?",
+        "options": [
+          "Diameter 100 mm, least count 1° (readable from both sides); circular protractor is called 'Circle master'",
+          "Diameter 250 mm, least count 5°; called 'Scale master'",
+          "Diameter 50 mm, least count 0.01°; called 'Clinometer'",
+          "Diameter 150 mm, least count 10°; called 'Pantograph'"
+        ],
+        "solution_text": "Step 1: A standard semi-circular protractor has a diameter of 100 mm with 1° graduations readable from both directions.\nStep 2: A 360° circular protractor is called a Circle master.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पेंसिल ग्रेड के मानक क्रम में निम्नलिखित में से कौन-सा समुच्चय सही क्रम से बाहर (Out of sequence) है?",
+        "options": [
+          "9H, HB, B, 2B",
+          "6B, B, H, 4H",
+          "7B, H, F, 3H",
+          "H, HB, B, 3B"
+        ],
+        "solution_text": "चरण 1: पेंसिलों का मानक कठोर से नरम क्रम है: 9H, 8H, ..., 3H, 2H, H, F, HB, B, 2B, ..., 6B, 7B।\nचरण 2: विकल्प 3 ('7B, H, F, 3H') में 'H' के बाद 'F' और फिर '3H' दिया गया है जो क्रम के विरुद्ध है (सही क्रम में F, H से नरम होता है, अर्थात 7B → F → H → 3H)।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Which of the following sets of drawing pencil lead grades is OUT OF SEQUENCE?",
+        "options": [
+          "9H, HB, B, 2B",
+          "6B, B, H, 4H",
+          "7B, H, F, 3H",
+          "H, HB, B, 3B"
+        ],
+        "solution_text": "Step 1: The standard hardness progression is 9H ... 4H, 3H, 2H, H, F, HB, B, 2B ... 7B.\nStep 2: In '7B, H, F, 3H', F is placed between H and 3H, which is out of sequence (F lies between HB and H).\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "लकड़ी की ड्राइंग पेंसिल का अनुप्रस्थ परिच्छेद षट्कोणीय (Hexagonal) क्यों बनाया जाता है, और वर्षा ऋतु (Rainy season) में समान गुणवत्ता की रेखा खींचने हेतु कैसी पेंसिल का उपयोग करना चाहिए?",
+        "options": [
+          "केवल लागत कम करने के लिए; वर्षा ऋतु में अधिक नरम पेंसिल",
+          "ड्राइंग बोर्ड से पेंसिल को लुढ़ककर नीचे गिरने से रोकने के लिए; वर्षा ऋतु में नमी के कारण थोड़ी अधिक कठोर पेंसिल (Slightly harder pencil)",
+          "पेंसिल का वजन बढ़ाने के लिए; वर्षा ऋतु में केवल 7B पेंसिल",
+          "रबर लगाने की सुविधा के लिए; मौसम का कोई प्रभाव नहीं पड़ता"
+        ],
+        "solution_text": "चरण 1: पेंसिल का षट्कोणीय (Hexagonal) आकार उसे झुके हुए ड्राइंग बोर्ड से लुढ़ककर गिरने (Rolling down) से रोकता है।\nचरण 2: वर्षा ऋतु में कागज में नमी बढ़ जाती है, इसलिए समान स्पष्ट व साफ रेखा कार्य हेतु थोड़ी अधिक कठोर (Slightly harder) पेंसिल का प्रयोग किया जाता है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Why are wooden drawing pencils manufactured with a hexagonal cross-section, and what grade adjustment is recommended during the rainy season for the same line quality?",
+        "options": [
+          "To lower manufacturing cost; use a softer pencil",
+          "To prevent the pencil from rolling off the drawing board; use a slightly harder pencil",
+          "To increase pencil weight; use only 7B pencil",
+          "To fit an eraser on top; weather has no effect"
+        ],
+        "solution_text": "Step 1: A hexagonal cross-section keeps pencils from rolling down an inclined drawing board.\nStep 2: Due to moisture in drawing paper during the rainy season, a slightly harder grade of pencil is preferred.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यांत्रिक या क्लच पेंसिल (Mechanical / Clutch pencil) के लिए उपलब्ध मानक लेड व्यास (Lead diameters) कौन-से हैं, और सामान्य लकड़ी की पेंसिल की तुलना में इसका मुख्य लाभ क्या है?",
+        "options": [
+          "1.0, 2.0, 3.0, 4.0 mm; इसे बार-बार छीलना पड़ता है",
+          "0.1, 0.2, 0.4, 0.6 mm; इसकी लेड बहुत मोटी होती है",
+          "0.5, 1.5, 2.5, 3.5 mm; यह केवल रंगीन होती है",
+          "0.3, 0.5, 0.7 और 0.9 mm; इसे बार-बार छीलने की आवश्यकता नहीं होती और यह लंबे समय तक एकसमान रेखा मोटाई देती है"
+        ],
+        "solution_text": "चरण 1: आधुनिक यांत्रिक/क्लच पेंसिल में 0.3 mm, 0.5 mm, 0.7 mm और 0.9 mm के मानक फाइन लेड व्यास उपलब्ध हैं।\nचरण 2: इसमें बार-बार छीलने (Re-sharpening) की जरूरत नहीं होती और यह लगातार एकसमान मोटाई की साफ रेखाएँ देती है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "What are the standard lead diameters available for fine-lead mechanical (clutch) pencils, and what is their main advantage over conventional wooden pencils?",
+        "options": [
+          "1.0, 2.0, 3.0, and 4.0 mm; require frequent sharpening",
+          "0.1, 0.2, 0.4, and 0.6 mm; thicker lead than wooden pencils",
+          "0.5, 1.5, 2.5, and 3.5 mm; available only in colors",
+          "0.3, 0.5, 0.7, and 0.9 mm; require no re-sharpening and deliver uniform line thickness for a longer time"
+        ],
+        "solution_text": "Step 1: Mechanical pencils come in standard lead diameters of 0.3, 0.5, 0.7, and 0.9 mm.\nStep 2: They require no re-sharpening and maintain consistent line width.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग में प्रयुक्त 30°–60°–90° सेट-स्क्वायर और 45°–45°–90° सेट-स्क्वायर की मानक लंबाई क्रमशः कितनी होती है, तथा एक समायोज्य सेट-स्क्वायर (Adjustable set-square) से किन कोणों के बीच कोई भी कोण खींचा जा सकता है?",
+        "options": [
+          "क्रमशः 250 mm और 200 mm; 0° से 90° के बीच कोई भी कोण",
+          "क्रमशः 200 mm और 250 mm; केवल 0° से 45° के बीच",
+          "दोनों की लंबाई 150 mm; केवल 15° के गुणज",
+          "क्रमशः 300 mm और 100 mm; 90° से 180° के बीच"
+        ],
+        "solution_text": "चरण 1: मानक सेट-स्क्वायरों में 30°–60°–90° सेट-स्क्वायर की लंबाई 250 mm होती है (45° वाले से अधिक लंबी), जबकि 45°–45°–90° सेट-स्क्वायर की लंबाई 200 mm होती है।\nचरण 2: समायोज्य सेट-स्क्वायर (Adjustable set-square) को 0° से 90° के बीच किसी भी कोण पर सेट किया जा सकता है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What are the standard lengths of the 30°–60°–90° and 45°–45°–90° set-squares respectively, and what range of angles can be drawn using an adjustable set-square?",
+        "options": [
+          "250 mm and 200 mm respectively; any angle between 0° and 90°",
+          "200 mm and 250 mm respectively; 0° to 45° only",
+          "150 mm for both; multiples of 15° only",
+          "300 mm and 100 mm respectively; 90° to 180°"
+        ],
+        "solution_text": "Step 1: Standard lengths are 250 mm for the 30°–60°–90° set-square and 200 mm for the 45°–45°–90° set-square.\nStep 2: An adjustable set-square can be set to any angle between 0° and 90°.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "साधारण सपाट इंजीनियरिंग स्केल की दो मानक लंबाइयाँ व चौड़ाइयाँ क्या होती हैं, इनका न्यूनतम विभाजन कितना होता है, और 1 mm से अधिक मोटे स्केल के चिह्नित किनारे को कैसा बनाया जाता है?",
+        "options": [
+          "10 cm (1 cm चौड़ा) व 20 cm (2 cm चौड़ा); न्यूनतम विभाजन 0.1 mm; गोल किनारा",
+          "25 cm व 40 cm; न्यूनतम विभाजन 2 mm; समतल किनारा",
+          "15 cm (2 cm चौड़ा) व 30 cm (3 cm चौड़ा); न्यूनतम विभाजन 1 mm; मापन की सुविधा हेतु बेवेल्ड (Beveled) किनारा",
+          "50 cm व 100 cm; न्यूनतम विभाजन 5 mm; दाँतेदार किनारा"
+        ],
+        "solution_text": "चरण 1: साधारण सपाट स्केल प्रायः 15 cm × 2 cm तथा 30 cm × 3 cm आकार के होते हैं और इनका न्यूनतम विभाजन 1 mm होता है।\nचरण 2: 1 mm से अधिक मोटे स्केलों के अंशांकित किनारों को बेवेल्ड (Beveled / ढलवाँ) बनाया जाता है ताकि लंबन त्रुटि के बिना सटीक मापन हो सके।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "What are the two common lengths and widths of flat plain drawing scales, their minimum division, and how is the graduated edge shaped if thickness exceeds 1 mm?",
+        "options": [
+          "10 cm (1 cm wide) and 20 cm (2 cm wide); 0.1 mm division; rounded edge",
+          "25 cm and 40 cm; 2 mm division; square edge",
+          "15 cm (2 cm wide) and 30 cm (3 cm wide); 1 mm minimum division; beveled edge for ease of measurement",
+          "50 cm and 100 cm; 5 mm division; serrated edge"
+        ],
+        "solution_text": "Step 1: Flat plain scales are commonly 15 cm × 2 cm or 30 cm × 3 cm with a 1 mm minimum division.\nStep 2: Scales thicker than 1 mm have beveled graduated edges to ensure accurate reading.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "डिवाइडर (Divider) के संबंध में निम्नलिखित में से कौन-सा कार्य डिवाइडर द्वारा नहीं किया जा सकता?",
+        "options": [
+          "सीधी या वक्र रेखा को वांछित संख्या में बराबर भागों में बाँटना",
+          "किसी वस्तु की पूर्ण आकार, लघुकृत या विवर्धित (Enlarged) ड्राइंग सीधे तैयार करना",
+          "ड्राइंग के एक भाग से दूसरे भाग में माप स्थानांतरित करना",
+          "स्केल से दी गई दूरियाँ ड्राइंग शीट पर अंकित करना"
+        ],
+        "solution_text": "चरण 1: डिवाइडर में दोनों टाँगों पर सुई लगी होती है (बड़ा डिवाइडर 150 mm, छोटा 95 mm)। यह रेखाओं को बराबर भागों में बाँटने, दूरियाँ स्थानांतरित करने और समान दूरियाँ अंकित करने के काम आता है।\nचरण 2: यह स्वयं लघुकृत या विवर्धित ड्राइंग बनाने (पैमाने का कार्य) के लिए उपयोग नहीं किया जाता।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Which of the following purposes is NOT served by a Divider in engineering drawing?",
+        "options": [
+          "Dividing straight or curved lines into equal parts",
+          "Directly creating full-size, reduced-size, or enlarged-size drawings",
+          "Transferring measurements from one part of a drawing to another",
+          "Setting off a series of equal distances from a scale onto the drawing"
+        ],
+        "solution_text": "Step 1: A divider has steel needles on both legs and is used to divide lines/curves, transfer dimensions, and step off equal distances.\nStep 2: It does not scale drawings up or down.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कम्पास के विभिन्न प्रकारों के संदर्भ में 150 mm से अधिक त्रिज्या के बड़े वृत्त, अत्यधिक बड़े वृत्त, तथा एकसमान अनेक छोटे वृत्त (जैसे रिवेट छिद्र) खींचने के लिए क्रमशः किन उपकरणों का प्रयोग किया जाता है?",
+        "options": [
+          "ड्रॉप कम्पास, बो कम्पास और डिवाइडर",
+          "छोटा कम्पास, प्रोट्रैक्टर और फ्रेंच कर्व",
+          "रूलिंग पेन, क्लाइनोग्राफ और स्केल",
+          "लेंथनिंग बार (Lengthening bar) युक्त बड़ा कम्पास, बीम कम्पास (Beam compass) और ड्रॉप स्प्रिंग बो कम्पास (Drop compass)"
+        ],
+        "solution_text": "चरण 1: 150 mm से अधिक त्रिज्या के वृत्त के लिए बड़े कम्पास के साथ लेंथनिंग बार (Lengthening bar) जोड़ा जाता है।\nचरण 2: अत्यधिक बड़े वृत्त खींचने हेतु बीम कम्पास (Beam compass) और रिवेट/ड्रिल छिद्र जैसे एकसमान छोटे वृत्तों के लिए ड्रॉप स्प्रिंग बो कम्पास (Drop compass) उपयोग किया जाता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "Which compass attachments/types are used respectively for drawing circles of radius > 150 mm, very large circles, and multiple identical very small circles (like rivet holes)?",
+        "options": [
+          "Drop compass, Bow compass, and Divider",
+          "Small compass, Protractor, and French curve",
+          "Ruling pen, Clinograph, and Scale",
+          "Large compass with lengthening bar, Beam compass, and Drop spring bow compass"
+        ],
+        "solution_text": "Step 1: Circles > 150 mm radius use a large compass with a lengthening bar; very large circles use a beam compass; multiple identical tiny circles (rivet holes) use a drop spring bow compass.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "पेंसिल की लेड तेज करने वाले सैंडपेपर ब्लॉक (Sandpaper block) का मानक आकार क्या होता है, तथा इरेजर से रबड़ के टुकड़ों (Rubber crumbs) को ड्राइंग शीट से कैसे साफ करना चाहिए?",
+        "options": [
+          "150 mm × 50 mm × 12 mm (0 या 00 नंबर सैंडपेपर); तौलिये के कपड़े के डस्टर (Duster) से साफ करना चाहिए, हाथ से नहीं",
+          "300 mm × 100 mm × 25 mm; नंगे हाथ की हथेली से पोंछकर",
+          "50 mm × 20 mm × 5 mm; गीले स्पंज से",
+          "200 mm × 100 mm × 50 mm; स्टील स्केल से खुरचकर"
+        ],
+        "solution_text": "चरण 1: सैंडपेपर ब्लॉक लगभग 150 mm × 50 mm × 12 mm मोटा लकड़ी का टुकड़ा होता है जिसकी आधी लंबाई पर 0 या 00 नंबर का सैंडपेपर चिपका रहता है।\nचरण 2: रबर (सॉफ्ट व्हाइट इंडिया रबर) के उपयोग के बाद बने रबड़ के कणों को हमेशा तौलिये के कपड़े के डस्टर से झाड़ना चाहिए, हाथ से नहीं (ताकि शीट पर पसीने व ग्रेफाइट के धब्बे न लगें)।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What is the standard size of a wooden sandpaper block used for sharpening pencil leads, and how should rubber crumbs be removed from a drawing sheet?",
+        "options": [
+          "150 mm × 50 mm × 12 mm (0 or 00 grade sandpaper); swept away using a clean towel-cloth duster, never by hand",
+          "300 mm × 100 mm × 25 mm; wiped off with bare hands",
+          "50 mm × 20 mm × 5 mm; wiped with a wet sponge",
+          "200 mm × 100 mm × 50 mm; scraped off with a steel scale"
+        ],
+        "solution_text": "Step 1: A sandpaper block measures ~150 mm × 50 mm × 12 mm with fine (0 or 00) sandpaper fixed on half its length.\nStep 2: Always sweep eraser crumbs off with a clean cloth duster, never by hand, to avoid smudging the sheet.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "तकनीकी ड्राइंग में प्रयुक्त 'कार्ट्रिज पेपर' (Cartridge paper), 'ट्रेसिंग पेपर' (Tracing paper), 'अमोनिया पेपर' और 'पैरामट्रेस' (Paramtrace) के संदर्भ में सही मिलान क्या है?",
+        "options": [
+          "कार्ट्रिज पेपर = 20 GSM; अमोनिया पेपर = पेंसिल स्केच",
+          "ट्रेसिंग पेपर = 200 GSM; पैरामट्रेस = साधारण अखबारी कागज",
+          "कार्ट्रिज पेपर = ~90 GSM (एस्पार्टो घास, सर्वश्रेष्ठ पेंसिल पेपर); ट्रेसिंग पेपर = 38–63 GSM; अमोनिया पेपर = ब्लू प्रिंट हेतु; पैरामट्रेस = पॉलिएस्टर ट्रेसिंग फिल्म जो सिकुड़ती/फैलती नहीं",
+          "अमोनिया पेपर = सैंडपेपर ब्लॉक; कार्ट्रिज पेपर = केवल स्याही हेतु"
+        ],
+        "solution_text": "चरण 1: कार्ट्रिज पेपर (~90 GSM, एस्पार्टो घास से निर्मित) पेंसिल ड्राइंग हेतु सर्वोत्तम है; ट्रेसिंग पेपर 38–63 GSM का होता है।\nचरण 2: अमोनिया पेपर पर तैयार प्रतिलिपि 'ब्लू प्रिंट' (Blue print) कहलाती है, और 'पैरामट्रेस' दीर्घकालिक ड्राइंग हेतु सिकुड़न/प्रसार-रहित पॉलिएस्टर ट्रेसिंग फिल्म है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Which description accurately matches Cartridge paper, Tracing paper, Ammonia paper, and Paramtrace used in technical drawing?",
+        "options": [
+          "Cartridge paper = 20 GSM; Ammonia paper = pencil sketches",
+          "Tracing paper = 200 GSM; Paramtrace = ordinary newsprint",
+          "Cartridge paper = ~90 GSM (best for pencil work); Tracing paper = 38–63 GSM; Ammonia paper = used for blueprints; Paramtrace = dimensionally stable polyester tracing film",
+          "Ammonia paper = sandpaper; Cartridge paper = ink only"
+        ],
+        "solution_text": "Step 1: Cartridge paper (~90 GSM) is ideal for pencil drawing; tracing paper ranges from 38–63 GSM; blueprints are made on ammonia paper; Paramtrace is shrink-resistant polyester tracing film.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "IS मानक के अनुसार A₀, A₁, A₂, A₃ और A₄ ड्राइंग शीटों के अनट्रिम्ड (Untrimmed / कच्चे) आकारों में से कौन-सा जोड़ा सही है?",
+        "options": [
+          "A₀ = 841 × 1189 mm तथा A₂ = 420 × 594 mm",
+          "A₀ = 880 × 1230 mm तथा A₂ = 450 × 625 mm",
+          "A₁ = 594 × 841 mm तथा A₃ = 297 × 420 mm",
+          "A₄ = 210 × 297 mm तथा A₅ = 148 × 210 mm"
+        ],
+        "solution_text": "चरण 1: ड्राइंग शीटों के अनट्रिम्ड (Untrimmed) मानक आकार:\n  • A₀ = 880 × 1230 mm\n  • A₁ = 625 × 880 mm\n  • A₂ = 450 × 625 mm\n  • A₃ = 330 × 450 mm\n  • A₄ = 240 × 330 mm\nचरण 2: अन्य विकल्पों में दिए गए मान ट्रिम्ड (Trimmed) आकार हैं।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Which pair correctly lists the UNTRIMMED sizes of drawing sheets as per Indian Standards?",
+        "options": [
+          "A₀ = 841 × 1189 mm and A₂ = 420 × 594 mm",
+          "A₀ = 880 × 1230 mm and A₂ = 450 × 625 mm",
+          "A₁ = 594 × 841 mm and A₃ = 297 × 420 mm",
+          "A₄ = 210 × 297 mm and A₅ = 148 × 210 mm"
+        ],
+        "solution_text": "Step 1: Untrimmed sheet sizes are larger than trimmed sizes: A₀ = 880 × 1230 mm, A₁ = 625 × 880 mm, A₂ = 450 × 625 mm, A₃ = 330 × 450 mm, A₄ = 240 × 330 mm.\nStep 2: All other choices list trimmed sizes.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "A₁ आकार की शीट, A₂ आकार की शीट और 2A₀ (A₀ × 2) आकार की शीट के क्षेत्रफल क्रमशः कितने होते हैं, तथा 2A₀ शीट की विमा क्या होती है?",
+        "options": [
+          "1 m², 0.5 m², 4 m²; विमा 841 × 2378 mm",
+          "0.25 m², 0.125 m², 1 m²; विमा 841 × 1189 mm",
+          "0.75 m², 0.5 m², 2 m²; विमा 1000 × 2000 mm",
+          "0.5 m², 0.25 m², 2 m²; विमा 1189 × 1682 mm"
+        ],
+        "solution_text": "चरण 1: A₀ शीट (841 × 1189 mm) का क्षेत्रफल = 1 m²।\nचरण 2: A₁ का क्षेत्रफल = 1/2 = 0.5 m²; A₂ का क्षेत्रफल = 1/4 = 0.25 m²; तथा 2A₀ (A₀ × 2) का क्षेत्रफल = 2 × 1 = 2 m²।\nचरण 3: 2A₀ की विमा = 1189 mm × (2 × 841 mm) = 1189 mm × 1682 mm।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "What are the surface areas of A₁, A₂, and 2A₀ (A₀ × 2) drawing sheets respectively, and what are the dimensions of a 2A₀ sheet?",
+        "options": [
+          "1 m², 0.5 m², 4 m²; size 841 × 2378 mm",
+          "0.25 m², 0.125 m², 1 m²; size 841 × 1189 mm",
+          "0.75 m², 0.5 m², 2 m²; size 1000 × 2000 mm",
+          "0.5 m², 0.25 m², 2 m²; size 1189 × 1682 mm"
+        ],
+        "solution_text": "Step 1: Since A₀ = 1 m², A₁ = 0.5 m², A₂ = 0.25 m², and 2A₀ = 2 m².\nStep 2: Dimensions of 2A₀ = 1189 mm × (2 × 841 mm) = 1189 × 1682 mm.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "विशेष दीर्घित ड्राइंग शीट श्रृंखला (Special elongated series) में A₃ × 3 और A₄ × 5 शीटों की मानक विमाएँ (mm में) क्रमशः कितनी होती हैं?",
+        "options": [
+          "420 × 891 mm और 297 × 1051 mm",
+          "297 × 1260 mm और 210 × 1485 mm",
+          "420 × 630 mm और 297 × 841 mm",
+          "594 × 891 mm और 420 × 1051 mm"
+        ],
+        "solution_text": "चरण 1: विशेष दीर्घित श्रृंखला में लंबी भुजा स्थिर रखकर छोटी भुजा को गुणज से बढ़ाया जाता है:\n  • A₃ (297 × 420 mm) ⇒ A₃ × 3 = 420 × (3 × 297) = 420 × 891 mm।\n  • A₄ (210 × 297 mm) ⇒ A₄ × 5 = 297 × (5 × 210 ≈ 1051) = 297 × 1051 mm।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "In the special elongated drawing sheet series, what are the standard dimensions (in mm) of A₃ × 3 and A₄ × 5 sheets respectively?",
+        "options": [
+          "420 × 891 mm and 297 × 1051 mm",
+          "297 × 1260 mm and 210 × 1485 mm",
+          "420 × 630 mm and 297 × 841 mm",
+          "594 × 891 mm and 420 × 1051 mm"
+        ],
+        "solution_text": "Step 1: Elongated sheets multiply the shorter side: A₃ × 3 = 420 × (3 × 297) = 420 × 891 mm, and A₄ × 5 = 297 × 1051 mm.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ड्राइंग में किसी संशोधन (Revision) को दर्शाने के लिए संशोधित भाग के चारों ओर क्या बनाया जाता है, तथा जब कोई संपूर्ण ड्राइंग 3 शीटों में पूरी होती है तो उन पर शीट संख्या कैसे लिखी जाती है?",
+        "options": [
+          "संशोधित भाग पर क्रॉस (×); शीट संख्या A, B, C",
+          "संशोधित भाग को मिटा दिया जाता है; शीट संख्या 1, 2, 3 (बिना कुल संख्या के)",
+          "संशोधित भाग के चारों ओर बबल/बादल (Bubble) बनाया जाता है (नए संशोधन में पिछला चिह्न हटा दिया जाता है); शीट संख्या 1 of 3, 2 of 3, 3 of 3 लिखी जाती है और सभी शीटें समान आकार की होती हैं",
+          "संशोधित भाग को लाल रंग से भर दिया जाता है; अलग-अलग आकार की शीटें"
+        ],
+        "solution_text": "चरण 1: ड्राइंग में संशोधन (Revision) दर्शाने हेतु संशोधित क्षेत्र के चारों ओर एक बबल (Bubble) और संशोधन संख्या (त्रिभुज में) अंकित की जाती है, तथा अगली बार Rev 2 जारी होने पर पिछले Rev 1 के चिह्न हटा दिए जाते हैं।\nचरण 2: बहु-शीट ड्राइंग में सभी शीटें समान आकार की होती हैं और उन पर '1 of 3, 2 of 3, 3 of 3' अंकित किया जाता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "How is a revised area indicated on an engineering drawing, and how are sheets numbered when a complete drawing spans 3 sheets?",
+        "options": [
+          "By crossing out the area; numbered A, B, C",
+          "By erasing the area; numbered 1, 2, 3 without total count",
+          "By drawing a revision bubble around the modified portion (previous revision bubbles/triangles are deleted in the next revision); sheets are of the same size and numbered 1 of 3, 2 of 3, 3 of 3",
+          "By shading in red ink; using different sheet sizes"
+        ],
+        "solution_text": "Step 1: Revisions are highlighted with a bubble around the modified area (old revision markers are removed upon issuing the next revision).\nStep 2: Multi-sheet drawings use the same sheet size throughout and are numbered as '1 of 3, 2 of 3, 3 of 3'.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग में 'वस्तु सूची' (List of items / Parts list) किन जानकारियों को दर्शाती है, और निम्नलिखित में से क्या 'शीर्षक ब्लॉक' (Title block) के अंदर नहीं लिखा जाना चाहिए?",
+        "options": [
+          "वस्तु सूची केवल कंपनी का पता दर्शाती है; शीर्षक ब्लॉक में पैमाना नहीं होना चाहिए",
+          "वस्तु सूची आइटम संख्या, विवरण, मात्रा व सामग्री (Item, description, quantity, substance) दर्शाती है; शीर्षक ब्लॉक में पार्ट्स लिस्ट / MTO, संगठन प्रमुख के हस्ताक्षर या रेखा प्रकार (Line type) नहीं होना चाहिए",
+          "वस्तु सूची केवल प्रक्षेप का कोण दर्शाती है; शीर्षक ब्लॉक में ड्राइंग संख्या नहीं होनी चाहिए",
+          "वस्तु सूची और शीर्षक ब्लॉक एक ही हैं"
+        ],
+        "solution_text": "चरण 1: वस्तु सूची (List of items) में प्रत्येक पुर्जे का आइटम नंबर, विवरण, मात्रा (Quantity) और सामग्री (Substance/Material) दी जाती है।\nचरण 2: शीर्षक ब्लॉक में कंपनी का नाम, ड्राइंग शीर्षक, पैमाना, प्रक्षेप प्रतीक, ड्राइंग संख्या व बनाने/जाँचने वाले के नाम-दिनांक होते हैं—पार्ट्स लिस्ट, MTO विवरण, संगठन प्रमुख के हस्ताक्षर या रेखा प्रकार इसमें शामिल नहीं होते।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What details are given in a 'List of items' (Parts list), and which of the following should NOT be included inside the Title Block?",
+        "options": [
+          "List of items shows company address only; Title block excludes scale",
+          "List of items shows item, description, quantity, and substance/material; Title block should not include parts list/MTO details, head of organization's signature, or line type",
+          "List of items shows projection angle only; Title block excludes drawing number",
+          "List of items and Title block are identical"
+        ],
+        "solution_text": "Step 1: A list of items specifies item number, description, quantity, and material/substance.\nStep 2: The title block excludes parts lists/MTO details, head-of-organization signatures, and line types.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ड्राइंग शीट को बोर्ड पर स्थिर करने के लिए आधुनिक प्रथा में प्रयुक्त सेलो टेप की सामान्य चौड़ाई कितनी होती है, तथा इंकिंग/रूलिंग पेन (Inking / Ruling pen) का उपयोग किस कार्य के लिए होता है?",
+        "options": [
+          "50 mm चौड़ी टेप; केवल अक्षरांकन हेतु",
+          "2 mm चौड़ी टेप; केवल छोटे वृत्त बनाने हेतु",
+          "25 mm चौड़ी टेप; केवल पेंसिल रेखाएँ मिटाने हेतु",
+          "10 mm चौड़ी सेलो टेप (या क्लिप्स); इंकिंग/रूलिंग पेन का उपयोग स्याही में सीधी रेखाएँ और गैर-वृत्ताकार चाप खींचने हेतु होता है"
+        ],
+        "solution_text": "चरण 1: आजकल ड्राइंग पिन के स्थान पर क्लिप्स या लगभग 10 mm चौड़ी सेलो टेप का उपयोग शीट को बोर्ड पर स्थिर करने में किया जाता है।\nचरण 2: रूलिंग/इंकिंग पेन (जिसमें दो स्टील निब होती हैं) का उपयोग स्याही में सीधी रेखाएँ और गैर-वृत्ताकार वक्र खींचने के लिए किया जाता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "What is the typical width of cello tape used to fix drawing sheets onto a board, and what is an Inking/Ruling pen used for?",
+        "options": [
+          "50 mm wide tape; lettering only",
+          "2 mm wide tape; drawing small circles only",
+          "25 mm wide tape; erasing pencil marks",
+          "10 mm wide cello tape (or clips); inking/ruling pen is used for drawing straight lines and non-circular arcs in ink"
+        ],
+        "solution_text": "Step 1: Cello tape of ~10 mm width or clips are commonly used to fasten sheets.\nStep 2: An inking (ruling) pen draws straight lines and non-circular curves in ink.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "अग्रगामी वर्नियर पैमाने (Forward vernier scale) और पश्चगामी वर्नियर पैमाने (Backward vernier scale) में वर्नियर पैमाने (V.S.) के n भाग मुख्य पैमाने (M.S.) के कितने भागों के बराबर होते हैं, तथा वर्नियर पैमाने का अल्पतमांक (Least count) क्या होता है?",
+        "options": [
+          "अग्रगामी में (n − 1) भाग, पश्चगामी में (n + 1) भाग; अल्पतमांक = 1 MSD − 1 VSD",
+          "अग्रगामी में (n + 1) भाग, पश्चगामी में (n − 1) भाग; अल्पतमांक = 1 MSD + 1 VSD",
+          "दोनों में n भाग; अल्पतमांक = 1 MSD / 2",
+          "अग्रगामी में 2n भाग, पश्चगामी में n/2 भाग; अल्पतमांक = 0.5 mm"
+        ],
+        "solution_text": "चरण 1: अग्रगामी (Direct/Forward) वर्नियर पैमाने में वर्नियर के n भाग = मुख्य पैमाने के (n − 1) भाग होते हैं।\nचरण 2: पश्चगामी (Retrograde/Backward) वर्नियर पैमाने में वर्नियर के n भाग = मुख्य पैमाने के (n + 1) भाग होते हैं।\nचरण 3: अल्पतमांक (Least count) = 1 MSD − 1 VSD (और सर्वेक्षणकर्ता कोण मापने हेतु वृत्ताकार वर्नियर पैमाना उपयोग करते हैं)।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "In a Forward (direct) vernier scale and a Backward (retrograde) vernier scale, how many main scale divisions (MSD) equal n vernier scale divisions (VSD), and what is the least count?",
+        "options": [
+          "(n − 1) MSD in forward, (n + 1) MSD in backward; Least count = 1 MSD − 1 VSD",
+          "(n + 1) MSD in forward, (n − 1) MSD in backward; Least count = 1 MSD + 1 VSD",
+          "n MSD in both; Least count = 1 MSD / 2",
+          "2n MSD in forward, n/2 MSD in backward; Least count = 0.5 mm"
+        ],
+        "solution_text": "Step 1: In a forward vernier, n VSD = (n − 1) MSD; in a backward vernier, n VSD = (n + 1) MSD.\nStep 2: Least count = 1 MSD − 1 VSD.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "तुलनात्मक पैमाना (Comparative scale) क्या होता है, तथा मानक कार्डबोर्ड स्केल श्रृंखला M1 से M8 में M8 स्केल किन लघुकरण पैमानों (Reducing scales) को दर्शाता है?",
+        "options": [
+          "अलग-अलग R.F. वाला विकर्ण पैमाना; M8 = 1:1 और 1:2",
+          "केवल कोण मापने का पैमाना; M8 = 10:1 और 50:1",
+          "समान R.F. किंतु दो भिन्न इकाइयों (जैसे km व मील) में अंशांकित साधारण पैमाना; M8 उच्चतम लघुकरण पैमाना है जिसमें 1:1000 और 1:2000 पैमाने होते हैं",
+          "केवल आइसोमेट्रिक पैमाना; M8 = 1:5 और 1:10"
+        ],
+        "solution_text": "चरण 1: तुलनात्मक पैमाना (Comparative scale) एक ऐसा साधारण पैमाना है जिसका R.F. समान होता है लेकिन इसे दो भिन्न इकाइयों (जैसे किलोमीटर–मील या किलोमीटर–मिनट) को पढ़ने के लिए अंशांकित किया जाता है।\nचरण 2: M1 से M8 तक सभी कार्डबोर्ड स्केल लघुकरण पैमाने होते हैं और M8 उच्चतम लघुकरण स्केल (1:1000 तथा 1:2000) है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "What is a Comparative Scale, and which reducing scales are provided on the M8 cardboard scale (the highest reducing scale in the M1–M8 series)?",
+        "options": [
+          "A diagonal scale with two different R.F.s; M8 = 1:1 and 1:2",
+          "An angle-measuring scale only; M8 = 10:1 and 50:1",
+          "A plain scale having the same R.F. calibrated to read two different units (e.g., km and miles); M8 has 1:1000 and 1:2000",
+          "An isometric scale; M8 = 1:5 and 1:10"
+        ],
+        "solution_text": "Step 1: A comparative scale consists of plain scales sharing the same R.F. but graduated in different units (such as km and miles).\nStep 2: Cardboard scales M1–M8 are all reducing scales, with M8 providing 1:1000 and 1:2000.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इंजीनियरिंग पैमानों के इकाई रूपांतरण के अनुसार 1 मील (Mile), 1 समुद्री मील (Nautical mile) और 1 इंच (Inch) के मान क्रमशः कितने होते हैं, तथा 5 मील लगभग कितने किलोमीटर के बराबर होगा?",
+        "options": [
+          "1.85 km, 1.61 km और 2.45 cm; 5 मील = 9.25 km",
+          "1.61 km, 1.85 km और 2.54 cm; 5 मील = 8.05 km",
+          "1.50 km, 2.00 km और 2.50 cm; 5 मील = 7.50 km",
+          "1.61 km, 1.25 km और 3.04 cm; 5 मील = 6.25 km"
+        ],
+        "solution_text": "चरण 1: मानक रूपांतरण गुणांक:\n  • 1 इंच = 2.54 cm\n  • 1 मील = 8 फर्लांग = 1.61 km\n  • 1 समुद्री मील (Nautical mile) = 1.85 km\nचरण 2: 5 मील = 5 × 1.61 km = 8.05 km।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "According to standard unit conversions in engineering scales, what are the values of 1 mile, 1 nautical mile, and 1 inch respectively, and how many kilometres equal 5 miles?",
+        "options": [
+          "1.85 km, 1.61 km, and 2.45 cm; 5 miles = 9.25 km",
+          "1.61 km, 1.85 km, and 2.54 cm; 5 miles = 8.05 km",
+          "1.50 km, 2.00 km, and 2.50 cm; 5 miles = 7.50 km",
+          "1.61 km, 1.25 km, and 3.04 cm; 5 miles = 6.25 km"
+        ],
+        "solution_text": "Step 1: Standard conversions: 1 mile = 1.61 km, 1 nautical mile = 1.85 km, and 1 inch = 2.54 cm.\nStep 2: 5 miles = 5 × 1.61 = 8.05 km.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "1 m³ वास्तविक आयतन वाले एक टैंक का मॉडल 8 cm³ आयतन का बनाया गया है। आयतन के पदों में इस मॉडल का निरूपक भिन्न (R.F.) कितना होगा?",
+        "options": [
+          "1 / 125,000",
+          "1 / 500",
+          "1 / 25",
+          "1 / 50"
+        ],
+        "solution_text": "चरण 1: आयतन के पदों में सूत्र: R.F. = ∛(मॉडल का आयतन / वास्तविक आयतन)।\nचरण 2: 1 m = 100 cm ⇒ 1 m³ = 10⁶ cm³।\nचरण 3: R.F. = ∛(8 / 10⁶) = 2 / 100 = 1 / 50।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "A scale model of a water tank has a volume of 8 cm³, representing an actual tank volume of 1 m³. Calculate the Representative Fraction (R.F.) of the model.",
+        "options": [
+          "1 / 125,000",
+          "1 / 500",
+          "1 / 25",
+          "1 / 50"
+        ],
+        "solution_text": "Step 1: Formula in terms of volume: R.F. = ∛(Model volume / Actual volume).\nStep 2: Since 1 m³ = 10⁶ cm³, R.F. = ∛(8 / 10⁶) = 2 / 100 = 1 / 50.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी ड्राइंग पर 5 cm की एक रेखा जमीन की 25 m वास्तविक दूरी को दर्शाती है। इसका R.F. कितना होगा, और इस पैमाने से अधिकतम 60 m दूरी मापने हेतु ड्राइंग पर खींचे जाने वाले पैमाने की लंबाई कितनी होगी?",
+        "options": [
+          "R.F. = 1 / 500 तथा पैमाने की लंबाई = 12 cm",
+          "R.F. = 1 / 50 तथा पैमाने की लंबाई = 120 cm",
+          "R.F. = 1 / 250 तथा पैमाने की लंबाई = 24 cm",
+          "R.F. = 1 / 1000 तथा पैमाने की लंबाई = 6 cm"
+        ],
+        "solution_text": "चरण 1: R.F. = 5 cm / (25 × 100 cm) = 5 / 2500 = 1 / 500।\nचरण 2: पैमाने की लंबाई = R.F. × अधिकतम लंबाई = (1 / 500) × (60 × 100 cm) = 6000 / 500 = 12 cm।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "A 5 cm line on a drawing represents an actual ground distance of 25 m. Find the R.F. and the length of the scale required to measure up to 60 m.",
+        "options": [
+          "R.F. = 1 / 500 and Length of scale = 12 cm",
+          "R.F. = 1 / 50 and Length of scale = 120 cm",
+          "R.F. = 1 / 250 and Length of scale = 24 cm",
+          "R.F. = 1 / 1000 and Length of scale = 6 cm"
+        ],
+        "solution_text": "Step 1: R.F. = 5 cm / 2500 cm = 1 / 500.\nStep 2: Length of scale = (1 / 500) × 6000 cm = 12 cm.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ISO 696:1972 के अनुसार अनुभाग (Section) में पदार्थों के पारंपरिक निरूपण में स्टील/ढलवाँ लोहा, सीसा/जस्ता/सफेद धातु, तथा पीतल/काँसा/गनमेटल को क्रमशः किस हैचिंग पैटर्न से दर्शाया जाता है?",
+        "options": [
+          "तीनों के लिए समान क्षैतिज डैश्ड रेखाएँ",
+          "स्टील = लकड़ी के रेशे; जस्ता = काँच की धारियाँ; पीतल = बिंदु",
+          "स्टील/ढलवाँ लोहा = 45° पर समान दूरी की पतली सतत रेखाएँ; सीसा/जस्ता/टिन = क्रॉस-हैच्ड रेखाएँ; पीतल/काँसा/गनमेटल = एकांतर सतत व डैश्ड 45° रेखाएँ",
+          "तीनों को पूरी तरह काला भर दिया जाता है"
+        ],
+        "solution_text": "चरण 1: पदार्थों के मानक सेक्शन कन्वेंशन:\n  • स्टील, ढलवाँ लोहा, एल्युमिनियम → 45° पर समान अंतराल की पतली सतत रेखाएँ।\n  • सीसा, जस्ता, टिन, सफेद धातु → 45° पर क्रॉस-हैच्ड (जालीदार) रेखाएँ।\n  • पीतल, काँसा, गनमेटल → एकांतर (Alternate) सतत व डैश्ड 45° रेखाएँ।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "According to ISO 696:1972 material section conventions, how are Steel/Cast iron, Lead/Zinc/White metal, and Brass/Bronze/Gun metal hatched respectively?",
+        "options": [
+          "Identical horizontal dashed lines for all three",
+          "Steel = wood grain; Zinc = glass strokes; Brass = random dots",
+          "Steel/Cast iron = evenly spaced 45° continuous lines; Lead/Zinc/Tin = cross-hatched 45° lines; Brass/Bronze/Gun metal = alternate continuous and dashed 45° lines",
+          "Solid black fill for all three"
+        ],
+        "solution_text": "Step 1: Steel/cast iron/aluminium use evenly spaced 45° continuous lines; lead/zinc/tin/white metal use cross-hatched lines; brass/bronze/gun metal use alternate continuous and dashed lines.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "अनुभागीय ड्राइंग में 'काँच' (Glass), 'जल/तेल/पेट्रोल' (Liquids) और 'रबर/प्लास्टिक/चमड़ा/एस्बेस्टस/कॉर्क' (पैकिंग व इंसुलेटिंग सामग्री) का पारंपरिक निरूपण किस प्रकार किया जाता है?",
+        "options": [
+          "तीनों को 45° की सतत रेखाओं से",
+          "काँच = तिरछी छोटी तीन-तीन रेखाओं के समूह (///) से; द्रव = क्षैतिज डैश्ड लहरदार रेखाओं से; पैकिंग/इंसुलेटिंग सामग्री = ग्रिड/चौकोर या विशेष पैकिंग क्रॉस-हैचिंग से",
+          "काँच = कंक्रीट के त्रिभुजों से; द्रव = ठोस काले रंग से",
+          "काँच = बिंदुओं से; द्रव = ऊर्ध्वाधर मोटी रेखाओं से"
+        ],
+        "solution_text": "चरण 1: सेक्शन में काँच (Glass) को तिरछी छोटी समानांतर रेखाओं के समूहों द्वारा दिखाया जाता है।\nचरण 2: जल, तेल, पेट्रोल व केरोसिन जैसे द्रवों को क्षैतिज खंडित (Dashed) रेखाओं से तथा प्लास्टिक, रबर, चमड़ा, कॉर्क व एस्बेस्टस को पैकिंग/इंसुलेशन कन्वेंशन से दर्शाया जाता है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "In sectional views, how are Glass, Liquids (water/oil/petrol), and Packing/Insulating materials (rubber/plastic/cork/asbestos/leather) conventionally represented?",
+        "options": [
+          "All three using continuous 45° parallel lines",
+          "Glass = clusters of short inclined strokes; Liquids = horizontal dashed lines; Packing/Insulating materials = cross-grid/packing convention",
+          "Glass = concrete triangles; Liquids = solid black fill",
+          "Glass = dots; Liquids = thick vertical lines"
+        ],
+        "solution_text": "Step 1: Glass is represented by small groups of short inclined strokes; water/oil/petrol by horizontal dashed lines; rubber/plastic/asbestos/cork/leather by the packing/insulating convention.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग में प्रयुक्त संक्षिप्ताक्षरों 'TPI', 'LMC', 'OD' और 'AR' के सही पूर्ण रूप क्रमशः क्या हैं?",
+        "options": [
+          "Total Pitch Index, Low Metal Count, Original Depth, Angle Radius",
+          "Taper Per Inch, Limit Max Cut, Outer Distance, Area Ratio",
+          "Thread Profile Indicator, Large Machine Code, Offset Dimension, Axis Reference",
+          "Threads Per Inch, Least Material Condition, Outer Diameter और As Required"
+        ],
+        "solution_text": "चरण 1: मानक संक्षिप्ताक्षर:\n  • TPI = Threads Per Inch (प्रति इंच चूड़ियों की संख्या)\n  • LMC = Least Material Condition\n  • OD = Outer Diameter (बाहरी व्यास)\n  • AR = As Required (आवश्यकतानुसार)\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "What are the correct full forms of the engineering drawing abbreviations 'TPI', 'LMC', 'OD', and 'AR' respectively?",
+        "options": [
+          "Total Pitch Index, Low Metal Count, Original Depth, and Angle Radius",
+          "Taper Per Inch, Limit Max Cut, Outer Distance, and Area Ratio",
+          "Thread Profile Indicator, Large Machine Code, Offset Dimension, and Axis Reference",
+          "Threads Per Inch, Least Material Condition, Outer Diameter, and As Required"
+        ],
+        "solution_text": "Step 1: TPI = Threads Per Inch, LMC = Least Material Condition, OD = Outer Diameter, and AR = As Required.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "BIS SP 46:2003 के अनुसार छिद्रों व रिवेट (Holes and Rivets) के पारंपरिक प्रतीकों में 'कार्यशाला में ड्रिल किया गया छिद्र' (Drilled in the workshop) को अक्षीय दृश्य में किस प्रतीक से दर्शाया जाता है?",
+        "options": [
+          "एक क्रॉस / धन चिह्न (+) से",
+          "एक भरे हुए काले वृत्त (●) से",
+          "एक खाली वर्ग (□) से",
+          "एक त्रिभुज (△) से"
+        ],
+        "solution_text": "चरण 1: BIS SP 46:2003 के अनुसार:\n  • कार्यशाला में ड्रिल किया गया छिद्र (Drilled in workshop) → अक्षीय दृश्य में '+' प्रतीक।\n  • साइट पर ड्रिल किया गया / फिट किया गया → वृत्त के साथ विशेष भरे हुए चतुर्थांश या क्रॉस चिह्न द्वारा अलग पहचाना जाता है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "According to BIS SP 46:2003, which axial-view symbol represents a hole 'Drilled in the workshop'?",
+        "options": [
+          "A plus / cross mark (+)",
+          "A solid filled black circle (●)",
+          "A hollow square (□)",
+          "A triangle (△)"
+        ],
+        "solution_text": "Step 1: Per BIS SP 46:2003, a hole drilled in the workshop is denoted by a simple cross/plus (+) symbol in axial view.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "मशीनिंग छिद्रों के प्रकारों में 'ब्लाइंड होल' (Blind hole), 'काउंटरबोर' (Counterbore) और 'स्पॉट फेस' (Spot face) की सही पहचान क्या है?",
+        "options": [
+          "तीनों छिद्र कार्यखंड के आर-पार होते हैं",
+          "ब्लाइंड होल शंक्वाकार होता है; काउंटरबोर तिरछा होता है",
+          "ब्लाइंड होल कार्यखंड के आर-पार नहीं जाता (निश्चित गहराई पर रुकता है); काउंटरबोर मौजूदा छिद्र के ऊपरी सिरे को बेलनाकार रूप से बड़ा करता है; स्पॉट फेस वॉशर/बोल्ट हेड के बैठने हेतु उथली समतल सतह बनाता है",
+          "स्पॉट फेस केवल थ्रेड काटने की प्रक्रिया है"
+        ],
+        "solution_text": "चरण 1: ब्लाइंड होल (Blind hole) एक निश्चित गहराई तक ड्रिल किया जाता है और दूसरी सतह से बाहर नहीं निकलता।\nचरण 2: काउंटरबोर (Counterbore) सॉकेट हेड स्क्रू के लिए छिद्र के मुँह को बेलनाकार रूप से बड़ा करता है (जबकि काउंटरसिंक शंक्वाकार होता है)।\nचरण 3: स्पॉट फेस (Spot face) खुरदरी ढलाई पर बोल्ट/वॉशर के समतल बैठने हेतु उथली समतल सीट बनाता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Which option accurately distinguishes a Blind hole, a Counterbore, and a Spot face?",
+        "options": [
+          "All three pass completely through the workpiece",
+          "A blind hole is conical and a counterbore is tapered",
+          "A blind hole stops at a specified depth without passing through; a counterbore enlarges the top of a hole cylindrically; a spot face machines a shallow flat seat for a bolt head/washer",
+          "Spot facing is purely a thread-cutting operation"
+        ],
+        "solution_text": "Step 1: A blind hole does not pierce through the opposite face; a counterbore creates a cylindrical flat-bottomed enlargement; a spot face creates a shallow smooth seating surface.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी स्क्रू थ्रेड के सबसे बड़े व्यास, सबसे छोटे व्यास तथा अक्ष के लंबवत क्रेस्ट और रूट के बीच की दूरी को क्रमशः क्या कहा जाता है?",
+        "options": [
+          "माइनर व्यास, मेजर व्यास और पिच",
+          "मुख्य व्यास (Major diameter), लघु/रूट व्यास (Minor diameter) और चूड़ी की गहराई (Depth of thread)",
+          "पिच व्यास, प्रभावी व्यास और लीड",
+          "हेलिक्स व्यास, बाहरी व्यास और फ्लैंक"
+        ],
+        "solution_text": "चरण 1: स्क्रू थ्रेड का अधिकतम व्यास 'मुख्य व्यास' (Major / Nominal diameter—जिससे स्क्रू का आकार बताया जाता है) और न्यूनतम व्यास 'लघु व्यास' (Minor / Root diameter) कहलाता है।\nचरण 2: अक्ष के लंबवत क्रेस्ट और रूट के बीच की दूरी 'चूड़ी की गहराई' (Depth of thread) कहलाती है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What are the largest diameter, the smallest diameter, and the distance between crest and root measured normal to the axis of a screw thread called respectively?",
+        "options": [
+          "Minor diameter, Major diameter, and Pitch",
+          "Major diameter, Minor (root) diameter, and Depth of thread",
+          "Pitch diameter, Effective diameter, and Lead",
+          "Helix diameter, Outer diameter, and Flank"
+        ],
+        "solution_text": "Step 1: The maximum diameter is the Major diameter, the minimum diameter is the Minor (root) diameter, and the radial distance from crest to root normal to the axis is the Depth of thread.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "BSW थ्रेड के लिए पिच का सूत्र '1 / (प्रति इंच चूड़ियों की संख्या)' होता है। यदि किसी बोल्ट पर प्रति इंच 10 चूड़ियाँ (10 TPI) कटी हों, तो उसका पिच इंच और मिलीमीटर (mm) में क्रमशः कितना होगा? (1 इंच = 25.4 mm)",
+        "options": [
+          "10 इंच और 254 mm",
+          "0.2 इंच और 5.08 mm",
+          "0.05 इंच और 1.27 mm",
+          "0.1 इंच और 2.54 mm"
+        ],
+        "solution_text": "चरण 1: पिच = 1 / TPI = 1 / 10 = 0.1 इंच।\nचरण 2: मिलीमीटर में: 0.1 × 25.4 mm = 2.54 mm।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "For a BSW thread, pitch = 1 / (Threads per inch). If a bolt has 10 threads per inch (10 TPI), calculate its pitch in inches and in millimetres (1 inch = 25.4 mm).",
+        "options": [
+          "10 inches and 254 mm",
+          "0.2 inches and 5.08 mm",
+          "0.05 inches and 1.27 mm",
+          "0.1 inches and 2.54 mm"
+        ],
+        "solution_text": "Step 1: Pitch = 1 / 10 = 0.1 inch.\nStep 2: Converting to mm: 0.1 × 25.4 = 2.54 mm.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "विभिन्न ब्रिटिश मानक चूड़ियों (BSW, BSF, BSP और BA) के प्रमुख औद्योगिक अनुप्रयोगों का सही मिलान क्या है?",
+        "options": [
+          "BSW = सामान्य बंधन कार्य; BSF = ऑटोमोबाइल उद्योग; BSP = पाइप व पाइप फिटिंग; BA = विद्युत उपकरण व घड़ियों के छोटे स्क्रू",
+          "BSW = केवल घड़ियाँ; BA = भारी रेल इंजन; BSP = ऑटोमोबाइल; BSF = केवल लकड़ी के पेंच",
+          "BSF = पाइप फिटिंग; BSP = घड़ियाँ; BSW = केवल प्लास्टिक; BA = भारी पुल",
+          "चारों केवल एक ही कार्य में उपयोग होते हैं"
+        ],
+        "solution_text": "चरण 1: मानक ब्रिटिश चूड़ियों के अनुप्रयोग:\n  • BSW (55°) → सामान्य उद्देश्य बंधन (General purpose fastening)\n  • BSF (55°) → ऑटोमोबाइल उद्योग (फाइन पिच)\n  • BSP (55°) → पाइप और पाइप फिटिंग\n  • BA (47.5°) → विद्युत उपकरणों, यंत्रों व घड़ियों के छोटे स्क्रू\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "Which option correctly matches British Standard threads (BSW, BSF, BSP, and BA) with their primary applications?",
+        "options": [
+          "BSW = general-purpose fastening; BSF = automobile industry; BSP = pipes and pipe fittings; BA = small screws in electrical appliances and watches",
+          "BSW = watches only; BA = heavy locomotives; BSP = automobiles; BSF = wood screws",
+          "BSF = pipe fittings; BSP = watches; BSW = plastics; BA = bridges",
+          "All four are used interchangeably for the same purpose"
+        ],
+        "solution_text": "Step 1: BSW (55°) is for general fastening, BSF (55°) for automobiles, BSP (55°) for pipes/fittings, and BA (47.5°) for small instrument/watch/electrical screws.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इंजीनियरिंग अनुप्रयोगों में प्रायः किस प्रकार के पिच वाली चूड़ियों का उपयोग होता है, तथा 'एक्मे थ्रेड' और 'ट्रैपेजॉइडल थ्रेड' के बीच मुख्य अंतर क्या है?",
+        "options": [
+          "केवल फाइन पिच; दोनों का कोण 60° होता है",
+          "केवल अल्ट्रा-फाइन पिच; एक्मे थ्रेड का कोण 55° और ट्रैपेजॉइडल का 45° होता है",
+          "कोर्स पिच और मीडियम पिच (Coarse & Medium pitch); एक्मे थ्रेड का कोण 29° जबकि ट्रैपेजॉइडल थ्रेड का कोण 30° होता है",
+          "दोनों का कोण 0° होता है"
+        ],
+        "solution_text": "चरण 1: इंजीनियरिंग अनुप्रयोगों में प्रायः कोर्स पिच (जैसे एक्मे, ट्रैपेजॉइडल) और मीडियम पिच (जैसे स्क्वायर, नकल) चूड़ियों का उपयोग किया जाता है।\nचरण 2: एक्मे और ट्रैपेजॉइडल थ्रेड की आकृति समान होती है, परंतु एक्मे थ्रेड का कोण 29° और मीट्रिक ट्रैपेजॉइडल थ्रेड का कोण 30° होता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Which thread pitch grades are most commonly used in engineering applications, and what is the angle difference between Acme and Trapezoidal threads?",
+        "options": [
+          "Fine pitch only; both have a 60° angle",
+          "Ultra-fine pitch only; Acme is 55° and Trapezoidal is 45°",
+          "Coarse pitch and Medium pitch; Acme thread has a 29° angle whereas Trapezoidal thread has a 30° angle",
+          "Both have a 0° angle"
+        ],
+        "solution_text": "Step 1: Coarse pitch (Acme, Trapezoidal) and medium pitch (Square, Knuckle) threads are widely used.\nStep 2: Acme thread has an included angle of 29°, while ISO Trapezoidal thread has an included angle of 30°.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "वेल्डिंग के प्रतीकात्मक निरूपण में संदर्भ रेखा (Reference line) के नीचे, ऊपर तथा दोनों तरफ प्रतीक बनाने का क्रमशः क्या अर्थ होता है, तथा 'फिलेट वेल्ड' (Fillet weld) का प्रतीक क्या है?",
+        "options": [
+          "ऊपर = तीर की ओर, नीचे = दूसरी ओर; फिलेट प्रतीक वृत्त है",
+          "संदर्भ रेखा के नीचे (तीर की ओर / Arrow side), ऊपर (दूसरी ओर / Other side), और दोनों तरफ (Both sides); फिलेट वेल्ड का प्रतीक समकोण त्रिभुज (△) होता है",
+          "तीनों स्थितियों का एक ही अर्थ होता है; फिलेट प्रतीक क्रॉस (×) है",
+          "संदर्भ रेखा के ऊपर = केवल स्पॉट वेल्ड; फिलेट प्रतीक '=' है"
+        ],
+        "solution_text": "चरण 1: वेल्डिंग प्रतीक की संदर्भ रेखा (Reference line) के संदर्भ में तीर की ओर (Arrow side), दूसरी ओर (Other side) और दोनों ओर (Both sides) के वेल्ड अलग-अलग दर्शाए जाते हैं।\nचरण 2: फिलेट वेल्ड को समकोण त्रिभुज प्रतीक द्वारा दर्शाया जाता है (जबकि बैकिंग स्ट्रिप को '=' जैसी पट्टी व प्लग वेल्ड को आयत से)।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "In welding symbolic representation, what do weld symbols placed on the arrow side, other side, and both sides of the reference line indicate, and what is the symbol for a Fillet weld?",
+        "options": [
+          "Top = arrow side, bottom = other side; Fillet symbol is a circle",
+          "Indicates weld on the arrow side, other side, or both sides respectively; Fillet weld symbol is a right triangle (△)",
+          "All positions mean the same thing; Fillet symbol is a cross (×)",
+          "Top = spot weld only; Fillet symbol is '='"
+        ],
+        "solution_text": "Step 1: Positioning the weld symbol relative to the reference line specifies whether the weld is on the arrow side, other side, or both sides.\nStep 2: A Fillet weld is denoted by a right-angled triangle symbol.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी क्रोमियम-प्लेटेड पुर्जे की ड्राइंग में सतह खुरदरापन प्रतीक के साथ 'a₁' (क्रोमियम प्लेट से पहले) और 'a₂' (बाद में) लिखे हों, तो 'a₁' क्या दर्शाता है, तथा टर्निंग, ग्राइंडिंग व ड्रिलिंग परिष्करण के अक्षर प्रतीक क्रमशः क्या हैं?",
+        "options": [
+          "a₁ = कोटिंग के बाद का खुरदरापन; अक्षर D, G, T",
+          "a₁ = क्रोमियम की मोटाई; अक्षर M, C, R",
+          "a₁ = मशीनिंग लागत; अक्षर A, B, C",
+          "a₁ = कोटिंग से पहले का खुरदरापन मान (Roughness value before coating); अक्षर क्रमशः T (Turning), G (Grinding) और D (Drilling)"
+        ],
+        "solution_text": "चरण 1: लेपन (Coating) वाले पुर्जों में 'a₁' कोटिंग से पूर्व का खुरदरापन मान तथा 'a₂' कोटिंग के बाद का खुरदरापन मान दर्शाता है।\nचरण 2: विशेष मशीनिंग प्रक्रियाओं के प्रतीक: T = टर्निंग (Turning), G = ग्राइंडिंग (Grinding), D = ड्रिलिंग (Drilling)।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "On a drawing of a chromium-plated part, what does 'a₁' indicate before the coating note, and what are the letter conventions for surfaces finished by Turning, Grinding, and Drilling respectively?",
+        "options": [
+          "a₁ = roughness after coating; letters D, G, T",
+          "a₁ = thickness of chromium; letters M, C, R",
+          "a₁ = machining cost; letters A, B, C",
+          "a₁ = roughness value before coating; letters T (Turning), G (Grinding), and D (Drilling) respectively"
+        ],
+        "solution_text": "Step 1: In coated part drawings, a₁ specifies surface roughness before coating and a₂ after coating.\nStep 2: Machining finish conventions use T for turning, G for grinding, and D for drilling.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "मशीन तत्वों के पारंपरिक निरूपण में स्लॉटेड हेड स्क्रू (Slotted head screw) के शीर्ष दृश्य में खाँचा (Slot) कितने डिग्री के कोण पर खींचा जाता है, तथा स्प्रिंग व गियर दंतों का पारंपरिक चित्रण क्यों किया जाता है?",
+        "options": [
+          "खाँचा 45° पर खींचा जाता है; समय बचाने और जटिल आकृतियों को सरल रूप से दर्शाने के लिए",
+          "खाँचा 90° पर खींचा जाता है; केवल रंग भरने के लिए",
+          "खाँचा 15° पर खींचा जाता है; शीट का आकार बढ़ाने के लिए",
+          "खाँचा 0° क्षैतिज खींचा जाता है; वास्तविक आकार छिपाने के लिए"
+        ],
+        "solution_text": "चरण 1: BIS कन्वेंशन के अनुसार स्लॉटेड हेड स्क्रू का स्लॉट शीर्ष दृश्य में 45° पर झुका हुआ दिखाया जाता है।\nचरण 2: स्प्रिंग (कंप्रेशन, टेंशन, लीफ), स्प्लाइंड शाफ्ट, सेरेटेड शाफ्ट, स्पर/हेलिकल गियर और बेयरिंग के पारंपरिक प्रतीक जटिल ज्यामिति बनाने में लगने वाले अत्यधिक समय व श्रम की बचत करते हैं।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "In conventional representation of machine elements, at what angle is the slot of a slotted head screw drawn in the head view, and why are conventions used for springs and gears?",
+        "options": [
+          "Drawn at 45°; to save drafting time and simplify complex recurring features",
+          "Drawn at 90°; for shading purposes only",
+          "Drawn at 15°; to increase sheet size",
+          "Drawn horizontally at 0°; to hide true dimensions"
+        ],
+        "solution_text": "Step 1: Per standard drawing conventions, the slot on a slotted head screw is drawn inclined at 45°.\nStep 2: Simplified conventions for gears, springs, splines, and bearings save substantial drafting time and maintain clarity.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पाइपिंग आरेखों में चार पाइपों को समकोण (90°) पर आपस में जोड़ने या शाखा बनाने वाली फिटिंग को क्या कहते हैं, तथा अलग-अलग व्यास के दो पाइपों को जोड़ने के लिए किस फिटिंग का उपयोग होता है?",
+        "options": [
+          "एल्बो और कैप (Elbow and Cap)",
+          "स्लीव और स्टीम ट्रैप (Sleeve and Steam trap)",
+          "क्रॉस फिटिंग (Cross) और रिड्यूसर (Concentric / Eccentric Reducer)",
+          "चेक वाल्व और साइट ग्लास"
+        ],
+        "solution_text": "चरण 1: क्रॉस (Cross) एक चार-तरफा (Multiway) पाइप फिटिंग है जो पाइपों को समकोण पर जोड़ती या विभाजित करती है।\nचरण 2: दो भिन्न व्यास वाले पाइपों को जोड़ने के लिए रिड्यूसर (संकेंद्री या उत्केंद्री / Concentric or Eccentric Reducer) उपयोग होता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "In piping diagrams, which fitting joins or branches four pipes at right angles, and which fitting connects two pipes of different diameters?",
+        "options": [
+          "Elbow and Cap",
+          "Sleeve and Steam trap",
+          "Cross fitting and Reducer (Concentric / Eccentric)",
+          "Check valve and Sight glass"
+        ],
+        "solution_text": "Step 1: A Cross fitting connects or branches pipes at perpendicular angles in four directions.\nStep 2: A Reducer (concentric or eccentric) joins pipes of unequal diameters.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत परिपथ प्रतीकों में 'सेल' (Cell) और 'बैटरी' (Battery) के बीच क्या अंतर है, तथा 16 A सॉकेट आउटलेट का उपयोग सामान्यतः किन उपकरणों के लिए किया जाता है?",
+        "options": [
+          "बैटरी में केवल एक इलेक्ट्रोड होता है; 16 A सॉकेट केवल मोबाइल चार्जर हेतु",
+          "एक सेल में एक लंबी (धनात्मक) व एक छोटी मोटी (ऋणात्मक) रेखा होती है, जबकि सेलों के समूह को बैटरी कहते हैं; 16 A सॉकेट प्रेस आयरन व भारी घरेलू उपकरणों हेतु प्रयुक्त होता है",
+          "सेल और बैटरी का प्रतीक बिल्कुल समान है; 16 A सॉकेट केवल घड़ी हेतु",
+          "बैटरी केवल AC आपूर्ति देती है; 16 A सॉकेट बिना स्विच के उपयोग होता है"
+        ],
+        "solution_text": "चरण 1: विद्युत प्रतीक में एक सेल को एक लंबी पतली (+) व एक छोटी मोटी (−) समानांतर रेखा से दिखाते हैं, जबकि कई सेलों के संयोजन को बैटरी कहते हैं।\nचरण 2: 16 A पावर सॉकेट आउटलेट (जिसे स्विच से नियंत्रित किया जाता है) इलेक्ट्रिक प्रेस आयरन, हीटर व उच्च शक्ति उपकरणों को विद्युत देने हेतु उपयोग होता है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "How do the electrical symbols for a Cell and a Battery differ, and what appliances typically use a 16 A socket outlet?",
+        "options": [
+          "A battery has only one plate; 16 A socket is for mobile chargers only",
+          "A cell has one long (+) and one short thick (−) line, while a battery is a group of cells; 16 A sockets power higher-load appliances like electric irons",
+          "Cell and battery share the exact same symbol; 16 A socket is for wall clocks",
+          "A battery supplies AC only; 16 A sockets operate without switches"
+        ],
+        "solution_text": "Step 1: A single cell is shown by one pair of unequal parallel lines, whereas a battery consists of multiple cells connected together.\nStep 2: 16 A socket outlets (controlled by switches) supply power to heavier appliances like press irons.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "विद्युत मापन यंत्रों के संदर्भ में 'मूविंग आयरन' (Moving iron) यंत्र किस आपूर्ति पर कार्य करता है, 'गैल्वेनोमीटर' का मुख्य कार्य क्या है, और AC जनरेटर किस नियम पर कार्य करता है?",
+        "options": [
+          "मूविंग आयरन केवल DC पर; गैल्वेनोमीटर उच्च वोल्टेज मापता है; AC जनरेटर ओम के नियम पर",
+          "मूविंग आयरन केवल AC पर; गैल्वेनोमीटर आवृत्ति मापता है; AC जनरेटर किरचॉफ नियम पर",
+          "मूविंग आयरन केवल बैटरी पर; गैल्वेनोमीटर शक्ति मापता है; AC जनरेटर बॉयल नियम पर",
+          "मूविंग आयरन AC और DC दोनों पर कार्य करता है; गैल्वेनोमीटर अल्प धारा की तीव्रता व दिशा मापता है; AC जनरेटर फैराडे के विद्युत-चुंबकीय प्रेरण व फ्लेमिंग के दाएँ हाथ के नियम पर कार्य करता है"
+        ],
+        "solution_text": "चरण 1: मूविंग आयरन (चल लौह) यंत्र AC और DC दोनों आपूर्तियों पर कार्य करता है (प्रायः AC वोल्टेज व धारा मापन हेतु)।\nचरण 2: गैल्वेनोमीटर परिपथ में अल्प विद्युत धारा की उपस्थिति, तीव्रता और दिशा ज्ञात करता है।\nचरण 3: AC जनरेटर यांत्रिक ऊर्जा को AC विद्युत ऊर्जा में बदलता है तथा फैराडे के विद्युत-चुंबकीय प्रेरण नियम और फ्लेमिंग के दाएँ हाथ के नियम का पालन करता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "Which supply does a Moving Iron instrument operate on, what is the function of a Galvanometer, and which law governs an AC Generator?",
+        "options": [
+          "Moving iron works on DC only; Galvanometer measures high voltage; AC generator follows Ohm's law",
+          "Moving iron works on AC only; Galvanometer measures frequency; AC generator follows Kirchhoff's law",
+          "Moving iron works on battery only; Galvanometer measures power; AC generator follows Boyle's law",
+          "Moving iron works on both AC and DC; Galvanometer detects/measures small current intensity and direction; AC generator works on Faraday's law of electromagnetic induction and Fleming's Right-Hand Rule"
+        ],
+        "solution_text": "Step 1: Moving-iron instruments operate on both AC and DC supplies.\nStep 2: A galvanometer detects and measures small current intensity and direction.\nStep 3: AC generators follow Faraday's law of electromagnetic induction and Fleming's Right-Hand Rule.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इलेक्ट्रॉनिक परिपथ आरेखों में 'इलेक्ट्रोलाइटिक कैपेसिटर' (Electrolytic capacitor) की प्रमुख विशेषता क्या है, तथा 'रेक्टिफायर' (Rectifier) का मुख्य कार्य क्या होता है?",
+        "options": [
+          "इलेक्ट्रोलाइटिक कैपेसिटर उच्च मान का ध्रुवीकृत (+/− चिह्नित) संधारित्र है जो अल्पकालिक स्टार्टिंग कार्य में प्रयुक्त होता है; रेक्टिफायर AC को DC में परिवर्तित करता है",
+          "इलेक्ट्रोलाइटिक कैपेसिटर में ध्रुवता नहीं होती; रेक्टिफायर DC को AC में बदलता है",
+          "इलेक्ट्रोलाइटिक कैपेसिटर केवल प्रतिरोध है; रेक्टिफायर वोल्टेज शून्य करता है",
+          "दोनों केवल यांत्रिक स्विच हैं"
+        ],
+        "solution_text": "चरण 1: इलेक्ट्रोलाइटिक कैपेसिटर उच्च धारिता (High value) वाले संधारित्र होते हैं जिन पर ध्रुवता (+/−) अंकित होती है और इनका उपयोग मोटर स्टार्टिंग जैसे अल्पकालिक कार्यों में होता है।\nचरण 2: रेक्टिफायर (दिष्टकारी) एक इलेक्ट्रॉनिक युक्ति है जो प्रत्यावर्ती धारा (AC) को दिष्ट धारा (DC) में परिवर्तित करती है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What is the key feature of an Electrolytic Capacitor in electronic circuits, and what is the primary function of a Rectifier?",
+        "options": [
+          "An electrolytic capacitor is a polarized (+/− marked) high-value capacitor used for short-time starting duty; a rectifier converts AC into DC",
+          "An electrolytic capacitor is non-polarized; a rectifier converts DC into AC",
+          "An electrolytic capacitor acts as a resistor; a rectifier reduces voltage to zero",
+          "Both are purely mechanical switches"
+        ],
+        "solution_text": "Step 1: Electrolytic capacitors have polarity markings and high capacitance values suitable for short-time starting duty.\nStep 2: A rectifier converts alternating current (AC) into direct current (DC).\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इलेक्ट्रॉनिक्स प्रतीकों में 'LDR', 'VDR' और 'LED' के पूर्ण रूप क्रमशः क्या हैं, तथा किस अर्धचालक युक्ति के दो मुख्य टर्मिनल MT-1 और MT-2 कहलाते हैं?",
+        "options": [
+          "Low Direct Resistor, Voltage Direct Relay, Linear Electric Diode; NPN ट्रांजिस्टर",
+          "Line Data Reader, Variable DC Regulator, Low Energy Device; फोटो डायोड",
+          "Light Dependent Resistor, Voltage Dependent Resistor (Varistor) और Light Emitting Diode; डायक (Diac) / ट्रायक (Triac)",
+          "Load Division Resistor, Volt Drop Relay, Light Element Device; जीनर डायोड"
+        ],
+        "solution_text": "चरण 1: मानक इलेक्ट्रॉनिक संक्षिप्ताक्षर:\n  • LDR = Light Dependent Resistor\n  • VDR = Voltage Dependent Resistor (Varistor)\n  • LED = Light Emitting Diode\nचरण 2: द्विदिशीय थायरिस्टर युक्ति डायक (Diac) के दो मुख्य टर्मिनल MT-1 और MT-2 होते हैं (ट्रायक में MT-1, MT-2 के साथ गेट G भी होता है)।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "In electronics symbols, what do 'LDR', 'VDR', and 'LED' stand for respectively, and which semiconductor device has main terminals labeled MT-1 and MT-2?",
+        "options": [
+          "Low Direct Resistor, Voltage Direct Relay, Linear Electric Diode; NPN Transistor",
+          "Line Data Reader, Variable DC Regulator, Low Energy Device; Photo Diode",
+          "Light Dependent Resistor, Voltage Dependent Resistor (Varistor), and Light Emitting Diode; Diac (and Triac)",
+          "Load Division Resistor, Volt Drop Relay, Light Element Device; Zener Diode"
+        ],
+        "solution_text": "Step 1: LDR = Light Dependent Resistor, VDR = Voltage Dependent Resistor (Varistor), LED = Light Emitting Diode.\nStep 2: A Diac has two terminals labeled MT-1 and MT-2 (a Triac adds a gate G).\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत प्रकाश व्यवस्था प्रतीकों में 'WT' और 'BH' अक्षरों का उपयोग क्रमशः किस प्रकार की लैंप फिटिंग के लिए किया जाता है, तथा '3 × 40 W' के साथ लैंप प्रतीक क्या दर्शाता है?",
+        "options": [
+          "WT = वायर टाइप, BH = बल्ब होल्डर; 120 वोल्ट की बैटरी",
+          "WT = वाटर-टाइट लाइट फिटिंग (Water-tight light fitting), BH = दीवार पर लगा बैटन लैंप होल्डर (Batten lamp-holder); तीन 40 W लैंपों का समूह",
+          "WT = विंड टरबाइन, BH = ब्लैक हेड; 3 घंटे चलने वाला बल्ब",
+          "WT = वॉट टेस्टर, BH = ब्रेक हैंडल; 40 लैंपों का समूह"
+        ],
+        "solution_text": "चरण 1: BIS विद्युत लैंप प्रतीकों के अनुसार:\n  • WT = वाटर-टाइट लाइट फिटिंग (Water-tight light fitting)\n  • BH = बैटन लैंप होल्डर (Batten lamp-holder mounted on wall)\n  • लैंप प्रतीक के साथ '3 × 40 W' तीन 40 वाट के लैंपों के समूह को दर्शाता है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "In electrical lighting symbols, what do the markings 'WT' and 'BH' denote respectively, and what does a lamp symbol labeled '3 × 40 W' indicate?",
+        "options": [
+          "WT = Wire Type, BH = Bulb Holder; 120 V battery",
+          "WT = Water-tight light fitting, BH = Wall-mounted batten lamp-holder; a group of three 40 W lamps",
+          "WT = Wind Turbine, BH = Black Head; bulb lasting 3 hours",
+          "WT = Watt Tester, BH = Brake Handle; group of 40 lamps"
+        ],
+        "solution_text": "Step 1: In lighting layout conventions, WT = Water-tight light fitting, BH = Batten lamp-holder, and '3 × 40 W' denotes a group of three 40 W lamps.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "विभिन्न प्रकार की रिटेनिंग रिंग्स (Circlips) में रेडियल विस्तार के विरुद्ध उच्च सामर्थ्य (High strength against radial enlargement) किस प्रकार की रिंग में होती है, तथा किस कुंजी का उपयोग दो समतल पृष्ठों को लकड़ी के कार्य या विशेष जोड़ों में जकड़ने हेतु होता है?",
+        "options": [
+          "केवल क्रेसेंट रिंग; सैडल की",
+          "केवल साधारण पिन; पिन की",
+          "केवल ई-रिंग; गोल कुंजी",
+          "री-इनफोर्स्ड ई-रिंग (Reinforced E-ring); डवटेल कुंजी (Dovetail key)"
+        ],
+        "solution_text": "चरण 1: पाठ्य-प्रश्न (Q158) के अनुसार री-इनफोर्स्ड ई-रिंग (Reinforced E-ring) रेडियल विस्तार के विरुद्ध उच्च सामर्थ्य प्रदान करती है।\nचरण 2: डवटेल कुंजी (Dovetail key) का विशेष उपयोग यूरोप व जापान में लकड़ी के जोड़ों को दृढ़ता से जोड़ने में किया जाता रहा है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "Which type of retaining ring (circlip) provides high strength against radial enlargement, and which key has historically been used extensively in woodworking joints?",
+        "options": [
+          "Crescent ring only; Saddle key",
+          "Simple cotter pin; Pin key",
+          "Standard E-ring; Round key",
+          "Reinforced E-ring; Dovetail key"
+        ],
+        "solution_text": "Step 1: Reinforced E-rings offer high strength against radial enlargement.\nStep 2: Dovetail keys are tapered-wing keys famously used in timber/woodworking joints.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "विद्युत संस्थापना में 'सर्किट ब्रेकर' (Circuit breaker) और 'बजर/बीपर' (Buzzer/Beeper) के मुख्य कार्य क्रमशः क्या होते हैं?",
+        "options": [
+          "सर्किट ब्रेकर फॉल्ट की स्थिति में दोषपूर्ण भाग को स्वस्थ परिपथ से अलग कर उपकरणों की रक्षा करता है; बजर एक श्रव्य संकेत (Audio signaling) उपकरण है जो अलार्म व टाइमर में प्रयुक्त होता है",
+          "सर्किट ब्रेकर केवल ध्वनि उत्पन्न करता है; बजर धारा को रोकता है",
+          "दोनों केवल वोल्टेज बढ़ाने के यंत्र हैं",
+          "सर्किट ब्रेकर केवल DC में काम करता है; बजर केवल प्रकाश उत्पन्न करता है"
+        ],
+        "solution_text": "चरण 1: सर्किट ब्रेकर एक सुरक्षात्मक विद्युत स्विच है जो फॉल्ट होने पर दोषपूर्ण हिस्से को स्वस्थ हिस्से से अलग कर उपकरणों की क्षति रोकता है।\nचरण 2: बजर या बीपर एक यांत्रिक, विद्युत-यांत्रिक या पीजोइलेक्ट्रिक श्रव्य संकेत (Audio signaling) युक्ति है जो अलार्म व टाइमर में प्रयुक्त होती है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What are the primary functions of a Circuit Breaker and a Buzzer (Beeper) in electrical installations respectively?",
+        "options": [
+          "A circuit breaker isolates a faulty section from the healthy circuit to protect equipment; a buzzer is an audio signaling device used in alarms and timers",
+          "A circuit breaker produces sound; a buzzer interrupts fault current",
+          "Both are step-up voltage devices",
+          "A circuit breaker works only on DC; a buzzer emits light only"
+        ],
+        "solution_text": "Step 1: A circuit breaker trips upon a fault to separate the faulty section and protect other equipment.\nStep 2: A buzzer/beeper is an audio signaling device used in alarms, timers, and notifications.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग में 'रेखा' (Line), 'सरल रेखा' (Straight line) और 'वक्र रेखा' (Curved line) की सटीक ज्यामितीय परिभाषाएँ क्या हैं?",
+        "options": [
+          "रेखा एक त्रिविमीय ठोस है जिसकी लंबाई व मोटाई दोनों होती हैं",
+          "सरल रेखा की दिशा लगातार बदलती रहती है और वक्र रेखा की दिशा स्थिर रहती है",
+          "रेखा एकविमीय आकृति है (जिसकी लंबाई होती है किंतु चौड़ाई नहीं); सरल रेखा एक निश्चित दिशा में गतिमान बिंदु का पथ (दो बिंदुओं के बीच न्यूनतम दूरी) है; वक्र रेखा निरंतर दिशा बदलने वाले बिंदु का पथ है",
+          "रेखा एक शून्य-विमीय बिंदु है"
+        ],
+        "solution_text": "चरण 1: रेखा एकविमीय (1D) ज्यामितीय आकृति है जिसमें लंबाई होती है किंतु चौड़ाई नहीं (यह गतिमान बिंदु का बिंदुपथ है)।\nचरण 2: दो बिंदुओं के बीच न्यूनतम दूरी सरल रेखा है (दिशा स्थिर), जबकि निरंतर दिशा बदलने वाले बिंदु का पथ वक्र रेखा कहलाता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "What are the exact geometric definitions of a Line, a Straight Line, and a Curved Line in engineering drawing?",
+        "options": [
+          "A line is a 3D solid having length and thickness",
+          "A straight line constantly changes direction while a curved line keeps constant direction",
+          "A line is a 1D figure having length but no width; a straight line is the path of a point moving in a fixed direction (shortest distance between two points); a curved line is the path of a point continuously changing direction",
+          "A line is a dimensionless point"
+        ],
+        "solution_text": "Step 1: A line is a one-dimensional locus with length and no width.\nStep 2: A straight line maintains a constant direction (shortest path between two points), whereas a curved line continuously changes direction.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "शांत जल की ऊपरी सतह के समानांतर खींची गई रेखा तथा साहुल सूत्र (Plumb line) के समानांतर या पृथ्वी पर सीधे खड़े व्यक्ति द्वारा क्षैतिज तल से बनाई गई रेखा क्रमशः क्या कहलाती हैं?",
+        "options": [
+          "तिर्यक रेखा और वक्र रेखा",
+          "क्षैतिज रेखा (Horizontal line) और ऊर्ध्वाधर/लंबवत रेखा (Vertical / Perpendicular line)",
+          "ऊर्ध्वाधर रेखा और क्षैतिज रेखा",
+          "केंद्र रेखा और खंडित रेखा"
+        ],
+        "solution_text": "चरण 1: शांत जल की सतह के समानांतर रेखा 'क्षैतिज रेखा' (Horizontal line) कहलाती है।\nचरण 2: क्षैतिज तल पर 90° बनाने वाली (साहुल सूत्र के समानांतर) रेखा 'ऊर्ध्वाधर या लंबवत रेखा' (Vertical / Perpendicular line) कहलाती है; जो न क्षैतिज हो न ऊर्ध्वाधर, वह तिर्यक/झुकी रेखा (Oblique line) कहलाती है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What is a line parallel to the surface of still water called, and what is a line parallel to a plumb bob (90° to the horizontal plane) called?",
+        "options": [
+          "Oblique line and Curved line",
+          "Horizontal line and Vertical (Perpendicular) line",
+          "Vertical line and Horizontal line",
+          "Centre line and Dashed line"
+        ],
+        "solution_text": "Step 1: A line parallel to steady water surface is a Horizontal line.\nStep 2: A line along a plumb bob (perpendicular at 90° to a horizontal plane) is a Vertical line.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "BIS के अनुसार A₀/A₁ शीट पर पतली रेखा (Thin line) की मोटाई कितनी रखी जाती है, तथा मानक ड्राइंग में 'मोटी : पतली' और 'मोटी : मध्यम' रेखा की मोटाई के अनुपात क्रमशः कितने होते हैं?",
+        "options": [
+          "0.5 mm; अनुपात 1 : 1 और 2 : 1",
+          "0.1 mm; अनुपात 4 : 1 और 3 : 1",
+          "0.45 mm; अनुपात 5 : 2 और 4 : 3",
+          "0.25 mm; अनुपात 6 : 2 (अर्थात् 3 : 1) और 6 : 3 (अर्थात् 2 : 1)"
+        ],
+        "solution_text": "चरण 1: BIS के अनुसार A₀ व A₁ आकार की शीट पर पतली रेखा की मानक मोटाई 0.25 mm रखी जाती है।\nचरण 2: रेखा मोटाई के पारंपरिक अनुपात (मोटी ≈ 1 mm, मध्यम ≈ 0.5 mm, पतली ≈ 0.3 mm) के अनुसार मोटी रेखा पतली की 3 गुनी (6 : 2 = 3 : 1) तथा मध्यम की दोगुनी (6 : 3 = 2 : 1) होती है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "As per BIS, what is the standard thickness of a thin line on A₀/A₁ sheets, and what are the traditional thickness ratios of Thick : Thin and Thick : Medium lines respectively?",
+        "options": [
+          "0.5 mm; ratios 1 : 1 and 2 : 1",
+          "0.1 mm; ratios 4 : 1 and 3 : 1",
+          "0.45 mm; ratios 5 : 2 and 4 : 3",
+          "0.25 mm; ratios 6 : 2 (i.e., 3 : 1) and 6 : 3 (i.e., 2 : 1)"
+        ],
+        "solution_text": "Step 1: BIS prescribes a thin line thickness of 0.25 mm for A₀/A₁ drawing sheets.\nStep 2: Thick lines are 3 times as thick as thin lines (6:2) and twice as thick as medium lines (6:3).\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "केंद्र रेखा (Centre line) में बारी-बारी से खींचे जाने वाले बड़े डैश (Long dash), छोटे डैश (Short dash) और उनके बीच के अंतराल (Gap) की सामान्य लंबाइयाँ क्रमशः कितनी होती हैं?",
+        "options": [
+          "बड़ा डैश 10 से 35 mm, छोटा डैश 3 mm, और अंतराल लगभग 1 से 1.5 mm",
+          "बड़ा डैश 2 mm, छोटा डैश 1 mm, और अंतराल 10 mm",
+          "सभी डैश 5 mm के बराबर और अंतराल 5 mm",
+          "बड़ा डैश 100 mm, छोटा डैश 20 mm, और अंतराल 10 mm"
+        ],
+        "solution_text": "चरण 1: केंद्र रेखा एक पतली लंबी चेन रेखा है जो एकांतर लंबे और छोटे डैश से बनती है।\nचरण 2: इसमें लंबे डैश की लंबाई 10 से 35 mm, छोटे डैश की लंबाई लगभग 3 mm और उनके बीच का अंतराल लगभग 1 से 1.5 mm रखा जाता है। यह बेलन/शंकु के अक्ष, पिच सर्कल व समरूपता रेखा दर्शाती है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "In a standard Centre Line (long-dashed thin chain line), what are the typical lengths of the long dash, short dash, and the gap between them respectively?",
+        "options": [
+          "Long dash 10–35 mm, short dash ~3 mm, and gap ~1–1.5 mm",
+          "Long dash 2 mm, short dash 1 mm, and gap 10 mm",
+          "All dashes equal at 5 mm with 5 mm gap",
+          "Long dash 100 mm, short dash 20 mm, and gap 10 mm"
+        ],
+        "solution_text": "Step 1: A centre line alternates long dashes (10–35 mm) and short dashes (~3 mm) separated by gaps of ~1–1.5 mm.\nStep 2: It represents axes of symmetry, cylinders, cones, spheres, and pitch circles.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग में किसी सतह पर विशेष उपचार या विशेष आवश्यकता (Special treatment/requirement on a surface) दर्शाने के लिए किस रेखा का उपयोग किया जाता है, तथा अनंत लंबाई की निर्माण रेखा (Construction line) को कैसे ट्रिम किया जा सकता है?",
+        "options": [
+          "पतली लहरदार रेखा; इसे बिल्कुल ट्रिम नहीं किया जा सकता",
+          "डैश्ड पतली रेखा; केवल एक सिरे से ट्रिम किया जा सकता है",
+          "मोटी चेन रेखा (Chain thick line); अनंत लंबाई की निर्माण रेखा को दोनों सिरों से ट्रिम (Trimmed from both ends) किया जा सकता है",
+          "विमा रेखा; केवल केंद्र रेखा से ट्रिम किया जा सकता है"
+        ],
+        "solution_text": "चरण 1: किसी सतह पर विशेष उपचार (जैसे हीट ट्रीटमेंट या विशेष कोटिंग) दर्शाने के लिए मोटी चेन रेखा (Chain thick line) का उपयोग किया जाता है।\nचरण 2: त्वरित प्रक्षेप निर्माण हेतु प्रयुक्त अनंत लंबाई की निर्माण रेखा (Construction line) को आवश्यकतानुसार दोनों सिरों से ट्रिम किया जा सकता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Which line indicates a surface requiring special treatment, and how can a construction line of infinite length be trimmed?",
+        "options": [
+          "Thin wavy line; cannot be trimmed at all",
+          "Thin dashed line; can be trimmed from one end only",
+          "Chain thick line; an infinite construction line can be trimmed from both ends",
+          "Dimension line; can be trimmed using centre lines only"
+        ],
+        "solution_text": "Step 1: A chain thick line indicates surfaces subject to special treatment or requirements.\nStep 2: A construction line of infinite length can be trimmed from both ends.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "अदृश्य या छिपे हुए आंतरिक किनारों (Hidden / Invisible edges) को दर्शाने के लिए प्रयुक्त रेखा की मोटाई और बनावट कैसी होती है, तथा इसे खींचते समय डैश कैसे बनाए जाते हैं?",
+        "options": [
+          "मोटी सतत रेखा; बिना किसी अंतराल के",
+          "मध्यम मोटाई (~0.5 mm) की समान लंबाई और समान निकट अंतराल वाले छोटे डैश से बनी खंडित रेखा (Hidden / Dotted line)",
+          "लहरदार मुक्त-हस्त पतली रेखा",
+          "केवल बिंदु-दर-बिंदु पतली रेखा"
+        ],
+        "solution_text": "चरण 1: किसी वस्तु के अदृश्य या आंतरिक भागों को मध्यम मोटाई (~0.5 mm) की डैश्ड/डॉटेड रेखा (Hidden line) द्वारा दर्शाया जाता है।\nचरण 2: इसमें सभी डैश समान लंबाई के तथा एक-दूसरे से समान व निकट दूरी पर बने होते हैं।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "How is a Hidden (Invisible/Dotted) line constructed in engineering drawing to represent invisible interior edges?",
+        "options": [
+          "Thick continuous line with no gaps",
+          "Medium-thickness (~0.5 mm) dashed line consisting of closely and evenly spaced dashes of equal length",
+          "Thin continuous wavy freehand line",
+          "Long thin chain line with thick ends"
+        ],
+        "solution_text": "Step 1: Hidden/invisible interior outlines are drawn using medium-thickness (~0.5 mm) dashed lines.\nStep 2: All dashes are uniform in length and evenly spaced.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "समान दूरी पर चलने वाली वे रेखाएँ जो आगे बढ़ाने पर कभी एक-दूसरे को नहीं काटतीं, क्या कहलाती हैं, तथा क्या दो संकेंद्रित वृत्तों (Concentric circles) की परिधियाँ समानांतर वक्र रेखाओं का उदाहरण हैं?",
+        "options": [
+          "समानांतर रेखाएँ (Parallel lines); हाँ, दो संकेंद्रित वृत्तों की परिधियाँ सदैव समानांतर वक्र रेखाएँ होती हैं",
+          "लंबवत रेखाएँ; नहीं, वक्र रेखाएँ कभी समानांतर नहीं हो सकतीं",
+          "तिर्यक रेखाएँ; केवल सीधी रेखाएँ ही समानांतर होती हैं",
+          "स्पर्श रेखाएँ; केवल दीर्घवृत्त समानांतर होते हैं"
+        ],
+        "solution_text": "चरण 1: दो या अधिक रेखाएँ जिनके बीच की लंबवत दूरी हर बिंदु पर समान रहे और वे कभी न मिलें, समानांतर रेखाएँ (Parallel lines) कहलाती हैं।\nचरण 2: समानांतर रेखाएँ सीधी या वक्र दोनों हो सकती हैं—संकेंद्रित वृत्तों की परिधियाँ वक्र समानांतर रेखाओं का सटीक उदाहरण हैं।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What are lines that maintain a constant perpendicular distance and never intersect called, and do the circumferences of two concentric circles form parallel curved lines?",
+        "options": [
+          "Parallel lines; Yes, concentric circles have parallel curved circumferences",
+          "Perpendicular lines; No, curved lines can never be parallel",
+          "Oblique lines; Only straight lines can be parallel",
+          "Tangent lines; Only ellipses can be parallel"
+        ],
+        "solution_text": "Step 1: Parallel lines maintain constant perpendicular spacing and never meet.\nStep 2: Parallel lines can be straight or curved; concentric circles are a classic example of parallel curved lines.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "तकनीकी ड्राइंग में 'सिंगल-स्ट्रोक अक्षरांकन' (Single-stroke lettering) का वास्तविक अर्थ क्या होता है, तथा छोटे अक्षरों (Lower-case letters) का प्रयोग मुख्यतः किस प्रकार की ड्राइंग में अधिक किया जाता है?",
+        "options": [
+          "पूरा अक्षर बिना पेंसिल उठाए एक ही बार में लिखना; मैकेनिकल ड्राइंग में",
+          "अक्षर की ऊँचाई केवल 1 mm रखना; इलेक्ट्रिकल ड्राइंग में",
+          "केवल रोमन शैली के अक्षर लिखना; मशीन ड्राइंग में",
+          "अक्षर की रेखा की मोटाई पेंसिल के एक ही स्ट्रोक में प्राप्त होना (न कि पूरा अक्षर एक स्ट्रोक में); छोटे अक्षरों का उपयोग मुख्यतः स्थापत्य (Architectural) ड्राइंग और मानक इकाई संक्षिप्ताक्षरों (mm, kg) में होता है"
+        ],
+        "solution_text": "चरण 1: 'सिंगल-स्ट्रोक' का अर्थ यह नहीं है कि पूरा अक्षर बिना पेंसिल उठाए लिखा जाए; इसका अर्थ है कि अक्षर के किसी भी भाग की रेखा मोटाई पेंसिल के एक ही स्ट्रोक से प्राप्त हो।\nचरण 2: छोटे अक्षरों (Lower-case, मानक ऊँचाई 2.5 से 14 mm) का उपयोग मुख्यतः आर्किटेक्चरल ड्राइंग तथा SI इकाई संक्षिप्ताक्षरों (mm, cm, kg) में किया जाता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "What does 'Single-stroke lettering' actually mean in technical drawing, and where are lower-case letters predominantly used?",
+        "options": [
+          "Writing the entire letter without lifting the pencil; in mechanical drawings",
+          "Keeping letter height strictly 1 mm; in electrical drawings",
+          "Using Roman calligraphy; in machine drawings",
+          "The line thickness of each stroke is obtained in a single pass of the pencil (not writing the whole letter in one stroke); lower-case letters are mainly used in architectural drawings and standard unit abbreviations"
+        ],
+        "solution_text": "Step 1: Single-stroke means the thickness of the letter's line is produced in one stroke of the pencil.\nStep 2: Lower-case letters are primarily used in architectural drawings and standard SI unit abbreviations (e.g., mm, kg).\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "सामान्य (Normal), संकुचित (Condensed) और विस्तृत (Extended) अक्षरांकन में कौन-सी विमा समान रहती है, तथा टाइप-A अक्षरांकन (h = 14 mm) में दो शब्दों के बीच न्यूनतम अंतराल (6/14 h) कितना होगा?",
+        "options": [
+          "चौड़ाई समान रहती है, ऊँचाई बदलती है; अंतराल 2 mm",
+          "ऊँचाई और चौड़ाई दोनों बदलती हैं; अंतराल 14 mm",
+          "तीनों में अक्षर की ऊँचाई (Height) समान रहती है और केवल चौड़ाई बदलती है; शब्दों के बीच न्यूनतम अंतराल = (6/14) × 14 = 6 mm",
+          "केवल झुकाव का कोण बदलता है; अंतराल 1 mm"
+        ],
+        "solution_text": "चरण 1: संकुचित (कम स्थान के लिए संकरी चौड़ाई) और विस्तृत (अधिक चौड़ाई) अक्षरांकन की तुलना सामान्य अक्षरांकन से करने पर ऊँचाई (Height) समान रहती है, केवल चौड़ाई बदलती है।\nचरण 2: टाइप-A अक्षरांकन में शब्दों के बीच न्यूनतम अंतराल = (6/14) × h = (6/14) × 14 = 6 mm।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Which dimension remains unchanged across Normal, Condensed, and Extended lettering, and what is the minimum spacing between words (6/14 h) in Type-A lettering when h = 14 mm?",
+        "options": [
+          "Width stays same, height changes; spacing = 2 mm",
+          "Both height and width change; spacing = 14 mm",
+          "Height remains the same while only width changes; minimum word spacing = (6/14) × 14 = 6 mm",
+          "Only inclination angle changes; spacing = 1 mm"
+        ],
+        "solution_text": "Step 1: Normal, condensed (narrower), and extended (wider) lettering all share the same letter height; only width varies.\nStep 2: Minimum word spacing in Type-A = (6/14) × 14 = 6 mm.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग व GD&T में 'डेटम' (Datum) किसे कहते हैं, और ड्राइंग पर लिखी 'अनावश्यक/अतिरिक्त विमा' (Superfluous / Redundant dimension) के बारे में सही नियम क्या है?",
+        "options": [
+          "डेटम एक खराब पुर्जा है; अतिरिक्त विमाएँ हर दृश्य में दोहरानी चाहिए",
+          "डेटम एक सैद्धांतिक स्थिर समतल, अक्ष या बिंदु है जिससे अन्य विमाएँ मापी जाती हैं; अनावश्यक/अतिरिक्त विमाओं से सदैव बचना चाहिए (केवल सूचना हेतु कोष्ठक में REF दी जा सकती है)",
+          "डेटम केवल एक वृत्त है; अतिरिक्त विमाएँ अनिवार्य हैं",
+          "डेटम और सहिष्णुता एक ही शब्द हैं"
+        ],
+        "solution_text": "चरण 1: डेटम (Datum) एक सैद्धांतिक रूप से सटीक स्थिर समतल, अक्ष या बिंदु होता है जिसे अन्य विशेषताओं के मापन हेतु संदर्भ के रूप में उपयोग किया जाता है।\nचरण 2: ड्राइंग पर अनावश्यक/अतिरिक्त (Superfluous) विमाएँ नहीं देनी चाहिए क्योंकि इससे भ्रम और सहिष्णुता विरोध उत्पन्न होता है; यदि अतिरिक्त जानकारी देनी हो तो उसे कोष्ठक में या REF लिखकर दर्शाया जाता है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "In engineering drawing and GD&T, what is a 'Datum', and what is the rule regarding 'Superfluous (Redundant) dimensions'?",
+        "options": [
+          "A datum is a defective part; superfluous dimensions should be repeated in every view",
+          "A datum is a theoretically exact fixed plane, axis, or point used as a measurement reference; superfluous dimensions must be avoided (extra info, if needed, is given as REF in parentheses)",
+          "A datum is always a circle; superfluous dimensions are mandatory",
+          "Datum and tolerance mean the same thing"
+        ],
+        "solution_text": "Step 1: A datum is a theoretically exact plane, axis, or point from which measurements are taken.\nStep 2: Superfluous dimensions should always be avoided to prevent ambiguity and tolerance conflicts.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किस विमांकन प्रणाली में छिद्रों की स्थिति (X, Y) और व्यास को एक सारणी (Table) के रूप में दर्शाया जाता है और यह मुख्य रूप से किन मशीनों पर बने पुर्जों के लिए उपयुक्त है?",
+        "options": [
+          "निर्देशांक विमांकन (Coordinate dimensioning); मुख्य रूप से जिग बोरिंग मशीन (Jig boring machine) पर निर्मित घटकों के लिए",
+          "शृंखला विमांकन; केवल लेथ मशीन के लिए",
+          "कोणीय विमांकन; केवल वेल्डिंग के लिए",
+          "संयुक्त विमांकन; केवल फोर्जिंग के लिए"
+        ],
+        "solution_text": "चरण 1: निर्देशांक विमांकन (Coordinate / Tabular dimensioning) में मूल बिंदु से प्रत्येक छिद्र की X, Y दूरियाँ और व्यास को एक तालिका में लिखा जाता है।\nचरण 2: यह प्रणाली जिग बोरिंग मशीन (Jig boring machine) तथा CNC मशीनों पर निर्मित होने वाले बहु-छिद्र पुर्जों के लिए अत्यंत उपयुक्त होती है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "Which dimensioning system lists hole positions (X, Y) and diameters in a tabular format, and for which machines is it especially suited?",
+        "options": [
+          "Coordinate (Tabular) dimensioning; mainly used for components produced on Jig boring machines",
+          "Chain dimensioning; used only on lathe machines",
+          "Angular dimensioning; used only for welding",
+          "Combined dimensioning; used only for forging"
+        ],
+        "solution_text": "Step 1: Coordinate dimensioning tabulates X and Y distances from a common origin along with hole diameters.\nStep 2: It is especially suitable for components machined on jig boring and CNC machines.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "विमा रेखा के सिरों पर बनाए जाने वाले तीर शीर्ष (Arrowheads) कितने प्रकार के होते हैं, सर्वाधिक प्रयुक्त प्रकार कौन-सा है, तथा तीर शीर्ष के खुले कोण (α) की स्वीकार्य परास कितनी होती है?",
+        "options": [
+          "केवल 1 प्रकार; कोण ठीक 90°",
+          "5 प्रकार; खुला तीर सर्वाधिक प्रयुक्त; कोण 5° से 10°",
+          "2 प्रकार; कोण 120° से 150°",
+          "3 प्रकार (खुला, बंद, और बंद व भरा हुआ); बंद व भरा हुआ (Closed & filled) सर्वाधिक प्रयुक्त है; कोण α = 15° से 90° के बीच"
+        ],
+        "solution_text": "चरण 1: तीर शीर्ष के 3 मुख्य प्रकार होते हैं: (1) खुला (Open), (2) बंद (Closed), और (3) बंद व भरा हुआ (Closed and filled — सबसे अधिक प्रयुक्त)।\nचरण 2: तीर शीर्ष का कोण 15° से 90° के बीच हो सकता है (3:1 अनुपात पर ≈ 19°), और इसकी नोक विस्तार रेखा को ठीक से स्पर्श करनी चाहिए (न पहले रुके, न पार करे)।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "How many basic types of arrowheads are used on dimension lines, which type is most widely used, and what is the permissible range for the arrowhead angle (α)?",
+        "options": [
+          "1 type only; strictly 90°",
+          "5 types; open arrowhead most common; 5° to 10°",
+          "2 types; 120° to 150°",
+          "3 types (Open, Closed, and Closed & filled); Closed & filled is most widely used; angle α between 15° and 90°"
+        ],
+        "solution_text": "Step 1: Arrowheads come in 3 types: open, closed, and closed & filled (the most widely used).\nStep 2: The included angle ranges from 15° to 90°, and the tip must touch the extension line accurately.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी चाप की लंबाई (Arc length) और जीवा की लंबाई (Chord length) के विमांकन में मुख्य पहचान क्या होती है, तथा इंजीनियरिंग ड्राइंग में कोणों की विमा सदैव किस इकाई में लिखी जाती है?",
+        "options": [
+          "चाप की लंबाई के ऊपर वर्ग बनता है; कोण रेडियन में लिखे जाते हैं",
+          "दोनों का विमांकन बिल्कुल एक जैसा होता है; कोण ग्रेडियन में लिखे जाते हैं",
+          "चाप की लंबाई में विमा रेखा चाप के समानांतर वक्र होती है और मान के ऊपर एक छोटा चाप चिह्न (⌒) बनता है, जबकि जीवा की विमा रेखा सीधी होती है; कोण सदैव डिग्री (°) में लिखे जाते हैं",
+          "चाप की लंबाई केवल त्रिज्या से बताई जाती है; कोण प्रतिशत में लिखे जाते हैं"
+        ],
+        "solution_text": "चरण 1: जीवा (Chord) के लिए सीधी विमा रेखा खींची जाती है, जबकि चाप लंबाई (Arc length) के लिए चाप के संकेंद्रित वक्र विमा रेखा खींचकर संख्या के ऊपर चाप चिह्न (⌒) बनाया जाता है।\nचरण 2: इंजीनियरिंग ड्राइंग में कोणीय विमाएँ सदैव डिग्री (°, मिनट ', सेकंड '') में दी जाती हैं, रेडियन में नहीं।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "How does dimensioning an Arc Length differ from dimensioning a Chord Length, and in which unit are angles always dimensioned on engineering drawings?",
+        "options": [
+          "Arc length has a square above the value; angles are in radians",
+          "Both are dimensioned identically; angles are in gradians",
+          "Arc length uses a curved concentric dimension line with an arc cap (⌒) above the value, whereas chord length uses a straight dimension line; angles are always in degrees (°)",
+          "Arc length is shown as radius only; angles are in percent"
+        ],
+        "solution_text": "Step 1: Chord dimensioning uses a straight dimension line, while arc length uses a concentric curved dimension line with an arc symbol above the numeral.\nStep 2: Angular dimensions on engineering drawings are expressed in degrees (°), never radians.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी स्थलाकृतिक मानचित्र (Topographical map) पर समान ऊँचाई (Equal elevation) वाले बिंदुओं को मिलाने वाली काल्पनिक रेखाओं को क्या कहा जाता है?",
+        "options": [
+          "विमा रेखाएँ (Dimension lines)",
+          "समोच्च रेखाएँ (Contour lines / Isarithm lines)",
+          "हैचिंग रेखाएँ (Hatching lines)",
+          "विस्तार रेखाएँ (Extension lines)"
+        ],
+        "solution_text": "चरण 1: मानचित्र पर समुद्र तल या किसी आधार तल से समान ऊँचाई (Equal elevation) के बिंदुओं को जोड़ने वाली काल्पनिक वक्र रेखाएँ समोच्च रेखाएँ (Contour lines) कहलाती हैं।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What are the imaginary lines on a map joining points of equal elevation above a reference level called?",
+        "options": [
+          "Dimension lines",
+          "Contour lines (Isarithm lines)",
+          "Hatching lines",
+          "Extension lines"
+        ],
+        "solution_text": "Step 1: Contour lines (isarithm lines) connect points of equal elevation on a map.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग पर सभी नोट्स (Notes) किस अभिविन्यास (Orientation) में लिखे जाने चाहिए, और ड्राइंग पर मुद्रित अक्षरों व संख्याओं को किस दिशा से पढ़ा जाता है?",
+        "options": [
+          "सभी नोट्स सदैव क्षैतिज (Horizontally) लिखे जाते हैं और अक्षरों/संख्याओं को आरेख के निचले हिस्से (Bottom of diagram) से पढ़ा जाता है",
+          "सभी नोट्स ऊर्ध्वाधर लिखे जाते हैं और ऊपर से पढ़े जाते हैं",
+          "नोट्स 45° पर झुकाकर लिखे जाते हैं",
+          "नोट्स बाईं से दाईं ओर उल्टे लिखे जाते हैं"
+        ],
+        "solution_text": "चरण 1: पठनीयता की एकरूपता हेतु किसी भी ड्राइंग पर सभी नोट्स क्षैतिज (Horizontal) दिशा में लिखे जाते हैं (कम से कम 2.5 mm ऊँचाई)।\nचरण 2: ड्राइंग शीट सामान्यतः लैंडस्केप स्थिति में रखकर निचले किनारे से पढ़ी जाती है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "In what orientation should all notes be lettered on an engineering drawing, and from which direction are printed letters and numerals generally read?",
+        "options": [
+          "All notes are written horizontally, and printed letters/numerals are read from the bottom of the diagram",
+          "All notes are written vertically and read from the top",
+          "All notes are written at 45° inclination",
+          "Notes are written vertically from bottom to top"
+        ],
+        "solution_text": "Step 1: All notes on engineering drawings must be lettered horizontally (minimum height 2.5 mm) for readability.\nStep 2: Printed letters and numerals are read from the bottom edge of the drawing.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "भुजाओं के आधार पर तीन प्रकार के त्रिभुज कौन-से होते हैं, तथा एक समबाहु त्रिभुज (Equilateral triangle) के प्रत्येक कोण का मान और त्रिभुज के क्षेत्रफल का सामान्य सूत्र क्या होता है?",
+        "options": [
+          "न्यूनकोण, समकोण, अधिककोण; प्रत्येक कोण 90°; क्षेत्रफल = आधार × ऊँचाई",
+          "समलंब, समचतुर्भुज, आयत; प्रत्येक कोण 45°; क्षेत्रफल = 2 × आधार × ऊँचाई",
+          "विषमबाहु, समद्विबाहु, समकोण; प्रत्येक कोण 120°; क्षेत्रफल = भुजा²",
+          "विषमबाहु (Scalene: a ≠ b ≠ c), समद्विबाहु (Isosceles: a = b ≠ c) और समबाहु (Equilateral: a = b = c); समबाहु का प्रत्येक कोण 60°; क्षेत्रफल = (1/2) × आधार × ऊँचाई"
+        ],
+        "solution_text": "चरण 1: भुजाओं के आधार पर त्रिभुज के तीन प्रकार हैं: विषमबाहु (तीनों भुजाएँ असमान), समद्विबाहु (दो भुजाएँ समान) और समबाहु (तीनों भुजाएँ समान, प्रत्येक कोण 60°)।\nचरण 2: किसी भी त्रिभुज के तीनों कोणों का योग 180° और क्षेत्रफल = (1/2) × आधार × ऊँचाई होता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "What are the three types of triangles classified by sides, the measure of each angle of an equilateral triangle, and the general formula for the area of a triangle?",
+        "options": [
+          "Acute, Right, Obtuse; each angle 90°; Area = base × height",
+          "Trapezium, Rhombus, Rectangle; each angle 45°; Area = 2 × base × height",
+          "Scalene, Isosceles, Right; each angle 120°; Area = side²",
+          "Scalene (a ≠ b ≠ c), Isosceles (a = b ≠ c), and Equilateral (a = b = c); each angle of equilateral triangle = 60°; Area = (1/2) × base × height"
+        ],
+        "solution_text": "Step 1: By sides, triangles are Scalene, Isosceles, and Equilateral (each interior angle = 60°).\nStep 2: General area of a triangle = (1/2) × base × height.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ज्यामितीय आकृति 'पतंग' (Kite) के गुणधर्मों के संबंध में निम्नलिखित में से कौन-सा कथन असत्य (FALSE) है?",
+        "options": [
+          "इसमें बराबर लंबाई वाली आसन्न भुजाओं के दो जोड़े होते हैं",
+          "इसके विकर्ण एक-दूसरे को समकोण (90°) पर काटते हैं",
+          "इसके दोनों विकर्ण विपरीत कोणों के दोनों जोड़ों को समद्विभाजित करते हैं और इसकी विपरीत भुजाएँ समानांतर होती हैं",
+          "इसका मुख्य (बड़ा) विकर्ण छोटे विकर्ण को समद्विभाजित करता है और अंतःकोणों का योग 360° होता है"
+        ],
+        "solution_text": "चरण 1: पतंग (Kite) में आसन्न भुजाओं के दो बराबर जोड़े होते हैं, विकर्ण 90° पर काटते हैं, बड़ा विकर्ण छोटे विकर्ण को समद्विभाजित करता है और अंतःकोणों का योग 360° होता है।\nचरण 2: परंतु पतंग में कोई भी विपरीत भुजा समानांतर नहीं होती (यदि वह समचतुर्भुज न हो) और केवल मुख्य विकर्ण ही अपने सिरों के कोणों को समद्विभाजित करता है, दूसरा विकर्ण नहीं।\nअतः कथन 3 असत्य है (सही उत्तर विकल्प 3)।"
+      },
+      "english": {
+        "question_text": "Which of the following statements about the geometric figure 'Kite' is FALSE?",
+        "options": [
+          "It has two distinct pairs of equal-length adjacent sides",
+          "Its diagonals intersect each other at right angles (90°)",
+          "Both diagonals bisect both pairs of opposite angles and its opposite sides are parallel",
+          "Its main diagonal bisects the shorter diagonal and its interior angles sum to 360°"
+        ],
+        "solution_text": "Step 1: A kite has two pairs of equal adjacent sides, perpendicular diagonals, and interior angles summing to 360°.\nStep 2: A kite does NOT have parallel opposite sides, and only its axis-of-symmetry diagonal bisects the opposite angles at its ends.\nTherefore, Option 3 is false (correct answer)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किस चतुर्भुज को 'रॉम्बॉइड' (Rhomboid / समानांतर चतुर्भुज) कहा जाता है, और 'समद्विबाहु समलंब' (Isosceles trapezium) की विशेष पहचान क्या होती है?",
+        "options": [
+          "जिसकी चारों भुजाएँ बराबर व कोण 90° हों; समद्विबाहु समलंब में चारों भुजाएँ बराबर होती हैं",
+          "जिसकी विपरीत भुजाएँ बराबर व समानांतर हों (आसन्न भुजाएँ असमान, कोण 90° नहीं) और असमान विकर्ण एक-दूसरे को समद्विभाजित करें; समद्विबाहु समलंब में दोनों असमानांतर भुजाएँ बराबर होती हैं",
+          "जिसकी कोई भुजा समानांतर न हो; समद्विबाहु समलंब में तीन भुजाएँ समानांतर होती हैं",
+          "जिसके विकर्ण कभी न काटें"
+        ],
+        "solution_text": "चरण 1: समानांतर चतुर्भुज (Parallelogram / Rhomboid) में विपरीत भुजाएँ बराबर व समानांतर, विपरीत कोण समान और असमान विकर्ण परस्पर समद्विभाजित करते हैं।\nचरण 2: समद्विबाहु समलंब चतुर्भुज (Isosceles trapezium) में एक जोड़ी भुजा समानांतर तथा शेष दोनों असमानांतर (तिर्यक) भुजाएँ लंबाई में बराबर होती हैं।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What characterizes a Parallelogram (Rhomboid) and an Isosceles Trapezium respectively?",
+        "options": [
+          "All four sides equal and angles 90°; all four sides equal in an isosceles trapezium",
+          "Opposite sides equal and parallel (angles not 90°) with unequal diagonals bisecting each other; an isosceles trapezium has its two non-parallel sides equal in length",
+          "No sides parallel; three sides parallel in an isosceles trapezium",
+          "Diagonals never intersect"
+        ],
+        "solution_text": "Step 1: A parallelogram (rhomboid) has equal and parallel opposite sides with unequal diagonals that bisect each other.\nStep 2: An isosceles trapezium has one pair of parallel sides and equal-length non-parallel legs.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "10 cm त्रिज्या वाले एक वृत्त के भीतर अंतर्निहित (Inscribed) सबसे बड़े वर्ग की भुजा की लंबाई लगभग कितनी होगी, तथा 10 cm भुजा वाले एक वर्ग के भीतर खींचे जा सकने वाले सबसे बड़े वृत्त की त्रिज्या कितनी होगी?",
+        "options": [
+          "अंतर्निहित वर्ग की भुजा = 10√2 ≈ 14.14 cm; सबसे बड़े वृत्त की त्रिज्या = 5 cm",
+          "अंतर्निहित वर्ग की भुजा = 20 cm; सबसे बड़े वृत्त की त्रिज्या = 10 cm",
+          "अंतर्निहित वर्ग की भुजा = 10 cm; सबसे बड़े वृत्त की त्रिज्या = 7.07 cm",
+          "अंतर्निहित वर्ग की भुजा = 5√2 ≈ 7.07 cm; सबसे बड़े वृत्त की त्रिज्या = 2.5 cm"
+        ],
+        "solution_text": "चरण 1: R = 10 cm त्रिज्या के वृत्त के भीतर बने वर्ग का विकर्ण = वृत्त का व्यास = 2R = 20 cm।\nचरण 2: वर्ग की भुजा = विकर्ण / √2 = 20 / √2 = 10√2 ≈ 14.14 cm।\nचरण 3: 10 cm भुजा के वर्ग के भीतर बने सबसे बड़े वृत्त का व्यास = वर्ग की भुजा = 10 cm ⇒ त्रिज्या = 10 / 2 = 5 cm।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What is the side length of the largest square inscribed in a circle of radius 10 cm, and what is the radius of the largest circle inscribed inside a square of side 10 cm?",
+        "options": [
+          "Inscribed square side = 10√2 ≈ 14.14 cm; largest inscribed circle radius = 5 cm",
+          "Inscribed square side = 20 cm; largest inscribed circle radius = 10 cm",
+          "Inscribed square side = 10 cm; largest inscribed circle radius = 7.07 cm",
+          "Inscribed square side = 5√2 ≈ 7.07 cm; largest inscribed circle radius = 2.5 cm"
+        ],
+        "solution_text": "Step 1: Diagonal of square inscribed in circle of radius 10 cm = diameter = 20 cm ⇒ side = 20 / √2 = 10√2 ≈ 14.14 cm.\nStep 2: Largest circle inside a 10 cm square has diameter = 10 cm ⇒ radius = 5 cm.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक समनवभुज (Regular nonagon, n = 9) और एक समदशभुज (Regular decagon, n = 10) के प्रत्येक अंतःकोण के मान क्रमशः कितने होते हैं?",
+        "options": [
+          "120° और 135°",
+          "135° और 150°",
+          "128.57° और 140°",
+          "140° और 144°"
+        ],
+        "solution_text": "चरण 1: नवभुज (n = 9): बाह्य कोण = 360° / 9 = 40° ⇒ अंतःकोण = 180° − 40° = 140° (कुल योग = 1260°)।\nचरण 2: दशभुज (n = 10): बाह्य कोण = 360° / 10 = 36° ⇒ अंतःकोण = 180° − 36° = 144° (कुल योग = 1440°)।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "What are the measures of each interior angle of a regular nonagon (n = 9) and a regular decagon (n = 10) respectively?",
+        "options": [
+          "120° and 135°",
+          "135° and 150°",
+          "128.57° and 140°",
+          "140° and 144°"
+        ],
+        "solution_text": "Step 1: Regular nonagon (n = 9): interior angle = 180° − (360°/9) = 180° − 40° = 140°.\nStep 2: Regular decagon (n = 10): interior angle = 180° − (360°/10) = 180° − 36° = 144°.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि एक समषट्भुज (Regular hexagon) के सभी 6 कोनों को उसके केंद्र से जोड़ दिया जाए, तो कितने और किस प्रकार के त्रिभुज बनते हैं, तथा परिवृत्त की त्रिज्या (R) और षट्भुज की भुजा (a) में क्या संबंध होता है?",
+        "options": [
+          "6 समकोण त्रिभुज; a = 2R",
+          "6 समद्विबाहु त्रिभुज; a = R / 2",
+          "6 समबाहु त्रिभुज (Equilateral triangles); षट्भुज की प्रत्येक भुजा परिवृत्त की त्रिज्या के बराबर होती है (a = R)",
+          "4 समबाहु त्रिभुज; a = √2 R"
+        ],
+        "solution_text": "चरण 1: समषट्भुज का प्रत्येक अंतःकोण 120° और केंद्र पर प्रत्येक भुजा द्वारा अंतरित कोण 360° / 6 = 60° होता है।\nचरण 2: अतः केंद्र को सभी 6 शीर्षों से मिलाने पर 6 सर्वांगसम समबाहु त्रिभुज (प्रत्येक कोण 60°) बनते हैं, जिससे प्रत्येक भुजा परिवृत्त की त्रिज्या के बराबर (a = R) होती है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "If all 6 vertices of a regular hexagon are joined to its centre, how many and what type of triangles are formed, and how is the side length (a) related to the circumradius (R)?",
+        "options": [
+          "6 right triangles; a = 2R",
+          "6 isosceles non-equilateral triangles; a = R / 2",
+          "6 equilateral triangles; each side equals the circumradius (a = R)",
+          "4 equilateral triangles; a = √2 R"
+        ],
+        "solution_text": "Step 1: Each side of a regular hexagon subtends 360° / 6 = 60° at the centre, forming 6 congruent equilateral triangles.\nStep 2: Consequently, the side length of a regular hexagon equals the radius of its circumscribed circle (a = R).\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "केवल रूलर और कम्पास (Ruler and compass) की सहायता से किसी दिए गए कोण को सटीक रूप से कितने बराबर भागों में विभाजित किया जा सकता है, और निम्नलिखित में से कौन-सा कोण केवल रूलर व कम्पास से नहीं बनाया जा सकता?",
+        "options": [
+          "केवल 3 और 5 बराबर भागों में; 60° नहीं बनाया जा सकता",
+          "2, 4, 8, 16 (2ⁿ) बराबर भागों में समद्विभाजन द्वारा; 47° (या 46°) केवल रूलर व कम्पास से नहीं बनाया जा सकता (जबकि 75°, 105°, 135° बनाए जा सकते हैं)",
+          "किसी भी विषम संख्या में; 90° नहीं बनाया जा सकता",
+          "केवल 10 बराबर भागों में; 45° नहीं बनाया जा सकता"
+        ],
+        "solution_text": "चरण 1: कम्पास द्वारा लगातार कोण समद्विभाजन (Bisection) करके किसी भी कोण को 2, 4, 8, 16 बराबर भागों में सटीक बाँटा जा सकता है।\nचरण 2: 15° के गुणज (जैसे 75°, 105°, 135°) रूलर व कम्पास से बन जाते हैं, किंतु 47° (या 46°) केवल रूलर व कम्पास से नहीं बनाया जा सकता (इसके लिए प्रोट्रैक्टर आवश्यक है)।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Using only a ruler and compass, into how many equal parts can any given angle be divided accurately by repeated bisection, and which angle CANNOT be constructed using only a ruler and compass?",
+        "options": [
+          "3 and 5 equal parts; 60° cannot be constructed",
+          "2, 4, 8, 16 (2ⁿ) equal parts; 47° cannot be constructed by ruler and compass alone",
+          "Any odd number of parts; 90° cannot be constructed",
+          "10 equal parts only; 45° cannot be constructed"
+        ],
+        "solution_text": "Step 1: Repeated compass bisection accurately divides an angle into 2, 4, 8, 16... equal parts.\nStep 2: Angles like 47° (or 46°) cannot be constructed using only a straightedge and compass (requiring a protractor).\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "तीन असंरेखीय बिंदुओं (3 non-collinear points) से गुजरने वाले वृत्त का केंद्र कैसे ज्ञात किया जाता है, तथा आंतरिक रूप से स्पर्श करने वाले दो वृत्तों (Two circles touching internally) की कितनी उभयनिष्ठ स्पर्श रेखाएँ होती हैं?",
+        "options": [
+          "दोनों जीवाओं के लंब समद्विभाजकों (Perpendicular bisectors) के प्रतिच्छेद बिंदु से; आंतरिक स्पर्श करने वाले दो वृत्तों (भिन्न त्रिज्या व उत्केंद्रित) की केवल 1 उभयनिष्ठ स्पर्श रेखा होती है",
+          "तीनों बिंदुओं के मध्य बिंदु से; 3 उभयनिष्ठ स्पर्श रेखाएँ",
+          "दोनों जीवाओं के कोण समद्विभाजक से; 4 उभयनिष्ठ स्पर्श रेखाएँ",
+          "केंद्र ज्ञात नहीं किया जा सकता; 0 उभयनिष्ठ स्पर्श रेखाएँ"
+        ],
+        "solution_text": "चरण 1: 3 असंरेखीय बिंदुओं को जोड़ने वाली दो जीवाओं के लंब समद्विभाजक जहाँ मिलते हैं, वही उस वृत्त का केंद्र होता है।\nचरण 2: जब दो वृत्त (जो भिन्न त्रिज्या के व उत्केंद्रित हों) एक-दूसरे को आंतरिक रूप से स्पर्श करते हैं, तो उनके स्पर्श बिंदु से केवल 1 उभयनिष्ठ स्पर्श रेखा (Common tangent) खींची जा सकती है (जबकि बाह्य स्पर्श पर 3 और प्रतिच्छेद पर 2 उभयनिष्ठ स्पर्श रेखाएँ होती हैं)।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "How is the centre of a circle passing through 3 non-collinear points located, and how many common tangents exist for two circles touching each other internally?",
+        "options": [
+          "At the intersection of the perpendicular bisectors of the two chords; only 1 common tangent exists (and the circles must have different radii and be eccentric)",
+          "At the midpoint of the longest chord; 3 common tangents",
+          "At the angle bisectors; 4 common tangents",
+          "Centre cannot be determined; 0 common tangents"
+        ],
+        "solution_text": "Step 1: The centre of the circle through 3 non-collinear points lies at the intersection of the perpendicular bisectors of the two chords joining them.\nStep 2: Two circles touching internally must be eccentric with different radii and share exactly 1 common tangent.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक सर्वेक्षक बिंदु A से 6 km पूर्व (East) की ओर चलता है, फिर 90° बाएँ मुड़कर 8 km उत्तर (North) की ओर बिंदु B तक जाता है। बिंदु A से बिंदु B के बीच की सीधी न्यूनतम दूरी (विस्थापन) कितनी होगी?",
+        "options": [
+          "14 km",
+          "2 km",
+          "12 km",
+          "10 km"
+        ],
+        "solution_text": "चरण 1: पूर्व और उत्तर दिशाओं के बीच 90° का कोण होने से एक समकोण त्रिभुज बनता है (आधार = 6 km, लंब = 8 km)।\nचरण 2: पाइथागोरस प्रमेय से: सीधी दूरी AB = √(6² + 8²) = √(36 + 64) = √100 = 10 km।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "A surveyor moves 6 km East from point A, then turns 90° left and moves 8 km North to point B. What is the shortest straight-line distance between points A and B?",
+        "options": [
+          "14 km",
+          "2 km",
+          "12 km",
+          "10 km"
+        ],
+        "solution_text": "Step 1: Moving 6 km East and 8 km North forms a right-angled triangle with legs 6 km and 8 km.\nStep 2: By Pythagoras theorem, AB = √(6² + 8²) = √(36 + 64) = √100 = 10 km.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक दीर्घवृत्त (Ellipse) में कितने अक्ष, कितनी नाभियाँ (Foci) और कितनी नियताएँ (Directrices) होती हैं, तथा निम्नलिखित में से कौन-सी विधि दीर्घवृत्त बनाने के लिए उपयोग की जाती है?",
+        "options": [
+          "1 अक्ष, 1 नाभि, 1 नियता; केवल स्पर्श रेखा विधि",
+          "3 अक्ष, 3 नाभियाँ, 3 नियताएँ; केवल त्रिज्या विधि",
+          "2 अक्ष (दीर्घ व लघु), 2 नाभियाँ और 2 नियताएँ (दीर्घवृत्त के बाहर स्थित); संकेंद्रित वृत्त विधि (Concentric circle), आयत/ऑब्लॉन्ग विधि, चाप विधि और ट्रामेल विधि",
+          "2 अक्ष, 1 नाभि और 0 नियता; केवल जीवा विधि"
+        ],
+        "solution_text": "चरण 1: दीर्घवृत्त में 2 अक्ष (Major & Minor), 2 नाभियाँ, 2 शीर्ष और 2 नियताएँ (दोनों दीर्घवृत्त के बाहर) होती हैं।\nचरण 2: इसकी रचना की प्रमुख विधियाँ संकेंद्रित वृत्त विधि, ऑब्लॉन्ग/आयत विधि, वृत्त-चाप विधि और पेपर ट्रामेल विधि हैं। यदि इसके दोनों अक्ष लगभग समान हों (जैसे 100 mm व 98 mm), तो यह लगभग वृत्त जैसा दिखता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "How many axes, foci, and directrices does an Ellipse have, and which construction methods are used to draw an ellipse?",
+        "options": [
+          "1 axis, 1 focus, 1 directrix; tangent method only",
+          "3 axes, 3 foci, 3 directrices; radial method only",
+          "2 axes (Major & Minor), 2 foci, and 2 directrices (outside the ellipse); Concentric circle, Oblong/Rectangle, Arcs of circles, and Trammel methods",
+          "2 axes, 1 focus, and 0 directrices; chord method only"
+        ],
+        "solution_text": "Step 1: An ellipse has 2 axes, 2 foci, 2 vertices, and 2 directrices located outside the curve.\nStep 2: Common drawing methods include concentric circle, oblong/rectangle, arcs of circles, and trammel methods.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "परवलय (Parabola) में कितनी नाभि व नियता होती हैं, और निम्नलिखित में से किन इंजीनियरिंग संरचनाओं में परवलयाकार आकृति का प्रमुख उपयोग होता है?",
+        "options": [
+          "2 नाभियाँ और 2 नियताएँ; केवल गियर दाँतों में",
+          "1 नाभि, 1 नियता और 1 अक्ष (e = 1); रडार डिश, हेडलाइट/ध्वनि परावर्तक, मेहराब (Arches) और सस्पेंशन ब्रिज के मुख्य केबल",
+          "0 नाभि और 1 नियता; केवल बेलनाकार टैंकों में",
+          "2 नाभियाँ और 0 नियता; केवल शीतलन मीनारों में"
+        ],
+        "solution_text": "चरण 1: परवलय (e = 1) एक खुला वक्र है जिसमें 1 नाभि, 1 नियता, 1 अक्ष और 1 शीर्ष होता है।\nचरण 2: इसके प्रमुख अभियांत्रिकी उपयोग रडार व डिश एंटीना, सर्चलाइट/हेडलाइट परावर्तक, ध्वनि परावर्तक, पुल की मेहराबें और सस्पेंशन ब्रिज के मुख्य केबल हैं (जबकि कूलिंग टॉवर अतिपरवलयाकार होते हैं)।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "How many foci and directrices does a Parabola have, and in which engineering structures is the parabolic shape prominently applied?",
+        "options": [
+          "2 foci and 2 directrices; gear teeth only",
+          "1 focus, 1 directrix, and 1 axis (e = 1); radar dishes, light/sound reflectors, arches, and main suspension bridge cables",
+          "0 foci and 1 directrix; cylindrical storage tanks only",
+          "2 foci and 0 directrices; cooling towers only"
+        ],
+        "solution_text": "Step 1: A parabola (e = 1) has 1 focus, 1 directrix, 1 vertex, and 1 axis.\nStep 2: Key applications include radar dishes, parabolic reflectors, arches, and suspension bridge cables.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि एक लंबवृत्तीय बेलन (Right circular cylinder) को (i) आधार के समानांतर, (ii) अक्ष के समानांतर, और (iii) आधार से झुके हुए तल द्वारा काटा जाए, तो प्राप्त परिच्छेद आकृतियाँ क्रमशः क्या होंगी?",
+        "options": [
+          "वृत्त (Circle), आयत (Rectangle) और दीर्घवृत्त (Ellipse)",
+          "दीर्घवृत्त, त्रिभुज और वृत्त",
+          "वर्ग, परवलय और वृत्त",
+          "त्रिभुज, दीर्घवृत्त और आयत"
+        ],
+        "solution_text": "चरण 1: बेलन के अनुभागीय परिच्छेद:\n  • आधार के समानांतर (अक्ष के लंबवत) तल से काटने पर → वृत्त (Circle)।\n  • अक्ष के समानांतर तल से काटने पर → आयत (Rectangle)।\n  • आधार से झुके हुए (Inclined) तल से काटने पर → दीर्घवृत्त (Ellipse)।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "If a right circular cylinder is cut by a section plane (i) parallel to its base, (ii) parallel to its axis, and (iii) inclined to its base, what true section shapes are obtained respectively?",
+        "options": [
+          "Circle, Rectangle, and Ellipse",
+          "Ellipse, Triangle, and Circle",
+          "Square, Parabola, and Circle",
+          "Triangle, Ellipse, and Rectangle"
+        ],
+        "solution_text": "Step 1: Cutting a right circular cylinder parallel to the base gives a Circle; parallel to the axis gives a Rectangle; inclined to the base gives an Ellipse.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि एक लंबवृत्तीय शंकु (Right circular cone) को उसके शीर्ष (Apex) से होकर गुजरने वाले और आधार के लंबवत तल से काटा जाए, तो परिच्छेद का आकार क्या होगा, तथा कौन-सी आकृति शंकु के परिच्छेद के रूप में कभी प्राप्त नहीं हो सकती?",
+        "options": [
+          "दीर्घवृत्त; वृत्त कभी प्राप्त नहीं हो सकता",
+          "अतिपरवलय; त्रिभुज कभी प्राप्त नहीं हो सकता",
+          "आयत; परवलय कभी प्राप्त नहीं हो सकता",
+          "समद्विबाहु त्रिभुज (Isosceles triangle); वर्ग (Square) शंकु के परिच्छेद के रूप में कभी प्राप्त नहीं हो सकता"
+        ],
+        "solution_text": "चरण 1: शंकु के शीर्ष (Apex) से गुजरने वाले और आधार के लंबवत तल से काटने पर समद्विबाहु त्रिभुज (Isosceles triangle) प्राप्त होता है।\nचरण 2: शंकु परिच्छेदों में वृत्त, दीर्घवृत्त, परवलय, अतिपरवलय व त्रिभुज मिल सकते हैं, किंतु वर्ग (Square) कभी प्राप्त नहीं हो सकता।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "What section shape is obtained when a right circular cone is cut by a plane passing through its apex perpendicular to its base, and which shape can NEVER be obtained as a section of a cone?",
+        "options": [
+          "Ellipse; Circle can never be obtained",
+          "Hyperbola; Triangle can never be obtained",
+          "Rectangle; Parabola can never be obtained",
+          "Isosceles triangle; a Square can never be obtained as a section of a cone"
+        ],
+        "solution_text": "Step 1: A plane passing through the apex perpendicular to the base cuts a cone into an Isosceles triangle.\nStep 2: A square can never be formed by slicing a cone.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी दोलन करते लोलक (Oscillating pendulum) की डोरी के अनुदिश नियत चाल से नीचे की ओर गतिमान बिंदु द्वारा बनाया गया वक्र क्या कहलाता है, तथा एक बेलन की सतह पर एकसमान घूर्णन व अक्षीय गति से बना वक्र क्या कहलाता है?",
+        "options": [
+          "इनवोल्यूट और हाइपोसाइक्लॉइड",
+          "दीर्घवृत्त और परवलय",
+          "सर्पिल (Spiral / आर्किमिडीयन स्पाइरल) और बेलनाकार कुंडलिनी (Cylindrical Helix)",
+          "साइक्लॉइड और ओजी वक्र"
+        ],
+        "solution_text": "चरण 1: किसी स्थिर ध्रुव (Pole) के चारों ओर घूमती रेखा पर नियत वेग से चलते बिंदु (या दोलनशील लोलक की डोरी पर चलते बिंदु) का पथ सर्पिल (Spiral) कहलाता है।\nचरण 2: बेलन के अक्ष के परितः घूमते हुए अक्ष के समानांतर नियत चाल से गतिमान बिंदु का पथ हेलिक्स (Helix—जैसे स्क्रू थ्रेड व हेलिकल स्प्रिंग) कहलाता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "What curve is traced by a point moving at constant speed along the string of an oscillating pendulum, and what curve is traced on a cylinder by simultaneous uniform rotation and axial translation?",
+        "options": [
+          "Involute and Hypocycloid",
+          "Ellipse and Parabola",
+          "Spiral (Archimedean spiral) and Cylindrical Helix",
+          "Cycloid and Ogee curve"
+        ],
+        "solution_text": "Step 1: A point moving uniformly along a rotating/oscillating line traces a Spiral.\nStep 2: Uniform rotation combined with uniform axial motion on a cylinder traces a Helix (as in screw threads and springs).\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक घनाभ (Cuboid) और एक पंचभुजीय पिरामिड (Pentagonal pyramid) में कुल फलकों (Faces), किनारों (Edges) और शीर्षों (Vertices) की संख्या क्रमशः कितनी होती है?",
+        "options": [
+          "घनाभ: 4 फलक, 8 किनारे, 6 शीर्ष; पंचभुजीय पिरामिड: 5 फलक, 8 किनारे, 5 शीर्ष",
+          "घनाभ: 6 आयताकार फलक, 12 किनारे, 8 शीर्ष; पंचभुजीय पिरामिड: 6 फलक (1 पंचभुज + 5 त्रिभुज), 10 किनारे, 6 शीर्ष",
+          "घनाभ: 8 फलक, 12 किनारे, 6 शीर्ष; पंचभुजीय पिरामिड: 7 फलक, 15 किनारे, 10 शीर्ष",
+          "दोनों में 6 फलक, 12 किनारे और 8 शीर्ष होते हैं"
+        ],
+        "solution_text": "चरण 1: घनाभ (Cuboid) में 6 आयताकार फलक, 12 किनारे और 8 शीर्ष होते हैं (ऑयलर सूत्र: F + V − E = 6 + 8 − 12 = 2)।\nचरण 2: n-भुजाओं वाले पिरामिड में फलक = n + 1, किनारे = 2n, शीर्ष = n + 1 ⇒ पंचभुजीय पिरामिड (n = 5) में 6 फलक, 10 किनारे और 6 शीर्ष होते हैं।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "How many faces, edges, and vertices do a Cuboid and a Pentagonal Pyramid have respectively?",
+        "options": [
+          "Cuboid: 4 faces, 8 edges, 6 vertices; Pentagonal pyramid: 5 faces, 8 edges, 5 vertices",
+          "Cuboid: 6 rectangular faces, 12 edges, 8 vertices; Pentagonal pyramid: 6 faces (1 pentagon + 5 triangles), 10 edges, 6 vertices",
+          "Cuboid: 8 faces, 12 edges, 6 vertices; Pentagonal pyramid: 7 faces, 15 edges, 10 vertices",
+          "Both have 6 faces, 12 edges, and 8 vertices"
+        ],
+        "solution_text": "Step 1: A cuboid has 6 rectangular faces, 12 edges, and 8 vertices.\nStep 2: An n-sided pyramid has (n + 1) faces, 2n edges, and (n + 1) vertices → for n = 5: 6 faces, 10 edges, and 6 vertices.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक त्रिकोणीय प्रिज्म (Triangular prism) और एक पंचभुजीय प्रिज्म (Pentagonal prism) में कुल फलकों की संख्या क्रमशः कितनी होती है?",
+        "options": [
+          "5 फलक (2 त्रिभुज + 3 आयत) और 7 फलक (2 पंचभुज + 5 आयत)",
+          "4 फलक और 6 फलक",
+          "6 फलक और 8 फलक",
+          "3 फलक और 5 फलक"
+        ],
+        "solution_text": "चरण 1: n-भुजाओं वाले प्रिज्म में कुल फलक = n + 2 (2 आधार + n आयताकार पार्श्व फलक)।\nचरण 2: त्रिकोणीय प्रिज्म (n = 3) में 3 + 2 = 5 फलक तथा पंचभुजीय प्रिज्म (n = 5) में 5 + 2 = 7 फलक होते हैं।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "How many total faces do a Triangular Prism and a Pentagonal Prism have respectively?",
+        "options": [
+          "5 faces (2 triangles + 3 rectangles) and 7 faces (2 pentagons + 5 rectangles)",
+          "4 faces and 6 faces",
+          "6 faces and 8 faces",
+          "3 faces and 5 faces"
+        ],
+        "solution_text": "Step 1: An n-sided prism has (n + 2) total faces.\nStep 2: A triangular prism (n = 3) has 5 faces, and a pentagonal prism (n = 5) has 7 faces.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक नियमित अष्टफलक (Regular octahedron) में कितने फलक, कितने शीर्ष और कितने किनारे होते हैं, तथा तीनों संदर्भ अक्षों से समान रूप से झुके हुए तल को क्या कहते हैं?",
+        "options": [
+          "6 फलक, 8 शीर्ष, 12 किनारे; आइसोमेट्रिक तल",
+          "12 फलक, 20 शीर्ष, 30 किनारे; समतापी तल",
+          "20 फलक, 12 शीर्ष, 30 किनारे; मुख्य तल",
+          "8 समबाहु त्रिभुजाकार फलक, 6 शीर्ष और 12 किनारे; तीनों अक्षों से समान रूप से झुके तल को 'अष्टफलकीय तल' (Octahedral plane) कहते हैं"
+        ],
+        "solution_text": "चरण 1: नियमित अष्टफलक (Octahedron) में 8 समबाहु त्रिभुजाकार फलक, 6 शीर्ष और 12 किनारे होते हैं।\nचरण 2: तीनों निर्देशांक अक्षों से समान कोण पर झुका हुआ तल 'अष्टफलकीय तल' (Octahedral plane) कहलाता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "How many faces, vertices, and edges does a regular Octahedron have, and what is a plane equally inclined to all three reference axes called?",
+        "options": [
+          "6 faces, 8 vertices, 12 edges; Isometric plane",
+          "12 faces, 20 vertices, 30 edges; Equi-axial plane",
+          "20 faces, 12 vertices, 30 edges; Principal plane",
+          "8 equilateral triangular faces, 6 vertices, and 12 edges; a plane equally inclined to all three axes is called an Octahedral plane"
+        ],
+        "solution_text": "Step 1: A regular octahedron has 8 equilateral triangular faces, 6 vertices, and 12 edges.\nStep 2: A plane inclined equally to all three reference axes is known as an Octahedral plane.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "लंब ठोस (Right solid) और तिर्यक ठोस (Oblique solid) में क्या अंतर है, तथा एकल-वक्र पृष्ठ वाले ठोस (जैसे बेलन या शंकु) को समतल पर खोलकर बिछाने से क्या प्राप्त होता है?",
+        "options": [
+          "लंब ठोस का अक्ष आधार के समानांतर होता है; खोलने पर गोला बनता है",
+          "दोनों का अक्ष आधार के लंबवत होता है; खोलने पर ठोस बनता है",
+          "लंब ठोस का अक्ष उसके आधार के लंबवत (90°) होता है, जबकि तिर्यक ठोस का अक्ष आधार से झुका होता है; एकल-वक्र सतह को खोलने पर एक समतल आकृति (विकास / Development) प्राप्त होती है",
+          "तिर्यक ठोस में कोई आधार नहीं होता"
+        ],
+        "solution_text": "चरण 1: जिस ठोस का अक्ष आधार के लंबवत हो वह लंब ठोस (Right solid) और जिसका अक्ष आधार से 90° के अलावा अन्य कोण पर झुका हो वह तिर्यक ठोस (Oblique solid) कहलाता है।\nचरण 2: बेलन या शंकु जैसे एकल-वक्र ठोसों की पार्श्व सतह को बिना खिंचाव के समतल पर खोलकर बिछाने की प्रक्रिया को विकास (Development) कहते हैं (बेलन का विकास आयत और शंकु का विकास वृत्तखंड होता है)।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "How does a Right Solid differ from an Oblique Solid, and what is obtained by unrolling a single-curved solid (like a cylinder or cone) onto a flat surface?",
+        "options": [
+          "A right solid's axis is parallel to its base; unrolling yields a sphere",
+          "Both have axes perpendicular to the base; unrolling yields another solid",
+          "A right solid has its axis perpendicular (90°) to its base while an oblique solid's axis is inclined to the base; unrolling a single-curved surface yields a flat plane shape (Development)",
+          "An oblique solid has no base"
+        ],
+        "solution_text": "Step 1: A right solid has its axis perpendicular to its base; an oblique solid has its axis inclined to its base.\nStep 2: Unrolling single-curved surfaces (cylinders/cones) produces a flat plane figure called its Development.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किस 3D ठोस का पूर्ण वर्णन करने के लिए न्यूनतम संख्या में विमा (केवल 1 विमा—व्यास) की आवश्यकता होती है और जिसके तीनों लंबकोणीय दृश्य (FV, TV, SV) एकसमान वृत्त होते हैं, तथा HP पर आधार के बल रखे समान आधार व्यास के बेलन व शंकु का कौन-सा दृश्य समान होता है?",
+        "options": [
+          "घन (Cube); सम्मुख दृश्य समान होता है",
+          "गोला (Sphere); बेलन और शंकु दोनों का शीर्ष दृश्य (Top view / Plan) समान वृत्त होता है",
+          "शंकु (Cone); पार्श्व दृश्य समान होता है",
+          "प्रिज्म (Prism); कोई दृश्य समान नहीं होता"
+        ],
+        "solution_text": "चरण 1: गोला (Sphere) को पूर्णतः परिभाषित करने हेतु केवल एक विमा (व्यास, SØ) पर्याप्त है और इसके सभी लंबकोणीय दृश्य समान व्यास के वृत्त होते हैं।\nचरण 2: समान आधार व्यास वाले लंबवृत्तीय बेलन और शंकु जब HP पर सीधे रखे हों, तो ऊपर से देखने पर दोनों का शीर्ष दृश्य (Top view) समान व्यास का वृत्त दिखता है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Which 3D solid requires the minimum number of dimensions (only 1 — diameter) and produces identical circles in all three orthographic views, and which view is identical for a cylinder and cone of equal base diameter resting on HP?",
+        "options": [
+          "Cube; Front view is identical",
+          "Sphere; Top view (Plan) is an identical circle for both cylinder and cone",
+          "Cone; Side view is identical",
+          "Prism; no view is identical"
+        ],
+        "solution_text": "Step 1: A Sphere needs only 1 dimension (diameter) and projects as identical circles in FV, TV, and SV.\nStep 2: A cylinder and cone of equal base diameter resting on HP share the same circular Top view.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "संदर्श प्रक्षेप (Perspective projection) के तीन प्रकारों—1-बिंदु (One-point), 2-बिंदु (Two-point) और 3-बिंदु (Three-point) संदर्श—को क्रमशः किन अन्य नामों से जाना जाता है?",
+        "options": [
+          "समानांतर संदर्श (Parallel perspective), कोणीय संदर्श (Angular perspective) और तिर्यक संदर्श (Oblique perspective)",
+          "आइसोमेट्रिक, डाइमेट्रिक और ट्राइमेट्रिक",
+          "प्रथम कोण, द्वितीय कोण और तृतीय कोण",
+          "कैवेलियर, कैबिनेट और क्लाइनोग्राफिक"
+        ],
+        "solution_text": "चरण 1: लोप बिंदुओं (Vanishing points) की संख्या के आधार पर संदर्श प्रक्षेप के तीन प्रकार व उनके वैकल्पिक नाम:\n  • 1-बिंदु संदर्श = समानांतर संदर्श (Parallel perspective)\n  • 2-बिंदु संदर्श = कोणीय संदर्श (Angular perspective)\n  • 3-बिंदु संदर्श = तिर्यक संदर्श (Oblique perspective)\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What are the alternative names for One-point, Two-point, and Three-point perspective projections respectively?",
+        "options": [
+          "Parallel perspective, Angular perspective, and Oblique perspective",
+          "Isometric, Dimetric, and Trimetric",
+          "First-angle, Second-angle, and Third-angle",
+          "Cavalier, Cabinet, and Clinographic"
+        ],
+        "solution_text": "Step 1: One-point = Parallel perspective; Two-point = Angular perspective; Three-point = Oblique perspective.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग में 'संदर्भ रेखा' (Reference line, XY) कैसे बनती है, तथा प्रथम कोण व तृतीय कोण प्रक्षेप में 'आधार रेखा' (Ground Line, GL) की स्थिति क्या होती है?",
+        "options": [
+          "XY केवल एक काल्पनिक वृत्त है; GL हमेशा XY के ऊपर होती है",
+          "XY रेखा केवल 45° पर खींची जाती है; GL का उपयोग केवल आइसोमेट्रिक में होता है",
+          "XY और GL कभी एक नहीं हो सकतीं",
+          "HP और VP की प्रतिच्छेदन रेखा को संदर्भ रेखा (XY) कहते हैं; प्रथम कोण में XY स्वयं GL का कार्य करती है, जबकि तृतीय कोण में GL को XY के नीचे खींचा जाता है"
+        ],
+        "solution_text": "चरण 1: क्षैतिज तल (HP) और ऊर्ध्वाधर तल (VP) के परस्पर काटने से बनी रेखा संदर्भ रेखा (Reference line, XY) कहलाती है।\nचरण 2: प्रथम कोण प्रक्षेप में वस्तु HP (जमीन) पर टिकी होती है अतः XY स्वयं ग्राउंड लाइन (GL) होती है, जबकि तृतीय कोण में GL को XY रेखा के नीचे खींचा जाता है (और GL पर स्थित बिंदु का एलिवेशन GL पर ही बनता है)।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "How is the Reference Line (XY) formed, and where is the Ground Line (GL) located in First-angle vs. Third-angle projection?",
+        "options": [
+          "XY is a circular arc; GL is always above XY",
+          "XY is drawn at 45°; GL is used only in isometric views",
+          "XY and GL can never coincide",
+          "XY is the line of intersection of HP and VP; in First-angle XY itself acts as GL, whereas in Third-angle GL is drawn below XY"
+        ],
+        "solution_text": "Step 1: The intersection of the Horizontal Plane (HP) and Vertical Plane (VP) defines the reference line XY.\nStep 2: In First-angle projection XY serves as the Ground Line (GL), while in Third-angle projection GL is drawn below XY.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "लंबकोणीय प्रक्षेप में चारों चतुर्थांशों (Quadrants I, II, III, IV) का क्रमांकन किस दिशा में किया जाता है, तथा क्षैतिज तल (HP) को VP के समतल में लाने हेतु किस दिशा में 90° घुमाया जाता है?",
+        "options": [
+          "चतुर्थांश दक्षिणावर्त (Clockwise); HP वामावर्त (Anticlockwise)",
+          "दोनों वामावर्त (Anticlockwise)",
+          "चतुर्थांश वामावर्त (Anticlockwise) गिने जाते हैं; HP को 90° दक्षिणावर्त (Clockwise) घुमाया जाता है",
+          "दोनों दक्षिणावर्त (Clockwise)"
+        ],
+        "solution_text": "चरण 1: निर्देशांक ज्यामिति की भाँति चारों चतुर्थांशों (I, II, III, IV) की गिनती वामावर्त (Anticlockwise) दिशा में की जाती है।\nचरण 2: 3D तलों को 2D ड्राइंग शीट पर लाने के लिए सदैव VP को स्थिर रखकर HP को 90° दक्षिणावर्त (Clockwise) घुमाया जाता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "In orthographic projection, in which direction are the four quadrants numbered, and in which direction is the Horizontal Plane (HP) rotated by 90° to align with the VP?",
+        "options": [
+          "Quadrants clockwise; HP anticlockwise",
+          "Both anticlockwise",
+          "Quadrants are numbered anticlockwise; HP is rotated 90° clockwise",
+          "Both clockwise"
+        ],
+        "solution_text": "Step 1: Quadrants I, II, III, and IV are numbered in the anticlockwise direction.\nStep 2: To unfold onto a 2D sheet, the HP is always rotated 90° clockwise while keeping the VP fixed.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "क्षैतिज तल (HP) और ऊर्ध्वाधर तल (VP) के सापेक्ष चारों चतुर्थांशों (1st, 2nd, 3rd, 4th) में किसी बिंदु की स्थिति का सही मिलान चुनिए:",
+        "options": [
+          "1st: HP के नीचे व VP के पीछे; 3rd: HP के ऊपर व VP के सामने",
+          "1st: HP के ऊपर व VP के सामने; 2nd: HP के ऊपर व VP के पीछे; 3rd: HP के नीचे व VP के पीछे; 4th: HP के नीचे व VP के सामने",
+          "2nd: HP के नीचे व VP के सामने; 4th: HP के ऊपर व VP के पीछे",
+          "1st: HP के ऊपर व VP के पीछे; 4th: HP के नीचे व VP के पीछे"
+        ],
+        "solution_text": "चरण 1: चारों चतुर्थांशों की मानक स्थितियाँ:\n  • प्रथम (1st) → HP के ऊपर, VP के सामने\n  • द्वितीय (2nd) → HP के ऊपर, VP के पीछे\n  • तृतीय (3rd) → HP के नीचे, VP के पीछे\n  • चतुर्थ (4th) → HP के नीचे, VP के सामने\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Select the correct location of a point relative to HP and VP for each of the four quadrants:",
+        "options": [
+          "1st: below HP & behind VP; 3rd: above HP & in front of VP",
+          "1st: above HP & in front of VP; 2nd: above HP & behind VP; 3rd: below HP & behind VP; 4th: below HP & in front of VP",
+          "2nd: below HP & in front of VP; 4th: above HP & behind VP",
+          "1st: above HP & behind VP; 4th: below HP & behind VP"
+        ],
+        "solution_text": "Step 1: Quadrant locations relative to HP and VP: 1st (above HP, in front of VP), 2nd (above HP, behind VP), 3rd (below HP, behind VP), 4th (below HP, in front of VP).\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "आइसोमेट्रिक ड्राइंग में ऊँचाई (Vertical) अक्ष तथा लंबाई व चौड़ाई अक्ष क्षैतिज से क्रमशः कितने कोण पर खींचे जाते हैं, तथा 'गैर-आइसोमेट्रिक रेखाएँ' (Non-isometric lines) किसे कहते हैं?",
+        "options": [
+          "ऊँचाई अक्ष क्षैतिज से 90° पर और लंबाई/चौड़ाई अक्ष क्षैतिज से 30° पर; जो रेखाएँ तीनों आइसोमेट्रिक अक्षों में से किसी के भी समानांतर नहीं होतीं, वे गैर-आइसोमेट्रिक रेखाएँ कहलाती हैं",
+          "सभी अक्ष 45° पर; जो रेखाएँ 30° पर हों वे गैर-आइसोमेट्रिक हैं",
+          "ऊँचाई अक्ष 60° पर और अन्य दो 45° पर; केवल वक्र रेखाएँ गैर-आइसोमेट्रिक हैं",
+          "तीनों अक्ष 90° पर; क्षैतिज रेखाएँ गैर-आइसोमेट्रिक हैं"
+        ],
+        "solution_text": "चरण 1: आइसोमेट्रिक प्रक्षेप में ऊर्ध्वाधर अक्ष क्षैतिज से 90° पर रहता है और शेष दो अक्ष क्षैतिज से 30° (ऊर्ध्वाधर से 60°) पर खींचे जाते हैं।\nचरण 2: आइसोमेट्रिक अक्षों के समानांतर रेखाएँ 'आइसोमेट्रिक रेखाएँ' और उनके असमानांतर (झुकी हुई) रेखाएँ 'गैर-आइसोमेट्रिक रेखाएँ' कहलाती हैं (गैर-आइसोमेट्रिक रेखाओं पर आइसोमेट्रिक पैमाना सीधे लागू नहीं होता)।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "In isometric drawing, at what angles to the horizontal are the vertical axis and the two receding axes drawn, and what are 'non-isometric lines'?",
+        "options": [
+          "Vertical axis at 90° and length/width axes at 30° to the horizontal; lines not parallel to any of the three isometric axes are non-isometric lines",
+          "All axes at 45°; lines at 30° are non-isometric",
+          "Vertical axis at 60° and others at 45°; only curved lines are non-isometric",
+          "All three axes at 90°; horizontal lines are non-isometric"
+        ],
+        "solution_text": "Step 1: In isometric drawings, vertical lines are drawn at 90° and receding axes at 30° to the horizontal.\nStep 2: Lines not parallel to any isometric axis are called non-isometric lines (and are not foreshortened by the standard 0.816 factor).\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि किसी घन के आइसोमेट्रिक प्रक्षेप (Isometric projection) में उसके किनारे की मापी गई लंबाई 81.6 mm है, तो घन के किनारे की वास्तविक लंबाई (True length) कितनी होगी और आइसोमेट्रिक प्रक्षेप में लंबाई लगभग कितने प्रतिशत छोटी (Foreshortened) हो जाती है?",
+        "options": [
+          "वास्तविक लंबाई 66.6 mm; 25% छोटी",
+          "वास्तविक लंबाई 81.6 mm; 0% छोटी",
+          "वास्तविक लंबाई 120.0 mm; 30% छोटी",
+          "वास्तविक लंबाई 100.0 mm; लगभग 18.4% छोटी (Foreshortened)"
+        ],
+        "solution_text": "चरण 1: आइसोमेट्रिक लंबाई = वास्तविक लंबाई × 0.816 ⇒ वास्तविक लंबाई = 81.6 / 0.816 = 100.0 mm।\nचरण 2: प्रतिशत संकुचन (Foreshortening) = (1 − 0.816) × 100% = 18.4%।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "If an edge of a cube measures 81.6 mm in its Isometric Projection, what is its True Length, and by approximately what percentage are isometric projection lengths foreshortened?",
+        "options": [
+          "True length 66.6 mm; 25% shorter",
+          "True length 81.6 mm; 0% shorter",
+          "True length 120.0 mm; 30% shorter",
+          "True length 100.0 mm; approximately 18.4% shorter"
+        ],
+        "solution_text": "Step 1: True length = Isometric length / 0.816 = 81.6 / 0.816 = 100.0 mm.\nStep 2: Percentage foreshortening = (1 − 0.816) × 100% = 18.4%.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "तिर्यक प्रक्षेप (Oblique projection) में वस्तु का सामने वाला फलक (Front face) किस प्रकार दिखाई देता है, तथा 'क्लाइनोग्राफिक प्रक्षेप' (Clinographic projection) किसकी एक विशेष श्रेणी है?",
+        "options": [
+          "सामने वाला फलक विकृत दीर्घवृत्त दिखता है; यह संदर्श प्रक्षेप का प्रकार है",
+          "सामने वाला फलक 50% छोटा दिखता है; यह लंबकोणीय प्रक्षेप का प्रकार है",
+          "सामने वाला फलक प्रक्षेप तल के समानांतर होने के कारण अपने वास्तविक आकार व माप (True shape and size) में दिखता है; क्लाइनोग्राफिक प्रक्षेप एक विशेष तिर्यक प्रक्षेप है जिसमें मुख्य फलक प्रक्षेप तल से कुछ कोण पर घुमा होता है",
+          "सामने वाला फलक केवल एक रेखा दिखता है"
+        ],
+        "solution_text": "चरण 1: सामान्य तिर्यक प्रक्षेप (Oblique projection) में वस्तु का मुख्य सामने वाला फलक प्रक्षेप तल के समानांतर रखा जाता है, इसलिए वह अपने वास्तविक आकार व माप में दिखाई देता है (जिससे वृत्त व चाप आसानी से बनते हैं)।\nचरण 2: क्लाइनोग्राफिक प्रक्षेप (Clinographic projection) तिर्यक प्रक्षेप का वह प्रकार है जहाँ मुख्य फलक समानांतर न रहकर कुछ कोण पर घुमा दिया जाता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "How does the front face of an object appear in standard Oblique Projection, and what is 'Clinographic projection'?",
+        "options": [
+          "Front face appears distorted as an ellipse; it is a type of perspective projection",
+          "Front face is reduced by 50%; it is a type of orthographic projection",
+          "Front face lies parallel to the projection plane and appears in true shape and size; Clinographic projection is a special oblique projection where the main face is rotated at an angle to the projection plane",
+          "Front face appears as a single straight line"
+        ],
+        "solution_text": "Step 1: In standard oblique projection, the front face is parallel to the projection plane and appears in true shape and size.\nStep 2: Clinographic projection is a variant of oblique projection in which the main face is rotated at an angle.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "सहायक ऊर्ध्वाधर तल (Auxiliary Vertical Plane, AVP) और सहायक झुका हुआ तल (Auxiliary Inclined Plane, AIP) की मुख्य तलों (HP और VP) के सापेक्ष सही स्थिति क्या होती है?",
+        "options": [
+          "AVP, VP के लंबवत व HP से झुका होता है; AIP, HP के लंबवत व VP से झुका होता है",
+          "AVP, HP के लंबवत (⊥ HP) और VP से झुका (Inclined to VP) होता है; AIP, VP के लंबवत (⊥ VP) और HP से झुका (Inclined to HP) होता है",
+          "दोनों HP और VP दोनों के समानांतर होते हैं",
+          "दोनों HP और VP दोनों के लंबवत होते हैं"
+        ],
+        "solution_text": "चरण 1: सहायक ऊर्ध्वाधर तल (AVP) → HP के लंबवत और VP से झुका हुआ (इस पर सहायक सम्मुख दृश्य बनता है)।\nचरण 2: सहायक झुका हुआ तल (AIP) → VP के लंबवत और HP से झुका हुआ (इस पर सहायक शीर्ष दृश्य बनता है)।\nचरण 3: सहायक दृश्यों के 4 प्रमुख उपयोग हैं: रेखा की वास्तविक लंबाई, रेखा का बिंदु दृश्य, समतल का कोर दृश्य और समतल का वास्तविक आकार ज्ञात करना।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What are the exact orientations of an Auxiliary Vertical Plane (AVP) and an Auxiliary Inclined Plane (AIP) relative to HP and VP?",
+        "options": [
+          "AVP is perpendicular to VP & inclined to HP; AIP is perpendicular to HP & inclined to VP",
+          "AVP is perpendicular to HP & inclined to VP; AIP is perpendicular to VP & inclined to HP",
+          "Both are parallel to HP and VP",
+          "Both are perpendicular to both HP and VP"
+        ],
+        "solution_text": "Step 1: AVP is perpendicular to HP and inclined to VP (yielding an auxiliary front view).\nStep 2: AIP is perpendicular to VP and inclined to HP (yielding an auxiliary top view).\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "प्रथम कोण और तृतीय कोण प्रक्षेप दोनों में शीर्ष दृश्य (Plan / Top view) प्राप्त करने के लिए देखने की दिशा (Direction of looking) क्या होती है, तथा एक सरल सममित वस्तु व एक असममित वस्तु को दर्शाने के लिए सामान्यतः कितने लंबकोणीय दृश्य लिए जाते हैं?",
+        "options": [
+          "दोनों में ऊपर से नीचे की ओर (Top to downwards); सरल सममित वस्तु के लिए न्यूनतम 2 दृश्य और असममित वस्तु के लिए सामान्यतः 3 दृश्य",
+          "प्रथम कोण में नीचे से ऊपर और तृतीय कोण में ऊपर से नीचे; दोनों के लिए 6 दृश्य",
+          "दोनों में नीचे से ऊपर की ओर; दोनों के लिए केवल 1 दृश्य",
+          "दोनों में दाईं से बाईं ओर; न्यूनतम 4 दृश्य"
+        ],
+        "solution_text": "चरण 1: प्रथम कोण और तृतीय कोण दोनों विधियों में शीर्ष दृश्य (Plan) प्राप्त करने हेतु वस्तु को सदैव ऊपर से नीचे की ओर (Top to downwards) देखा जाता है।\nचरण 2: सरल सममित वस्तु हेतु न्यूनतम 2 लंबकोणीय दृश्य (FV व TV) तथा असममित (Asymmetric) वस्तु हेतु सामान्यतः 3 दृश्य (FV, TV, SV) आवश्यक होते हैं।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "In both First-angle and Third-angle projections, what is the direction of viewing for the Top View (Plan), and how many views are normally drawn for simple symmetric vs. asymmetric objects?",
+        "options": [
+          "Top-to-downwards in both; minimum 2 views for simple symmetric objects and usually 3 views for asymmetric objects",
+          "Bottom-to-up in 1st angle and top-to-down in 3rd angle; 6 views for both",
+          "Bottom-to-upwards in both; only 1 view for both",
+          "Right-to-left in both; minimum 4 views"
+        ],
+        "solution_text": "Step 1: In both projection systems, the Plan (Top view) is obtained by viewing from top-to-downwards.\nStep 2: Simple symmetric parts need a minimum of 2 orthographic views, whereas asymmetric objects usually require 3 views.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी बिंदु के लंबकोणीय प्रक्षेप में बिंदु की क्षैतिज तल (HP) से दूरी तथा ऊर्ध्वाधर तल (VP) से दूरी क्रमशः किन दृश्यों में दिखाई देती है?",
+        "options": [
+          "दोनों दूरियाँ केवल शीर्ष दृश्य (Plan) में दिखती हैं",
+          "HP से दूरी शीर्ष दृश्य में और VP से दूरी सम्मुख दृश्य में दिखती है",
+          "दोनों दूरियाँ केवल सम्मुख दृश्य (Elevation) में दिखती हैं",
+          "HP से दूरी सम्मुख दृश्य (Elevation) व पार्श्व दृश्य में दिखती है, जबकि VP से दूरी शीर्ष दृश्य (Plan) में दिखती है"
+        ],
+        "solution_text": "चरण 1: बिंदु की HP से ऊँचाई/दूरी सदैव सम्मुख दृश्य (Front view / Elevation) और पार्श्व दृश्य (Side view) में XY रेखा से दूरी के रूप में दिखाई देती है।\nचरण 2: बिंदु की VP से दूरी सदैव शीर्ष दृश्य (Top view / Plan) में XY रेखा से दूरी के रूप में दिखाई देती है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "In the orthographic projection of a point, in which views are its distance from HP and its distance from VP seen respectively?",
+        "options": [
+          "Both distances are seen only in the Top view (Plan)",
+          "Distance from HP in Top view, and distance from VP in Front view",
+          "Both distances are seen only in the Front view (Elevation)",
+          "Distance from HP is seen in the Front view (Elevation) and Side view, while distance from VP is seen in the Top view (Plan)"
+        ],
+        "solution_text": "Step 1: A point's distance above or below HP appears in the Front view (Elevation) and Side view.\nStep 2: Its distance in front of or behind VP appears in the Top view (Plan).\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक बिंदु C, HP से 35 mm नीचे और VP से 25 mm पीछे है; जबकि एक बिंदु D, HP से 45 mm नीचे और VP से 60 mm सामने है। XY रेखा के सापेक्ष इनके प्रक्षेपों (c', c और d', d) की सही स्थितियाँ क्या होंगी?",
+        "options": [
+          "c' व c दोनों XY के ऊपर; d' व d दोनों XY के ऊपर",
+          "c' XY के ऊपर व c XY के नीचे; d' XY के ऊपर व d XY के नीचे",
+          "c' XY से 35 mm नीचे व c XY से 25 mm ऊपर (तृतीय चतुर्थांश); d' XY से 45 mm नीचे व d भी XY से 60 mm नीचे (चतुर्थ चतुर्थांश)",
+          "c' व c दोनों XY के नीचे; d' XY के ऊपर व d XY के नीचे"
+        ],
+        "solution_text": "चरण 1: बिंदु C (HP के नीचे, VP के पीछे) तृतीय चतुर्थांश में है ⇒ सम्मुख दृश्य c' XY से 35 mm नीचे और HP को 90° दक्षिणावर्त घुमाने पर शीर्ष दृश्य c XY से 25 mm ऊपर जाएगा।\nचरण 2: बिंदु D (HP के नीचे, VP के सामने) चतुर्थ चतुर्थांश में है ⇒ सम्मुख दृश्य d' XY से 45 mm नीचे और शीर्ष दृश्य d भी XY से 60 mm नीचे रहेगा।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Point C lies 35 mm below HP and 25 mm behind VP, while Point D lies 45 mm below HP and 60 mm in front of VP. Where do their projections (c', c and d', d) lie relative to XY?",
+        "options": [
+          "Both c' & c above XY; both d' & d above XY",
+          "c' above XY & c below XY; d' above XY & d below XY",
+          "c' is 35 mm below XY & c is 25 mm above XY (3rd quadrant); both d' (45 mm) and d (60 mm) lie below XY (4th quadrant)",
+          "Both c' & c below XY; d' above XY & d below XY"
+        ],
+        "solution_text": "Step 1: Point C is in the 3rd quadrant → c' lies 35 mm below XY, and after rotating HP clockwise, c lies 25 mm above XY.\nStep 2: Point D is in the 4th quadrant → both d' (45 mm) and d (60 mm) lie below XY.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि एक बिंदु E, VP में स्थित है (in VP) और HP से 55 mm ऊपर है, तो इसके सम्मुख दृश्य (e') और शीर्ष दृश्य (e) की स्थिति XY रेखा के सापेक्ष क्या होगी?",
+        "options": [
+          "e' ठीक XY रेखा पर और e, XY से 55 mm ऊपर",
+          "e', XY रेखा से 55 mm ऊपर और e ठीक XY रेखा पर",
+          "e' और e दोनों XY रेखा पर संपाती होंगे",
+          "e', XY रेखा से 55 mm नीचे और e ठीक XY रेखा पर"
+        ],
+        "solution_text": "चरण 1: चूँकि बिंदु E, HP से 55 mm ऊपर है, इसका सम्मुख दृश्य e', XY रेखा से 55 mm ऊपर होगा।\nचरण 2: चूँकि बिंदु E, VP में स्थित है (VP से दूरी = 0), इसका शीर्ष दृश्य e ठीक XY रेखा पर होगा।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "If a point E lies IN the VP and 55 mm above the HP, where will its front view (e') and top view (e) be located relative to the XY line?",
+        "options": [
+          "e' on XY line and e 55 mm above XY",
+          "e' 55 mm above XY and e directly on the XY line",
+          "Both e' and e coincide on the XY line",
+          "e' 55 mm below XY and e on the XY line"
+        ],
+        "solution_text": "Step 1: Being 55 mm above HP places the front view e' at 55 mm above XY.\nStep 2: Lying in the VP (zero distance from VP) places the top view e directly on XY.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक सीधी रेखा PQ जो HP और VP दोनों के समानांतर (Parallel to both HP and VP) है, उसके सम्मुख दृश्य, शीर्ष दृश्य, पार्श्व दृश्य और ट्रेस (HT, VT) के बारे में क्या सत्य है?",
+        "options": [
+          "सम्मुख दृश्य (FV) और शीर्ष दृश्य (TV) दोनों XY के समानांतर वास्तविक लंबाई दिखाते हैं, पार्श्व दृश्य एक बिंदु होता है, और इसका न तो HT होता है न VT",
+          "केवल FV में वास्तविक लंबाई दिखती है और दोनों ट्रेस मिलते हैं",
+          "FV और TV दोनों बिंदु होते हैं और पार्श्व दृश्य में वास्तविक लंबाई दिखती है",
+          "TV बिंदु होता है और केवल HT मिलता है"
+        ],
+        "solution_text": "चरण 1: HP और VP दोनों के समानांतर रेखा दोनों प्रमुख तलों पर अपनी वास्तविक लंबाई (XY के समानांतर) प्रक्षेपित करती है और प्रोफाइल तल (पार्श्व दृश्य) के लंबवत होने के कारण वहाँ एक बिंदु दिखती है।\nचरण 2: चूँकि रेखा न HP को काटती है न VP को, इसलिए इसका कोई ट्रेस (न HT, न VT) नहीं होता।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "For a straight line PQ that is parallel to BOTH HP and VP, what is true about its Front View, Top View, Side View, and Traces (HT, VT)?",
+        "options": [
+          "Both FV and TV show true length parallel to XY, Side View is a point, and it has NEITHER HT nor VT",
+          "Only FV shows true length and both traces exist",
+          "Both FV and TV are points while Side View shows true length",
+          "TV is a point and only HT exists"
+        ],
+        "solution_text": "Step 1: A line parallel to both HP and VP projects its true length parallel to XY in both FV and TV, and appears as a single point in the Side View.\nStep 2: Since it never intersects either HP or VP, it has neither HT nor VT.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक सीधी रेखा MN जो HP के लंबवत (Perpendicular to HP) और VP के समानांतर है, उसके प्रक्षेपों और ट्रेस के संबंध में कौन-सा कथन सही है?",
+        "options": [
+          "FV एक बिंदु होगा और केवल VT मिलेगा",
+          "FV और TV दोनों XY के समानांतर होंगे और कोई ट्रेस नहीं होगा",
+          "TV में वास्तविक लंबाई दिखेगी और दोनों ट्रेस होंगे",
+          "TV एक बिंदु (Point) होगा, FV व पार्श्व दृश्य में XY के लंबवत वास्तविक लंबाई दिखेगी, तथा केवल क्षैतिज ट्रेस (HT) मिलेगा (VT नहीं होगा)"
+        ],
+        "solution_text": "चरण 1: HP के लंबवत रेखा को ऊपर से देखने पर केवल एक बिंदु दिखता है (TV = बिंदु), जबकि सामने व बगल से उसकी वास्तविक लंबाई XY के लंबवत दिखती है।\nचरण 2: रेखा केवल HP से मिलती है (अतः HT मिलता है) और VP के समानांतर होने से VT नहीं होता।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "Which statement is correct for a straight line MN that is perpendicular to HP and parallel to VP?",
+        "options": [
+          "FV is a point and only VT exists",
+          "Both FV and TV are parallel to XY with no traces",
+          "TV shows true length and both traces exist",
+          "TV is a point, FV and Side View show true length perpendicular to XY, and only Horizontal Trace (HT) exists (no VT)"
+        ],
+        "solution_text": "Step 1: Looking downward along a vertical line perpendicular to HP shows a single point in TV, while FV and Side View show its true length perpendicular to XY.\nStep 2: It intersects only HP (so HT exists, no VT).\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक सीधी रेखा RS जो HP के समानांतर और VP से φ कोण पर झुकी हुई है, उसकी वास्तविक लंबाई व वास्तविक झुकाव (φ) किस दृश्य में दिखते हैं, और इसका कौन-सा ट्रेस प्राप्त होता है?",
+        "options": [
+          "सम्मुख दृश्य में; केवल HT प्राप्त होता है",
+          "पार्श्व दृश्य में; दोनों ट्रेस प्राप्त होते हैं",
+          "शीर्ष दृश्य (Top view / Plan) में वास्तविक लंबाई व कोण φ दिखते हैं (FV XY के समानांतर व छोटा होता है); केवल ऊर्ध्वाधर ट्रेस (VT) प्राप्त होता है और HT नहीं होता",
+          "दोनों दृश्यों में वास्तविक लंबाई दिखती है; कोई ट्रेस नहीं होता"
+        ],
+        "solution_text": "चरण 1: HP के समानांतर और VP से φ कोण पर झुकी रेखा की वास्तविक लंबाई व वास्तविक कोण φ शीर्ष दृश्य (Plan) में दिखते हैं, जबकि सम्मुख दृश्य (FV) XY के समानांतर और वास्तविक लंबाई से छोटा होता है।\nचरण 2: रेखा आगे बढ़ाने पर VP को काटती है (VT प्राप्त होता है) किंतु HP के समानांतर होने से HT नहीं होता।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "For a straight line RS parallel to HP and inclined at angle φ to VP, in which view are its true length and inclination φ seen, and which trace exists?",
+        "options": [
+          "In Front view; only HT exists",
+          "In Side view; both traces exist",
+          "In Top view (Plan), showing true length and angle φ (FV is foreshortened & parallel to XY); only Vertical Trace (VT) exists and no HT",
+          "In both FV and TV; no trace exists"
+        ],
+        "solution_text": "Step 1: A line parallel to HP projects its true length and true inclination φ to VP onto HP (Top view / Plan), while its FV is shorter and parallel to XY.\nStep 2: It intersects VP (producing VT) but not HP (no HT).\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि एक सीधी रेखा HP में ही स्थित (Contained in HP) हो, तो उसका सम्मुख दृश्य कहाँ बनेगा, तथा क्या कोई सीधी रेखा एक साथ HP और VP दोनों के लंबवत हो सकती है?",
+        "options": [
+          "शीर्ष दृश्य XY पर बनेगा; हाँ, कोई रेखा दोनों के लंबवत हो सकती है",
+          "सम्मुख दृश्य (FV) XY रेखा पर बनेगा और शीर्ष दृश्य वास्तविक लंबाई दिखाएगा; नहीं, कोई भी सीधी रेखा एक साथ HP व VP दोनों के लंबवत नहीं हो सकती",
+          "दोनों दृश्य XY रेखा पर बनेंगे; हाँ, हो सकती है",
+          "दोनों दृश्य XY के लंबवत होंगे; केवल ऊर्ध्वाधर रेखा दोनों के लंबवत हो सकती है"
+        ],
+        "solution_text": "चरण 1: यदि रेखा HP में स्थित है (HP से ऊँचाई = 0), तो उसका सम्मुख दृश्य (FV) XY रेखा पर होगा और शीर्ष दृश्य (TV) वास्तविक लंबाई दिखाएगा। (यदि रेखा HP व VP दोनों में स्थित हो, तो दोनों दृश्य XY पर संपाती होते हैं)।\nचरण 2: चूँकि HP और VP स्वयं 90° पर हैं, अतः एक तल के लंबवत रेखा स्वतः दूसरे के समानांतर हो जाती है—अतः कोई रेखा एक साथ दोनों के लंबवत नहीं हो सकती।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "If a straight line lies contained IN the HP, where does its Front View lie, and can any straight line be simultaneously perpendicular to both HP and VP?",
+        "options": [
+          "Top view lies on XY; Yes, a line can be perpendicular to both",
+          "Front view lies on the XY line and Top view shows true length; NO, no line can be perpendicular to both HP and VP simultaneously",
+          "Both views lie on XY; Yes",
+          "Both views are perpendicular to XY; Only vertical lines can be perpendicular to both"
+        ],
+        "solution_text": "Step 1: A line contained in HP has zero height above HP, so its FV lies on XY while its TV shows true length.\nStep 2: Because HP ⊥ VP, a line perpendicular to one is automatically parallel to the other—so no line can be perpendicular to both simultaneously.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि किसी सीधी रेखा के सम्मुख दृश्य (FV) और शीर्ष दृश्य (TV) दोनों संदर्भ रेखा XY के लंबवत (Perpendicular to XY) हों, तो HP से झुकाव (θ) और VP से झुकाव (φ) का योग कितना होगा, तथा इसकी वास्तविक लंबाई किस दृश्य में दिखाई देगी?",
+        "options": [
+          "θ + φ = 90° (अर्थात् रेखा प्रोफाइल तल के समानांतर है); इसकी वास्तविक लंबाई पार्श्व दृश्य (Side view) में दिखाई देगी",
+          "θ + φ = 180°; वास्तविक लंबाई शीर्ष दृश्य में दिखेगी",
+          "θ + φ = 45°; वास्तविक लंबाई सम्मुख दृश्य में दिखेगी",
+          "θ + φ = 0°; वास्तविक लंबाई किसी दृश्य में नहीं दिखेगी"
+        ],
+        "solution_text": "चरण 1: जब किसी रेखा के θ + φ = 90° (जैसे 30° व 60°, या 45° व 45°) होता है, तो वह रेखा प्रोफाइल तल (Profile plane) के समानांतर स्थित होती है।\nचरण 2: ऐसी स्थिति में इसके FV और TV दोनों XY रेखा के लंबवत एक ही प्रक्षेपक पर आते हैं और इसकी वास्तविक लंबाई तथा वास्तविक कोण (θ व φ) पार्श्व दृश्य (Side view) में दिखाई देते हैं।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "If both the Front View and Top View of a straight line are perpendicular to the XY line, what is the sum of its true inclinations (θ + φ) with HP and VP, and in which view is its true length seen?",
+        "options": [
+          "θ + φ = 90° (line is parallel to the Profile Plane); true length is seen in the Side view",
+          "θ + φ = 180°; true length is seen in the Top view",
+          "θ + φ = 45°; true length is seen in the Front view",
+          "θ + φ = 0°; true length cannot be seen"
+        ],
+        "solution_text": "Step 1: When θ + φ = 90°, the line lies parallel to the Profile Plane, making both FV and TV perpendicular to XY.\nStep 2: Its true length and true inclinations appear directly in the Side view.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक समतल (Plane surface) जो HP के समानांतर और VP के लंबवत (Parallel to HP and perpendicular to VP) है, उसके शीर्ष दृश्य, सम्मुख दृश्य और ट्रेस के बारे में क्या सत्य है?",
+        "options": [
+          "FV वास्तविक आकार दिखाता है, TV एक सीधी रेखा है, और केवल HT होता है",
+          "FV और TV दोनों वास्तविक आकार दिखाते हैं",
+          "दोनों दृश्य XY के लंबवत रेखाएँ होते हैं",
+          "शीर्ष दृश्य (TV) वास्तविक आकार व माप दिखाता है, सम्मुख दृश्य (FV) XY के समानांतर सीधी रेखा होता है, और इसका केवल ऊर्ध्वाधर ट्रेस (VT) होता है (HT नहीं होता)"
+        ],
+        "solution_text": "चरण 1: HP के समानांतर समतल को ऊपर से देखने पर उसका वास्तविक आकार व माप (True shape & size) शीर्ष दृश्य (TV) में दिखता है, जबकि सामने से देखने पर वह XY के समानांतर एक सीधी रेखा (Edge view) दिखता है।\nचरण 2: समतल केवल VP को काटता है (अतः VT, XY के समानांतर मिलता है) और HP के समानांतर होने से HT नहीं मिलता।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "For a plane surface parallel to HP and perpendicular to VP, what is true about its Top View, Front View, and Traces?",
+        "options": [
+          "FV shows true shape, TV is a straight line, and only HT exists",
+          "Both FV and TV show true shape",
+          "Both views are straight lines perpendicular to XY",
+          "Top View shows true shape & size, Front View is a straight line parallel to XY, and only Vertical Trace (VT) exists (no HT)"
+        ],
+        "solution_text": "Step 1: A plane parallel to HP displays its true shape in the Top View and projects as an edge (straight line parallel to XY) in the Front View.\nStep 2: It has only a VT (parallel to XY) and no HT.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक समतल (Plane surface) जो VP के समानांतर और HP के लंबवत है, उसके प्रक्षेपों और ट्रेस के विषय में सही कथन कौन-सा है?",
+        "options": [
+          "शीर्ष दृश्य वास्तविक आकार दिखाता है और केवल VT मिलता है",
+          "दोनों दृश्य सीधी रेखाएँ होते हैं",
+          "सम्मुख दृश्य (FV) वास्तविक आकार व माप दिखाता है, शीर्ष दृश्य (TV) XY के समानांतर सीधी रेखा होता है, और केवल क्षैतिज ट्रेस (HT) मिलता है (VT नहीं होता)",
+          "पार्श्व दृश्य वास्तविक आकार दिखाता है"
+        ],
+        "solution_text": "चरण 1: VP के समानांतर समतल का वास्तविक आकार सम्मुख दृश्य (FV) में दिखता है और शीर्ष दृश्य (TV) XY के समानांतर एक सीधी रेखा के रूप में प्राप्त होता है।\nचरण 2: यह केवल HP को काटता है (HT, XY के समानांतर) और VP के समानांतर होने से VT नहीं होता।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Which statement is correct for a plane surface that is parallel to VP and perpendicular to HP?",
+        "options": [
+          "Top View shows true shape and only VT exists",
+          "Both views appear as straight lines",
+          "Front View shows true shape & size, Top View is a straight line parallel to XY, and only Horizontal Trace (HT) exists (no VT)",
+          "Side View shows true shape"
+        ],
+        "solution_text": "Step 1: A plane parallel to VP projects its true shape in the Front View and an edge parallel to XY in the Top View.\nStep 2: Only HT (parallel to XY) exists and there is no VT.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि एक वृत्ताकार प्लेट (Circular plane) VP के लंबवत और HP से θ कोण (0° < θ < 90°) पर झुकी हुई है, तो इसके सम्मुख दृश्य और शीर्ष दृश्य की आकृतियाँ क्रमशः क्या होंगी, तथा किसी वृत्त का प्रक्षेप कभी किस आकृति का नहीं बन सकता?",
+        "options": [
+          "FV = वृत्त, TV = सीधी रेखा; वृत्त का प्रक्षेप दीर्घवृत्त नहीं बन सकता",
+          "FV = XY से θ कोण पर झुकी सीधी रेखा, TV = दीर्घवृत्त (Ellipse); वृत्त का प्रक्षेप कभी वर्ग (Square) नहीं बन सकता",
+          "FV = वर्ग, TV = आयत; वृत्त का प्रक्षेप सीधी रेखा नहीं बन सकता",
+          "FV = दीर्घवृत्त, TV = वृत्त; वृत्त का प्रक्षेप वृत्त नहीं बन सकता"
+        ],
+        "solution_text": "चरण 1: VP के लंबवत और HP से θ कोण पर झुकी वृत्ताकार प्लेट सामने से देखने पर XY से θ कोण पर झुकी एक सीधी रेखा (व्यास के बराबर लंबाई की) दिखती है, और ऊपर से देखने पर इसका शीर्ष दृश्य दीर्घवृत्त (Ellipse) बनता है।\nचरण 2: किसी भी प्रक्षेप स्थिति में वृत्त का प्रक्षेप वृत्त, दीर्घवृत्त या सीधी रेखा हो सकता है, किंतु कभी वर्ग (Square) नहीं बन सकता।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "If a circular plane is perpendicular to VP and inclined at angle θ (0° < θ < 90°) to HP, what are the shapes of its Front View and Top View, and which shape can a circle NEVER project as?",
+        "options": [
+          "FV = circle, TV = straight line; cannot project as an ellipse",
+          "FV = straight line inclined at θ to XY, TV = Ellipse; a circle can NEVER project as a Square",
+          "FV = square, TV = rectangle; cannot project as a straight line",
+          "FV = ellipse, TV = circle; cannot project as a circle"
+        ],
+        "solution_text": "Step 1: Perpendicular to VP and inclined to HP gives an inclined straight line in FV (at angle θ) and a foreshortened Ellipse in TV.\nStep 2: A circle's orthographic projection can be a circle, ellipse, or straight line, but never a square.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी ठोस (Solid) का प्रक्षेप खींचते समय जब उसका अक्ष एक संदर्भ तल से झुका हुआ और दूसरे के समानांतर हो, तो यह प्रक्षेप कितने चरणों (Stages) में पूरा किया जाता है, तथा जो समतल HP और VP दोनों से झुके हों उन्हें क्या कहते हैं?",
+        "options": [
+          "2 चरणों में (प्रथम चरण में अक्ष को उस तल के लंबवत मानकर सरल स्थिति बनाते हैं, द्वितीय चरण में वांछित कोण पर झुकाते हैं); दोनों तलों से झुके समतल को तिर्यक समतल (Oblique plane) कहते हैं",
+          "केवल 1 चरण में; ऐसे समतल को मुख्य समतल कहते हैं",
+          "5 चरणों में; ऐसे समतल को प्रोफाइल समतल कहते हैं",
+          "4 चरणों में; ऐसे समतल को क्षैतिज समतल कहते हैं"
+        ],
+        "solution_text": "चरण 1: जब किसी ठोस का अक्ष एक संदर्भ तल से झुका और दूसरे के समानांतर हो, तो उसका प्रक्षेप 2 चरणों (Two stages) में बनाया जाता है (यदि अक्ष दोनों तलों से झुका हो, तो 3 चरणों में)।\nचरण 2: जो समतल HP और VP दोनों से झुके हुए होते हैं, उन्हें तिर्यक समतल (Oblique planes) कहते हैं।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "In how many stages is the projection of a solid drawn when its axis is inclined to one reference plane and parallel to the other, and what is a plane inclined to BOTH HP and VP called?",
+        "options": [
+          "In 2 stages (Stage 1: assume axis perpendicular to the inclined plane; Stage 2: tilt to the given inclination); a plane inclined to both HP and VP is called an Oblique plane",
+          "In 1 stage only; called a Principal plane",
+          "In 5 stages; called a Profile plane",
+          "In 4 stages; called a Horizontal plane"
+        ],
+        "solution_text": "Step 1: Projecting a solid with its axis inclined to one reference plane and parallel to the other requires 2 stages (3 stages if inclined to both).\nStep 2: A plane inclined to both HP and VP is termed an Oblique plane.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    }
+  ]
+}
