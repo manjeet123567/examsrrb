@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "RRB ALP CBT-2 Basic Science & Engineering - Heat, Temperature & Thermodynamics (Set 2 - 100Q)",
+    "date": "2026-12-01",
+    "shift": "Practice Set 2",
+    "time": "90 Minutes",
+    "subject": "Basic Science & Engineering (General Physics - Heat, Temperature, KTG & Thermodynamics)",
+    "total_questions": 100,
+    "total_time_minutes": 90,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सेल्सियस (°C) और केल्विन (K) तापमान पैमानों पर निम्न स्थिर बिंदु (LFP), उच्च स्थिर बिंदु (UFP) तथा विभाजनों की संख्या क्रमशः कितनी होती है?",
+        "options": [
+          "सेल्सियस: 0°C, 100°C (100 विभाजन); केल्विन: 273.15 K, 373.15 K (100 विभाजन)",
+          "सेल्सियस: 32°C, 212°C (180 विभाजन); केल्विन: 0 K, 100 K (100 विभाजन)",
+          "सेल्सियस: 0°C, 100°C (180 विभाजन); केल्विन: 273.15 K, 453.15 K (180 विभाजन)",
+          "सेल्सियस: −273°C, 0°C (100 विभाजन); केल्विन: 0 K, 273 K (100 विभाजन)"
+        ],
+        "solution_text": "चरण 1: सेल्सियस पैमाने पर LFP = 0°C, UFP = 100°C और विभाजन = 100 होते हैं।\nचरण 2: केल्विन पैमाने पर LFP = 273.15 K, UFP = 373.15 K और विभाजन = 100 होते हैं।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What are the Lower Fixed Point (LFP), Upper Fixed Point (UFP), and number of divisions on the Celsius (°C) and Kelvin (K) scales respectively?",
+        "options": [
+          "Celsius: 0°C, 100°C (100 divisions); Kelvin: 273.15 K, 373.15 K (100 divisions)",
+          "Celsius: 32°C, 212°C (180 divisions); Kelvin: 0 K, 100 K (100 divisions)",
+          "Celsius: 0°C, 100°C (180 divisions); Kelvin: 273.15 K, 453.15 K (180 divisions)",
+          "Celsius: −273°C, 0°C (100 divisions); Kelvin: 0 K, 273 K (100 divisions)"
+        ],
+        "solution_text": "Step 1: On the Celsius scale, LFP = 0°C, UFP = 100°C, and total divisions = 100.\nStep 2: On the Kelvin scale, LFP = 273.15 K, UFP = 373.15 K, and total divisions = 100.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "दो वस्तुओं के बीच ऊष्मा प्रवाह की दिशा (Direction of flow of heat) मुख्य रूप से किस भौतिक राशि पर निर्भर करती है?",
+        "options": [
+          "उनके द्रव्यमान पर",
+          "उनमें निहित कुल ऊष्मा की मात्रा पर",
+          "उनके तापमान (Temperature) पर",
+          "उनके आयतन पर"
+        ],
+        "solution_text": "चरण 1: ऊष्मा सदैव उच्च तापमान वाली वस्तु से निम्न तापमान वाली वस्तु की ओर प्रवाहित होती है, चाहे वस्तुओं का द्रव्यमान या कुल ऊष्मा कुछ भी हो।\nचरण 2: अतः ऊष्मा प्रवाह की दिशा उनके तापमान पर निर्भर करती है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "The direction of heat flow between two bodies in thermal contact depends primarily on which physical quantity?",
+        "options": [
+          "Their masses",
+          "The total heat energy stored in them",
+          "Their temperatures",
+          "Their volumes"
+        ],
+        "solution_text": "Step 1: Heat always flows spontaneously from a body at a higher temperature to a body at a lower temperature.\nStep 2: Therefore, the direction of heat flow depends strictly on their temperatures.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी ठंडे प्रदेश का तापमान −15°C है, तो फारेनहाइट पैमाने (°F) पर इसका मान कितना होगा?",
+        "options": [
+          "−5°F",
+          "5°F",
+          "15°F",
+          "−27°F"
+        ],
+        "solution_text": "चरण 1: सूत्र: t_F = (9/5) × t_C + 32\nचरण 2: t_F = (9/5) × (−15) + 32 = −27 + 32 = 5°F।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "If the temperature in a cold region is −15°C, what will be its corresponding reading on the Fahrenheit scale (°F)?",
+        "options": [
+          "−5°F",
+          "5°F",
+          "15°F",
+          "−27°F"
+        ],
+        "solution_text": "Step 1: Formula: t_F = (9/5) × t_C + 32\nStep 2: t_F = (9/5) × (−15) + 32 = −27 + 32 = 5°F.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "140°F तापमान का सेल्सियस पैमाने (°C) पर समतुल्य मान कितना होगा?",
+        "options": [
+          "45°C",
+          "50°C",
+          "70°C",
+          "60°C"
+        ],
+        "solution_text": "चरण 1: सूत्र: t_C = (5/9) × (t_F − 32)\nचरण 2: t_C = (5/9) × (140 − 32) = (5/9) × 108 = 5 × 12 = 60°C।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "What is the equivalent value of 140°F on the Celsius scale (°C)?",
+        "options": [
+          "45°C",
+          "50°C",
+          "70°C",
+          "60°C"
+        ],
+        "solution_text": "Step 1: Formula: t_C = (5/9) × (t_F − 32)\nStep 2: t_C = (5/9) × (140 − 32) = (5/9) × 108 = 60°C.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किस तापमान पर फारेनहाइट पैमाने का पाठ्यांक सेल्सियस पैमाने के पाठ्यांक का ठीक दोगुना (t_F = 2 t_C) होता है?",
+        "options": [
+          "160°C (या 320°F)",
+          "80°C (या 160°F)",
+          "100°C (या 200°F)",
+          "40°C (या 80°F)"
+        ],
+        "solution_text": "चरण 1: दिया है t_F = 2 t_C।\nचरण 2: सूत्र t_F = (9/5) t_C + 32 में रखने पर: 2 t_C = (9/5) t_C + 32\nचरण 3: (2 − 9/5) t_C = 32 ⇒ (1/5) t_C = 32 ⇒ t_C = 160°C (और t_F = 320°F)।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "At what temperature is the Fahrenheit scale reading exactly double the Celsius scale reading (t_F = 2 t_C)?",
+        "options": [
+          "160°C (or 320°F)",
+          "80°C (or 160°F)",
+          "100°C (or 200°F)",
+          "40°C (or 80°F)"
+        ],
+        "solution_text": "Step 1: Set t_F = 2 t_C in t_F = (9/5) t_C + 32.\nStep 2: 2 t_C − (9/5) t_C = 32 ⇒ (1/5) t_C = 32 ⇒ t_C = 160°C (giving t_F = 320°F).\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "केल्विन पैमाने पर 310.15 K तापमान फारेनहाइट पैमाने पर कितने डिग्री के बराबर होता है?",
+        "options": [
+          "95.0°F",
+          "100.4°F",
+          "98.6°F",
+          "96.8°F"
+        ],
+        "solution_text": "चरण 1: पहले केल्विन को सेल्सियस में बदलें: t_C = 310.15 − 273.15 = 37°C।\nचरण 2: अब फारेनहाइट में बदलें: t_F = (9/5) × 37 + 32 = 66.6 + 32 = 98.6°F।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "A temperature of 310.15 K on the Kelvin scale equals what reading on the Fahrenheit scale?",
+        "options": [
+          "95.0°F",
+          "100.4°F",
+          "98.6°F",
+          "96.8°F"
+        ],
+        "solution_text": "Step 1: Convert K to °C: t_C = 310.15 − 273.15 = 37°C.\nStep 2: Convert °C to °F: t_F = (9/5) × 37 + 32 = 66.6 + 32 = 98.6°F.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी धातु के टुकड़े के तापमान में 25°C की वृद्धि होती है, तो फारेनहाइट और केल्विन पैमानों पर इस तापमान वृद्धि (ΔT) के मान क्रमशः कितने होंगे?",
+        "options": [
+          "77°F और 298.15 K",
+          "45°F और 25 K",
+          "25°F और 25 K",
+          "45°F और 298.15 K"
+        ],
+        "solution_text": "चरण 1: तापमान अंतर के लिए संबंध: ΔC / 100 = ΔF / 180 = ΔK / 100।\nचरण 2: ΔF = (9/5) × ΔC = (9/5) × 25 = 45°F।\nचरण 3: ΔK = ΔC = 25 K।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "If the temperature of a metal piece increases by 25°C, what is the corresponding temperature rise (ΔT) on the Fahrenheit and Kelvin scales respectively?",
+        "options": [
+          "77°F and 298.15 K",
+          "45°F and 25 K",
+          "25°F and 25 K",
+          "45°F and 298.15 K"
+        ],
+        "solution_text": "Step 1: For temperature intervals: ΔC / 100 = ΔF / 180 = ΔK / 100.\nStep 2: ΔF = (9/5) × 25 = 45°F, and ΔK = ΔC = 25 K.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक त्रुटिपूर्ण थर्मामीटर का निम्न स्थिर बिंदु (LFP) −10° और उच्च स्थिर बिंदु (UFP) 110° है। जब यह थर्मामीटर 50° दर्शाता है, तो वास्तविक तापमान सेल्सियस में कितना होगा?",
+        "options": [
+          "40°C",
+          "45°C",
+          "60°C",
+          "50°C"
+        ],
+        "solution_text": "चरण 1: सूत्र: C / 100 = (X − LFP) / (UFP − LFP)\nचरण 2: C / 100 = [50 − (−10)] / [110 − (−10)] = 60 / 120 = 1/2।\nचरण 3: C = 100 × (1/2) = 50°C।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "An incorrectly calibrated thermometer has its LFP at −10° and UFP at 110°. When it reads 50°, what is the true temperature in °C?",
+        "options": [
+          "40°C",
+          "45°C",
+          "60°C",
+          "50°C"
+        ],
+        "solution_text": "Step 1: Using C / 100 = (X − LFP) / (UFP − LFP).\nStep 2: C / 100 = [50 − (−10)] / [110 − (−10)] = 60 / 120 = 0.5.\nStep 3: C = 50°C.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "थर्मामीटर में द्रव के रूप में पारा (Mercury) और अल्कोहल (Alcohol) का सामान्यतः उपयोग क्यों किया जाता है?",
+        "options": [
+          "क्योंकि एक विस्तृत तापमान परास में इनका आयतन तापमान के साथ रैखिक रूप से (Linearly) परिवर्तित होता है",
+          "क्योंकि ये दोनों विद्युत के कुचालक होते हैं",
+          "क्योंकि इनका क्वथनांक 10°C होता है",
+          "क्योंकि ये गर्म करने पर सिकुड़ते हैं"
+        ],
+        "solution_text": "चरण 1: थर्मामीटर ऐसे तापमापी गुण (Thermometric property) पर कार्य करते हैं जो तापमान के साथ रैखिक रूप से बदलता है।\nचरण 2: पारा और अल्कोहल का आयतन एक विस्तृत तापमान सीमा में तापमान के साथ रैखिक रूप से परिवर्तित होता है, इसलिए इनका उपयोग सामान्य द्रव थर्मामीटर में किया जाता है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "Why are mercury and alcohol commonly used as thermometric liquids in thermometers?",
+        "options": [
+          "Because their volume varies linearly with temperature over a wide range",
+          "Because both are poor conductors of heat",
+          "Because their boiling point is 10°C",
+          "Because they contract upon heating"
+        ],
+        "solution_text": "Step 1: Thermometers rely on a thermometric property that changes linearly with temperature.\nStep 2: Mercury and alcohol exhibit linear volume variation over a wide temperature range.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक स्थिर दाब गैस थर्मामीटर (Constant pressure gas thermometer) में गैस का आयतन 0°C पर 40 cm³ और 100°C पर 60 cm³ है। किस तापमान पर गैस का आयतन 55 cm³ होगा?",
+        "options": [
+          "60°C",
+          "70°C",
+          "75°C",
+          "80°C"
+        ],
+        "solution_text": "चरण 1: स्थिर दाब गैस थर्मामीटर का सूत्र: t(°C) = [(V_t − V₀) / (V₁₀₀ − V₀)] × 100\nचरण 2: t = [(55 − 40) / (60 − 40)] × 100 = (15 / 20) × 100 = 75°C।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "In a constant pressure gas thermometer, the gas volume is 40 cm³ at 0°C and 60 cm³ at 100°C. At what temperature will its volume be 55 cm³?",
+        "options": [
+          "60°C",
+          "70°C",
+          "75°C",
+          "80°C"
+        ],
+        "solution_text": "Step 1: Formula: t(°C) = [(V_t − V₀) / (V₁₀₀ − V₀)] × 100\nStep 2: t = [(55 − 40) / (60 − 40)] × 100 = (15 / 20) × 100 = 75°C.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक प्लैटिनम प्रतिरोध थर्मामीटर का प्रतिरोध जल के त्रिक बिंदु (273.16 K) पर 20 Ω है। किसी अज्ञात तापमान पर इसका प्रतिरोध 30 Ω मापा जाता है। केल्विन पैमाने पर यह अज्ञात तापमान कितना होगा?",
+        "options": [
+          "364.20 K",
+          "409.74 K",
+          "546.32 K",
+          "182.10 K"
+        ],
+        "solution_text": "चरण 1: त्रिक बिंदु के संदर्भ में सूत्र: T(K) = (R_t / R_tr) × 273.16 K।\nचरण 2: T = (30 / 20) × 273.16 = 1.5 × 273.16 = 409.74 K।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "A platinum resistance thermometer has a resistance of 20 Ω at the triple point of water (273.16 K). If its resistance is 30 Ω at an unknown temperature, find that temperature in Kelvin.",
+        "options": [
+          "364.20 K",
+          "409.74 K",
+          "546.32 K",
+          "182.10 K"
+        ],
+        "solution_text": "Step 1: Formula: T(K) = (R_t / R_tr) × 273.16 K.\nStep 2: T = (30 / 20) × 273.16 = 1.5 × 273.16 = 409.74 K.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक पारा थर्मामीटर में पारे के स्तंभ की लंबाई 0°C पर 4 cm और 100°C पर 24 cm है। यदि किसी द्रव में पारे के स्तंभ की लंबाई 16 cm हो, तो द्रव का तापमान कितना होगा?",
+        "options": [
+          "40°C",
+          "50°C",
+          "75°C",
+          "60°C"
+        ],
+        "solution_text": "चरण 1: सूत्र: t(°C) = [(l_t − l₀) / (l₁₀₀ − l₀)] × 100\nचरण 2: t = [(16 − 4) / (24 − 4)] × 100 = (12 / 20) × 100 = 60°C।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "In a mercury-in-glass thermometer, the mercury thread length is 4 cm at 0°C and 24 cm at 100°C. What is the temperature of a liquid where the mercury thread length is 16 cm?",
+        "options": [
+          "40°C",
+          "50°C",
+          "75°C",
+          "60°C"
+        ],
+        "solution_text": "Step 1: Formula: t(°C) = [(l_t − l₀) / (l₁₀₀ − l₀)] × 100\nStep 2: t = [(16 − 4) / (24 − 4)] × 100 = (12 / 20) × 100 = 60°C.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि किसी प्लैटिनम प्रतिरोध थर्मामीटर के तार का प्रतिरोध 0°C पर 5.0 Ω है और इसका प्रतिरोध ताप गुणांक α = 0.004 °C⁻¹ है, तो 100°C पर इसका प्रतिरोध (R₁₀₀) कितना होगा?",
+        "options": [
+          "7.0 Ω",
+          "6.0 Ω",
+          "5.4 Ω",
+          "9.0 Ω"
+        ],
+        "solution_text": "चरण 1: सूत्र: α = (R₁₀₀ − R₀) / (R₀ × 100) ⇒ R₁₀₀ = R₀ (1 + 100 α)।\nचरण 2: R₁₀₀ = 5.0 × (1 + 100 × 0.004) = 5.0 × (1 + 0.4) = 5.0 × 1.4 = 7.0 Ω।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "If a platinum resistance thermometer wire has a resistance of 5.0 Ω at 0°C and its temperature coefficient of resistance is α = 0.004 °C⁻¹, calculate its resistance at 100°C (R₁₀₀).",
+        "options": [
+          "7.0 Ω",
+          "6.0 Ω",
+          "5.4 Ω",
+          "9.0 Ω"
+        ],
+        "solution_text": "Step 1: From α = (R₁₀₀ − R₀) / (R₀ × 100), we get R₁₀₀ = R₀ (1 + 100 α).\nStep 2: R₁₀₀ = 5.0 × (1 + 0.4) = 7.0 Ω.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "विद्युत प्रतिरोध थर्मामीटर (Electrical resistance thermometer) और स्थिर आयतन गैस थर्मामीटर (Constant volume gas thermometer) क्रमशः किन सिद्धांतों पर कार्य करते हैं?",
+        "options": [
+          "सीबेक प्रभाव और क्यूरी का नियम",
+          "विकिरण और आयतन प्रसार",
+          "व्हीटस्टोन सेतु (Wheatstone bridge) और आदर्श गैस समीकरण (Ideal gas equation)",
+          "पास्कल का नियम और बर्नौली प्रमेय"
+        ],
+        "solution_text": "चरण 1: विद्युत प्रतिरोध थर्मामीटर में प्रतिरोध तापमापी गुण होता है और यह व्हीटस्टोन सेतु के सिद्धांत पर कार्य करता है।\nचरण 2: स्थिर आयतन व स्थिर दाब गैस थर्मामीटर दोनों आदर्श गैस समीकरण (Ideal gas equation) के सिद्धांत पर कार्य करते हैं।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Electrical resistance thermometers and constant volume gas thermometers operate on which respective principles?",
+        "options": [
+          "Seebeck effect and Curie's law",
+          "Radiation and Volumetric expansion",
+          "Wheatstone bridge and Ideal gas equation",
+          "Pascal's law and Bernoulli's theorem"
+        ],
+        "solution_text": "Step 1: Electrical resistance thermometers measure resistance using the Wheatstone bridge principle.\nStep 2: Constant volume (and constant pressure) gas thermometers work on the Ideal gas equation.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी द्रव का उसके क्वथनांक से नीचे भी सभी तापमानों पर वाष्प में परिवर्तित होने की प्रक्रिया क्या कहलाती है, और भौतिकी की जिस शाखा में तापमान मापन का अध्ययन होता है उसे क्या कहते हैं?",
+        "options": [
+          "गलन (Melting) और कैलोरीमिति",
+          "वाष्पीकरण (Evaporation) और तापमिति (Thermometry)",
+          "ऊर्ध्वपातन (Sublimation) और यांत्रिकी",
+          "संघनन (Condensation) और प्रकाशिकी"
+        ],
+        "solution_text": "चरण 1: सभी तापमानों (क्वथनांक से नीचे भी) पर द्रव का वाष्प में रूपांतरण वाष्पीकरण (Evaporation) कहलाता है।\nचरण 2: भौतिकी की वह शाखा जो तापमान के मापन से संबंधित है, तापमिति (Thermometry) कहलाती है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Conversion of a liquid into vapour at all temperatures (even below its boiling point) is called what, and what is the branch of physics dealing with temperature measurement?",
+        "options": [
+          "Melting and Calorimetry",
+          "Evaporation and Thermometry",
+          "Sublimation and Mechanics",
+          "Condensation and Optics"
+        ],
+        "solution_text": "Step 1: Evaporation is the conversion of a liquid into vapour at all temperatures, even below its boiling point.\nStep 2: The branch of physics dealing with temperature measurement is called Thermometry.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "फारेनहाइट पैमाने पर शुद्ध जल किस तापमान पर जमता है (Freezes), तथा किस तापमान पर उबलता है?",
+        "options": [
+          "0°F पर जमता है और 100°F पर उबलता है",
+          "−32°F पर जमता है और 180°F पर उबलता है",
+          "273°F पर जमता है और 373°F पर उबलता है",
+          "32°F पर जमता है और 212°F पर उबलता है"
+        ],
+        "solution_text": "चरण 1: शुद्ध जल 0°C पर जमता है जो फारेनहाइट पैमाने पर 32°F के बराबर है।\nचरण 2: शुद्ध जल 100°C पर उबलता है जो फारेनहाइट पैमाने पर 212°F के बराबर है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "At what temperatures on the Fahrenheit scale does pure water freeze and boil respectively?",
+        "options": [
+          "Freezes at 0°F and boils at 100°F",
+          "Freezes at −32°F and boils at 180°F",
+          "Freezes at 273°F and boils at 373°F",
+          "Freezes at 32°F and boils at 212°F"
+        ],
+        "solution_text": "Step 1: Pure water freezes at 0°C = 32°F and boils at 100°C = 212°F.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी ठोस धातु का रैखिक प्रसार गुणांक α = 1.5 × 10⁻⁵ K⁻¹ है, तो इसके क्षेत्रीय प्रसार गुणांक (β) और आयतन प्रसार गुणांक (γ) के मान क्रमशः क्या होंगे?",
+        "options": [
+          "0.75 × 10⁻⁵ K⁻¹ और 0.5 × 10⁻⁵ K⁻¹",
+          "3.0 × 10⁻⁵ K⁻¹ और 4.5 × 10⁻⁵ K⁻¹",
+          "4.5 × 10⁻⁵ K⁻¹ और 3.0 × 10⁻⁵ K⁻¹",
+          "1.5 × 10⁻⁵ K⁻¹ और 3.0 × 10⁻⁵ K⁻¹"
+        ],
+        "solution_text": "चरण 1: संबंध: β = 2α तथा γ = 3α।\nचरण 2: β = 2 × 1.5 × 10⁻⁵ = 3.0 × 10⁻⁵ K⁻¹।\nचरण 3: γ = 3 × 1.5 × 10⁻⁵ = 4.5 × 10⁻⁵ K⁻¹।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "If the coefficient of linear expansion of a solid metal is α = 1.5 × 10⁻⁵ K⁻¹, find its coefficients of superficial (β) and cubical (γ) expansion respectively.",
+        "options": [
+          "0.75 × 10⁻⁵ K⁻¹ and 0.5 × 10⁻⁵ K⁻¹",
+          "3.0 × 10⁻⁵ K⁻¹ and 4.5 × 10⁻⁵ K⁻¹",
+          "4.5 × 10⁻⁵ K⁻¹ and 3.0 × 10⁻⁵ K⁻¹",
+          "1.5 × 10⁻⁵ K⁻¹ and 3.0 × 10⁻⁵ K⁻¹"
+        ],
+        "solution_text": "Step 1: Using β = 2α and γ = 3α:\nStep 2: β = 2 × 1.5 × 10⁻⁵ = 3.0 × 10⁻⁵ K⁻¹, and γ = 3 × 1.5 × 10⁻⁵ = 4.5 × 10⁻⁵ K⁻¹.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "5.0 m लंबी पीतल (Brass) की छड़ को 50°C तापमान वृद्धि तक गर्म किया जाता है। यदि पीतल का रैखिक प्रसार गुणांक α = 1.8 × 10⁻⁵ K⁻¹ है, तो छड़ की लंबाई में कितनी वृद्धि होगी?",
+        "options": [
+          "4.5 mm",
+          "9.0 mm",
+          "2.25 mm",
+          "1.8 mm"
+        ],
+        "solution_text": "चरण 1: सूत्र: Δl = l × α × ΔT\nचरण 2: Δl = 5.0 × 1.8 × 10⁻⁵ × 50 = 450 × 10⁻⁵ m = 4.5 × 10⁻³ m = 4.5 mm।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "A 5.0 m long brass rod is heated through a temperature rise of 50°C. Given α for brass = 1.8 × 10⁻⁵ K⁻¹, find the increase in its length.",
+        "options": [
+          "4.5 mm",
+          "9.0 mm",
+          "2.25 mm",
+          "1.8 mm"
+        ],
+        "solution_text": "Step 1: Formula: Δl = l × α × ΔT\nStep 2: Δl = 5.0 × 1.8 × 10⁻⁵ × 50 = 4.5 × 10⁻³ m = 4.5 mm.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "10 m लंबे चाँदी (Silver) के तार (α = 1.9 × 10⁻⁵ K⁻¹) के तापमान में 20°C की वृद्धि करने पर इसकी लंबाई में कितना विस्तार होगा?",
+        "options": [
+          "1.9 mm",
+          "7.6 mm",
+          "0.38 mm",
+          "3.8 mm"
+        ],
+        "solution_text": "चरण 1: सूत्र: Δl = l × α × ΔT\nचरण 2: Δl = 10 × 1.9 × 10⁻⁵ × 20 = 380 × 10⁻⁵ m = 3.8 × 10⁻³ m = 3.8 mm।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "A 10 m long silver wire (α = 1.9 × 10⁻⁵ K⁻¹) undergoes a temperature increase of 20°C. What is the linear expansion in the wire?",
+        "options": [
+          "1.9 mm",
+          "7.6 mm",
+          "0.38 mm",
+          "3.8 mm"
+        ],
+        "solution_text": "Step 1: Formula: Δl = l × α × ΔT\nStep 2: Δl = 10 × 1.9 × 10⁻⁵ × 20 = 3.8 × 10⁻³ m = 3.8 mm.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "2.0 m² क्षेत्रफल वाली पीतल की चादर का क्षेत्रीय प्रसार गुणांक β = 3.6 × 10⁻⁵ K⁻¹ है। 100°C ताप बढ़ाने पर इसके क्षेत्रफल में कितनी वृद्धि (cm² में) होगी?",
+        "options": [
+          "36 cm²",
+          "18 cm²",
+          "72 cm²",
+          "144 cm²"
+        ],
+        "solution_text": "चरण 1: ΔA = A × β × ΔT = 2.0 × 3.6 × 10⁻⁵ × 100 = 7.2 × 10⁻³ m²।\nचरण 2: चूँकि 1 m² = 10⁴ cm², अतः ΔA = 7.2 × 10⁻³ × 10⁴ = 72 cm²।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "A brass sheet of area 2.0 m² has a superficial expansion coefficient β = 3.6 × 10⁻⁵ K⁻¹. Calculate the increase in its area (in cm²) for a 100°C temperature rise.",
+        "options": [
+          "36 cm²",
+          "18 cm²",
+          "72 cm²",
+          "144 cm²"
+        ],
+        "solution_text": "Step 1: ΔA = A × β × ΔT = 2.0 × 3.6 × 10⁻⁵ × 100 = 7.2 × 10⁻³ m².\nStep 2: Converting to cm² (1 m² = 10⁴ cm²): ΔA = 7.2 × 10⁻³ × 10⁴ = 72 cm².\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "प्रयोगशाला के बर्तन बनाने में पायरेक्स काँच (Pyrex glass) का उपयोग किया जाता है क्योंकि इसका रैखिक प्रसार गुणांक बहुत कम होता है। पायरेक्स काँच और एल्युमिनियम के रैखिक प्रसार गुणांक (α) के मान क्रमशः क्या हैं?",
+        "options": [
+          "0.32 × 10⁻⁵ K⁻¹ और 2.5 × 10⁻⁵ K⁻¹",
+          "2.5 × 10⁻⁵ K⁻¹ और 0.32 × 10⁻⁵ K⁻¹",
+          "1.7 × 10⁻⁵ K⁻¹ और 1.4 × 10⁻⁵ K⁻¹",
+          "1.9 × 10⁻⁵ K⁻¹ और 0.29 × 10⁻⁵ K⁻¹"
+        ],
+        "solution_text": "चरण 1: पाठ्य-तालिका के अनुसार पायरेक्स काँच का रैखिक प्रसार गुणांक α = 0.32 × 10⁻⁵ K⁻¹ (अत्यंत कम, जिससे गर्म करने पर चटकता नहीं) और एल्युमिनियम का α = 2.5 × 10⁻⁵ K⁻¹ है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "Pyrex glass is preferred for laboratory glassware due to its low thermal expansion. What are the coefficients of linear expansion (α) of Pyrex glass and Aluminium respectively?",
+        "options": [
+          "0.32 × 10⁻⁵ K⁻¹ and 2.5 × 10⁻⁵ K⁻¹",
+          "2.5 × 10⁻⁵ K⁻¹ and 0.32 × 10⁻⁵ K⁻¹",
+          "1.7 × 10⁻⁵ K⁻¹ and 1.4 × 10⁻⁵ K⁻¹",
+          "1.9 × 10⁻⁵ K⁻¹ and 0.29 × 10⁻⁵ K⁻¹"
+        ],
+        "solution_text": "Step 1: From the material expansion table, Pyrex glass has α = 0.32 × 10⁻⁵ K⁻¹ and Aluminium has α = 2.5 × 10⁻⁵ K⁻¹.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी द्रव का वास्तविक प्रसार गुणांक γ_r = 2.5 × 10⁻⁴ °C⁻¹ है और उसे रखने वाले काँच के बर्तन का आयतन प्रसार गुणांक γ_g = 0.4 × 10⁻⁴ °C⁻¹ है। द्रव का आभासी प्रसार गुणांक (γ_a) कितना होगा?",
+        "options": [
+          "2.9 × 10⁻⁴ °C⁻¹",
+          "2.1 × 10⁻⁴ °C⁻¹",
+          "1.0 × 10⁻⁴ °C⁻¹",
+          "0.4 × 10⁻⁴ °C⁻¹"
+        ],
+        "solution_text": "चरण 1: सूत्र: γ_r = γ_a + γ_g ⇒ γ_a = γ_r − γ_g।\nचरण 2: γ_a = (2.5 − 0.4) × 10⁻⁴ = 2.1 × 10⁻⁴ °C⁻¹।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "A liquid has a coefficient of real expansion γ_r = 2.5 × 10⁻⁴ °C⁻¹ and is kept in a vessel whose volume expansion coefficient is γ_g = 0.4 × 10⁻⁴ °C⁻¹. Calculate the coefficient of apparent expansion (γ_a) of the liquid.",
+        "options": [
+          "2.9 × 10⁻⁴ °C⁻¹",
+          "2.1 × 10⁻⁴ °C⁻¹",
+          "1.0 × 10⁻⁴ °C⁻¹",
+          "0.4 × 10⁻⁴ °C⁻¹"
+        ],
+        "solution_text": "Step 1: Using γ_r = γ_a + γ_g ⇒ γ_a = γ_r − γ_g.\nStep 2: γ_a = (2.5 − 0.4) × 10⁻⁴ = 2.1 × 10⁻⁴ °C⁻¹.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी बर्तन में भरे 500 cm³ द्रव का तापमान 50°C बढ़ाने पर इसके आयतन में आभासी वृद्धि (ΔV_a) 4.5 cm³ प्रेक्षित होती है। द्रव का आभासी प्रसार गुणांक (γ_a) ज्ञात कीजिए।",
+        "options": [
+          "0.9 × 10⁻⁴ °C⁻¹",
+          "3.6 × 10⁻⁴ °C⁻¹",
+          "2.25 × 10⁻⁴ °C⁻¹",
+          "1.8 × 10⁻⁴ °C⁻¹"
+        ],
+        "solution_text": "चरण 1: सूत्र: γ_a = ΔV_a / (V × ΔT)\nचरण 2: γ_a = 4.5 / (500 × 50) = 4.5 / 25,000 = 1.8 × 10⁻⁴ °C⁻¹।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "When 500 cm³ of a liquid in a vessel is heated by 50°C, its observed (apparent) volume increase is 4.5 cm³. Find its coefficient of apparent expansion (γ_a).",
+        "options": [
+          "0.9 × 10⁻⁴ °C⁻¹",
+          "3.6 × 10⁻⁴ °C⁻¹",
+          "2.25 × 10⁻⁴ °C⁻¹",
+          "1.8 × 10⁻⁴ °C⁻¹"
+        ],
+        "solution_text": "Step 1: Formula: γ_a = ΔV_a / (V × ΔT)\nStep 2: γ_a = 4.5 / (500 × 50) = 4.5 / 25,000 = 1.8 × 10⁻⁴ °C⁻¹.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "स्थिर आयतन पर किसी गैस का मूल दाब 2.0 atm है। तापमान में 50°C की वृद्धि करने पर इसका दाब 0.4 atm बढ़ जाता है। इस गैस का दाब गुणांक (Pressure coefficient, γ_P) कितना होगा?",
+        "options": [
+          "0.002 °C⁻¹",
+          "0.008 °C⁻¹",
+          "0.004 °C⁻¹",
+          "0.020 °C⁻¹"
+        ],
+        "solution_text": "चरण 1: गैस के दाब गुणांक का सूत्र: γ_P = ΔP / (P₀ × ΔT)\nचरण 2: γ_P = 0.4 / (2.0 × 50) = 0.4 / 100 = 0.004 °C⁻¹।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "At constant volume, a gas at an initial pressure of 2.0 atm experiences a pressure rise of 0.4 atm when heated by 50°C. Calculate its pressure coefficient (γ_P).",
+        "options": [
+          "0.002 °C⁻¹",
+          "0.008 °C⁻¹",
+          "0.004 °C⁻¹",
+          "0.020 °C⁻¹"
+        ],
+        "solution_text": "Step 1: Formula: γ_P = ΔP / (P₀ × ΔT)\nStep 2: γ_P = 0.4 / (2.0 × 50) = 0.4 / 100 = 0.004 °C⁻¹.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "स्थिर दाब पर किसी गैस का आयतन 0°C पर 273.15 mL है। चार्ल्स के नियम V_t = V₀ (1 + t / 273.15) के अनुसार 273.15°C तापमान पर इस गैस का आयतन कितना हो जाएगा?",
+        "options": [
+          "273.15 mL",
+          "546.30 mL",
+          "409.72 mL",
+          "819.45 mL"
+        ],
+        "solution_text": "चरण 1: सूत्र: V_t = V₀ (1 + t / 273.15)\nचरण 2: मान रखने पर: V_t = 273.15 × (1 + 273.15 / 273.15) = 273.15 × 2 = 546.30 mL।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "At constant pressure, a gas has a volume of 273.15 mL at 0°C. Using Charles's law V_t = V₀ (1 + t / 273.15), what will its volume be at 273.15°C?",
+        "options": [
+          "273.15 mL",
+          "546.30 mL",
+          "409.72 mL",
+          "819.45 mL"
+        ],
+        "solution_text": "Step 1: Formula: V_t = V₀ (1 + t / 273.15)\nStep 2: V_t = 273.15 × (1 + 1) = 546.30 mL.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "स्थिर आयतन पर किसी गैस का दाब 0°C पर 1.5 atm है। गे-लुसाक/रेनॉल्ट के नियम P_t = P₀ (1 + t / 273.15) के अनुसार 273.15°C पर इसका दाब कितना होगा?",
+        "options": [
+          "3.0 atm",
+          "1.5 atm",
+          "4.5 atm",
+          "2.25 atm"
+        ],
+        "solution_text": "चरण 1: सूत्र: P_t = P₀ (1 + t / 273.15)\nचरण 2: P_t = 1.5 × (1 + 273.15 / 273.15) = 1.5 × 2 = 3.0 atm।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "At constant volume, a gas exerts a pressure of 1.5 atm at 0°C. According to Gay-Lussac's relation P_t = P₀ (1 + t / 273.15), what will its pressure be at 273.15°C?",
+        "options": [
+          "3.0 atm",
+          "1.5 atm",
+          "4.5 atm",
+          "2.25 atm"
+        ],
+        "solution_text": "Step 1: Formula: P_t = P₀ (1 + t / 273.15)\nStep 2: P_t = 1.5 × (1 + 1) = 3.0 atm.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि शुद्ध जल को 10°C से ठंडा करके 0°C तक लाया जाए, तो उसके घनत्व (Density) में किस प्रकार परिवर्तन होगा?",
+        "options": [
+          "लगातार घटता जाएगा",
+          "लगातार बढ़ता जाएगा",
+          "पहले घटेगा और फिर बढ़ेगा",
+          "पहले 4°C तक बढ़ेगा (4°C पर अधिकतम होगा) और फिर 4°C से 0°C तक घटेगा"
+        ],
+        "solution_text": "चरण 1: जल के असंगत प्रसार के कारण 4°C पर जल का आयतन न्यूनतम और घनत्व अधिकतम होता है।\nचरण 2: अतः 10°C से 4°C तक ठंडा करने पर जल सिकुड़ता है (घनत्व बढ़ता है), और 4°C से 0°C तक ठंडा करने पर फैलता है (घनत्व घटता है)।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "When pure water is cooled from 10°C down to 0°C, how does its density change?",
+        "options": [
+          "Continuously decreases",
+          "Continuously increases",
+          "First decreases, then increases",
+          "First increases up to 4°C (maximum at 4°C), then decreases from 4°C to 0°C"
+        ],
+        "solution_text": "Step 1: Due to anomalous expansion, water reaches its minimum volume and maximum density at 4°C.\nStep 2: Cooling from 10°C to 4°C increases density, whereas cooling from 4°C to 0°C causes expansion and decreases density.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "जल के प्रावस्था आरेख (Phase diagram) के अनुसार, जल के क्रांतिक बिंदु (Critical point) पर तापमान और दाब लगभग कितने होते हैं?",
+        "options": [
+          "0.01°C और 0.006 atm",
+          "100°C और 1 atm",
+          "374°C और 218 atm",
+          "−220°C और 0.006 atm"
+        ],
+        "solution_text": "चरण 1: जल के P-T प्रावस्था आरेख के अनुसार:\n  • त्रिक बिंदु = 0.01°C तथा 0.006 atm।\n  • क्रांतिक बिंदु (जहाँ द्रव व वाष्प के बीच अंतर समाप्त हो जाता है) = 374°C तथा 218 atm।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "According to the P-T phase diagram of water, what are the approximate temperature and pressure at the Critical Point of water?",
+        "options": [
+          "0.01°C and 0.006 atm",
+          "100°C and 1 atm",
+          "374°C and 218 atm",
+          "−220°C and 0.006 atm"
+        ],
+        "solution_text": "Step 1: From water's phase diagram, the triple point is at (0.01°C, 0.006 atm) and the critical point is at (374°C, 218 atm).\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत संचरण तारों (Transmission cables) को दो खंभों के बीच बिल्कुल तानकर (Tightly) क्यों नहीं बाँधा जाता, बल्कि थोड़ा ढीला (Sag) क्यों छोड़ा जाता है?",
+        "options": [
+          "बिजली की खपत बढ़ाने के लिए",
+          "सर्दियों में तापमान गिरने पर तापीय संकुचन (Thermal contraction) से तारों को टूटने से बचाने के लिए",
+          "पक्षियों को बैठने की सुविधा देने के लिए",
+          "खंभों की ऊँचाई कम दिखाने के लिए"
+        ],
+        "solution_text": "चरण 1: धातु के तार सर्दियों में ठंडे होने पर सिकुड़ते (Contract) हैं।\nचरण 2: यदि तारों को गर्मियों में पूरी तरह कसकर बाँध दिया जाए, तो सर्दियों में संकुचन के कारण अत्यधिक तनाव उत्पन्न होकर तार टूट सकते हैं या खंभे झुक सकते हैं।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Why are overhead electrical transmission cables left slightly slack rather than tightly stretched between poles?",
+        "options": [
+          "To increase electrical resistance",
+          "To prevent cables from snapping due to thermal contraction in winter",
+          "To make them easier to paint",
+          "To reduce pole height"
+        ],
+        "solution_text": "Step 1: Metallic cables contract when ambient temperatures drop in winter.\nStep 2: Leaving slack prevents excessive tension and snapping during winter contraction.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "1 kg शुद्ध जल का आयतन 0°C, 4°C और 100°C पर लगभग कितना होता है (× 10⁻³ m³ में)?",
+        "options": [
+          "0°C पर 1.00013, 4°C पर 1.00000 (न्यूनतम) और 100°C पर 1.04343",
+          "0°C पर 1.00000, 4°C पर 1.00013 और 100°C पर 1.04343",
+          "तीनों तापमानों पर ठीक 1.00000",
+          "0°C पर 1.04343, 4°C पर 1.00013 और 100°C पर 1.00000"
+        ],
+        "solution_text": "चरण 1: 1 kg जल के आयतन-तापमान वक्र के अनुसार:\n  • 0°C पर V = 1.00013 × 10⁻³ m³\n  • 4°C पर V = 1.00000 × 10⁻³ m³ (न्यूनतम)\n  • 100°C पर V = 1.04343 × 10⁻³ m³\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What is the approximate volume of 1 kg of pure water (in × 10⁻³ m³) at 0°C, 4°C, and 100°C respectively?",
+        "options": [
+          "1.00013 at 0°C, 1.00000 (minimum) at 4°C, and 1.04343 at 100°C",
+          "1.00000 at 0°C, 1.00013 at 4°C, and 1.04343 at 100°C",
+          "Exactly 1.00000 at all three temperatures",
+          "1.04343 at 0°C, 1.00013 at 4°C, and 1.00000 at 100°C"
+        ],
+        "solution_text": "Step 1: From the volume vs. temperature curve for 1 kg of water: V = 1.00013 × 10⁻³ m³ at 0°C, drops to its minimum 1.00000 × 10⁻³ m³ at 4°C, and rises to 1.04343 × 10⁻³ m³ at 100°C.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी पटल (Lamina) का तापमान 1°C बढ़ाने पर उसके एकांक क्षेत्रफल में होने वाली वृद्धि को क्या कहा जाता है?",
+        "options": [
+          "रैखिक प्रसार गुणांक (α)",
+          "आयतन प्रसार गुणांक (γ)",
+          "विशिष्ट ऊष्मा (S)",
+          "क्षेत्रीय प्रसार गुणांक (Coefficient of superficial expansion, β)"
+        ],
+        "solution_text": "चरण 1: किसी पटल (Lamina) का ताप 1°C बढ़ाने पर एकांक क्षेत्रफल में वृद्धि को क्षेत्रीय प्रसार गुणांक (β = ΔA / (A ΔT)) कहते हैं।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "The increase in unit area of a solid lamina per 1°C rise in its temperature is defined as what?",
+        "options": [
+          "Coefficient of linear expansion (α)",
+          "Coefficient of cubical expansion (γ)",
+          "Specific heat (S)",
+          "Coefficient of superficial expansion (β)"
+        ],
+        "solution_text": "Step 1: Coefficient of superficial expansion β = ΔA / (A ΔT) represents the fractional increase in area of a lamina per degree rise in temperature.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी ठोस को गर्म करने पर उसकी लंबाई में वृद्धि (Δl) किन दो राशियों के सीधे अनुक्रमानुपाती होती है?",
+        "options": [
+          "केवल उसके घनत्व और दाब के",
+          "केवल उसके द्रव्यमान और रंग के",
+          "उसकी मूल लंबाई (l) और तापमान में वृद्धि (ΔT) के",
+          "उसके क्षेत्रफल और विशिष्ट ऊष्मा के"
+        ],
+        "solution_text": "चरण 1: प्रयोगात्मक रूप से किसी छड़ की लंबाई में वृद्धि Δl ∝ l (मूल लंबाई) तथा Δl ∝ ΔT (तापमान में परिवर्तन) होती है।\nचरण 2: इन्हें संयोजित करने पर Δl = l α ΔT प्राप्त होता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "When a solid rod is heated, its increase in length (Δl) is directly proportional to which two quantities?",
+        "options": [
+          "Its density and ambient pressure",
+          "Its mass and surface color",
+          "Its original length (l) and the rise in temperature (ΔT)",
+          "Its surface area and specific heat"
+        ],
+        "solution_text": "Step 1: Experimentally, Δl ∝ l and Δl ∝ ΔT, giving Δl = l α ΔT.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निम्नलिखित पदार्थों में से किसकी विशिष्ट ऊष्मा धारिता (J kg⁻¹ K⁻¹ में) सबसे कम होती है?",
+        "options": [
+          "जल (4186)",
+          "सीसा / लेड (127.7)",
+          "पारा (140)",
+          "चाँदी (236.1)"
+        ],
+        "solution_text": "चरण 1: मानक तालिका के अनुसार विशिष्ट ऊष्मा धारिता (J kg⁻¹ K⁻¹):\n  • जल = 4186.0\n  • चाँदी = 236.1\n  • पारा = 140.0\n  • टंगस्टन = 134.4\n  • सीसा (Lead) = 127.7\nचरण 2: दिए गए विकल्पों में सीसा (127.7 J kg⁻¹ K⁻¹) की विशिष्ट ऊष्मा सबसे कम है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Among the following substances, which has the LOWEST specific heat capacity (in J kg⁻¹ K⁻¹)?",
+        "options": [
+          "Water (4186)",
+          "Lead (127.7)",
+          "Mercury (140)",
+          "Silver (236.1)"
+        ],
+        "solution_text": "Step 1: Comparing values from the specific heat table: Water (4186), Silver (236.1), Mercury (140), and Lead (127.7 J kg⁻¹ K⁻¹).\nStep 2: Lead has the lowest specific heat capacity among the choices.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "4 kg ताँबे (विशिष्ट ऊष्मा = 386.4 J kg⁻¹ K⁻¹) का तापमान 10°C बढ़ाने के लिए कितनी ऊष्मा ऊर्जा की आवश्यकता होगी?",
+        "options": [
+          "15,456 J",
+          "3,864 J",
+          "7,728 J",
+          "38,640 J"
+        ],
+        "solution_text": "चरण 1: सूत्र: Q = m s ΔT\nचरण 2: Q = 4 × 386.4 × 10 = 15,456 J।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "How much heat energy is needed to raise the temperature of 4 kg of copper (specific heat = 386.4 J kg⁻¹ K⁻¹) by 10°C?",
+        "options": [
+          "15,456 J",
+          "3,864 J",
+          "7,728 J",
+          "38,640 J"
+        ],
+        "solution_text": "Step 1: Formula: Q = m s ΔT\nStep 2: Q = 4 × 386.4 × 10 = 15,456 J.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "2 kg लोहे (विशिष्ट ऊष्मा = 450 J kg⁻¹ K⁻¹) को 25°C से 75°C तक गर्म करने में कितनी ऊष्मा व्यय होगी?",
+        "options": [
+          "22.5 kJ",
+          "90.0 kJ",
+          "67.5 kJ",
+          "45.0 kJ"
+        ],
+        "solution_text": "चरण 1: ΔT = 75 − 25 = 50°C।\nचरण 2: Q = m s ΔT = 2 × 450 × 50 = 45,000 J = 45.0 kJ।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "Calculate the heat energy required to heat 2 kg of iron (specific heat = 450 J kg⁻¹ K⁻¹) from 25°C to 75°C.",
+        "options": [
+          "22.5 kJ",
+          "90.0 kJ",
+          "67.5 kJ",
+          "45.0 kJ"
+        ],
+        "solution_text": "Step 1: ΔT = 75 − 25 = 50°C.\nStep 2: Q = m s ΔT = 2 × 450 × 50 = 45,000 J = 45.0 kJ.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी संपूर्ण पिंड का तापमान 1°C या 1 K बढ़ाने के लिए आवश्यक ऊष्मा को क्या कहते हैं, और इसकी इकाई क्या होती है?",
+        "options": [
+          "गुप्त ऊष्मा; J kg⁻¹",
+          "विशिष्ट ऊष्मा; J kg⁻¹ K⁻¹",
+          "ऊष्मा धारिता / तापीय धारिता (Heat capacity = ms); J K⁻¹ या cal °C⁻¹",
+          "जल तुल्यांक; kg m⁻³"
+        ],
+        "solution_text": "चरण 1: किसी संपूर्ण वस्तु का ताप 1°C (या 1 K) बढ़ाने के लिए आवश्यक ऊष्मा को उसकी ऊष्मा धारिता या तापीय धारिता (Thermal capacity = m × s) कहते हैं।\nचरण 2: इसका मात्रक J K⁻¹ या cal °C⁻¹ होता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "What is the amount of heat required to raise the temperature of a whole body by 1°C or 1 K called, and what is its unit?",
+        "options": [
+          "Latent heat; J kg⁻¹",
+          "Specific heat; J kg⁻¹ K⁻¹",
+          "Heat capacity / Thermal capacity (= ms); J K⁻¹ or cal °C⁻¹",
+          "Water equivalent; kg m⁻³"
+        ],
+        "solution_text": "Step 1: Thermal/heat capacity of a body is defined as ΔQ = ms (for ΔT = 1 K).\nStep 2: Its unit is J K⁻¹ or cal °C⁻¹.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "5 kg काँच के एक ब्लॉक (विशिष्ट ऊष्मा = 840 J kg⁻¹ K⁻¹) की ऊष्मा धारिता (Thermal capacity) कितनी होगी?",
+        "options": [
+          "168 J K⁻¹",
+          "4,200 J K⁻¹",
+          "840 J K⁻¹",
+          "2,100 J K⁻¹"
+        ],
+        "solution_text": "चरण 1: ऊष्मा धारिता (Thermal capacity) = द्रव्यमान (m) × विशिष्ट ऊष्मा (s)।\nचरण 2: Thermal capacity = 5 × 840 = 4,200 J K⁻¹।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What is the thermal capacity (heat capacity) of a 5 kg block of glass whose specific heat is 840 J kg⁻¹ K⁻¹?",
+        "options": [
+          "168 J K⁻¹",
+          "4,200 J K⁻¹",
+          "840 J K⁻¹",
+          "2,100 J K⁻¹"
+        ],
+        "solution_text": "Step 1: Thermal capacity = m × s.\nStep 2: Thermal capacity = 5 × 840 = 4,200 J K⁻¹.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि 2 kg द्रव्यमान की किसी वस्तु को 4,200 J ऊष्मा देने पर उसका तापमान 5°C बढ़ जाता है, तो उस पदार्थ की विशिष्ट ऊष्मा (S) कितनी होगी?",
+        "options": [
+          "420 J kg⁻¹ K⁻¹",
+          "840 J kg⁻¹ K⁻¹",
+          "210 J kg⁻¹ K⁻¹",
+          "4,200 J kg⁻¹ K⁻¹"
+        ],
+        "solution_text": "चरण 1: सूत्र: S = Q / (m × ΔT)\nचरण 2: S = 4,200 / (2 × 5) = 4,200 / 10 = 420 J kg⁻¹ K⁻¹।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "If supplying 4,200 J of heat raises the temperature of a 2 kg object by 5°C, what is the specific heat (S) of its material?",
+        "options": [
+          "420 J kg⁻¹ K⁻¹",
+          "840 J kg⁻¹ K⁻¹",
+          "210 J kg⁻¹ K⁻¹",
+          "4,200 J kg⁻¹ K⁻¹"
+        ],
+        "solution_text": "Step 1: Formula: S = Q / (m × ΔT)\nStep 2: S = 4,200 / (2 × 5) = 420 J kg⁻¹ K⁻¹.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी गैस का रुद्धोष्म सूचकांक (Adiabatic index, γ = C_p / C_v) मुख्य रूप से किस गुण पर निर्भर करता है?",
+        "options": [
+          "गैस के कुल आयतन पर",
+          "बर्तन के आकार पर",
+          "गैस के रंग पर",
+          "गैस की परमाणुकता (Atomicity of the gas) पर"
+        ],
+        "solution_text": "चरण 1: स्थिर दाब व स्थिर आयतन पर विशिष्ट ऊष्माओं का अनुपात γ = C_p / C_v = 1 + 2/f कहलाता है।\nचरण 2: चूँकि स्वतंत्रता की कोटि (f) गैस की परमाणुकता (एकपरमाणुक, द्विपरमाणुक, बहुपरमाणुक) पर निर्भर करती है, अतः γ का मान गैस की परमाणुकता पर निर्भर करता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "The adiabatic index (γ = C_p / C_v) of a gas depends primarily on which property?",
+        "options": [
+          "Total volume of the gas",
+          "Shape of the container",
+          "Color of the gas",
+          "Atomicity of the gas"
+        ],
+        "solution_text": "Step 1: Since γ = C_p / C_v = 1 + 2/f, and degrees of freedom (f) depend on molecular structure, γ depends on the atomicity of the gas.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ठोसों (Solids) और जल (Water) की मोलर विशिष्ट ऊष्मा (सार्वत्रिक गैस नियतांक R = 8.31 J mol⁻¹ K⁻¹ के पदों में) क्रमशः लगभग कितनी होती है?",
+        "options": [
+          "R और 2R",
+          "2R और 5R",
+          "3R (≈ 24.93 J mol⁻¹ K⁻¹) और 9R (≈ 74.97 J mol⁻¹ K⁻¹)",
+          "5R और 7R"
+        ],
+        "solution_text": "चरण 1: पाठ्य-सिद्धांत के अनुसार:\n  • ठोसों की मोलर विशिष्ट ऊष्मा C = 3R ≈ 24.93 J mol⁻¹ K⁻¹।\n  • जल की मोलर विशिष्ट ऊष्मा C = 9R ≈ 74.97 J mol⁻¹ K⁻¹।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "What are the molar specific heats of solids and water respectively in terms of the universal gas constant R (8.31 J mol⁻¹ K⁻¹)?",
+        "options": [
+          "R and 2R",
+          "2R and 5R",
+          "3R (≈ 24.93 J mol⁻¹ K⁻¹) and 9R (≈ 74.97 J mol⁻¹ K⁻¹)",
+          "5R and 7R"
+        ],
+        "solution_text": "Step 1: According to the syllabus data, molar specific heat of solids C = 3R ≈ 24.93 J mol⁻¹ K⁻¹ and for water C = 9R ≈ 74.97 J mol⁻¹ K⁻¹.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "100°C पर स्थित 25 g उबलते जल को पूरी तरह 100°C की भाप में परिवर्तित करने के लिए कितनी ऊष्मा आवश्यक होगी? (जल के वाष्पन की गुप्त ऊष्मा L_v = 540 cal g⁻¹)",
+        "options": [
+          "2,000 cal",
+          "13,500 cal",
+          "10,800 cal",
+          "27,000 cal"
+        ],
+        "solution_text": "चरण 1: सूत्र: Q = m × L_v\nचरण 2: Q = 25 × 540 = 13,500 cal (13.5 kcal)।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "How much heat is required to completely convert 25 g of boiling water at 100°C into steam at 100°C? (Latent heat of vaporisation L_v = 540 cal g⁻¹)",
+        "options": [
+          "2,000 cal",
+          "13,500 cal",
+          "10,800 cal",
+          "27,000 cal"
+        ],
+        "solution_text": "Step 1: Formula: Q = m × L_v\nStep 2: Q = 25 × 540 = 13,500 cal (13.5 kcal).\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "0°C पर स्थित 3 kg बर्फ को पूरी तरह पिघलाकर 0°C का पानी बनाने के लिए जूल (kJ) में कितनी ऊष्मा चाहिए? (बर्फ के गलन की गुप्त ऊष्मा L_f = 3.33 × 10⁵ J/kg)",
+        "options": [
+          "999 kJ",
+          "333 kJ",
+          "666 kJ",
+          "1,110 kJ"
+        ],
+        "solution_text": "चरण 1: सूत्र: Q = m × L_f\nचरण 2: Q = 3 × 3.33 × 10⁵ = 9.99 × 10⁵ J = 999 kJ।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "How much heat (in kJ) is needed to melt 3 kg of ice at 0°C into water at 0°C? (Latent heat of fusion L_f = 3.33 × 10⁵ J/kg)",
+        "options": [
+          "999 kJ",
+          "333 kJ",
+          "666 kJ",
+          "1,110 kJ"
+        ],
+        "solution_text": "Step 1: Formula: Q = m × L_f\nStep 2: Q = 3 × 3.33 × 10⁵ = 9.99 × 10⁵ J = 999 kJ.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "100°C पर स्थित 0.5 kg जल को पूर्णतः 100°C की भाप में वाष्पित करने के लिए कितनी ऊष्मा ऊर्जा (kJ में) लगेगी? (L_v = 22.6 × 10⁵ J/kg)",
+        "options": [
+          "2,260 kJ",
+          "565 kJ",
+          "4,520 kJ",
+          "1,130 kJ"
+        ],
+        "solution_text": "चरण 1: सूत्र: Q = m × L_v\nचरण 2: Q = 0.5 × 22.6 × 10⁵ = 11.3 × 10⁵ J = 1,130 kJ।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "Calculate the heat energy (in kJ) required to vaporise 0.5 kg of water at 100°C into steam at 100°C. (L_v = 22.6 × 10⁵ J/kg)",
+        "options": [
+          "2,260 kJ",
+          "565 kJ",
+          "4,520 kJ",
+          "1,130 kJ"
+        ],
+        "solution_text": "Step 1: Formula: Q = m × L_v\nStep 2: Q = 0.5 × 22.6 × 10⁵ = 11.3 × 10⁵ J = 1,130 kJ.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "20°C तापमान पर रखे 20 g पानी को 100°C की भाप में बदलने के लिए कुल कितनी ऊष्मा (cal में) आवश्यक होगी? (पानी की s = 1 cal g⁻¹ °C⁻¹, L_v = 540 cal g⁻¹)",
+        "options": [
+          "1,600 cal",
+          "10,800 cal",
+          "12,400 cal",
+          "14,000 cal"
+        ],
+        "solution_text": "चरण 1: पानी को 20°C से 100°C तक गर्म करने की ऊष्मा: Q₁ = m s ΔT = 20 × 1 × (100 − 20) = 1,600 cal।\nचरण 2: 100°C के पानी को भाप में बदलने की ऊष्मा: Q₂ = m L_v = 20 × 540 = 10,800 cal।\nचरण 3: कुल ऊष्मा Q = Q₁ + Q₂ = 1,600 + 10,800 = 12,400 cal।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Find the total heat (in cal) required to convert 20 g of water at 20°C into steam at 100°C. (s_water = 1 cal g⁻¹ °C⁻¹, L_v = 540 cal g⁻¹)",
+        "options": [
+          "1,600 cal",
+          "10,800 cal",
+          "12,400 cal",
+          "14,000 cal"
+        ],
+        "solution_text": "Step 1: Sensible heat from 20°C to 100°C: Q₁ = 20 × 1 × 80 = 1,600 cal.\nStep 2: Latent heat of vaporisation: Q₂ = 20 × 540 = 10,800 cal.\nStep 3: Total heat Q = 1,600 + 10,800 = 12,400 cal.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "पहाड़ों पर बर्फ गिरने (Snowfall) की तुलना में बर्फ पिघलने (Melting of snow) के समय वातावरण अधिक ठंडा क्यों महसूस होता है?",
+        "options": [
+          "क्योंकि पिघलते समय बर्फ वायुमंडल से बड़ी मात्रा में गलन की गुप्त ऊष्मा अवशोषित करती है, जिससे परिवेश का तापमान बहुत कम हो जाता है",
+          "क्योंकि बर्फ पिघलते समय ऊष्मा मुक्त करती है",
+          "क्योंकि बर्फ गिरते समय सूर्य का प्रकाश अधिक होता है",
+          "क्योंकि पिघलने पर हवा की गति शून्य हो जाती है"
+        ],
+        "solution_text": "चरण 1: ठोस बर्फ से द्रव जल में परिवर्तित होने के लिए बर्फ को गलन की गुप्त ऊष्मा (80 cal/g) की आवश्यकता होती है।\nचरण 2: बर्फ यह ऊष्मा आसपास के वायुमंडल से अवशोषित करती है, जिससे वातावरण का तापमान काफी गिर जाता है और अधिक ठंड लगती है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "In mountainous regions, why does the atmosphere feel much colder when snow melts than when snow falls?",
+        "options": [
+          "Because melting snow absorbs a large amount of latent heat from the atmosphere, lowering ambient temperature",
+          "Because melting snow releases heat into the air",
+          "Because snowfall occurs only in warm weather",
+          "Because wind speed drops to zero during melting"
+        ],
+        "solution_text": "Step 1: Melting requires absorption of latent heat of fusion (80 cal/g).\nStep 2: As snow melts, it draws this heat directly from the surrounding air, making the atmosphere noticeably colder.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "बर्फ से बने ठंडे पानी की तुलना में आइसक्रीम खाने पर दाँतों में अधिक ठंडक व सिहरन (Shivering effect) क्यों महसूस होती है?",
+        "options": [
+          "क्योंकि आइसक्रीम का तापमान −100°C होता है",
+          "क्योंकि मुँह में पिघलते समय आइसक्रीम दाँतों से बड़ी मात्रा में गलन की गुप्त ऊष्मा अवशोषित करती है",
+          "क्योंकि आइसक्रीम की तापीय चालकता ताँबे से अधिक होती है",
+          "क्योंकि आइसक्रीम में कोई गुप्त ऊष्मा नहीं होती"
+        ],
+        "solution_text": "चरण 1: ठंडे पानी में केवल संवेद्य ऊष्मा (Sensible heat) का अवशोषण होता है।\nचरण 2: इसके विपरीत आइसक्रीम मुँह में पिघलते समय अवस्था परिवर्तन हेतु दाँतों व मुँह से अतिरिक्त गुप्त ऊष्मा (Latent heat) अवशोषित करती है, जिससे अधिक सिहरन महसूस होती है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Why does ice cream produce a stronger shivering sensation on teeth compared to cold water obtained from melting ice?",
+        "options": [
+          "Because ice cream is always at −100°C",
+          "Because as ice cream melts, it absorbs a large amount of latent heat from the teeth",
+          "Because ice cream conducts heat faster than copper",
+          "Because ice cream has zero latent heat"
+        ],
+        "solution_text": "Step 1: Cold water absorbs only sensible heat, whereas melting ice cream absorbs additional latent heat of fusion directly from the teeth, causing stronger cooling.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि 8,400 J यांत्रिक कार्य को पूर्णतः ऊष्मा में परिवर्तित कर दिया जाए, तो कितनी कैलोरी ऊष्मा उत्पन्न होगी? (ऊष्मा का यांत्रिक तुल्यांक J = 4.2 J cal⁻¹)",
+        "options": [
+          "4,200 cal",
+          "1,000 cal",
+          "3,528 cal",
+          "2,000 cal"
+        ],
+        "solution_text": "चरण 1: जूल का नियम: W / Q = J ⇒ Q = W / J।\nचरण 2: Q = 8,400 / 4.2 = 2,000 cal (2 kcal)।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "If 8,400 J of mechanical work is completely converted into heat, how many calories of heat are produced? (J = 4.2 J cal⁻¹)",
+        "options": [
+          "4,200 cal",
+          "1,000 cal",
+          "3,528 cal",
+          "2,000 cal"
+        ],
+        "solution_text": "Step 1: Joule's law: Q = W / J.\nStep 2: Q = 8,400 / 4.2 = 2,000 cal (2 kcal).\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "60°C पर स्थित 100 g पानी को 20°C पर स्थित 100 g पानी के साथ मिलाया जाता है। ऊष्मा हानि नगण्य मानने पर मिश्रण का अंतिम तापमान कितना होगा?",
+        "options": [
+          "30°C",
+          "50°C",
+          "40°C",
+          "45°C"
+        ],
+        "solution_text": "चरण 1: समान द्रव्यमान व समान पदार्थ के लिए T_mix = (T₁ + T₂) / 2।\nचरण 2: T_mix = (60 + 20) / 2 = 80 / 2 = 40°C।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "100 g of water at 60°C is mixed with 100 g of water at 20°C. Neglecting heat loss to the surroundings, what is the final equilibrium temperature?",
+        "options": [
+          "30°C",
+          "50°C",
+          "40°C",
+          "45°C"
+        ],
+        "solution_text": "Step 1: For equal masses of the same substance, T_mix = (T₁ + T₂) / 2.\nStep 2: T_mix = (60 + 20) / 2 = 40°C.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "100°C पर गर्म किए गए 400 g धातु के टुकड़े (विशिष्ट ऊष्मा = 0.25 cal g⁻¹ °C⁻¹) को 20°C पर रखे 100 g पानी (विशिष्ट ऊष्मा = 1.0 cal g⁻¹ °C⁻¹) में डाला जाता है। साम्यावस्था पर मिश्रण का तापमान कितना होगा?",
+        "options": [
+          "60°C",
+          "50°C",
+          "70°C",
+          "40°C"
+        ],
+        "solution_text": "चरण 1: कैलोरीमिति सूत्र: T_mix = (m₁ c₁ T₁ + m₂ c₂ T₂) / (m₁ c₁ + m₂ c₂)\nचरण 2: m₁ c₁ = 400 × 0.25 = 100; m₂ c₂ = 100 × 1.0 = 100।\nचरण 3: T_mix = (100 × 100 + 100 × 20) / (100 + 100) = 12,000 / 200 = 60°C।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "A 400 g metal block (specific heat = 0.25 cal g⁻¹ °C⁻¹) heated to 100°C is dropped into 100 g of water (specific heat = 1.0 cal g⁻¹ °C⁻¹) at 20°C. Find the final equilibrium temperature.",
+        "options": [
+          "60°C",
+          "50°C",
+          "70°C",
+          "40°C"
+        ],
+        "solution_text": "Step 1: T_mix = (m₁ c₁ T₁ + m₂ c₂ T₂) / (m₁ c₁ + m₂ c₂).\nStep 2: m₁ c₁ = 400 × 0.25 = 100; m₂ c₂ = 100 × 1.0 = 100.\nStep 3: T_mix = (10,000 + 2,000) / 200 = 60°C.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "खाद्य तेल (Edible oil), मिट्टी के तेल (Kerosene) और बर्फ (Ice) की विशिष्ट ऊष्मा धारिताएँ (J kg⁻¹ K⁻¹ में) पाठ्य-तालिका के अनुसार क्रमशः लगभग कितनी हैं?",
+        "options": [
+          "450, 840 और 900",
+          "1965, 2118 और 2060",
+          "127.7, 134.4 और 140",
+          "4186, 386.4 और 236.1"
+        ],
+        "solution_text": "चरण 1: मानक विशिष्ट ऊष्मा धारिता तालिका (J kg⁻¹ K⁻¹) के अनुसार:\n  • खाद्य तेल (Edible oil) = 1965\n  • मिट्टी का तेल (Kerosene) = 2118\n  • बर्फ (Ice) = 2060\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "According to the standard specific heat table, what are the specific heat capacities (in J kg⁻¹ K⁻¹) of Edible oil, Kerosene, and Ice respectively?",
+        "options": [
+          "450, 840, and 900",
+          "1965, 2118, and 2060",
+          "127.7, 134.4, and 140",
+          "4186, 386.4, and 236.1"
+        ],
+        "solution_text": "Step 1: From the specific heat table (J kg⁻¹ K⁻¹): Edible oil = 1965, Kerosene = 2118, and Ice = 2060.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "0.2 m लंबी और 0.01 m² अनुप्रस्थ क्षेत्रफल वाली एक धातु छड़ के सिरों का तापांतर 100°C है। यदि छड़ से ऊष्मा प्रवाह की दर 500 W हो, तो धातु की तापीय चालकता (k) कितनी होगी?",
+        "options": [
+          "50 W m⁻¹ K⁻¹",
+          "200 W m⁻¹ K⁻¹",
+          "25 W m⁻¹ K⁻¹",
+          "100 W m⁻¹ K⁻¹"
+        ],
+        "solution_text": "चरण 1: फूरियर के नियम से: Q/t = k A ΔT / l ⇒ k = [(Q/t) × l] / (A × ΔT)।\nचरण 2: मान रखने पर: k = (500 × 0.2) / (0.01 × 100) = 100 / 1 = 100 W m⁻¹ K⁻¹।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "A metal rod of length 0.2 m and cross-sectional area 0.01 m² maintains a temperature difference of 100°C across its ends. If the rate of heat conduction is 500 W, find its thermal conductivity (k).",
+        "options": [
+          "50 W m⁻¹ K⁻¹",
+          "200 W m⁻¹ K⁻¹",
+          "25 W m⁻¹ K⁻¹",
+          "100 W m⁻¹ K⁻¹"
+        ],
+        "solution_text": "Step 1: From Fourier's law, k = [(Q/t) × l] / (A × ΔT).\nStep 2: k = (500 × 0.2) / (0.01 × 100) = 100 / 1 = 100 W m⁻¹ K⁻¹.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक 0.5 m लंबी छड़ का क्षेत्रफल 0.05 m² और तापीय चालकता 100 W m⁻¹ K⁻¹ है। यदि सिरों का तापांतर 40 K हो, तो 1 मिनट (60 सेकंड) में इस छड़ से कितनी ऊष्मा प्रवाहित होगी?",
+        "options": [
+          "24 kJ",
+          "12 kJ",
+          "40 kJ",
+          "4.8 kJ"
+        ],
+        "solution_text": "चरण 1: ऊष्मा प्रवाह की दर: Q/t = k A ΔT / l = (100 × 0.05 × 40) / 0.5 = 200 / 0.5 = 400 W (J/s)।\nचरण 2: 60 सेकंड में कुल ऊष्मा Q = 400 × 60 = 24,000 J = 24 kJ।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "A rod of length 0.5 m, cross-sectional area 0.05 m², and thermal conductivity 100 W m⁻¹ K⁻¹ has a temperature difference of 40 K across its ends. How much heat flows through it in 1 minute (60 s)?",
+        "options": [
+          "24 kJ",
+          "12 kJ",
+          "40 kJ",
+          "4.8 kJ"
+        ],
+        "solution_text": "Step 1: Rate of heat flow Q/t = (100 × 0.05 × 40) / 0.5 = 400 W.\nStep 2: Total heat in 60 s: Q = 400 × 60 = 24,000 J = 24 kJ.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "समान लंबाई और समान अनुप्रस्थ क्षेत्रफल वाली दो छड़ों की तापीय चालकताएँ क्रमशः k₁ = 100 W m⁻¹ K⁻¹ और k₂ = 300 W m⁻¹ K⁻¹ हैं। इन्हें श्रेणीक्रम (Series) में जोड़ने पर तुल्य तापीय चालकता (k_eq) कितनी होगी?",
+        "options": [
+          "200 W m⁻¹ K⁻¹",
+          "400 W m⁻¹ K⁻¹",
+          "150 W m⁻¹ K⁻¹",
+          "125 W m⁻¹ K⁻¹"
+        ],
+        "solution_text": "चरण 1: समान लंबाई व क्षेत्रफल की दो छड़ों के श्रेणीक्रम में तुल्य प्रतिरोध R_eq = R₁ + R₂ से: 2l / (k_eq A) = l/(k₁ A) + l/(k₂ A) ⇒ k_eq = (2 k₁ k₂) / (k₁ + k₂)।\nचरण 2: k_eq = (2 × 100 × 300) / (100 + 300) = 60,000 / 400 = 150 W m⁻¹ K⁻¹।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Two rods of equal length and cross-sectional area have thermal conductivities k₁ = 100 W m⁻¹ K⁻¹ and k₂ = 300 W m⁻¹ K⁻¹. What is their equivalent thermal conductivity (k_eq) when joined in series?",
+        "options": [
+          "200 W m⁻¹ K⁻¹",
+          "400 W m⁻¹ K⁻¹",
+          "150 W m⁻¹ K⁻¹",
+          "125 W m⁻¹ K⁻¹"
+        ],
+        "solution_text": "Step 1: For two identical-geometry rods in series: k_eq = (2 k₁ k₂) / (k₁ + k₂).\nStep 2: k_eq = (2 × 100 × 300) / (100 + 300) = 60,000 / 400 = 150 W m⁻¹ K⁻¹.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "समान लंबाई और समान अनुप्रस्थ क्षेत्रफल वाली दो छड़ों की तापीय चालकताएँ क्रमशः k₁ = 100 W m⁻¹ K⁻¹ और k₂ = 300 W m⁻¹ K⁻¹ हैं। इन्हें समानांतर क्रम (Parallel) में जोड़ने पर तुल्य तापीय चालकता (k_eq) कितनी होगी?",
+        "options": [
+          "150 W m⁻¹ K⁻¹",
+          "200 W m⁻¹ K⁻¹",
+          "400 W m⁻¹ K⁻¹",
+          "175 W m⁻¹ K⁻¹"
+        ],
+        "solution_text": "चरण 1: समानांतर क्रम में 1/R_eq = 1/R₁ + 1/R₂ ⇒ k_eq (2A)/l = k₁ A/l + k₂ A/l ⇒ k_eq = (k₁ + k₂) / 2।\nचरण 2: k_eq = (100 + 300) / 2 = 200 W m⁻¹ K⁻¹।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Two rods of equal length and cross-sectional area have thermal conductivities k₁ = 100 W m⁻¹ K⁻¹ and k₂ = 300 W m⁻¹ K⁻¹. Find their equivalent thermal conductivity (k_eq) when connected in parallel.",
+        "options": [
+          "150 W m⁻¹ K⁻¹",
+          "200 W m⁻¹ K⁻¹",
+          "400 W m⁻¹ K⁻¹",
+          "175 W m⁻¹ K⁻¹"
+        ],
+        "solution_text": "Step 1: For identical-geometry rods in parallel: k_eq = (k₁ + k₂) / 2.\nStep 2: k_eq = (100 + 300) / 2 = 200 W m⁻¹ K⁻¹.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "तापीय चालकता (k) की CGS इकाई क्या है, और पदार्थ की तीनों अवस्थाओं में k का सही क्रम क्या होता है?",
+        "options": [
+          "cal s⁻¹ cm⁻¹ °C⁻¹ तथा k_ठोस > k_द्रव > k_गैस",
+          "W m⁻¹ K⁻¹ तथा k_गैस > k_द्रव > k_ठोस",
+          "erg s⁻¹ cm⁻¹ तथा k_द्रव > k_ठोस > k_गैस",
+          "cal g⁻¹ °C⁻¹ तथा k_ठोस = k_द्रव = k_गैस"
+        ],
+        "solution_text": "चरण 1: तापीय चालकता (k) की SI इकाई W m⁻¹ K⁻¹ और CGS इकाई cal s⁻¹ cm⁻¹ °C⁻¹ होती है।\nचरण 2: अणुओं की सघन संरचना के कारण सामान्यतः k_solid > k_liquid > k_gas होता है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What is the CGS unit of thermal conductivity (k), and what is the correct comparison of k across solid, liquid, and gas phases?",
+        "options": [
+          "cal s⁻¹ cm⁻¹ °C⁻¹ and k_solid > k_liquid > k_gas",
+          "W m⁻¹ K⁻¹ and k_gas > k_liquid > k_solid",
+          "erg s⁻¹ cm⁻¹ and k_liquid > k_solid > k_gas",
+          "cal g⁻¹ °C⁻¹ and k_solid = k_liquid = k_gas"
+        ],
+        "solution_text": "Step 1: The CGS unit of thermal conductivity is cal s⁻¹ cm⁻¹ °C⁻¹.\nStep 2: Because of atomic spacing and crystal structure, k_solid > k_liquid > k_gas.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ऊष्मा संचरण के संदर्भ में चालन (Conduction) और संवहन (Convection) दोनों के बारे में कौन-सी विशेषता समान होती है?",
+        "options": [
+          "दोनों में कणों की वास्तविक गति नहीं होती",
+          "दोनों निर्वात (Vacuum) में हो सकते हैं",
+          "दोनों प्रकाश की चाल से सीधी रेखा में चलते हैं",
+          "दोनों धीमी प्रक्रियाएँ हैं, माध्यम की आवश्यकता होती है और इनमें ऊष्मा संचरण अनियमित मार्ग (Irregular path) का अनुसरण करता है"
+        ],
+        "solution_text": "चरण 1: चालन और संवहन दोनों धीमी प्रक्रियाएँ (Slow processes) हैं, दोनों को पदार्थीय माध्यम की आवश्यकता होती है और दोनों में अनियमित मार्ग (Irregular path) का अनुसरण होता है।\nचरण 2: इसके विपरीत विकिरण तीव्र, माध्यम-रहित और सीधी रेखा में गमन करने वाली प्रक्रिया है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "Which characteristic is common to BOTH Conduction and Convection modes of heat transfer?",
+        "options": [
+          "Neither involves actual particle motion",
+          "Both can take place in vacuum",
+          "Both travel in straight lines at the speed of light",
+          "Both are slow processes requiring a medium and following an irregular path"
+        ],
+        "solution_text": "Step 1: Both conduction and convection are slow processes, require a material medium, and follow an irregular path.\nStep 2: In contrast, radiation is fast, needs no medium, and travels in straight lines.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "20°C के परिवेश में रखी एक गर्म वस्तु 10 मिनट में 60°C से 40°C तक ठंडी होती है। न्यूटन के शीतलन नियम से इसे 40°C से 30°C तक ठंडा होने में कितना समय लगेगा?",
+        "options": [
+          "5 मिनट",
+          "7.5 मिनट",
+          "10 मिनट",
+          "15 मिनट"
+        ],
+        "solution_text": "चरण 1: सूत्र: (T₁ − T₂)/t = k × [(T₁ + T₂)/2 − T₀]\nचरण 2: प्रथम अंतराल: (60 − 40)/10 = k × (50 − 20) ⇒ 2 = 30k ⇒ k = 1/15 min⁻¹।\nचरण 3: द्वितीय अंतराल: (40 − 30)/t = (1/15) × (35 − 20) ⇒ 10/t = (1/15) × 15 = 1 ⇒ t = 10 मिनट।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "In surroundings at 20°C, a hot body cools from 60°C to 40°C in 10 minutes. Using Newton's law of cooling, how long will it take to cool from 40°C to 30°C?",
+        "options": [
+          "5 minutes",
+          "7.5 minutes",
+          "10 minutes",
+          "15 minutes"
+        ],
+        "solution_text": "Step 1: First interval: (60 − 40)/10 = k (50 − 20) ⇒ k = 2/30 = 1/15 min⁻¹.\nStep 2: Second interval: (40 − 30)/t = (1/15) × (35 − 20) = 1 ⇒ t = 10 minutes.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत-चुंबकीय स्पेक्ट्रम में तापीय विकिरण (Thermal radiation) की तरंगदैर्ध्य परास लगभग कितनी होती है, और विकिरण उत्सर्जित करने पर वस्तु की आंतरिक ऊर्जा पर क्या प्रभाव पड़ता है?",
+        "options": [
+          "केवल 10⁻⁹ μm से 10⁻⁷ μm; आंतरिक ऊर्जा बढ़ती है",
+          "10⁻⁵ μm से 10⁴ μm के बीच; विकिरण उत्सर्जन से वस्तु की आंतरिक ऊर्जा घटती है",
+          "केवल 1 m से 100 m; आंतरिक ऊर्जा अपरिवर्तित रहती है",
+          "केवल 10⁴ μm से ऊपर; आंतरिक ऊर्जा शून्य हो जाती है"
+        ],
+        "solution_text": "चरण 1: पाठ्य-सिद्धांत के अनुसार तापीय विकिरण की तरंगदैर्ध्य परास 10⁻⁵ μm से 10⁴ μm के बीच होती है।\nचरण 2: विकिरण में फोटॉन उत्सर्जन द्वारा ऊर्जा बाहर निकलती है, जिससे वस्तु की आंतरिक ऊर्जा घटती है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What is the wavelength range of thermal radiation in the electromagnetic spectrum, and how does radiating energy affect an object's internal energy?",
+        "options": [
+          "10⁻⁹ μm to 10⁻⁷ μm; internal energy increases",
+          "Between 10⁻⁵ μm and 10⁴ μm; internal energy of the object decreases",
+          "1 m to 100 m only; internal energy stays unchanged",
+          "Above 10⁴ μm only; internal energy becomes zero"
+        ],
+        "solution_text": "Step 1: Thermal radiation lies in the wavelength range between 10⁻⁵ μm and 10⁴ μm.\nStep 2: Because energy is emitted as photons/EM waves, the object's internal energy decreases.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि किसी पूर्ण कृष्णिका (Perfect black body) का परम तापमान 300 K से बढ़ाकर 900 K कर दिया जाए, तो उसके द्वारा उत्सर्जित कुल विकिरण ऊर्जा की दर कितने गुना बढ़ जाएगी?",
+        "options": [
+          "81 गुना",
+          "27 गुना",
+          "9 गुना",
+          "3 गुना"
+        ],
+        "solution_text": "चरण 1: स्टीफन-बोल्ट्ज़मान नियम: E ∝ T⁴।\nचरण 2: E₂ / E₁ = (T₂ / T₁)⁴ = (900 / 300)⁴ = 3⁴ = 81 गुना।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "If the absolute temperature of a perfect black body is raised from 300 K to 900 K, by what factor does its total rate of energy radiation increase?",
+        "options": [
+          "81 times",
+          "27 times",
+          "9 times",
+          "3 times"
+        ],
+        "solution_text": "Step 1: By Stefan-Boltzmann law, E ∝ T⁴.\nStep 2: E₂ / E₁ = (900 / 300)⁴ = 3⁴ = 81 times.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक सामान्य वस्तु की उत्सर्जकता (Emissivity, ε) = 0.5 है और उसका परम तापमान 1000 K है। यदि परिवेश का तापमान नगण्य (0 K) माना जाए, तो प्रति इकाई क्षेत्रफल प्रति सेकंड उत्सर्जित ऊर्जा कितनी होगी? (σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴)",
+        "options": [
+          "56.70 kW/m²",
+          "11.34 kW/m²",
+          "113.40 kW/m²",
+          "28.35 kW/m²"
+        ],
+        "solution_text": "चरण 1: सामान्य वस्तु के लिए स्टीफन नियम: E = ε σ T⁴।\nचरण 2: E = 0.5 × 5.67 × 10⁻⁸ × (1000)⁴ = 0.5 × 56,700 = 28,350 W/m² = 28.35 kW/m²।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "A general body with emissivity ε = 0.5 is at an absolute temperature of 1000 K (assuming negligible surrounding temperature). Calculate its radiated energy per unit area per second. (σ = 5.67 × 10⁻⁸ W m⁻² K⁻⁴)",
+        "options": [
+          "56.70 kW/m²",
+          "11.34 kW/m²",
+          "113.40 kW/m²",
+          "28.35 kW/m²"
+        ],
+        "solution_text": "Step 1: Formula for a general body: E = ε σ T⁴.\nStep 2: E = 0.5 × 5.67 × 10⁻⁸ × 10¹² = 28,350 W/m² = 28.35 kW/m².\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी पूर्ण कृष्णिका से उत्सर्जित अधिकतम तीव्रता वाले विकिरण की तरंगदैर्ध्य λ_m = 2.89 × 10⁻⁶ m (2.89 μm) है। वीन के विस्थापन नियम (b = 2.89 × 10⁻³ m·K) से कृष्णिका का परम तापमान (T) ज्ञात कीजिए।",
+        "options": [
+          "500 K",
+          "2,000 K",
+          "1,000 K",
+          "289 K"
+        ],
+        "solution_text": "चरण 1: वीन का विस्थापन नियम: λ_m × T = b ⇒ T = b / λ_m।\nचरण 2: T = (2.89 × 10⁻³) / (2.89 × 10⁻⁶) = 10³ K = 1,000 K।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "The wavelength of maximum radiant intensity emitted by a black body is λ_m = 2.89 × 10⁻⁶ m (2.89 μm). Find its absolute temperature (T) using Wien's constant b = 2.89 × 10⁻³ m·K.",
+        "options": [
+          "500 K",
+          "2,000 K",
+          "1,000 K",
+          "289 K"
+        ],
+        "solution_text": "Step 1: Wien's displacement law: T = b / λ_m.\nStep 2: T = (2.89 × 10⁻³) / (2.89 × 10⁻⁶) = 1,000 K.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "दो पूर्ण कृष्णिकाओं A और B के परम तापमान क्रमशः 2000 K और 4000 K हैं। उनसे उत्सर्जित अधिकतम तीव्रता वाली तरंगदैर्ध्यों का अनुपात (λ_A : λ_B) क्या होगा?",
+        "options": [
+          "1 : 2",
+          "2 : 1",
+          "1 : 4",
+          "4 : 1"
+        ],
+        "solution_text": "चरण 1: वीन के नियम से λ_m ∝ 1 / T।\nचरण 2: λ_A / λ_B = T_B / T_A = 4000 / 2000 = 2 : 1।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Two perfect black bodies A and B are at absolute temperatures of 2000 K and 4000 K respectively. What is the ratio of their peak emission wavelengths (λ_A : λ_B)?",
+        "options": [
+          "1 : 2",
+          "2 : 1",
+          "1 : 4",
+          "4 : 1"
+        ],
+        "solution_text": "Step 1: From Wien's law, λ_m ∝ 1 / T.\nStep 2: λ_A / λ_B = T_B / T_A = 4000 / 2000 = 2 : 1.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "प्रिवोस्ट के ऊष्मा विनिमय सिद्धांत (Prevost's theory of heat exchange) के अनुसार किसी वस्तु के विकिरण व्यवहार के विषय में क्या सत्य है?",
+        "options": [
+          "प्रत्येक वस्तु (0 K से ऊपर) एक साथ अपने परिवेश को विकिरण उत्सर्जित भी करती है और परिवेश से विकिरण अवशोषित भी करती है; शुद्ध दर E_net = εσ(T₁⁴ − T₀⁴)",
+          "कोई वस्तु केवल तभी विकिरण उत्सर्जित करती है जब वह परिवेश से गर्म हो",
+          "ठंडी वस्तुएँ कोई विकिरण उत्सर्जित नहीं करतीं",
+          "केवल पूर्ण कृष्णिका ही विकिरण अवशोषित करती है"
+        ],
+        "solution_text": "चरण 1: प्रिवोस्ट के सिद्धांत के अनुसार प्रत्येक पिंड निरंतर परिवेश को विकिरण उत्सर्जित करता है तथा साथ ही परिवेश से विकिरण अवशोषित भी करता है।\nचरण 2: यदि पिंड का ताप T₁ और परिवेश का ताप T₀ हो, तो शुद्ध विकिरण हानि E_net = εσ(T₁⁴ − T₀⁴) होती है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "According to Prevost's theory of heat exchange, what is true about the radiative behavior of a body?",
+        "options": [
+          "Every body (above 0 K) simultaneously emits radiation to and absorbs radiation from its surroundings; net rate E_net = εσ(T₁⁴ − T₀⁴)",
+          "A body emits radiation only when hotter than its surroundings",
+          "Cold bodies do not emit any radiation",
+          "Only black bodies absorb radiation"
+        ],
+        "solution_text": "Step 1: Prevost's theory states that a body simultaneously emits radiation to its surroundings and absorbs radiation from them.\nStep 2: Net radiation rate is E_net = εσ(T₁⁴ − T₀⁴).\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी सतह की उत्सर्जन क्षमता (Emissive power, e) की SI इकाई क्या होती है, और स्पेक्ट्रमी उत्सर्जन क्षमता वक्र (e_λ बनाम λ) के नीचे का कुल क्षेत्रफल किसके बराबर होता है?",
+        "options": [
+          "J kg⁻¹ तथा λ_m T",
+          "W m⁻¹ K⁻¹ तथा k A ΔT",
+          "मात्रकहीन तथा 1",
+          "W m⁻² (या J s⁻¹ m⁻²) तथा σ T⁴"
+        ],
+        "solution_text": "चरण 1: उत्सर्जन क्षमता (e) प्रति इकाई क्षेत्रफल प्रति सेकंड उत्सर्जित विकिरण ऊर्जा है, जिसका मात्रक J s⁻¹ m⁻² या W m⁻² होता है।\nचरण 2: e_λ बनाम λ ग्राफ के नीचे का कुल क्षेत्रफल ∫e_λ dλ = σ T⁴ के बराबर होता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "What is the SI unit of Emissive Power (e), and what does the total area under the spectral emissive power curve (e_λ vs. λ) represent for a black body?",
+        "options": [
+          "J kg⁻¹ and λ_m T",
+          "W m⁻¹ K⁻¹ and k A ΔT",
+          "Unitless and 1",
+          "W m⁻² (or J s⁻¹ m⁻²) and σ T⁴"
+        ],
+        "solution_text": "Step 1: Emissive power (e) is radiant energy emitted per unit area per second, measured in J s⁻¹ m⁻² or W m⁻².\nStep 2: The total area under the e_λ vs. λ curve equals ∫e_λ dλ = σ T⁴.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पृथ्वी की सतह अंतरिक्ष में किस रूप में ऊष्मा उत्सर्जित करती है, और सूर्य से प्रकाश को पृथ्वी तक पहुँचने में लगभग कितना समय लगता है?",
+        "options": [
+          "पराबैंगनी विकिरण और लगभग 2 मिनट",
+          "एक्स-किरणें और लगभग 20 मिनट",
+          "अवरक्त विकिरण (Infrared radiation) और लगभग 8 मिनट",
+          "गामा किरणें और लगभग 1 सेकंड"
+        ],
+        "solution_text": "चरण 1: पृथ्वी की सतह अंतरिक्ष में अवरक्त विकिरण (Infrared radiation) के रूप में ऊष्मा उत्सर्जित करती है।\nचरण 2: सूर्य से प्रकाश को पृथ्वी तक की औसत दूरी तय करने में लगभग 8 मिनट का समय लगता है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "In what form does the Earth's surface emit heat into space, and approximately how long does light take to travel from the Sun to the Earth?",
+        "options": [
+          "Ultraviolet radiation and approx. 2 minutes",
+          "X-rays and approx. 20 minutes",
+          "Infrared radiation and approx. 8 minutes",
+          "Gamma rays and approx. 1 second"
+        ],
+        "solution_text": "Step 1: The Earth's surface radiates heat back into space in the form of Infrared radiation.\nStep 2: Sunlight takes approximately 8 minutes to reach the Earth.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक पूर्ण कृष्णिका (Perfectly black body) पर चाहे किसी भी रंग का प्रकाश डाला जाए, वह हमेशा काली क्यों दिखाई देती है?",
+        "options": [
+          "क्योंकि वह सभी विकिरण को परावर्तित कर देती है",
+          "क्योंकि वह किसी भी विकिरण को न तो परावर्तित (Reflect) करती है और न ही पारगमित (Transmit) करती है, बल्कि संपूर्ण आपतित विकिरण को अवशोषित कर लेती है",
+          "क्योंकि उसका तापमान हमेशा 0 K होता है",
+          "क्योंकि वह केवल नीला प्रकाश अवशोषित करती है"
+        ],
+        "solution_text": "चरण 1: पूर्ण कृष्णिका अपने ऊपर आपतित सभी तरंगदैर्ध्य के विकिरण को पूर्णतः अवशोषित (a = 1) कर लेती है।\nचरण 2: चूँकि यह न कोई विकिरण परावर्तित करती है और न पारगमित करती है, इसलिए आपतित प्रकाश का रंग चाहे जो हो, यह सदैव काली दिखाई देती है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Why does a perfectly black body always appear black regardless of the color of the incident radiation?",
+        "options": [
+          "Because it reflects all incident radiation",
+          "Because it neither reflects nor transmits any radiation, absorbing all wavelengths completely",
+          "Because its temperature is always 0 K",
+          "Because it absorbs only blue light"
+        ],
+        "solution_text": "Step 1: A perfectly black body absorbs all radiation of all wavelengths incident upon it completely.\nStep 2: Since it neither reflects nor transmits any incident light, it always appears black.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "स्थिर तापमान पर 4 atm दाब वाली एक गैस का आयतन 5 L है। यदि इसे संपीड़ित करके इसका आयतन 2 L कर दिया जाए, तो गैस का नया दाब कितना होगा?",
+        "options": [
+          "10 atm",
+          "8 atm",
+          "1.6 atm",
+          "20 atm"
+        ],
+        "solution_text": "चरण 1: बॉयल का नियम (स्थिर T): P₁ V₁ = P₂ V₂।\nचरण 2: 4 × 5 = P₂ × 2 ⇒ P₂ = 20 / 2 = 10 atm।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "At constant temperature, a gas occupies 5 L at 4 atm pressure. If it is compressed to a volume of 2 L, what will be its new pressure?",
+        "options": [
+          "10 atm",
+          "8 atm",
+          "1.6 atm",
+          "20 atm"
+        ],
+        "solution_text": "Step 1: Boyle's law (constant T): P₁ V₁ = P₂ V₂.\nStep 2: P₂ = (4 × 5) / 2 = 10 atm.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "स्थिर दाब पर 27°C तापमान वाली किसी गैस का आयतन 2 L है। किस तापमान (°C में) पर इसका आयतन बढ़कर 3 L हो जाएगा?",
+        "options": [
+          "40.5°C",
+          "150°C",
+          "450°C",
+          "177°C"
+        ],
+        "solution_text": "चरण 1: T₁ = 27 + 273 = 300 K।\nचरण 2: चार्ल्स के नियम से: V₁ / T₁ = V₂ / T₂ ⇒ T₂ = T₁ × (V₂ / V₁) = 300 × (3 / 2) = 450 K।\nचरण 3: सेल्सियस में: t₂ = 450 − 273 = 177°C।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "At constant pressure, a gas occupies 2 L at 27°C. At what temperature (in °C) will its volume expand to 3 L?",
+        "options": [
+          "40.5°C",
+          "150°C",
+          "450°C",
+          "177°C"
+        ],
+        "solution_text": "Step 1: Convert to Kelvin: T₁ = 27 + 273 = 300 K.\nStep 2: By Charles's law: T₂ = 300 × (3 / 2) = 450 K.\nStep 3: In Celsius: 450 − 273 = 177°C.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "स्थिर आयतन पर रखे एक गैस सिलेंडर का दाब 300 K पर 2 atm है। किस तापमान (°C में) पर सिलेंडर के अंदर का दाब बढ़कर 3 atm हो जाएगा?",
+        "options": [
+          "450°C",
+          "127°C",
+          "177°C",
+          "227°C"
+        ],
+        "solution_text": "चरण 1: गे-लुसाक नियम (स्थिर V): P₁ / T₁ = P₂ / T₂ ⇒ T₂ = 300 × (3 / 2) = 450 K।\nचरण 2: सेल्सियस में: t₂ = 450 − 273 = 177°C।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Gas sealed at constant volume has a pressure of 2 atm at 300 K. At what temperature (in °C) will the pressure rise to 3 atm?",
+        "options": [
+          "450°C",
+          "127°C",
+          "177°C",
+          "227°C"
+        ],
+        "solution_text": "Step 1: By Gay-Lussac's law: T₂ = 300 × (3 / 2) = 450 K.\nStep 2: In Celsius: 450 − 273 = 177°C.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक निश्चित द्रव्यमान की आदर्श गैस का 300 K और 2 atm दाब पर आयतन 3 L है। यदि इसका आयतन घटाकर 2 L और तापमान बढ़ाकर 400 K कर दिया जाए, तो नया दाब कितना होगा?",
+        "options": [
+          "2 atm",
+          "4 atm",
+          "6 atm",
+          "3 atm"
+        ],
+        "solution_text": "चरण 1: संयुक्त आदर्श गैस नियम: (P₁ V₁) / T₁ = (P₂ V₂) / T₂।\nचरण 2: P₂ = (P₁ V₁ T₂) / (T₁ V₂) = (2 × 3 × 400) / (300 × 2) = 2400 / 600 = 4 atm।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "A given mass of an ideal gas occupies 3 L at 2 atm and 300 K. If its volume is changed to 2 L and temperature is raised to 400 K, calculate its new pressure.",
+        "options": [
+          "2 atm",
+          "4 atm",
+          "6 atm",
+          "3 atm"
+        ],
+        "solution_text": "Step 1: Combined gas law: (P₁ V₁) / T₁ = (P₂ V₂) / T₂.\nStep 2: P₂ = (2 × 3 × 400) / (300 × 2) = 4 atm.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "दो गैसों की विसरण दरों का अनुपात (r₁ : r₂) = 3 : 1 है। ग्राहम के विसरण नियम के अनुसार उनके घनत्वों का अनुपात (ρ₁ : ρ₂) क्या होगा?",
+        "options": [
+          "1 : 9",
+          "9 : 1",
+          "1 : 3",
+          "3 : 1"
+        ],
+        "solution_text": "चरण 1: ग्राहम का नियम: r₁ / r₂ = √(ρ₂ / ρ₁) ⇒ ρ₁ / ρ₂ = (r₂ / r₁)²।\nचरण 2: ρ₁ / ρ₂ = (1 / 3)² = 1 : 9।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "The rates of diffusion of two gases are in the ratio r₁ : r₂ = 3 : 1. According to Graham's law, what is the ratio of their densities (ρ₁ : ρ₂)?",
+        "options": [
+          "1 : 9",
+          "9 : 1",
+          "1 : 3",
+          "3 : 1"
+        ],
+        "solution_text": "Step 1: From Graham's law, r₁ / r₂ = √(ρ₂ / ρ₁) ⇒ ρ₁ / ρ₂ = (r₂ / r₁)².\nStep 2: ρ₁ / ρ₂ = (1 / 3)² = 1 : 9.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "गैसों के अणुगति सिद्धांत (Kinetic theory of gases) की मूल मान्यताओं के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+        "options": [
+          "गैस के अणुओं के बीच प्रबल गुरुत्वाकर्षण और आकर्षण बल कार्य करता है",
+          "दीवार से टक्कर का संपर्क समय दो क्रमिक टक्करों के बीच के समय से अधिक होता है",
+          "अणुओं का आकार अंतराण्विक दूरी की तुलना में बहुत बड़ा होता है",
+          "अणु गोलाकार, दृढ़ व पूर्णतः प्रत्यास्थ बिंदु द्रव्यमान होते हैं, उनके बीच आकर्षण बल नहीं होता और गैस का दाब दीवारों से प्रत्यास्थ टक्कर के कारण उत्पन्न होता है"
+        ],
+        "solution_text": "चरण 1: अणुगति सिद्धांत की मुख्य मान्यताएँ: अणु समान, गोलाकार, दृढ़ व पूर्णतः प्रत्यास्थ बिंदु द्रव्यमान होते हैं; उनका आकार अंतराण्विक दूरी की तुलना में नगण्य होता है; अणुओं के बीच कोई आकर्षण बल नहीं होता; और दाब बर्तन की दीवारों पर लगातार प्रत्यास्थ टक्करों के कारण उत्पन्न होता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "Which statement correctly reflects the basic assumptions of the Kinetic Theory of Gases?",
+        "options": [
+          "Strong gravitational and attractive forces act between gas molecules",
+          "Time of contact with the container wall exceeds the interval between collisions",
+          "Molecular size is large compared to intermolecular distance",
+          "Molecules are spherical, rigid, perfectly elastic point masses with no intermolecular attraction, and gas pressure arises from elastic collisions with container walls"
+        ],
+        "solution_text": "Step 1: KTG assumes molecules are identical, spherical, rigid, perfectly elastic point masses with negligible volume and zero intermolecular attraction, exerting pressure through elastic collisions with walls.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि किसी आदर्श गैस की प्रति इकाई आयतन स्थानांतरीय गतिज ऊर्जा (E) = 4.5 × 10⁵ J/m³ है, तो गैस द्वारा लगाया गया दाब (P) कितना होगा?",
+        "options": [
+          "6.75 × 10⁵ Pa",
+          "1.50 × 10⁵ Pa",
+          "3.00 × 10⁵ Pa",
+          "2.25 × 10⁵ Pa"
+        ],
+        "solution_text": "चरण 1: सूत्र: P = (2/3) E।\nचरण 2: P = (2/3) × 4.5 × 10⁵ = 2 × 1.5 × 10⁵ = 3.00 × 10⁵ Pa।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "If the translational kinetic energy per unit volume of an ideal gas is E = 4.5 × 10⁵ J/m³, what pressure (P) does the gas exert?",
+        "options": [
+          "6.75 × 10⁵ Pa",
+          "1.50 × 10⁵ Pa",
+          "3.00 × 10⁵ Pa",
+          "2.25 × 10⁵ Pa"
+        ],
+        "solution_text": "Step 1: Formula: P = (2/3) E.\nStep 2: P = (2/3) × 4.5 × 10⁵ = 3.00 × 10⁵ Pa.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "300 K तापमान पर किसी आदर्श गैस के एक अणु की औसत स्थानांतरीय गतिज ऊर्जा (E = 3/2 kT) कितनी होगी? (बोल्ट्ज़मान नियतांक k = 1.38 × 10⁻²³ J/K)",
+        "options": [
+          "4.14 × 10⁻²¹ J",
+          "6.21 × 10⁻²¹ J",
+          "2.07 × 10⁻²¹ J",
+          "8.28 × 10⁻²¹ J"
+        ],
+        "solution_text": "चरण 1: सूत्र: E = (3/2) k T।\nचरण 2: E = 1.5 × 1.38 × 10⁻²³ × 300 = 450 × 1.38 × 10⁻²³ = 621 × 10⁻²³ = 6.21 × 10⁻²¹ J।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "Calculate the average translational kinetic energy per molecule of an ideal gas at 300 K using E = (3/2) kT. (Boltzmann constant k = 1.38 × 10⁻²³ J/K)",
+        "options": [
+          "4.14 × 10⁻²¹ J",
+          "6.21 × 10⁻²¹ J",
+          "2.07 × 10⁻²¹ J",
+          "8.28 × 10⁻²¹ J"
+        ],
+        "solution_text": "Step 1: Formula: E = (3/2) k T.\nStep 2: E = 1.5 × 1.38 × 10⁻²³ × 300 = 6.21 × 10⁻²¹ J.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी आदर्श गैस के अणुओं की 27°C और 327°C तापमान पर औसत स्थानांतरीय गतिज ऊर्जाओं का अनुपात (E₁ : E₂) क्या होगा?",
+        "options": [
+          "1 : 2",
+          "27 : 327",
+          "1 : 4",
+          "1 : √2"
+        ],
+        "solution_text": "चरण 1: किसी आदर्श गैस की गतिज ऊर्जा परम ताप के सीधे अनुक्रमानुपाती होती है (E ∝ T ⇒ E₁/E₂ = T₁/T₂)।\nचरण 2: T₁ = 27 + 273 = 300 K; T₂ = 327 + 273 = 600 K।\nचरण 3: E₁ : E₂ = 300 : 600 = 1 : 2।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What is the ratio of average translational kinetic energies (E₁ : E₂) of an ideal gas at 27°C and 327°C?",
+        "options": [
+          "1 : 2",
+          "27 : 327",
+          "1 : 4",
+          "1 : √2"
+        ],
+        "solution_text": "Step 1: Kinetic energy is directly proportional to absolute temperature (E₁ / E₂ = T₁ / T₂).\nStep 2: T₁ = 300 K and T₂ = 600 K ⇒ E₁ : E₂ = 300 : 600 = 1 : 2.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "समान तापमान पर हाइड्रोजन गैस (अणुभार M₁ = 2) और ऑक्सीजन गैस (अणुभार M₂ = 32) के अणुओं की वर्ग माध्य मूल चालों का अनुपात (V_rms(H₂) : V_rms(O₂)) कितना होगा?",
+        "options": [
+          "1 : 4",
+          "16 : 1",
+          "1 : 16",
+          "4 : 1"
+        ],
+        "solution_text": "चरण 1: समान तापमान पर विभिन्न गैसों के लिए V_rms ∝ 1 / √M।\nचरण 2: V₁ / V₂ = √(M₂ / M₁) = √(32 / 2) = √16 = 4 : 1।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "At the same temperature, what is the ratio of RMS velocities of Hydrogen (M₁ = 2) and Oxygen (M₂ = 32) gas molecules?",
+        "options": [
+          "1 : 4",
+          "16 : 1",
+          "1 : 16",
+          "4 : 1"
+        ],
+        "solution_text": "Step 1: At constant temperature, V_rms ∝ 1 / √M.\nStep 2: V₁ / V₂ = √(32 / 2) = √16 = 4 : 1.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी गैस का दाब P = 1.2 × 10⁵ Pa और घनत्व ρ = 1.0 kg/m³ है। सूत्र V_rms = √(3P / ρ) से गैस के अणुओं की वर्ग माध्य मूल चाल (V_rms) ज्ञात कीजिए।",
+        "options": [
+          "300 m/s",
+          "450 m/s",
+          "600 m/s",
+          "900 m/s"
+        ],
+        "solution_text": "चरण 1: सूत्र: V_rms = √(3P / ρ)।\nचरण 2: V_rms = √(3 × 1.2 × 10⁵ / 1.0) = √(3.6 × 10⁵) = √(36 × 10⁴) = 6 × 10² = 600 m/s।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "A gas has a pressure of P = 1.2 × 10⁵ Pa and density ρ = 1.0 kg/m³. Calculate the RMS speed (V_rms) of its molecules using V_rms = √(3P / ρ).",
+        "options": [
+          "300 m/s",
+          "450 m/s",
+          "600 m/s",
+          "900 m/s"
+        ],
+        "solution_text": "Step 1: Formula: V_rms = √(3P / ρ).\nStep 2: V_rms = √(3 × 1.2 × 10⁵ / 1.0) = √(360,000) = 600 m/s.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "सामान्य ताप एवं दाब (NTP) पर हाइड्रोजन गैस के अणुओं की वर्ग माध्य मूल चाल (V_rms) लगभग कितनी होती है?",
+        "options": [
+          "184 m/s",
+          "1.84 km/s",
+          "18.4 km/s",
+          "0.184 km/s"
+        ],
+        "solution_text": "चरण 1: गैस के अणुओं की V_rms सामान्यतः km/s की कोटि की होती है।\nचरण 2: NTP पर हाइड्रोजन (M = 2 × 10⁻³ kg/mol, T = 273 K) के लिए V_rms = √(3 × 8.31 × 273 / 2 × 10⁻³) ≈ 1.84 km/s होती है।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What is the approximate RMS speed (V_rms) of Hydrogen gas molecules at NTP?",
+        "options": [
+          "184 m/s",
+          "1.84 km/s",
+          "18.4 km/s",
+          "0.184 km/s"
+        ],
+        "solution_text": "Step 1: RMS speeds of gas molecules are of the order of km/s.\nStep 2: At NTP for Hydrogen gas, V_rms = √(3RT/M) ≈ 1.84 km/s.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "समान तापमान और समान दाब की स्थितियों में सभी गैसों के समान आयतन में अणुओं की संख्या समान होती है (N₁ = N₂)। यह कथन किस नियम का है?",
+        "options": [
+          "एवोगाद्रो का नियम (Avogadro's law)",
+          "बॉयल का नियम",
+          "ग्राहम का नियम",
+          "डाल्टन का नियम"
+        ],
+        "solution_text": "चरण 1: एवोगाद्रो की परिकल्पना/नियम के अनुसार, तापमान और दाब की समान परिस्थितियों में सभी गैसों के समान आयतन में अणुओं की संख्या समान (N₁ = N₂) होती है।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "'Equal volumes of all gases under identical conditions of temperature and pressure contain the same number of molecules (N₁ = N₂).' This statement is known as which law?",
+        "options": [
+          "Avogadro's law",
+          "Boyle's law",
+          "Graham's law",
+          "Dalton's law"
+        ],
+        "solution_text": "Step 1: Avogadro's law states that equal volumes of all gases at identical temperature and pressure contain an equal number of molecules.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "स्वतंत्रता की कोटि के सूत्र f = 3A − R (जहाँ A = कणों की संख्या, R = स्वतंत्र संबंधों की संख्या) के अनुसार, द्विपरमाणुक (A = 2, R = 1) तथा अरेखीय त्रिपरमाणुक (A = 3, R = 3) अणुओं की स्वतंत्रता की कोटि क्रमशः कितनी होती है?",
+        "options": [
+          "3 और 5",
+          "4 और 7",
+          "6 और 9",
+          "5 और 6"
+        ],
+        "solution_text": "चरण 1: द्विपरमाणुक अणु (A = 2, R = 1): f = 3(2) − 1 = 5 (3 स्थानांतरीय + 2 घूर्णी)।\nचरण 2: अरेखीय त्रिपरमाणुक अणु (A = 3, R = 3): f = 3(3) − 3 = 6 (3 स्थानांतरीय + 3 घूर्णी)।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "Using the degree of freedom formula f = 3A − R (where A = number of particles, R = independent relations), find f for a diatomic molecule (A = 2, R = 1) and a non-linear triatomic molecule (A = 3, R = 3).",
+        "options": [
+          "3 and 5",
+          "4 and 7",
+          "6 and 9",
+          "5 and 6"
+        ],
+        "solution_text": "Step 1: Diatomic (A = 2, R = 1): f = 3(2) − 1 = 5.\nStep 2: Non-linear triatomic (A = 3, R = 3): f = 3(3) − 3 = 6.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एकपरमाणुक (Monoatomic) और द्विपरमाणुक (Diatomic) आदर्श गैसों के लिए स्थिर आयतन (C_v) तथा स्थिर दाब (C_p) पर मोलर विशिष्ट ऊष्माएँ क्रमशः कितनी होती हैं?",
+        "options": [
+          "एकपरमाणुक: R, 2R; द्विपरमाणुक: 2R, 3R",
+          "एकपरमाणुक: (5/2)R, (7/2)R; द्विपरमाणुक: (3/2)R, (5/2)R",
+          "एकपरमाणुक: (3/2)R, (5/2)R; द्विपरमाणुक: (5/2)R, (7/2)R",
+          "एकपरमाणुक: 3R, 4R; द्विपरमाणुक: 4R, 5R"
+        ],
+        "solution_text": "चरण 1: सूत्र: C_v = (f/2) R तथा C_p = (f/2 + 1) R।\nचरण 2: एकपरमाणुक (f = 3): C_v = (3/2) R, C_p = (5/2) R।\nचरण 3: द्विपरमाणुक (f = 5): C_v = (5/2) R, C_p = (7/2) R।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "What are the molar specific heats at constant volume (C_v) and constant pressure (C_p) for Monoatomic and Diatomic ideal gases respectively?",
+        "options": [
+          "Monoatomic: R, 2R; Diatomic: 2R, 3R",
+          "Monoatomic: (5/2)R, (7/2)R; Diatomic: (3/2)R, (5/2)R",
+          "Monoatomic: (3/2)R, (5/2)R; Diatomic: (5/2)R, (7/2)R",
+          "Monoatomic: 3R, 4R; Diatomic: 4R, 5R"
+        ],
+        "solution_text": "Step 1: Using C_v = (f/2)R and C_p = (f/2 + 1)R:\nStep 2: Monoatomic (f = 3) gives (3/2)R and (5/2)R; Diatomic (f = 5) gives (5/2)R and (7/2)R.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी गैस अणु का माध्य मुक्त पथ (Mean free path, λ = kT / (√2 π σ² P)) तापमान (T) और दाब (P) पर किस प्रकार निर्भर करता है?",
+        "options": [
+          "λ ∝ 1/T और λ ∝ P",
+          "λ ∝ T और λ ∝ 1/P",
+          "λ ∝ T² और λ ∝ P²",
+          "λ तापमान और दाब दोनों से स्वतंत्र है"
+        ],
+        "solution_text": "चरण 1: दो क्रमिक टक्करों के बीच किसी अणु द्वारा तय औसत दूरी को माध्य मुक्त पथ (λ) कहते हैं।\nचरण 2: सूत्र λ = kT / (√2 π σ² P) से स्पष्ट है कि λ ∝ T तथा λ ∝ 1/P।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "How does the Mean Free Path (λ = kT / (√2 π σ² P)) of a gas molecule depend on absolute temperature (T) and pressure (P)?",
+        "options": [
+          "λ ∝ 1/T and λ ∝ P",
+          "λ ∝ T and λ ∝ 1/P",
+          "λ ∝ T² and λ ∝ P²",
+          "λ is independent of both T and P"
+        ],
+        "solution_text": "Step 1: Mean free path is the average distance traveled between two successive molecular collisions.\nStep 2: From λ = kT / (√2 π σ² P), λ is directly proportional to T and inversely proportional to P.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "वान डर वाल्स नियतांकों 'a' और 'b' के पदों में किसी गैस के क्रांतिक तापमान (T_c), क्रांतिक आयतन (V_c) और क्रांतिक दाब (P_c) के सही सूत्र क्या हैं?",
+        "options": [
+          "T_c = 8a / (27Rb), V_c = 3b, P_c = a / (27b²)",
+          "T_c = a / (27b²), V_c = 2b, P_c = 8a / (27Rb)",
+          "T_c = 3b, V_c = 8a / (27Rb), P_c = a / b²",
+          "T_c = 27a / (8Rb), V_c = b/3, P_c = 27a / b²"
+        ],
+        "solution_text": "चरण 1: क्रांतिक स्थिरांकों के मानक सूत्र:\n  • क्रांतिक तापमान T_c = 8a / (27Rb)\n  • क्रांतिक आयतन V_c = 3b\n  • क्रांतिक दाब P_c = a / (27b²)\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What are the correct formulas for Critical Temperature (T_c), Critical Volume (V_c), and Critical Pressure (P_c) in terms of Van der Waals constants 'a' and 'b'?",
+        "options": [
+          "T_c = 8a / (27Rb), V_c = 3b, P_c = a / (27b²)",
+          "T_c = a / (27b²), V_c = 2b, P_c = 8a / (27Rb)",
+          "T_c = 3b, V_c = 8a / (27Rb), P_c = a / b²",
+          "T_c = 27a / (8Rb), V_c = b/3, P_c = 27a / b²"
+        ],
+        "solution_text": "Step 1: Standard critical constants: T_c = 8a / (27Rb), V_c = 3b, and P_c = a / (27b²).\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "चार्ल्स के नियम के अनुसार स्थिर दाब पर किसी गैस के तापमान में प्रत्येक 1°C की वृद्धि या कमी होने पर उसके 0°C वाले आयतन में कितना भिन्नात्मक परिवर्तन होता है?",
+        "options": [
+          "1/100 भाग",
+          "1/180 भाग",
+          "1/373.15 भाग",
+          "1/273.15 भाग"
+        ],
+        "solution_text": "चरण 1: चार्ल्स के नियम V_t = V₀ (1 + t / 273.15) के अनुसार, स्थिर दाब पर प्रत्येक 1°C ताप वृद्धि या कमी पर गैस का आयतन अपने 0°C वाले आयतन का 1/273.15 भाग बढ़ता या घटता है।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "According to Charles's law at constant pressure, by what fraction of its volume at 0°C does a gas expand or contract for each 1°C rise or fall in temperature?",
+        "options": [
+          "1/100",
+          "1/180",
+          "1/373.15",
+          "1/273.15"
+        ],
+        "solution_text": "Step 1: From V_t = V₀ (1 + t / 273.15), at constant pressure, volume changes by 1/273.15 of its 0°C volume per 1°C change.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी ऊष्मागतिक निकाय की साम्यावस्था को पूर्णतः निर्दिष्ट करने वाले चार प्रमुख ऊष्मागतिक अवस्था चर (Thermodynamic state variables) कौन-से हैं?",
+        "options": [
+          "बल, वेग, त्वरण और विस्थापन",
+          "वोल्टेज, धारा, प्रतिरोध और आवेश",
+          "दाब (P), आयतन (V), तापमान (T) और आंतरिक ऊर्जा (u)",
+          "द्रव्यमान, लंबाई, समय और क्षेत्रफल"
+        ],
+        "solution_text": "चरण 1: ऊष्मागतिक अवस्था चर वे प्राचल हैं जो निकाय की साम्यावस्था का पूर्ण विवरण देते हैं।\nचरण 2: किसी ऊष्मागतिक निकाय की अवस्था दाब (P), आयतन (V), तापमान (T) और आंतरिक ऊर्जा (u) द्वारा निर्दिष्ट की जाती है।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "Which four primary parameters are known as the Thermodynamic State Variables that completely specify the equilibrium state of a system?",
+        "options": [
+          "Force, velocity, acceleration, and displacement",
+          "Voltage, current, resistance, and charge",
+          "Pressure (P), Volume (V), Temperature (T), and Internal Energy (u)",
+          "Mass, length, time, and area"
+        ],
+        "solution_text": "Step 1: A thermodynamic system's equilibrium state is specified by Pressure (P), Volume (V), Temperature (T), and Internal energy (u).\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि कोई ऊष्मागतिक निकाय परिवेश को 300 J ऊष्मा त्यागता (Rejects) है और बाह्य एजेंसी द्वारा निकाय पर 500 J कार्य किया जाता है (Work done ON the system), तो निकाय की आंतरिक ऊर्जा में परिवर्तन (ΔU) कितना होगा?",
+        "options": [
+          "−800 J",
+          "+200 J",
+          "−200 J",
+          "+800 J"
+        ],
+        "solution_text": "चरण 1: चिह्न परिपाटी: निकाय द्वारा त्यागी गई ऊष्मा ΔQ = −300 J; निकाय पर किया गया कार्य ΔW = −500 J।\nचरण 2: ऊष्मागतिकी के प्रथम नियम से: ΔU = ΔQ − ΔW = −300 − (−500) = −300 + 500 = +200 J।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "A thermodynamic system rejects 300 J of heat to its surroundings while 500 J of work is done ON the system. Calculate the change in internal energy (ΔU).",
+        "options": [
+          "−800 J",
+          "+200 J",
+          "−200 J",
+          "+800 J"
+        ],
+        "solution_text": "Step 1: Sign convention: heat rejected ΔQ = −300 J; work done ON the system ΔW = −500 J.\nStep 2: First Law: ΔU = ΔQ − ΔW = −300 − (−500) = +200 J.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी रुद्धोष्म प्रसार (Adiabatic expansion) में एक गैस द्वारा 450 J बाह्य कार्य किया जाता है। गैस की आंतरिक ऊर्जा में कितना परिवर्तन (dU) होगा?",
+        "options": [
+          "−450 J (आंतरिक ऊर्जा 450 J घट जाती है)",
+          "+450 J (आंतरिक ऊर्जा 450 J बढ़ जाती है)",
+          "0 J (कोई परिवर्तन नहीं)",
+          "+900 J"
+        ],
+        "solution_text": "चरण 1: रुद्धोष्म प्रक्रम में δQ = 0 होता है।\nचरण 2: प्रथम नियम δQ = dU + δW से: 0 = dU + 450 ⇒ dU = −450 J।\nअतः कार्य आंतरिक ऊर्जा की कीमत पर होता है और आंतरिक ऊर्जा 450 J घटती है। सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "During an adiabatic expansion, a gas performs 450 J of external work. What is the change in its internal energy (dU)?",
+        "options": [
+          "−450 J (internal energy decreases by 450 J)",
+          "+450 J (internal energy increases by 450 J)",
+          "0 J (no change)",
+          "+900 J"
+        ],
+        "solution_text": "Step 1: In an adiabatic process, δQ = 0.\nStep 2: From δQ = dU + δW ⇒ dU = −δW = −450 J.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी ठोस के गलन प्रक्रम (Melting process) पर ऊष्मागतिकी का प्रथम नियम लगाने पर किया गया कार्य (δW) लगभग शून्य क्यों माना जाता है और इसका समीकरण क्या बनता है?",
+        "options": [
+          "क्योंकि दाब शून्य होता है; δQ = 0",
+          "क्योंकि गुप्त ऊष्मा शून्य होती है; dU = 0",
+          "क्योंकि तापमान तेजी से बढ़ता है; dU = mCΔT",
+          "क्योंकि गलन में आयतन परिवर्तन (dV) अत्यंत सूक्ष्म/नगण्य होता है (δW = P dV ≈ 0), अतः संपूर्ण गुप्त ऊष्मा आंतरिक ऊर्जा में बदलती है (dU = mL)"
+        ],
+        "solution_text": "चरण 1: ठोस से द्रव में गलन के दौरान आयतन में परिवर्तन (dV) बहुत कम होता है, जिसे नगण्य माना जा सकता है।\nचरण 2: अतः δW = P × 0 = 0 और प्रथम नियम से δQ = dU + 0 ⇒ mL = dU।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "When applying the First Law of Thermodynamics to a melting process, why is work done (δW) neglected, and what is the resulting equation?",
+        "options": [
+          "Because pressure is zero; δQ = 0",
+          "Because latent heat is zero; dU = 0",
+          "Because temperature rises sharply; dU = mCΔT",
+          "Because volume change (dV) during melting is negligible (δW = P dV ≈ 0), so all latent heat increases internal energy (dU = mL)"
+        ],
+        "solution_text": "Step 1: During melting, the change in volume dV is very small and can be neglected, making δW ≈ 0.\nStep 2: By the First Law, δQ = dU + δW reduces to mL = dU.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "क्वथन प्रक्रम (Boiling process: mL = dU + P(V₂ − V₁)) में 10⁵ Pa के स्थिर दाब पर 1 g जल (V₁ ≈ 0) उबलकर 0.0017 m³ भाप में बदलता है। यदि जल के वाष्पन की गुप्त ऊष्मा L = 2,260 J/g हो, तो आंतरिक ऊर्जा में वृद्धि (dU) कितनी होगी?",
+        "options": [
+          "2,260 J",
+          "170 J",
+          "2,090 J",
+          "2,430 J"
+        ],
+        "solution_text": "चरण 1: प्रसार कार्य δW = P(V₂ − V₁) = 10⁵ × (0.0017 − 0) = 170 J।\nचरण 2: दी गई ऊष्मा δQ = mL = 1 × 2,260 = 2,260 J।\nचरण 3: प्रथम नियम से dU = mL − δW = 2,260 − 170 = 2,090 J।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "In a boiling process (mL = dU + P(V₂ − V₁)) at constant pressure 10⁵ Pa, 1 g of water (V₁ ≈ 0) boils into 0.0017 m³ of steam. Given L = 2,260 J/g, calculate the increase in internal energy (dU).",
+        "options": [
+          "2,260 J",
+          "170 J",
+          "2,090 J",
+          "2,430 J"
+        ],
+        "solution_text": "Step 1: Expansion work δW = P(V₂ − V₁) = 10⁵ × 0.0017 = 170 J.\nStep 2: Heat supplied δQ = mL = 2,260 J.\nStep 3: Increase in internal energy dU = 2,260 − 170 = 2,090 J.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक चक्रीय प्रक्रम (Cyclic process) के P-V वक्र द्वारा घिरा हुआ क्षेत्रफल (किया गया शुद्ध कार्य) 250 J है। यदि एक चक्र में निकाय को 1,000 J ऊष्मा दी जाती है, तो इस चक्र की दक्षता (η) कितनी होगी?",
+        "options": [
+          "40%",
+          "25%",
+          "75%",
+          "20%"
+        ],
+        "solution_text": "चरण 1: चक्रीय प्रक्रम की दक्षता η = (किया गया कार्य / दी गई ऊष्मा) × 100%।\nचरण 2: η = (250 / 1,000) × 100% = 25%।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "The area enclosed by a cyclic process on a P-V diagram (net work done) is 250 J. If 1,000 J of heat is supplied per cycle, what is the efficiency (η) of the cycle?",
+        "options": [
+          "40%",
+          "25%",
+          "75%",
+          "20%"
+        ],
+        "solution_text": "Step 1: Cycle efficiency η = (Work done / Heat supplied) × 100%.\nStep 2: η = (250 / 1,000) × 100% = 25%.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी चक्रीय प्रक्रम के लिए क्लॉसियस प्रमेय (Clausius Equality & Inequality) के तीन समीकरणों का सही अर्थ क्या है?",
+        "options": [
+          "∮(δQ/T) = 0 उत्क्रमणीय (Reversible), ∮(δQ/T) < 0 अनुत्क्रमणीय (Irreversible), और ∮(δQ/T) > 0 असंभव (Impossible)",
+          "∮(δQ/T) = 0 असंभव, < 0 उत्क्रमणीय, और > 0 अनुत्क्रमणीय",
+          "∮(δQ/T) > 0 उत्क्रमणीय, = 0 अनुत्क्रमणीय, और < 0 असंभव",
+          "तीनों समीकरण केवल आदर्श समतापी प्रक्रम दर्शाते हैं"
+        ],
+        "solution_text": "चरण 1: क्लॉसियस प्रमेय के अनुसार किसी भी चक्रीय प्रक्रम के लिए:\n  1. ∮(δQ/T) = 0 → उत्क्रमणीय प्रक्रम (Reversible process)\n  2. ∮(δQ/T) < 0 → अनुत्क्रमणीय प्रक्रम (Irreversible process)\n  3. ∮(δQ/T) > 0 → असंभव प्रक्रम (Impossible process)\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "What is the correct physical interpretation of the three conditions in Clausius's Theorem for a cyclic process?",
+        "options": [
+          "∮(δQ/T) = 0 is Reversible, ∮(δQ/T) < 0 is Irreversible, and ∮(δQ/T) > 0 is Impossible",
+          "∮(δQ/T) = 0 is Impossible, < 0 is Reversible, and > 0 is Irreversible",
+          "∮(δQ/T) > 0 is Reversible, = 0 is Irreversible, and < 0 is Impossible",
+          "All three apply only to isothermal processes"
+        ],
+        "solution_text": "Step 1: By Clausius's theorem for a cycle: ∮(δQ/T) = 0 (Reversible), < 0 (Irreversible), and > 0 (Impossible).\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि किसी आदर्श गैस को एक समतापी प्रक्रम (Isothermal process) में 350 J ऊष्मा दी जाती है, तो गैस द्वारा बाह्य परिवेश के विरुद्ध कितना कार्य किया जाएगा?",
+        "options": [
+          "0 J",
+          "175 J",
+          "700 J",
+          "350 J"
+        ],
+        "solution_text": "चरण 1: समतापी प्रक्रम में तापमान नियत रहता है, अतः आदर्श गैस की आंतरिक ऊर्जा में परिवर्तन dU = 0 होता है।\nचरण 2: प्रथम नियम δQ = dU + δW ⇒ δW = δQ = 350 J। (दी गई संपूर्ण ऊष्मा बाह्य कार्य में प्रयुक्त होती है)।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "If 350 J of heat is supplied to an ideal gas during an isothermal process, how much work is done by the gas against the external surroundings?",
+        "options": [
+          "0 J",
+          "175 J",
+          "700 J",
+          "350 J"
+        ],
+        "solution_text": "Step 1: In an isothermal process, temperature is constant so dU = 0.\nStep 2: By the First Law, δQ = 0 + δW ⇒ δW = 350 J.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "1 kg द्रव्यमान के किसी पदार्थ (विशिष्ट ऊष्मा C = 1,000 J kg⁻¹ K⁻¹) को 300 K से 3,000 K तक गर्म किया जाता है। सूत्र ΔS = 2.303 m C log₁₀(T₂ / T₁) से इसकी एंट्रॉपी में परिवर्तन (ΔS) ज्ञात कीजिए।",
+        "options": [
+          "1,000 J/K",
+          "1,151.5 J/K",
+          "2,303 J/K",
+          "4,606 J/K"
+        ],
+        "solution_text": "चरण 1: सूत्र: ΔS = 2.303 m C log₁₀(T₂ / T₁)।\nचरण 2: T₂ / T₁ = 3,000 / 300 = 10, और log₁₀(10) = 1।\nचरण 3: ΔS = 2.303 × 1 × 1,000 × 1 = 2,303 J/K।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "A 1 kg substance (specific heat C = 1,000 J kg⁻¹ K⁻¹) is heated from 300 K to 3,000 K. Using ΔS = 2.303 m C log₁₀(T₂ / T₁), find its change in entropy (ΔS).",
+        "options": [
+          "1,000 J/K",
+          "1,151.5 J/K",
+          "2,303 J/K",
+          "4,606 J/K"
+        ],
+        "solution_text": "Step 1: Formula: ΔS = 2.303 m C log₁₀(T₂ / T₁).\nStep 2: Since T₂ / T₁ = 10 and log₁₀(10) = 1, ΔS = 2.303 × 1 × 1,000 × 1 = 2,303 J/K.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी ऊष्मा इंजन (Heat engine) के तीन अनिवार्य मुख्य भाग कौन-से होते हैं, तथा बाह्य दहन (External combustion) व आंतरिक दहन (Internal combustion) इंजनों के उदाहरण क्रमशः क्या हैं?",
+        "options": [
+          "पिस्टन, पहिया और टंकी; डीजल इंजन और भाप इंजन",
+          "उच्च तापमान स्रोत (Source), कार्यकारी पदार्थ (Working substance) और निम्न तापमान सिंक (Sink); भाप इंजन (बाह्य दहन) तथा पेट्रोल व डीजल इंजन (आंतरिक दहन)",
+          "कंप्रेसर, कंडेंसर और वाल्व; रेफ्रिजरेटर और एसी",
+          "बॉयलर, पंखा और बैटरी; केवल इलेक्ट्रिक मोटर"
+        ],
+        "solution_text": "चरण 1: किसी भी ऊष्मा इंजन के तीन अनिवार्य अंग होते हैं: (1) उच्च तापमान पर ऊष्मा स्रोत, (2) कार्यकारी पदार्थ, और (3) निम्न तापमान पर ऊष्मा सिंक।\nचरण 2: भाप इंजन बाह्य दहन इंजन है (ईंधन मुख्य बॉडी के बाहर जलता है), जबकि पेट्रोल व डीजल इंजन आंतरिक दहन इंजन हैं।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What are the three essential parts of a heat engine, and what are the examples of External Combustion and Internal Combustion engines respectively?",
+        "options": [
+          "Piston, wheel, and tank; Diesel engine and Steam engine",
+          "High-temperature source, working substance, and low-temperature sink; Steam engine (external combustion) and Petrol/Diesel engines (internal combustion)",
+          "Compressor, condenser, and valve; Refrigerator and AC",
+          "Boiler, fan, and battery; Electric motor only"
+        ],
+        "solution_text": "Step 1: Every heat engine consists of a high-temperature source, a working substance, and a low-temperature sink.\nStep 2: Steam engines are external combustion engines, while petrol and diesel engines are internal combustion engines.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक कार्नो ऊष्मा इंजन 727°C के स्रोत (Source) और 127°C के सिंक (Sink) के बीच संचालित होता है। इसकी तापीय दक्षता (η) कितनी होगी?",
+        "options": [
+          "60%",
+          "40%",
+          "82.5%",
+          "50%"
+        ],
+        "solution_text": "चरण 1: तापमानों को केल्विन में बदलें: T₁ = 727 + 273 = 1,000 K; T₂ = 127 + 273 = 400 K।\nचरण 2: η = (1 − T₂ / T₁) × 100% = (1 − 400 / 1,000) × 100% = (1 − 0.4) × 100% = 60%।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "A Carnot heat engine operates between a source at 727°C and a sink at 127°C. Calculate its thermal efficiency (η).",
+        "options": [
+          "60%",
+          "40%",
+          "82.5%",
+          "50%"
+        ],
+        "solution_text": "Step 1: Convert to Kelvin: T₁ = 727 + 273 = 1,000 K; T₂ = 127 + 273 = 400 K.\nStep 2: η = (1 − 400 / 1,000) × 100% = 60%.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक कार्नो इंजन की दक्षता 40% है और इसके ऊष्मा स्रोत का तापमान 500 K है। इसके सिंक का तापमान (°C में) कितना होगा?",
+        "options": [
+          "300°C",
+          "200°C",
+          "127°C",
+          "27°C"
+        ],
+        "solution_text": "चरण 1: सूत्र: η = 1 − T₂ / T₁ ⇒ 0.40 = 1 − T₂ / 500।\nचरण 2: T₂ / 500 = 0.60 ⇒ T₂ = 500 × 0.60 = 300 K।\nचरण 3: सेल्सियस में: t₂ = 300 − 273 = 27°C।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "A Carnot engine has an efficiency of 40% with a source temperature of 500 K. What is the temperature of its sink in °C?",
+        "options": [
+          "300°C",
+          "200°C",
+          "127°C",
+          "27°C"
+        ],
+        "solution_text": "Step 1: Using η = 1 − T₂ / T₁ ⇒ 0.40 = 1 − T₂ / 500 ⇒ T₂ = 300 K.\nStep 2: In Celsius: 300 − 273 = 27°C.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "25% दक्षता वाला एक ऊष्मा इंजन प्रति चक्र 300 J यांत्रिक कार्य उत्पन्न करता है। इंजन द्वारा स्रोत से अवशोषित ऊष्मा (Q₁) और सिंक को त्यागी गई ऊष्मा (Q₂) क्रमशः कितनी होगी?",
+        "options": [
+          "Q₁ = 600 J और Q₂ = 300 J",
+          "Q₁ = 900 J और Q₂ = 600 J",
+          "Q₁ = 1,200 J और Q₂ = 900 J",
+          "Q₁ = 1,500 J और Q₂ = 1,200 J"
+        ],
+        "solution_text": "चरण 1: दक्षता η = W / Q₁ ⇒ 0.25 = 300 / Q₁ ⇒ Q₁ = 300 / 0.25 = 1,200 J।\nचरण 2: सिंक को त्यागी गई ऊष्मा Q₂ = Q₁ − W = 1,200 − 300 = 900 J।\nअतः सही उत्तर विकल्प 3 है।"
+      },
+      "english": {
+        "question_text": "A heat engine with 25% efficiency delivers 300 J of mechanical work per cycle. Find the heat absorbed from the source (Q₁) and heat rejected to the sink (Q₂) per cycle.",
+        "options": [
+          "Q₁ = 600 J and Q₂ = 300 J",
+          "Q₁ = 900 J and Q₂ = 600 J",
+          "Q₁ = 1,200 J and Q₂ = 900 J",
+          "Q₁ = 1,500 J and Q₂ = 1,200 J"
+        ],
+        "solution_text": "Step 1: From η = W / Q₁ ⇒ Q₁ = 300 / 0.25 = 1,200 J.\nStep 2: Heat rejected Q₂ = Q₁ − W = 1,200 − 300 = 900 J.\nTherefore, Option 3 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक पूर्ण (सैद्धांतिक रूप से असंभव) रेफ्रिजरेटर जो बिना कोई बाह्य कार्य किए (W = 0) ठंडे से गर्म पिंड में ऊष्मा स्थानांतरित करे, उसका निष्पादन गुणांक (COP, β) कितना होगा तथा रेफ्रिजरेटर के कार्यकारी पदार्थ को क्या कहते हैं?",
+        "options": [
+          "β = 0; कूलेंट",
+          "β → ∞ (अनंत); प्रशीतक (Refrigerant)",
+          "β = 1; ईंधन",
+          "β = −1; स्नेहक"
+        ],
+        "solution_text": "चरण 1: रेफ्रिजरेटर का निष्पादन गुणांक β = Q₂ / W होता है; यदि W = 0 हो (अर्थात् Q₁ = Q₂), तो β → ∞ (अनंत) होगा।\nचरण 2: रेफ्रिजरेटर में चक्रीय प्रक्रम में कार्य करने वाले कार्यकारी पदार्थ को प्रशीतक (Refrigerant) कहते हैं।\nअतः सही उत्तर विकल्प 2 है।"
+      },
+      "english": {
+        "question_text": "What would be the Coefficient of Performance (β) of a hypothetical 'perfect refrigerator' that transfers heat from cold to hot without external work (W = 0), and what is the working substance of a refrigerator called?",
+        "options": [
+          "β = 0; Coolant",
+          "β → ∞ (infinity); Refrigerant",
+          "β = 1; Fuel",
+          "β = −1; Lubricant"
+        ],
+        "solution_text": "Step 1: Since β = Q₂ / W, if W = 0 (so Q₁ = Q₂), then β → ∞.\nStep 2: The working substance operating in a cyclic process inside a refrigerator is called a Refrigerant.\nTherefore, Option 2 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक रेफ्रिजरेटर प्रति चक्र ठंडे भंडार से 1,000 J ऊष्मा अवशोषित करता है और गर्म वातावरण को 1,200 J ऊष्मा अस्वीकृत करता है। कंप्रेसर द्वारा किया गया कार्य (W) और निष्पादन गुणांक (β) कितना होगा?",
+        "options": [
+          "W = 200 J और β = 5",
+          "W = 200 J और β = 6",
+          "W = 2,200 J और β = 5",
+          "W = 1,000 J और β = 1.2"
+        ],
+        "solution_text": "चरण 1: किया गया कार्य W = Q₁ − Q₂ = 1,200 − 1,000 = 200 J।\nचरण 2: निष्पादन गुणांक β = Q₂ / W = 1,000 / 200 = 5। (अथवा 1/β = Q₁/Q₂ − 1 = 1.2 − 1 = 0.2 ⇒ β = 5)।\nअतः सही उत्तर विकल्प 1 है।"
+      },
+      "english": {
+        "question_text": "A refrigerator extracts 1,000 J of heat per cycle from the cold chamber and rejects 1,200 J to the warm atmosphere. Find the compressor work (W) and Coefficient of Performance (β).",
+        "options": [
+          "W = 200 J and β = 5",
+          "W = 200 J and β = 6",
+          "W = 2,200 J and β = 5",
+          "W = 1,000 J and β = 1.2"
+        ],
+        "solution_text": "Step 1: Compressor work W = Q₁ − Q₂ = 1,200 − 1,000 = 200 J.\nStep 2: COP β = Q₂ / W = 1,000 / 200 = 5.\nTherefore, Option 1 is correct."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक आदर्श रेफ्रिजरेटर 260 K के ठंडे कक्ष और 300 K के गर्म परिवेश के बीच कार्य करता है। इसका निष्पादन गुणांक (COP, β) कितना होगा?",
+        "options": [
+          "7.5",
+          "5.5",
+          "4.0",
+          "6.5"
+        ],
+        "solution_text": "चरण 1: आदर्श (कार्नो) रेफ्रिजरेटर का निष्पादन गुणांक: β = T₂ / (T₁ − T₂)।\nचरण 2: β = 260 / (300 − 260) = 260 / 40 = 6.5।\nअतः सही उत्तर विकल्प 4 है।"
+      },
+      "english": {
+        "question_text": "An ideal refrigerator operates between a cold reservoir at 260 K and warm surroundings at 300 K. Calculate its Coefficient of Performance (β).",
+        "options": [
+          "7.5",
+          "5.5",
+          "4.0",
+          "6.5"
+        ],
+        "solution_text": "Step 1: Ideal refrigerator COP: β = T₂ / (T₁ − T₂).\nStep 2: β = 260 / (300 − 260) = 260 / 40 = 6.5.\nTherefore, Option 4 is correct."
+      },
+      "option_images": null
+    }
+  ]
+}
