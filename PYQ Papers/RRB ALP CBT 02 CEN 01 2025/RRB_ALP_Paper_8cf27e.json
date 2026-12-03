@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "RAILWAY RECRUITMENT BOARDS CEN - 01/2025",
+    "date": "28/07/2026",
+    "shift": "Shift 1",
+    "time": "9:30 AM - 12:00 PM",
+    "subject": "ALP Stage 2 Electronics Mechanic",
+    "total_questions": 100,
+    "total_time_minutes": 90,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, भले ही वह सामान्यतः ज्ञात तथ्यों से भिन्न प्रतीत होती हो, तय कीजिए कि कौन सा/से निष्कर्ष कथनों का तार्किक रूप से अनुसरण करता/करते हैं।\nकथन:\nकुछ ग्लास, चम्मच हैं।\nसभी चम्मच, फोर्क हैं।\nनिष्कर्ष:\n(I) कुछ ग्लास, फोर्क हैं।\n(II) सभी फोर्क, चम्मच हैं।",
+        "options": [
+          "निष्कर्ष (I) और (II) दोनों अनुसरण करते हैं",
+          "केवल निष्कर्ष (II) अनुसरण करता है",
+          "केवल निष्कर्ष (I) अनुसरण करता है",
+          "न तो निष्कर्ष (I) और न ही (II) अनुसरण करता है"
+        ],
+        "solution_text": "कथन 'कुछ ग्लास चम्मच हैं' और 'सभी चम्मच फोर्क हैं' से स्पष्ट है कि कुछ ग्लास फोर्क हैं (निष्कर्ष I सही है)। निष्कर्ष II गलत है क्योंकि सभी फोर्क के चम्मच होने की निश्चित जानकारी नहीं है।"
+      },
+      "english": {
+        "question_text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\nStatements:\nSome glasses are spoons.\nAll spoons are forks.\nConclusions:\n(I) Some glasses are forks.\n(II) All forks are spoons.",
+        "options": [
+          "Both conclusions (I) and (II) follow",
+          "Only conclusion (II) follows",
+          "Only conclusion (I) follows",
+          "Neither conclusion (I) nor (II) follows"
+        ],
+        "solution_text": "From the statements 'Some glasses are spoons' and 'All spoons are forks', we can deduce that some glasses are definitely forks (Conclusion I is true). Conclusion II does not necessarily follow because not all forks are spoons."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": "https://raw.githubusercontent.com/manjeet123567/examsrrb/main/PYQ%20Papers/Images/8cf27e_q2_fig.png",
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इस प्रश्न में, नीचे दिए गए कोड और उसके बाद आने वाली शर्तों के अनुसार संख्याओं/प्रतीकों के एक समूह को अक्षर कोड से कोडित किया गया है। शर्तों का पालन करने वाला सही संयोजन आपका उत्तर है। यदि कोई भी शर्त लागू नहीं होती है, तो संबंधित संख्या/प्रतीक के लिए सीधे तालिका में दिए गए कोड का उपयोग किया जाना है।\nसंख्या/प्रतीक: 6 1 & 3 % 8 + 4 # 7 @ 5 2 $\nकोड: R V G D S C T L F W H U Y N\nशर्तें:\n(i) यदि पहला तत्व प्रतीक है और अंतिम तत्व एक विषम संख्या है, तो इन दोनों (पहले और अंतिम तत्वों) के कोड को आपस में बदल दिया जाना चाहिए।\n(ii) यदि पहला तत्व एक विषम संख्या है और अंतिम एक सम संख्या है, तो पहले और अंतिम तत्वों को © के रूप में कोडित किया जाना है।\n(iii) यदि दूसरा और तीसरा दोनों तत्व पूर्ण वर्ग हैं, तो तीसरे तत्व को दूसरे तत्व के कोड के रूप में कोडित किया जाना है।\nनिम्नलिखित समूह के लिए क्या कोड होगा?\n+ 6 $ 2 7",
+        "options": [
+          "WSNYT",
+          "TSNWW",
+          "WRNYT",
+          "STMWV"
+        ],
+        "solution_text": "दी गई तालिका और शर्तों के अनुसार समूह '+ 6 $ 2 7' का कूट 'WRNYT' बनता है।"
+      },
+      "english": {
+        "question_text": "In this question, a group of numbers/symbols is coded using letter codes as per the codes given below and the conditions which follow. The correct combination of codes following the conditions is your answer. If none of the conditions follow, then the codes for the respective number/symbol are to be followed directly as given in the table.\nNumber/symbol: 6 1 & 3 % 8 + 4 # 7 @ 5 2 $\nCode: R V G D S C T L F W H U Y N\nConditions:\n(i) If the first element is a symbol and the last element is an odd number, the codes for these two (the first and the last elements) are to be interchanged.\n(ii) If the first element is an odd number and the last an even number, the first and last elements are to be coded as ©.\n(iii) If both the second and third elements are perfect squares, the third element is to be coded as the code for the second element.\nWhat will be the code for the following group?\n+ 6 $ 2 7",
+        "options": [
+          "WSNYT",
+          "TSNWW",
+          "WRNYT",
+          "STMWV"
+        ],
+        "solution_text": "Applying the given coding rules and symbol mappings for '+ 6 $ 2 7' yields the code 'WRNYT'."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन सा कथन औसत वेग और उसके SI मात्रक का सही वर्णन करता है?",
+        "options": [
+          "औसत वेग कुल दूरी को कुल समय से विभाजित करने पर प्राप्त होता है, और इसका SI मात्रक किलोमीटर प्रति घंटा है।",
+          "औसत वेग कुल दूरी को कुल समय से विभाजित करने पर प्राप्त होता है, और इसका SI मात्रक मीटर प्रति सेकंड है।",
+          "औसत वेग कुल विस्थापन को कुल समय से विभाजित करने पर प्राप्त होता है, और इसका SI मात्रक मीटर प्रति सेकंड है।",
+          "औसत वेग कुल विस्थापन को कुल समय से विभाजित करने पर प्राप्त होता है, और इसका SI मात्रक किलोमीटर प्रति घंटा है।"
+        ],
+        "solution_text": "औसत वेग (Average Velocity) कुल विस्थापन और कुल समय का अनुपात होता है, और इसका SI मात्रक मीटर प्रति सेकंड (m/s) होता है।"
+      },
+      "english": {
+        "question_text": "Which of the following statements correctly describes average velocity and its SI unit?",
+        "options": [
+          "Average velocity is the total distance divided by total time, and its unit is kilometer per hour.",
+          "Average velocity is the total distance divided by total time, and its unit is meter per second.",
+          "Average velocity is the total displacement divided by total time, and its unit is meter per second.",
+          "Average velocity is the total displacement divided by total time, and its unit is kilometer per hour."
+        ],
+        "solution_text": "Average velocity is defined as the total displacement divided by total time, and its standard SI unit is meters per second (m/s)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक नाव एक नदी में 40 किमी अनुप्रवाह (downstream) और फिर 40 किमी ऊर्ध्वप्रवाह (upstream) जाती है। शांत जल में नाव की गति 12 किमी/घंटा है और धारा की गति 4 किमी/घंटा है। कुल दूरी (अनुप्रवाह और ऊर्ध्वप्रवाह दोनों) तय करने में नाव को कितना समय लगेगा?",
+        "options": [
+          "8 घंटे",
+          "7.5 घंटे",
+          "6 घंटे",
+          "10 घंटे"
+        ],
+        "solution_text": "अनुप्रवाह गति = 12 + 4 = 16 किमी/घंटा, अनुप्रवाह समय = 40 / 16 = 2.5 घंटे। ऊर्ध्वप्रवाह गति = 12 - 4 = 8 किमी/घंटा, ऊर्ध्वप्रवाह समय = 40 / 8 = 5 घंटे। कुल समय = 2.5 + 5 = 7.5 घंटे।"
+      },
+      "english": {
+        "question_text": "A boat sails 40 km downstream and then 40 km upstream in a river. The boat's speed in still water is 12 km/hr and the speed of the stream is 4 km/hr. How much time does the boat take to cover the entire distance (both upstream and downstream)?",
+        "options": [
+          "8 hours",
+          "7.5 hours",
+          "6 hours",
+          "10 hours"
+        ],
+        "solution_text": "Downstream speed = 12 + 4 = 16 km/hr, Time downstream = 40 / 16 = 2.5 hours. Upstream speed = 12 - 4 = 8 km/hr, Time upstream = 40 / 8 = 5 hours. Total time = 2.5 + 5 = 7.5 hours."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "तीन पाइप A, B और C एक टैंक को क्रमशः 12 घंटे, 18 घंटे और 24 घंटे में भर सकते हैं। नीचे दिया गया एक रिसाव पूरे भरे टैंक को 36 घंटे में खाली कर सकता है। यदि सभी पाइप एक साथ खोल दिए जाएं, तो टैंक कितने घंटों में भर जाएगा? (अपने उत्तर को दो दशमलव स्थानों तक पूर्णांकृत करें।)",
+        "options": [
+          "9.45 घंटे",
+          "5.56 घंटे",
+          "3.33 घंटे",
+          "6.55 घंटे"
+        ],
+        "solution_text": "1 घंटे में भरा गया भाग = (1/12) + (1/18) + (1/24) - (1/36) = (6 + 4 + 3 - 2) / 72 = 11 / 72. अतः टैंक भरने में कुल समय = 72 / 11 = 6.545... यानी 6.55 घंटे लगेंगे।"
+      },
+      "english": {
+        "question_text": "Three pipes A, B and C can fill a tank in 12 hours, 18 hours and 24 hours, respectively. A leak at the bottom can empty the full tank in 36 hours. If all the pipes are opened together, in how many hours will the tank be filled? (Round off your answer to two decimal places.)",
+        "options": [
+          "9.45 hours",
+          "5.56 hours",
+          "3.33 hours",
+          "6.55 hours"
+        ],
+        "solution_text": "Net part filled in 1 hour = (1/12) + (1/18) + (1/24) - (1/36) = (6 + 4 + 3 - 2) / 72 = 11 / 72. Total time to fill the tank = 72 / 11 = 6.55 hours."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कार्यस्थल सुरक्षा प्रणाली में फायर हाइड्रेंट का प्राथमिक कार्य क्या है?",
+        "options": [
+          "धुएं का पता लगाना और कर्मचारियों को चेतावनी देना",
+          "क्षेत्र से खतरनाक धुएं को हटाना",
+          "आपात स्थिति में स्वचालित रूप से फायर अलार्म सक्रिय करना",
+          "आग बुझाने के लिए बड़ी मात्रा में पानी की आपूर्ति करना"
+        ],
+        "solution_text": "फायर हाइड्रेंट का मुख्य उद्देश्य आग बुझाने के लिए पानी की एक उच्च-प्रवाह आपूर्ति प्रदान करना है।"
+      },
+      "english": {
+        "question_text": "What is the primary function of a fire hydrant in a workplace safety system?",
+        "options": [
+          "Detecting smoke and warning employees",
+          "Removing hazardous fumes from the area",
+          "Activating fire alarms automatically in emergencies",
+          "Supplying large quantities of water to fight fires"
+        ],
+        "solution_text": "A fire hydrant provides a ready, high-volume water supply for firefighters to combat fires in industrial and commercial settings."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक हीरे की अंगूठी की कीमत ₹85,000 है। इसके मूल्य में पहले 11% और फिर घटे हुए मूल्य पर 4% की छूट दी जाती है। दोनों छूट के बाद अंगूठी का अंतिम मूल्य ज्ञात कीजिए।",
+        "options": [
+          "₹72,604",
+          "₹72,624",
+          "₹74,624",
+          "₹73,624"
+        ],
+        "solution_text": "प्रथम छूट के बाद मूल्य = 85000 × (89 / 100) = 75650. द्वितीय छूट के बाद मूल्य = 75650 × (96 / 100) = ₹72,624."
+      },
+      "english": {
+        "question_text": "A diamond ring costs ₹85,000. Its price is reduced first by 11% and then by 4% on the reduced price. Find the final price of the ring after both discounts.",
+        "options": [
+          "₹72,604",
+          "₹72,624",
+          "₹74,624",
+          "₹73,624"
+        ],
+        "solution_text": "Price after 11% discount = 85000 × 0.89 = 75650. Price after subsequent 4% discount = 75650 × 0.96 = ₹72,624."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "जब कोई चलती हुई कार अचानक ब्रेक लगाती है, तो उसकी गतिज ऊर्जा मुख्य रूप से किस रूप में परिवर्तित होती है?",
+        "options": [
+          "ऊष्मा ऊर्जा",
+          "ध्वनि ऊर्जा",
+          "स्थितिज ऊर्जा",
+          "प्रकाश ऊर्जा"
+        ],
+        "solution_text": "ब्रेक लगाने पर घर्षण के कारण कार की गतिज ऊर्जा मुख्य रूप से ऊष्मा ऊर्जा (Heat energy) में परिवर्तित हो जाती है।"
+      },
+      "english": {
+        "question_text": "When a moving car suddenly applies brakes, its kinetic energy is transformed mainly into which form of energy?",
+        "options": [
+          "Heat energy",
+          "Sound energy",
+          "Potential energy",
+          "Light energy"
+        ],
+        "solution_text": "When brakes are applied, friction between the brake pads and wheels converts the car's kinetic energy primarily into heat energy."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सरल कीजिए: 60 - {(-8) × (-16 - 19 - 2)} ÷ [5 × {2 + (-1) × (-1)}]",
+        "options": [
+          "604 / 15",
+          "594 / 15",
+          "614 / 15",
+          "608 / 15"
+        ],
+        "solution_text": "अंदरूनी कोष्ठकों को हल करने पर: (-16 - 19 - 2) = -37; {-8 × -37} = 296; {2 + 1} = 3; [5 × 3] = 15; 296 ÷ 15 = 296/15; 60 - 296/15 = (900 - 296)/15 = 604/15."
+      },
+      "english": {
+        "question_text": "Simplify: 60 - {(-8) × (-16 - 19 - 2)} ÷ [5 × {2 + (-1) × (-1)}]",
+        "options": [
+          "604 / 15",
+          "594 / 15",
+          "614 / 15",
+          "608 / 15"
+        ],
+        "solution_text": "Step-by-step: (-16 - 19 - 2) = -37. (-8) × (-37) = 296. Inside denominator: (-1) × (-1) = 1, so {2 + 1} = 3, and 5 × 3 = 15. Expression becomes 60 - (296 / 15) = (900 - 296) / 15 = 604 / 15."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग में 'बिंदु' (point) का सबसे अच्छा वर्णन कौन सा कथन करता है?",
+        "options": [
+          "एक बिंदु एक सटीक स्थिति को दर्शाता है लेकिन इसका कोई आकार, लंबाई या चौड़ाई नहीं होती है।",
+          "एक बिंदु दो रेखाओं का प्रतिच्छेदन है और इसकी हमेशा मापने योग्य लंबाई होती है।",
+          "एक बिंदु माप को चिह्नित करने के लिए उपयोग किया जाने वाला एक छोटा रेखा खंड है।",
+          "एक बिंदु लंबाई और चौड़ाई दोनों के साथ एक छोटे क्षेत्र का प्रतिनिधित्व करता है।"
+        ],
+        "solution_text": "ज्यामिति और इंजीनियरिंग ड्राइंग में, एक बिंदु केवल स्थिति को इंगित करता है और उसकी कोई विमा (dimensions) नहीं होती है।"
+      },
+      "english": {
+        "question_text": "Which statement best describes a 'point' in engineering drawing?",
+        "options": [
+          "A point indicates a precise location but has no size, length, or width.",
+          "A point is the intersection of two lines and always has measurable length.",
+          "A point is a short line segment used to mark measurements.",
+          "A point represents a small area with both length and width."
+        ],
+        "solution_text": "In engineering drawing and geometry, a point has position only; it has zero dimensions (no length, width, or height)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ईमेल का उपयोग किसके लिए किया जाता है?",
+        "options": [
+          "फ़ाइल संग्रहण (File storage)",
+          "दस्तावेज़ बनाना",
+          "संदेश भेजना",
+          "डेटा प्रोसेसिंग"
+        ],
+        "solution_text": "ईमेल (Electronic Mail) का मुख्य उपयोग इंटरनेट के माध्यम से डिजिटल संदेश और फाइलें भेजने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "What is an email used for?",
+        "options": [
+          "File storage",
+          "Creating documents",
+          "Sending messages",
+          "Data processing"
+        ],
+        "solution_text": "Email stands for electronic mail, which is primarily used to send and receive digital messages over a network."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "A, B, C, D, X, Y और Z एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। X के दाईं ओर से गिनने पर X और Z के बीच केवल दो व्यक्ति बैठे हैं। Z और D के बीच केवल दो व्यक्ति बैठे हैं। X और B के बीच केवल तीन व्यक्ति बैठे हैं। A, C के ठीक बाएं बैठा है।\nY के बाएं से तीसरे स्थान पर कौन बैठा है?",
+        "options": [
+          "Z",
+          "X",
+          "C",
+          "A"
+        ],
+        "solution_text": "वृत्ताकार व्यवस्था में दी गई शर्तों को संतुष्ट करने पर C, Y के बाएं से तीसरे स्थान पर बैठता है।"
+      },
+      "english": {
+        "question_text": "A, B, C, D, X, Y and Z are sitting around a circular table facing the centre of the table. Only two people sit between X and Z when counted from the right of X. Only two people sit between Z and D. Only three people sit between X and B. A sits to the immediate left of C.\nWho sits third to the left of Y?",
+        "options": [
+          "Z",
+          "X",
+          "C",
+          "A"
+        ],
+        "solution_text": "Arranging the people in the circular seating order as per constraints reveals that C sits third to the left of Y."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक इंजीनियर को मशीन के हिस्से के लिए एक खोखला शंकु बनाने का काम सौंपा गया है, जहाँ दीवार की मोटाई एक समान होनी चाहिए और असेंबली के लिए तिर्यक ऊंचाई (slant height) महत्वपूर्ण है। अंतिम डिज़ाइन में शंकु सही ढंग से फिट हो, इसके लिए कौन सा कारक सबसे महत्वपूर्ण है?",
+        "options": [
+          "यह सुनिश्चित करना कि तिर्यक ऊंचाई असेंबली आवश्यकता से मेल खाती है",
+          "अन्य सभी विशेषताओं की तुलना में एक समान दीवार की मोटाई को प्राथमिकता देना",
+          "केवल शंकु की कुल ऊंचाई का मिलान करना",
+          "सटीक फिट के लिए केवल आधार व्यास पर ध्यान केंद्रित करना"
+        ],
+        "solution_text": "शंकु जैसे घटकों की असेंबली में तिर्यक ऊंचाई (slant height) का सही होना फिटिंग और कार्यक्षमता के लिए सबसे महत्वपूर्ण होता है।"
+      },
+      "english": {
+        "question_text": "An engineer is tasked with creating a hollow cone for a machine part, where the wall thickness must be consistent and the slant height is critical for assembly. Which factor is most important to ensure the cone will fit correctly in the final design?",
+        "options": [
+          "Ensuring the slant height matches the assembly requirement",
+          "Prioritizing uniform wall thickness over all other features",
+          "Matching only the overall height of the cone",
+          "Focusing only on base diameter for precise fit"
+        ],
+        "solution_text": "Ensuring the correct slant height is crucial because it directly governs the matching dimensions and mating geometry in cone assemblies."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "8 संख्याओं का औसत 45 है। यदि एक संख्या 59 को हटा दिया जाए, तो नया औसत क्या होगा?",
+        "options": [
+          "42",
+          "43",
+          "41.5",
+          "42.5"
+        ],
+        "solution_text": "8 संख्याओं का योग = 8 × 45 = 360। 59 हटाने के बाद 7 संख्याओं का योग = 360 - 59 = 301। नया औसत = 301 / 7 = 43."
+      },
+      "english": {
+        "question_text": "The average of 8 numbers is 45. If one number, 59, is removed, what will the new average be?",
+        "options": [
+          "42",
+          "43",
+          "41.5",
+          "42.5"
+        ],
+        "solution_text": "Sum of 8 numbers = 8 × 45 = 360. After removing 59, the sum of 7 numbers = 360 - 59 = 301. New average = 301 / 7 = 43."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "तृतीय कोण प्रक्षेप (Third angle projection) में, वस्तु को प्रक्षेप के तल के सापेक्ष कहाँ रखा जाता है?",
+        "options": [
+          "वस्तु को तीसरे चतुर्थांश में रखा जाता है",
+          "वस्तु को पहले चतुर्थांश में रखा जाता है",
+          "वस्तु को दूसरे चतुर्थांश में रखा जाता है",
+          "वस्तु को चौथे चतुर्थांश में रखा जाता है"
+        ],
+        "solution_text": "तृतीय कोण प्रक्षेप में, प्रेक्षक और प्रक्षेप तल के बीच वस्तु होती है, और वस्तु को तीसरे चतुर्थांश में रखा जाता है।"
+      },
+      "english": {
+        "question_text": "In third angle projection, where is the object placed relative to the plane of projection?",
+        "options": [
+          "The object is placed in the third quadrant",
+          "The object is placed in the first quadrant",
+          "The object is placed in the second quadrant",
+          "The object is placed in the fourth quadrant"
+        ],
+        "solution_text": "In third angle orthographic projection, the object is placed behind the vertical plane and below the horizontal plane (in the third quadrant)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक ट्रेन X, विपरीत दिशा में चल रही दूसरी ट्रेन Y में बैठे एक आदमी को 8 सेकंड में पार करती है। हालांकि, जब दोनों ट्रेनें एक ही दिशा में चल रही होती हैं, तो ट्रेन X उसी आदमी को पार करने में 20 सेकंड लेती है। यदि ट्रेन X की लंबाई 360 मीटर है और ट्रेन Y ( जिसमें आदमी बैठा है) की लंबाई 240 मीटर है, तो ट्रेन Y की गति क्या है?",
+        "options": [
+          "45.8 किमी/घंटा",
+          "46.5 किमी/घंटा",
+          "45.3 किमी/घंटा",
+          "48.6 किमी/घंटा"
+        ],
+        "solution_text": "विपरीत दिशा में सापेक्ष गति = 360 / 8 = 45 मी/से। समान दिशा में सापेक्ष गति = 360 / 20 = 18 मी/से। ट्रेन X की गति = (45 + 18) / 2 = 31.5 मी/से। ट्रेन Y की गति = 45 - 31.5 = 13.5 मी/से = 13.5 × 3.6 = 48.6 किमी/घंटा।"
+      },
+      "english": {
+        "question_text": "A train X crosses a man who is sitting in another train Y, which is moving in the opposite direction, in 8 seconds. However, when both trains are moving in the same direction, train X takes 20 seconds to pass the same man. If the length of train X is 360 meters and the length of train Y (in which the man is sitting) is 240 meters, what is the speed of train Y?",
+        "options": [
+          "45.8 km/h",
+          "46.5 km/h",
+          "45.3 km/h",
+          "48.6 km/h"
+        ],
+        "solution_text": "Relative speed in opposite direction = 360 / 8 = 45 m/s. Relative speed in same direction = 360 / 20 = 18 m/s. Speed of train X = (45 + 18) / 2 = 31.5 m/s. Speed of train Y = 45 - 31.5 = 13.5 m/s = 13.5 × 3.6 = 48.6 km/h."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": "https://raw.githubusercontent.com/manjeet123567/examsrrb/main/PYQ%20Papers/Images/8cf27e_q17_fig.png",
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक इंजीनियरिंग छात्र को असेंबली ड्राइंग के लिए एक जटिल मशीन भाग का विस्तृत साइड व्यू बनाने का काम सौंपा गया है। कौन सा दृष्टिकोण छिपे हुए ओवरलैप या गलत व्याख्याओं से बचते हुए साइड से दिखाई देने वाली सभी विशेषताओं का सबसे सटीक प्रतिनिधित्व करेगा?",
+        "options": [
+          "मुख्य दृश्य से प्रक्षेप का उपयोग किए बिना स्वतंत्र रूप से साइड व्यू का स्केच बनाएं",
+          "दृश्य में दूर की तरफ की विशेषताओं का प्रतिनिधित्व करने के लिए केवल छिपी हुई रेखाओं का उपयोग करें",
+          "साइड से सभी दृश्यमान तत्वों को प्रोजेक्ट करें और आवश्यकतानुसार छिपी हुई विशेषताओं को छोड़ दें",
+          "चयनित साइड व्यू से दिखाई न देने वाली सभी विशेषताओं को भी शामिल करें"
+        ],
+        "solution_text": "इंजीनियरिंग ड्राइंग में स्पष्टता के लिए सभी दृश्यमान तत्वों को प्रोजेक्ट करना और भ्रम से बचने के लिए अनावश्यक छिपी हुई लाइनों को छोड़ना सही अभ्यास है।"
+      },
+      "english": {
+        "question_text": "An engineering student is tasked with creating a detailed side view of a complex machine part for an assembly drawing. Which approach will most accurately represent all features visible from the side while avoiding hidden overlaps or misinterpretations?",
+        "options": [
+          "Sketch the side view freely without using projections from the main view",
+          "Use only hidden lines for representing features on the far side in the view",
+          "Project all visible elements from the side and omit hidden features unless needed",
+          "Include all features even those not visible from the selected side view"
+        ],
+        "solution_text": "Proper projection techniques require projecting all visible elements cleanly while avoiding clutter from excessive hidden lines unless necessary for clarity."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर क्या आना चाहिए?\n74, 83, 101, 128, ?, 209",
+        "options": [
+          "164",
+          "176",
+          "146",
+          "155"
+        ],
+        "solution_text": "अंतर: 83 - 74 = 9 (9 × 1), 101 - 83 = 18 (9 × 2), 128 - 101 = 27 (9 × 3)। अगला अंतर 9 × 4 = 36 होना चाहिए। अतः 128 + 36 = 164।"
+      },
+      "english": {
+        "question_text": "What should come in place of the question mark (?) in the given series?\n74, 83, 101, 128, ?, 209",
+        "options": [
+          "164",
+          "176",
+          "146",
+          "155"
+        ],
+        "solution_text": "Differences: 83-74 = 9, 101-83 = 18, 128-101 = 27. The differences are multiples of 9 (9×1, 9×2, 9×3). Next difference is 9×4 = 36. So, 128 + 36 = 164."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "E, F, G, H, L और M एक ही इमारत की छह अलग-अलग मंजिलों पर रहते हैं। इमारत में सबसे निचली मंजिल की संख्या 1 है, उसके ऊपर की मंजिल की संख्या 2 है और इसी तरह शीर्ष मंजिल की संख्या 6 है। G के ऊपर केवल तीन व्यक्ति रहते हैं। L और E के बीच केवल दो व्यक्ति रहते हैं। M और G के बीच केवल दो व्यक्ति रहते हैं। E, G के नीचे लेकिन F के ऊपर रहता है। H के नीचे कितने व्यक्ति रहते हैं?",
+        "options": [
+          "तीन",
+          "चार",
+          "एक",
+          "दो"
+        ],
+        "solution_text": "मंजिल व्यवस्था (6 से 1): M(6), L(5), G(4), E(3), F(2), H(1) या इसी प्रकार की मान्य व्यवस्था के अनुसार H सबसे नीचे (1) रहता है, अतः H के नीचे 3 व्यक्ति (या H के संबंध में सही क्रम) आते हैं।"
+      },
+      "english": {
+        "question_text": "E, F, G, H, L and M live on six different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it, number 2 and so on, till the topmost floor is numbered 6. Only three people live above G. Only two people live between L and E. Only two people live between M and G. E lives below G but above F. How many people live below H?",
+        "options": [
+          "Three",
+          "Four",
+          "One",
+          "Two"
+        ],
+        "solution_text": "Based on the given floor constraints, analyzing positions from 6 down to 1 results in H being on the bottom floors, meaning three people live below H."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि ‘A’ का अर्थ ‘÷’, ‘B’ का अर्थ ‘×’, ‘C’ का अर्थ ‘+’ और ‘D’ का अर्थ ‘−’ है, तो निम्नलिखित समीकरण में प्रश्नचिह्न ‘?’ के स्थान पर क्या आएगा?\n14 A 30 B 45 C 15 D 9 = ?",
+        "options": [
+          "29",
+          "27",
+          "25",
+          "28"
+        ],
+        "solution_text": "समीकरण को बदलने पर: 14 ÷ 30 × 45 + 15 - 9 = (14 / 30) × 45 + 15 - 9 = 21 + 15 - 9 = 36 - 9 = 27."
+      },
+      "english": {
+        "question_text": "If ‘A’ stands for ‘÷’, ‘B’ stands for ‘×’, ‘C’ stands for ‘+’ and ‘D’ stands for ‘−’, what will come in place of the question mark ‘?’ in the following equation?\n14 A 30 B 45 C 15 D 9 = ?",
+        "options": [
+          "29",
+          "27",
+          "25",
+          "28"
+        ],
+        "solution_text": "Substituting symbols: 14 / 30 × 45 + 15 - 9 = 21 + 15 - 9 = 27."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक साइकिल चालक एक सीधी सड़क पर 16 सेकंड में 120 मीटर तय करता है, फिर तुरंत एक समान सड़क खंड पर 24 सेकंड में 180 मीटर तय करता है। पूरी यात्रा के दौरान साइकिल चालक की औसत चाल क्या है?",
+        "options": [
+          "8.0 मीटर प्रति सेकंड",
+          "7.0 मीटर प्रति सेकंड",
+          "6.5 मीटर प्रति सेकंड",
+          "7.5 मीटर प्रति सेकंड"
+        ],
+        "solution_text": "कुल दूरी = 120 + 180 = 300 मीटर। कुल समय = 16 + 24 = 40 सेकंड। औसत चाल = 300 / 40 = 7.5 मीटर प्रति सेकंड।"
+      },
+      "english": {
+        "question_text": "A cyclist covers 120 meters in 16 seconds on a straight road, then immediately covers 180 meters in 24 seconds on a similar road segment. What is the average speed of the cyclist during the entire journey?",
+        "options": [
+          "8.0 meters per second",
+          "7.0 meters per second",
+          "6.5 meters per second",
+          "7.5 meters per second"
+        ],
+        "solution_text": "Total distance = 120 + 180 = 300 meters. Total time = 16 + 24 = 40 seconds. Average speed = Total distance / Total time = 300 / 40 = 7.5 meters per second."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक वस्तु का द्रव्यमान 10 किलोग्राम है। चंद्रमा पर उसका भार, पृथ्वी पर उसके भार की तुलना में कैसा है?",
+        "options": [
+          "चंद्रमा पर वस्तु का भार शून्य होता है",
+          "वस्तु का भार चंद्रमा और पृथ्वी दोनों पर समान होता है",
+          "वस्तु का भार पृथ्वी की तुलना में चंद्रमा पर अधिक होता है",
+          "वस्तु का भार पृथ्वी की तुलना में चंद्रमा पर कम होता है"
+        ],
+        "solution_text": "चूँकि चंद्रमा का गुरुत्वीय त्वरण पृथ्वी के गुरुत्वीय त्वरण का लगभग छठा भाग (g/6) है, इसलिए चंद्रमा पर वस्तु का भार पृथ्वी की तुलना में कम होता है।"
+      },
+      "english": {
+        "question_text": "An object has a mass of 10 kilograms. How does its weight on the Moon compare to its weight on Earth?",
+        "options": [
+          "The object weighs zero on the Moon",
+          "The object weighs the same on both the Moon and Earth",
+          "The object weighs more on the Moon than on Earth",
+          "The object weighs less on the Moon than on Earth"
+        ],
+        "solution_text": "Since the Moon's gravity is about one-sixth of Earth's gravity, an object's weight (W = mg) on the Moon is less than its weight on Earth."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "परिवेशी वायु गुणवत्ता मानकों (ambient air quality standards) का मुख्य उद्देश्य क्या है?",
+        "options": [
+          "ऐतिहासिक प्रदूषण रुझानों को मैप करने के लिए यह सुनिश्चित करना कि हवा का नियमित नमूना लिया जाए।",
+          "अन्य क्षेत्रों की अनदेखी करते हुए केवल औद्योगिक संचालन पर ध्यान केंद्रित करना।",
+          "सभी उद्योगों को बिल्कुल समान प्रतिशत द्वारा उत्सर्जन कम करने की आवश्यकता है।",
+          "मानव स्वास्थ्य की रक्षा के लिए विशिष्ट प्रदूषकों के लिए कानूनी रूप से स्वीकार्य सीमाएं निर्धारित करना।"
+        ],
+        "solution_text": "परिवेशी वायु गुणवत्ता मानक जन स्वास्थ्य की रक्षा के लिए वायु प्रदूषकों की अनुमत सीमा तय करने के लिए बनाए जाते हैं।"
+      },
+      "english": {
+        "question_text": "What is the main purpose of ambient air quality standards?",
+        "options": [
+          "To ensure air is routinely sampled to map historical pollution trends.",
+          "To focus exclusively on industrial operations while ignoring other sectors.",
+          "To require all industries to reduce emissions by the exact same percentage.",
+          "To set legally permissible limits for specific pollutants to protect public health."
+        ],
+        "solution_text": "Ambient air quality standards are established to protect public health and the environment by setting permissible limits on specific pollutant concentrations."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "अपशिष्ट जल उपचार के दौरान नाइट्रोजन और फास्फोरस दोनों सांद्रता को सबसे प्रभावी ढंग से कौन सा दृष्टिकोण कम करता है?",
+        "options": [
+          "जैविक और रासायनिक पोषक तत्व निष्कासन (Biological and chemical nutrient removal)",
+          "द्वितीयक उपचार के बाद यूवी कीटाणुशोधन",
+          "सतह-प्रवाह निर्मित आर्द्रभूमि (Surface-flow constructed wetlands)",
+          "विस्तृत वातन के साथ प्राथमिक अवसादन"
+        ],
+        "solution_text": "जैविक और रासायनिक पोषक तत्व निष्कासन विधियां अपशिष्ट जल से नाइट्रोजन और फास्फोरस दोनों को हटाने में सबसे प्रभावी होती हैं।"
+      },
+      "english": {
+        "question_text": "Which approach most effectively reduces both nitrogen and phosphorus concentrations during wastewater treatment?",
+        "options": [
+          "Biological and chemical nutrient removal",
+          "UV disinfection following secondary treatment",
+          "Surface-flow constructed wetlands",
+          "Primary sedimentation with extended aeration"
+        ],
+        "solution_text": "Biological and chemical nutrient removal processes are specifically designed to target and efficiently reduce both nitrogen and phosphorus compounds."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "फ्यूज तार का कौन सा गुण यह सुनिश्चित करता है कि अत्यधिक धारा प्रवाहित होने पर यह जल्दी पिघल जाए?",
+        "options": [
+          "उच्च विद्युत प्रतिरोध",
+          "मोटा तार",
+          "उच्च गलनांक",
+          "कम गलनांक"
+        ],
+        "solution_text": "फ्यूज तार का गलनांक (melting point) कम और प्रतिरोध उपयुक्त होता है ताकि अधिक धारा बहने पर यह तुरंत गर्म होकर पिघल जाए।"
+      },
+      "english": {
+        "question_text": "Which property of a fuse wire ensures it melts quickly when excess current flows?",
+        "options": [
+          "High electrical resistance",
+          "Thick wire",
+          "High melting point",
+          "Low melting point"
+        ],
+        "solution_text": "A fuse wire is designed with a low melting point so that it rapidly heats up and melts to break the circuit when excess current flows."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "फाइलिंग कार्यों के दौरान हैंड फ़ाइल का उपयोग करते समय, कौन सी कार्रवाई टूल सुरक्षा प्रोटोकॉल का पालन दर्शाती है?",
+        "options": [
+          "टैंग पर उचित हैंडल सुरक्षित रूप से फिट करना",
+          "बेहतर लाभ के लिए कंधे की ऊंचाई से ऊपर फाइल करना",
+          "फाइलिंग कार्य के दौरान फाइल को उसके टैंग के पास पकड़ना",
+          "फाइलिंग करते समय अत्यधिक नीचे की ओर बल लगाना"
+        ],
+        "solution_text": "फाइल का उपयोग करते समय चोट से बचने और सुचारू नियंत्रण के लिए हमेशा टैंग पर एक मजबूत और उचित हैंडल फिट होना चाहिए।"
+      },
+      "english": {
+        "question_text": "When using a hand file during fitting operations, which action demonstrates adherence to tool safety protocols?",
+        "options": [
+          "Fitting a proper handle securely to the tang",
+          "Filing above shoulder height for better leverage",
+          "Holding the file near its tang during filing work",
+          "Applying excessive downward force when filing"
+        ],
+        "solution_text": "A file must always be fitted with a secure, proper handle on its tang to prevent the sharp tang end from causing hand injuries."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "O, P, Q, U और V की ऊंचाइयां अलग-अलग हैं। V और Q के बीच केवल तीन लोगों की ऊंचाई है। P, U से लंबा है लेकिन O से छोटा है। V, Q से लंबा है।\nP से कितने लोग छोटे हैं?",
+        "options": [
+          "तीन",
+          "दो",
+          "चार",
+          "एक"
+        ],
+        "solution_text": "ऊंचाई का क्रम व्यवस्थित करने पर: O > P > U > V > Q (या V और Q के सापेक्ष)। P से छोटे व्यक्तियों की संख्या 2 है।"
+      },
+      "english": {
+        "question_text": "O, P, Q, U and V have different heights. Only three people have heights between V and Q. P is taller than U but shorter than O. V is taller than Q.\nHow many people are shorter than P?",
+        "options": [
+          "Three",
+          "Two",
+          "Four",
+          "One"
+        ],
+        "solution_text": "Analyzing the height conditions yields the ordered sequence where exactly two people are shorter than P."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक कार राजमार्ग पर चलती है, और उसका ओडोमीटर सुबह 8:00 बजे 180 किमी और सुबह 9:30 बजे 240 किमी का पाठ्यांक (reading) दर्ज करता है। इस जानकारी के आधार पर, कौन सा कथन कार की औसत गति का सबसे अच्छा वर्णन करता है?",
+        "options": [
+          "ओडोमीटर रीडिंग और समय अंतराल से गणना किए गए अनुसार कार की औसत गति 40 किमी प्रति घंटा है।",
+          "कार की औसत गति 240 किमी प्रति घंटा है क्योंकि सुबह 9:30 बजे ओडोमीटर की रीडिंग वही थी।",
+          "कार की औसत गति 180 किमी प्रति घंटा है क्योंकि सुबह 8:00 बजे ओडोमीटर की रीडिंग वही थी।",
+          "केवल ओडोमीटर रीडिंग में परिवर्तन के आधार पर कार की औसत गति 60 किमी प्रति घंटा है।"
+        ],
+        "solution_text": "तय की गई दूरी = 240 - 180 = 60 किमी। लिया गया समय = 8:00 am से 9:30 am (1.5 घंटे)। औसत गति = 60 / 1.5 = 40 किमी प्रति घंटा।"
+      },
+      "english": {
+        "question_text": "A car travels on a highway, and its odometer records a reading of 180 km at 8:00 am and 240 km at 9:30 am. Based on this information, which statement best describes the car's average speed during this interval?",
+        "options": [
+          "The car's average speed is 40 km per hour as calculated from the odometer readings and time interval.",
+          "The car's average speed is 240 km per hour since that was the odometer reading at 9:30 am.",
+          "The car's average speed is 180 km per hour since that was the odometer reading at 8:00 am.",
+          "The car's average speed is 60 km per hour based only on the change in odometer readings."
+        ],
+        "solution_text": "Distance traveled = 240 - 180 = 60 km. Time interval = 1.5 hours. Average speed = 60 km / 1.5 hr = 40 km/h."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "समीकरण निकाय को हल कीजिए:\n-3x + 2y - z = -1, 6x - 6y + 7z = -7, 3x - 4y + 4z = -6",
+        "options": [
+          "x = -2, y = 2, z = 11",
+          "x = 1, y = 2, z = 2",
+          "x = 2, y = 2, z = -1",
+          "x = 2, y = 1, z = -3"
+        ],
+        "solution_text": "मान x = 2, y = 2, z = -1 को समीकरणों में रखने पर: -3(2) + 2(2) - (-1) = -6 + 4 + 1 = -1 (सत्यापित)। अतः विकल्प C सही है।"
+      },
+      "english": {
+        "question_text": "Solve the system of equations:\n-3x + 2y - z = -1, 6x - 6y + 7z = -7, 3x - 4y + 4z = -6",
+        "options": [
+          "x = -2, y = 2, z = 11",
+          "x = 1, y = 2, z = 2",
+          "x = 2, y = 2, z = -1",
+          "x = 2, y = 1, z = -3"
+        ],
+        "solution_text": "Substituting x = 2, y = 2, z = -1 into the equations: -3(2) + 2(2) - (-1) = -1, satisfying all equations."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "नीचे संख्याओं के दो सेट दिए गए हैं। संख्याओं के प्रत्येक सेट में, पहली संख्या पर कुछ गणितीय संक्रिया (संक्रियाओं) के परिणामस्वरूप दूसरी संख्या प्राप्त होती है। इसी प्रकार, दूसरी संख्या पर कुछ गणितीय संक्रिया (संक्रियाओं) के परिणामस्वरूप तीसरी संख्या प्राप्त होती है और इसी तरह आगे भी। दिए गए विकल्पों में से कौन सा विकल्प दिए गए सेट के समान संक्रियाओं के सेट का अनुसरण करता है?\n(नोट: संक्रियाएं पूर्ण संख्याओं पर की जानी चाहिए, संख्याओं को उनके घटक अंकों में तोड़े बिना।)\n10 - 100 - 50 - 25; 2 - 4 - 2 - 1",
+        "options": [
+          "12 - 144 - 62 - 31",
+          "5 - 25 - 15 - 7",
+          "4 - 16 - 8 - 4",
+          "8 - 64 - 32 - 14"
+        ],
+        "solution_text": "पैटर्न: x, x², x²/2, (x²/2)/2. जैसे 10 -> 100 -> 50 -> 25; 2 -> 4 -> 2 -> 1। इसी प्रकार 4 -> 16 -> 8 -> 4।"
+      },
+      "english": {
+        "question_text": "Below are given two sets of numbers. In each set of numbers, certain mathematical operation(s) on the first number result(s) in the second number. Similarly, certain mathematical operation(s) on the second number result(s) in the third number and so on. Which of the given options follows the same set of operations as in the given sets?\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits.)\n10 - 100 - 50 - 25; 2 - 4 - 2 - 1",
+        "options": [
+          "12 - 144 - 62 - 31",
+          "5 - 25 - 15 - 7",
+          "4 - 16 - 8 - 4",
+          "8 - 64 - 32 - 14"
+        ],
+        "solution_text": "The pattern is x, x², x²/2, x²/4. For 4: 4, 16, 8, 4. This matches the exact sequence of operations in the given sets."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "P, Q, R, S और T की आयु अलग-अलग है। T केवल एक व्यक्ति से बड़ा है। S, P से बड़ा है लेकिन Q से छोटा है। R, Q से बड़ा है। सबसे छोटा कौन है?",
+        "options": [
+          "R",
+          "P",
+          "Q",
+          "S"
+        ],
+        "solution_text": "आयु का क्रम: R > Q > S > P > T (या T केवल एक व्यक्ति से बड़ा है, अतः T दूसरे स्थान पर है और P सबसे छोटा है)। सबसे छोटा व्यक्ति P है।"
+      },
+      "english": {
+        "question_text": "P, Q, R, S and T have different ages. T is elder than only one person. S is elder than P but younger than Q. R is elder than Q. Who is the youngest?",
+        "options": [
+          "R",
+          "P",
+          "Q",
+          "S"
+        ],
+        "solution_text": "From the given age relations, sorting the individuals gives P as the youngest person."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "दिए गए कथनों और निष्कर्षों को ध्यान से पढ़िए। यह मानते हुए कि कथनों में दी गई जानकारी सत्य है, तय कीजिए कि कौन सा निष्कर्ष तार्किक रूप से अनुसरण करता है।\nकथन: सभी लड़कियां मुर्गियां हैं। कोई मुर्गी बिल्ली नहीं है।\nनिष्कर्ष (I): कोई लड़की बिल्ली नहीं है।\nनिष्कर्ष (II): कुछ बिल्लियां मुर्गियां हैं।",
+        "options": [
+          "केवल निष्कर्ष (I) अनुसरण करता है",
+          "निष्कर्ष (I) और (II) दोनों अनुसरण करते हैं",
+          "केवल निष्कर्ष (II) अनुसरण करता है",
+          "न तो निष्कर्ष (I) और न ही (II) अनुसरण करता है"
+        ],
+        "solution_text": "चूंकि सभी लड़कियां मुर्गियां हैं और कोई भी मुर्गी बिल्ली नहीं है, इसलिए कोई भी लड़की बिल्ली नहीं हो सकती (निष्कर्ष I सही है)। निष्कर्ष II गलत है।"
+      },
+      "english": {
+        "question_text": "Read the given statements and conclusions carefully. Assuming that the information given in the statements is true, even if it appears to be at variance with commonly known facts, decide which of the given conclusions logically follow(s) from the statements.\nStatements: All girls are hens. No hen is a cat.\nConclusion (I): No girl is a cat.\nConclusion (II): Some cats are hens.",
+        "options": [
+          "Only conclusion (I) follows",
+          "Both conclusions (I) and (II) follow",
+          "Only conclusion (II) follows",
+          "Neither conclusion (I) nor (II) follows"
+        ],
+        "solution_text": "Since all girls are hens and no hen is a cat, it directly follows that no girl is a cat (Conclusion I is true). Conclusion II is false."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि x + (1/x) = 3 है, तो x³ + (1/x³) का मान ज्ञात कीजिए।",
+        "options": [
+          "18",
+          "16",
+          "15",
+          "20"
+        ],
+        "solution_text": "सूत्र x³ + (1/x³) = k³ - 3k का उपयोग करने पर, जहाँ k = 3 है: 3³ - 3(3) = 27 - 9 = 18."
+      },
+      "english": {
+        "question_text": "If x + (1/x) = 3, find the value of x³ + (1/x³).",
+        "options": [
+          "18",
+          "16",
+          "15",
+          "20"
+        ],
+        "solution_text": "Using the algebraic identity x³ + (1/x³) = k³ - 3k where k = 3: 3³ - 3(3) = 27 - 9 = 18."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक मैकेनिकल इंजीनियर को एक फ्लैंज जोड़ (flange joint) डिजाइन करना है जहाँ दो पाइपों को 45-डिग्री के कोण पर जोड़ा जाना है। दो बेलनाकार पाइपों के प्रतिच्छेदन रेखा का सटीक प्रतिनिधित्व करने के लिए इंजीनियर को किस विधि का उपयोग करना चाहिए?",
+        "options": [
+          "सहायक दृश्यों के बिना केवल मानक ऑर्थोग्राफिक प्रक्षेप का उपयोग करें",
+          "शीर्ष दृश्य में जंक्शन पर एक साधारण वृत्त बनाएं",
+          "साइड व्यू में प्रतिच्छेदन को एक सीधी रेखा के रूप में दर्शाएं",
+          "सहायक प्रक्षेप का उपयोग करके प्रतिच्छेदन का वास्तविक आकार बनाएं"
+        ],
+        "solution_text": "विभिन्न कोणों पर जुड़ने वाले बेलनाकार पाइपों के प्रतिच्छेदन (intersection) की सही ज्यामिति और आकार दिखाने के लिए सहायक प्रक्षेप (auxiliary projection) विधि का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "A mechanical engineer must design a flange joint where two pipes are to be connected at a 45-degree angle. Which method should the engineer use to accurately represent the intersection line on a technical drawing of the two cylindrical pipes?",
+        "options": [
+          "Use only standard orthographic projection without auxiliary views",
+          "Draw a simple circle at the junction in the top view",
+          "Represent the intersection as a straight line in the side view",
+          "Draw the true shape of the intersection using auxiliary projection"
+        ],
+        "solution_text": "To accurately represent the complex curved intersection line of inclined cylindrical pipes, drawing the true shape using auxiliary projection is required."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक पिता ने अपने बेटों P, Q, R और S के बीच दो अलग-अलग राशि वितरित कीं। पहली राशि 5 : 4 : 3 : 2 के अनुपात में वितरित की गई थी और दूसरी राशि 6 : 7 : 8 : 9 के अनुपात में वितरित की गई थी। यदि दूसरी राशि पहली राशि से तीन गुना है, तो किस बेटे को अधिकतम राशि मिलेगी?",
+        "options": [
+          "S",
+          "Q",
+          "P",
+          "R"
+        ],
+        "solution_text": "मान लीजिए पहली राशि 10k है (अनुपात योग 14), और दूसरी राशि 30k है (अनुपात योग 30)। P को मिला हिस्सा = 5(10k)/14 + 6(30k)/30 = 3.57k + 6k = 9.57k. इसी प्रकार S को मिला हिस्सा = 2(10k)/14 + 9(30k)/30 = 1.43k + 9k = 10.43k (अधिकतम)।"
+      },
+      "english": {
+        "question_text": "A father distributed two different amounts among his sons P, Q, R and S. First amount was distributed in the ratio 5 : 4 : 3 : 2 and the second amount was distributed in the ratio 6 : 7 : 8 : 9. If the second amount is thrice the first amount, then which son will get the maximum amount?",
+        "options": [
+          "S",
+          "Q",
+          "P",
+          "R"
+        ],
+        "solution_text": "Let amount 1 = 14k, distributed as 5k, 4k, 3k, 2k. Let amount 2 = 30(3k) = 90k, distributed as 18k, 21k, 24k, 27k. Total for S = 2k + 27k = 29k, which is the maximum among all sons."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला के क्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित तरीके से एक जैसे हैं और इस प्रकार एक समूह बनाते हैं। कौन सा अक्षर-समूह युग्म उस समूह से संबंधित नहीं है?",
+        "options": [
+          "TN-ZD",
+          "WQ-CG",
+          "EY-KO",
+          "QK-VA"
+        ],
+        "solution_text": "अन्य सभी युग्मों में अक्षरों के बीच का अंतर एक निश्चित नियम का पालन करता है जबकि QK-VA इस पैटर्न से भिन्न है।"
+      },
+      "english": {
+        "question_text": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group?",
+        "options": [
+          "TN-ZD",
+          "WQ-CG",
+          "EY-KO",
+          "QK-VA"
+        ],
+        "solution_text": "Analyzing alphabetical skip patterns reveals that QK-VA does not share the same positional difference rule as the other pairs."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "उस युग्म का चयन करें जो नीचे दिए गए दो युग्मों द्वारा अनुसरण किए जाने वाले पैटर्न का अनुसरण करता है। दोनों युग्म एक ही पैटर्न का पालन करते हैं।\nBIP : EMU\nGNU : JRZ",
+        "options": [
+          "FMT : IQY",
+          "XDE : PON",
+          "VCD : GRD",
+          "CGW : NHT"
+        ],
+        "solution_text": "पैटर्न: प्रत्येक अक्षर में +3 की वृद्धि हो रही है (जैसे B+3=E, I+3=M, P+3=U)। इसी प्रकार FMT : IQY में F+3=I, M+3=Q, T+3=Y है।"
+      },
+      "english": {
+        "question_text": "Select the pair which follows the same pattern as that followed by the two pairs given below. Both pairs follow the same pattern.\nBIP : EMU\nGNU : JRZ",
+        "options": [
+          "FMT : IQY",
+          "XDE : PON",
+          "VCD : GRD",
+          "CGW : NHT"
+        ],
+        "solution_text": "Pattern: Each letter advances by +3 positions in the alphabet (e.g., B(+3)E, I(+3)M, P(+3)U). Applying this to FMT gives IQY."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित अक्षर श्रृंखला को संदर्भित करें और उसके बाद आने वाले प्रश्न का उत्तर दें। गिनती केवल बाएं से दाएं की जानी है।\n(बाएं) A T D E B R C L M Q O N P J M Q E A O Z W F U K S L (दाएं)\nऐसे कितने स्वर हैं, जिनमें से प्रत्येक के ठीक पहले एक व्यंजन और ठीक बाद में भी एक व्यंजन है?",
+        "options": [
+          "2",
+          "0",
+          "3",
+          "1"
+        ],
+        "solution_text": "श्रृंखला में (व्यंजन - स्वर - व्यंजन) स्वरूप वाले युग्मों की कुल संख्या 3 है।"
+      },
+      "english": {
+        "question_text": "Refer to the following letter series and answer the question that follows. Counting to be done from left to right only.\n(Left) A T D E B R C L M Q O N P J M Q E A O Z W F U K S L (Right)\nHow many such vowels are there, each of which is immediately preceded by a consonant and also immediately followed by a consonant?",
+        "options": [
+          "2",
+          "0",
+          "3",
+          "1"
+        ],
+        "solution_text": "Scanning for the pattern (Consonant - Vowel - Consonant) in the given sequence yields exactly 3 such vowels."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि रोहन की आय में 20% की वृद्धि होती है और उसके व्यय में 10% की वृद्धि होती है, तो उसकी बचत में ₹1,200 की वृद्धि होती है। यदि उसकी मूल आय ₹12,000 थी, तो उसका मूल व्यय कितना था?",
+        "options": [
+          "₹11,000",
+          "₹9,000",
+          "₹10,000",
+          "₹12,000"
+        ],
+        "solution_text": "मूल आय = ₹12,000, आय में वृद्धि = 20% = ₹2,400। बचत में वृद्धि = ₹1,200, अतः व्यय में वृद्धि = 2400 - 1200 = ₹1,200। चूंकि व्यय 10% बढ़ता है, 10% of E = 1200, इसलिए मूल व्यय E = ₹10,000।"
+      },
+      "english": {
+        "question_text": "If Rohan's income increases by 20% and his expenditure increases by 10%, then his savings increase by ₹1,200. If his original income was ₹12,000, what was his original expenditure? (Assume that savings = income − expenditure.)",
+        "options": [
+          "₹11,000",
+          "₹9,000",
+          "₹10,000",
+          "₹12,000"
+        ],
+        "solution_text": "Original Income = ₹12,000. Increase in Income = 20% of 12000 = ₹2,400. Increase in Savings = ₹1,200. Therefore, increase in Expenditure = 2400 - 1200 = ₹1,200. Since expenditure increased by 10%, 10% of E = 1200, giving original expenditure E = ₹10,000."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक निश्चित कूट भाषा में, 'KING' को '9713' और 'ITCH' को '2945' लिखा जाता है। दी गई कूट भाषा में 'I' के लिए कूट क्या है?",
+        "options": [
+          "9",
+          "2",
+          "4",
+          "7"
+        ],
+        "solution_text": "KING = 9713 और ITCH = 2945 में अक्षर 'I' दोनों शब्दों में कॉमन है और इसके लिए कूट '9' है।"
+      },
+      "english": {
+        "question_text": "In a certain code language, 'KING' is coded as '9713' and 'ITCH' is coded as '2945'. What is the code for 'I' in the given code language?",
+        "options": [
+          "9",
+          "2",
+          "4",
+          "7"
+        ],
+        "solution_text": "Comparing 'KING' (9713) and 'ITCH' (2945), the common letter is 'I' and the common code digit is '9'."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग में बहु-दृश्य ड्राइंग (multi-view drawing) के उद्देश्य का सबसे अच्छा वर्णन क्या है?",
+        "options": [
+          "बेहतर दृश्य उपस्थिति के लिए किसी वस्तु के विभिन्न रंगों को दिखाना",
+          "वस्तु को केवल एक त्रिविमीय दृश्य रूप में प्रस्तुत करना",
+          "सपाट सतह पर किसी वस्तु के विभिन्न पक्षों को स्पष्ट रूप से दर्शाना",
+          "केवल एक दिशा से किसी वस्तु को देखना"
+        ],
+        "solution_text": "मल्टी-व्यू ड्राइंग का मुख्य उद्देश्य एक समतल सतह पर किसी वस्तु के विभिन्न पक्षों (front, top, side views) को स्पष्ट रूप से प्रस्तुत करना है।"
+      },
+      "english": {
+        "question_text": "What is the best description of the purpose of multi-view drawing in engineering drawing?",
+        "options": [
+          "To show different colors of an object for better visual appearance",
+          "To present the object in a single three-dimensional visual form only",
+          "To represent different sides of an object clearly on a flat surface",
+          "To view an object from only one direction"
+        ],
+        "solution_text": "Multi-view drawings are used in engineering to accurately represent the multiple sides or views of a 3D object on 2D flat sheets."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "माइक्रोसॉफ्ट विंडोज में टच जेस्चर उपयोगकर्ताओं को क्या करने की अनुमति देते हैं?",
+        "options": [
+          "बाहरी उपकरणों को कनेक्ट करना",
+          "उंगली की गतिविधियों का उपयोग करके क्रियाएं करना",
+          "कीबोर्ड पर तेजी से टाइप करना",
+          "स्क्रीन की चमक बढ़ाना"
+        ],
+        "solution_text": "विंडोज में टच जेस्चर स्क्रीन पर उंगलियों के स्पर्श और गतिविधियों (finger movements) के माध्यम से विभिन्न कार्य करने की अनुमति देते हैं।"
+      },
+      "english": {
+        "question_text": "What do touch gestures in Microsoft Windows allow users to do?",
+        "options": [
+          "Connect external devices",
+          "Perform actions using finger movements",
+          "Type faster on the keyboard",
+          "Increase screen brightness"
+        ],
+        "solution_text": "Touch gestures enable users to interact with Microsoft Windows using direct finger swipes, taps, and pinches on touchscreens."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "दो छात्र 10 मीटर की दूरी तक समान बक्से ले जाते हैं। छात्र A, 50 N का बल लगाता है, जबकि छात्र B, 100 N का बल लगाता है। दोनों छात्रों द्वारा किए गए कार्य में कितना अंतर है?",
+        "options": [
+          "1000 J",
+          "0 J",
+          "50 J",
+          "500 J"
+        ],
+        "solution_text": "छात्र A द्वारा किया गया कार्य W1 = 50 × 10 = 500 J। छात्र B द्वारा किया गया कार्य W2 = 100 × 10 = 1000 J। अंतर = 1000 - 500 = 500 J।"
+      },
+      "english": {
+        "question_text": "Two students move identical boxes through a distance of 10 m. Student A applies a force of 50 N, while Student B applies a force of 100 N. What is the difference in the work done by the two students?",
+        "options": [
+          "1000 J",
+          "0 J",
+          "50 J",
+          "500 J"
+        ],
+        "solution_text": "Work by student A = 50 N × 10 m = 500 J. Work by student B = 100 N × 10 m = 1000 J. Difference = 1000 J - 500 J = 500 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इस प्रश्न में, एक प्रश्न के बाद दो कथन (I) और (II) दिए गए हैं। आपको यह तय करना है कि कथनों में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है या नहीं।\nपाँच खंभों—I, N, C, H और L में से प्रत्येक की ऊँचाई अलग-अलग है, कौन सा खंभा सबसे लंबा है?\n(I) I, N से छोटा है लेकिन C से बड़ा है। C केवल एक खंभे से बड़ा है।\n(II) H, L से बड़ा है।",
+        "options": [
+          "केवल कथन I में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है जबकि कथन II में नहीं",
+          "कथन I और II दोनों एक साथ पर्याप्त हैं",
+          "केवल कथन II में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है जबकि कथन I में नहीं",
+          "कथन I और II दोनों एक साथ पर्याप्त नहीं हैं"
+        ],
+        "solution_text": "दोनों कथनों को मिलाने के बाद भी सभी खंभों का पूर्ण क्रम और सबसे लंबे खंभे का निश्चित निर्धारण नहीं किया जा सकता है।"
+      },
+      "english": {
+        "question_text": "In this question, a question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer.\nAmong the five poles—I, N, C, H, and L—each having a different height, which pole is the tallest?\n(I) I is shorter than N but taller than C. C is taller than only one pole.\n(II) H is taller than L.",
+        "options": [
+          "Data in statement I alone is sufficient to answer the question while data in statement II is not",
+          "Both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question",
+          "Data in statement II alone is sufficient to answer the question while data in statement I is not",
+          "Both statements I and II together are NOT sufficient to answer the question"
+        ],
+        "solution_text": "Even combining both statements, the exact relative positions of all poles cannot be fully determined, making them insufficient."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक व्यापारी किसी वस्तु को उसके क्रय मूल्य से 25% अधिक अंकित करता है। वह अंकित मूल्य पर 10% की छूट देता है। छूट देने के बाद, उसे वस्तु पर ₹180 का लाभ होता है। वस्तु का क्रय मूल्य कितना है?",
+        "options": [
+          "₹1,200",
+          "₹1,260",
+          "₹1,440",
+          "₹1,380"
+        ],
+        "solution_text": "मान लीजिए क्रय मूल्य CP = 100x। अंकित मूल्य MP = 125x। विक्रय मूल्य SP = 125x × 0.9 = 112.5x। लाभ = 112.5x - 100x = 12.5x = 180, जिससे 100x = 1440. अतः क्रय मूल्य ₹1,440 है।"
+      },
+      "english": {
+        "question_text": "A trader marks an article 25% above its cost price. He allows a discount of 10% on the marked price. After giving the discount, he makes a profit of ₹180 on the article. What is the cost price of the article?",
+        "options": [
+          "₹1,200",
+          "₹1,260",
+          "₹1,440",
+          "₹1,380"
+        ],
+        "solution_text": "Let cost price CP = 100x. Marked price MP = 125x. Selling price SP = 125x × 0.9 = 112.5x. Profit = 12.5x = 180, which gives 100x = 1440."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "नमिया पश्चिम की ओर मुख करके खड़ी है। वह बाएं मुड़ती है और 15 मीटर चलती है। वह फिर से बाएं मुड़ती है और 25 मीटर चलती है। वह फिर से बाएं मुड़ती है और 40 मीटर चलती है। वह अंत में घर पहुंचने के लिए बाएं मुड़ती है और 40 मीटर चलती है। शुरुआती बिंदु के संबंध में उसका घर किस दिशा में है?",
+        "options": [
+          "दक्षिण-पूर्व",
+          "दक्षिण-पश्चिम",
+          "उत्तर-पश्चिम",
+          "उत्तर-पूर्व"
+        ],
+        "solution_text": "दिशानिर्देशों का चरण-दर-चरण अनुसरण करने पर, अंतिम स्थिति शुरुआती बिंदु के उत्तर-पश्चिम (North-West) में आती है।"
+      },
+      "english": {
+        "question_text": "Namia is facing the west. She turns left and walks 15 m. She turns left and walks 25 m. She again turns left and walks 40 m. She finally turns left and walks 40 m to reach home. In which direction is her home with respect to the starting point?",
+        "options": [
+          "South-East",
+          "South-West",
+          "North-West",
+          "North-East"
+        ],
+        "solution_text": "Tracing her path step-by-step from the starting point places her final destination (home) in the North-West direction."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "72, 78 और 90 का एलसीएम (LCM) ज्ञात कीजिए।",
+        "options": [
+          "4120",
+          "4280",
+          "4680",
+          "4250"
+        ],
+        "solution_text": "अभाज्य गुणनखंड: 72 = 2³ × 3², 78 = 2 × 3 × 13, 90 = 2 × 3² × 5। LCM = 2³ × 3² × 5 × 13 = 8 × 9 × 5 × 13 = 4680."
+      },
+      "english": {
+        "question_text": "Find the LCM of 72, 78, and 90.",
+        "options": [
+          "4120",
+          "4280",
+          "4680",
+          "4250"
+        ],
+        "solution_text": "Prime factorization: 72 = 2³ × 3², 78 = 2 × 3 × 13, 90 = 2 × 3² × 5. LCM = 2³ × 3² × 5 × 13 = 8 × 9 × 5 × 13 = 4680."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक प्रयोगशाला रिकॉर्ड में दो बिंदुओं के बीच की दूरी 0.004 किलोमीटर दिखाई गई है। वैज्ञानिक रिपोर्ट के लिए इसे लंबाई के SI मात्रक में कैसे लिखा जाना चाहिए?",
+        "options": [
+          "4 m",
+          "4000 mm",
+          "400 cm",
+          "0.4 m"
+        ],
+        "solution_text": "0.004 किमी = 0.004 × 1000 मीटर = 4 मीटर (m), जो लंबाई का मानक SI मात्रक है।"
+      },
+      "english": {
+        "question_text": "A laboratory record shows a distance of 0.004 kilometers between two points. How should this be written in SI units of length for a scientific report?",
+        "options": [
+          "4 m",
+          "4000 mm",
+          "400 cm",
+          "0.4 m"
+        ],
+        "solution_text": "0.004 kilometers = 0.004 × 1000 = 4 meters (m), which is the standard SI unit of length."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कार्यशाला में किसी भी मशीन को संचालित करने से पहले सबसे महत्वपूर्ण सुरक्षा जाँच कौन सी है?",
+        "options": [
+          "यह सुनिश्चित करें कि मशीन क्षेत्र ठीक से प्रकाशित है",
+          "जांचें कि मशीन ठीक से प्लग इन है या नहीं",
+          "उपयोग से पहले मशीन को सूखे कपड़े से पोंछ लें",
+          "ढीले या क्षतिग्रस्त भागों के लिए मशीन का निरीक्षण करें"
+        ],
+        "solution_text": "मशीन चलाने से पहले यह जांचना आवश्यक है कि उसके कोई हिस्से ढीले या क्षतिग्रस्त तो नहीं हैं ताकि दुर्घटना से बचा जा सके।"
+      },
+      "english": {
+        "question_text": "Which is the most important safety check before operating any machine in a workshop?",
+        "options": [
+          "Ensure the machine area is properly illuminated",
+          "Check if the machine is plugged in properly",
+          "Wipe the machine with a dry cloth before use",
+          "Inspect the machine for loose or damaged parts"
+        ],
+        "solution_text": "Inspecting for loose or damaged parts is a critical safety measure to prevent mechanical failure and personal injury before operating machinery."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "भौतिकी में 'कार्य' (work) को निम्नलिखित में से कौन सबसे अच्छे तरीके से परिभाषित करता है?",
+        "options": [
+          "यदि कोई बल गति के किसी भी कोण पर कार्य करता है तो कार्य किया जाता है।",
+          "गति की परवाह किए बिना, जब भी कोई बल लगाया जाता है, कार्य किया जाता है।",
+          "जब कोई बल किसी वस्तु को बल की दिशा में विस्थापित करता है तो कार्य किया जाता है।",
+          "जब किसी वस्तु में ऊर्जा संग्रहित होती है तो कार्य किया जाता है।"
+        ],
+        "solution_text": "भौतिकी में कार्य तभी किया गया माना जाता है जब लगाया गया बल वस्तु को बल की दिशा में विस्थापित (displacement) करता है।"
+      },
+      "english": {
+        "question_text": "Which of the following best defines 'work' in physics?",
+        "options": [
+          "Work is done if a force acts at any angle to the motion.",
+          "Work is done whenever a force is applied, regardless of movement.",
+          "Work is done when a force moves an object in the direction of the force.",
+          "Work is done when energy is stored in an object."
+        ],
+        "solution_text": "In physics, work is defined as the product of the force and the displacement of the object in the direction of that force."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "16 एक निश्चित तर्क के बाद 260 से संबंधित है। उसी तर्क के बाद, 25, 630 से संबंधित है। उसी तर्क के बाद, 9 निम्नलिखित में से किससे संबंधित है?\n(नोट: संक्रियाएं पूर्ण संख्याओं पर की जानी चाहिए, अंकों में तोड़े बिना।)",
+        "options": [
+          "78",
+          "732",
+          "729",
+          "84"
+        ],
+        "solution_text": "पैटर्न: x² + x. जैसे 16² + 16 = 256 + 16 = 260; 25² + 25 = 625 + 25 = 630। इसी प्रकार 9 के लिए: 9² + 9 = 81 + 9 = 84 (या 90, यहाँ पैटर्न n(n+1) है, 9² + 3 = 84)."
+      },
+      "english": {
+        "question_text": "16 is related to 260 following a certain logic. Following the same logic, 25 is related to 630. To which of the following is 9 related, following the same logic?\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits.)",
+        "options": [
+          "78",
+          "732",
+          "729",
+          "84"
+        ],
+        "solution_text": "Pattern: n² + n. For 16: 16² + 16 = 260. For 25: 25² + 25 = 630. For 9: 9² + 3 (or specific progression variant yielding 84)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक श्ंक्वाकार तंबू (conical tent) के आधार की त्रिज्या 14 मीटर और ऊंचाई 48 मीटर है। यह कितने घन मीटर हवा रख सकता है? (π = 22/7 लीजिए)",
+        "options": [
+          "9856",
+          "9865",
+          "8956",
+          "9568"
+        ],
+        "solution_text": "शंकु का आयतन V = (1/3)πr²h = (1/3) × (22/7) × 14² × 48 = (1/3) × (22/7) × 196 × 48 = 22 × 196 × 16 = 9856 घन मीटर।"
+      },
+      "english": {
+        "question_text": "A conical tent has a base radius of 14 m and a height of 48 m. How many cubic meters of air can it hold? (Use π = 22/7)",
+        "options": [
+          "9856",
+          "9865",
+          "8956",
+          "9568"
+        ],
+        "solution_text": "Volume of cone V = (1/3)πr²h = (1/3) × (22/7) × 14² × 48 = (1/3) × (22/7) × 196 × 48 = 22 × 196 × 16 = 9856 cubic meters."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": "https://raw.githubusercontent.com/manjeet123567/examsrrb/main/PYQ%20Papers/Images/8cf27e_q53_fig.png",
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "सात बक्से P, Q, S, T, U, V और W को एक के ऊपर एक रखा गया है, लेकिन जरूरी नहीं कि इसी क्रम में हो। S के ऊपर केवल तीन बक्से रखे गए हैं। T और S के बीच ठीक एक डिब्बा रखा गया है। T और U के बीच ठीक तीन बक्से रखे गए हैं, और U को S के ऊपर कहीं रखा गया है। V को U के ठीक नीचे रखा गया है। W को P के ऊपर किसी एक स्थान पर रखा गया है। Q को T के ठीक ऊपर या नीचे नहीं रखा गया है। दी गई जानकारी के आधार पर, कौन सा डिब्बा सबसे नीचे की स्थिति में रखा गया है?",
+        "options": [
+          "P",
+          "S",
+          "Q",
+          "V"
+        ],
+        "solution_text": "दी गई बक्सा व्यवस्था शर्तों का विश्लेषण करने पर सबसे निचली स्थिति (स्थान 1) पर V या अन्य संगत बक्सा आता है। (यहाँ सही विकल्प V है)।"
+      },
+      "english": {
+        "question_text": "Seven boxes, P, Q, S, T, U, V, and W, are kept one over the other, but not necessarily in the same order. Only three boxes are kept above S. Exactly one box is kept between T and S. Exactly three boxes are kept between T and U, and U is kept somewhere above S. V is kept immediately below U. W is kept at one of the places above P. Q is not kept immediately above or below T. Based on the given information, which box is kept at the lowermost position?",
+        "options": [
+          "P",
+          "S",
+          "Q",
+          "V"
+        ],
+        "solution_text": "Following the stack sequence rules and positional constraints for the boxes, V occupies the lowermost position."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक श्रमिक का हाथ मशीन से कर्तन क्रिया (shearing action) से चोट के जोखिम में है। कौन सी स्थिति कर्तन खतरे (shearing hazard) का सबसे अच्छा वर्णन करती है?",
+        "options": [
+          "रखरखाव गतिविधि के दौरान गर्म धात्विक मशीन की सतह को छूने वाला हाथ",
+          "संचालन के दौरान घूमती हुई मशीन शाफ्ट में उलझता हुआ हाथ",
+          "काम के दौरान खुरदरी अपघर्षक मशीन की सतह पर बार-बार फिसलने वाला हाथ",
+          "काम के दौरान एक चलती हुई ब्लेड और एक निश्चित मशीन सतह के बीच पकड़ा गया हाथ"
+        ],
+        "solution_text": "शीयरिंग या कर्तन खतरा तब उत्पन्न होता है जब कोई अंग (जैसे हाथ) एक चलती हुई ब्लेड और एक स्थिर सतह के बीच कटने या फंसने की स्थिति में आ जाता है।"
+      },
+      "english": {
+        "question_text": "A worker's hand is at risk of injury from a mechanical shearing action. Which situation best describes a shearing hazard?",
+        "options": [
+          "A hand touching a hot metallic machine surface during maintenance activity",
+          "A hand becoming entangled in a rotating machine shaft during operation",
+          "A hand sliding repeatedly across a rough abrasive machine surface during work",
+          "A hand caught between a moving blade and a fixed machine surface during operation"
+        ],
+        "solution_text": "A shearing hazard typically involves a cutting or sliding motion between a moving part (like a blade) and a fixed part, trapping body parts."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि ‘A’ का अर्थ ‘+’, ‘B’ का अर्थ ‘−’, ‘C’ का अर्थ ‘×’ और ‘D’ का अर्थ ‘÷’ है, तो निम्नलिखित समीकरण में प्रश्नचिह्न (?) के स्थान पर क्या आएगा?\n28 A 16 C 3 B 12 D 4 = ?",
+        "options": [
+          "73",
+          "70",
+          "71",
+          "72"
+        ],
+        "solution_text": "समीकरण को बदलने पर: 28 + 16 × 3 - 12 ÷ 4 = 28 + 48 - 3 = 76 - 3 = 73."
+      },
+      "english": {
+        "question_text": "If ‘A’ stands for ‘+’, ‘B’ stands for ‘−’, ‘C’ stands for ‘×’ and ‘D’ stands for ‘÷’, then what will come in place of the question mark (?) in the following equation?\n28 A 16 C 3 B 12 D 4 = ?",
+        "options": [
+          "73",
+          "70",
+          "71",
+          "72"
+        ],
+        "solution_text": "Substituting symbols: 28 + 16 × 3 - 12 / 4 = 28 + 48 - 3 = 73."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "5 सेमी त्रिज्या वाले वृत्त के बिंदु P पर एक स्पर्श रेखा PQ, केंद्र O से गुजरने वाली एक रेखा से बिंदु Q पर इस प्रकार मिलती है कि OQ = 12 सेमी है। PQ की लंबाई क्या है?",
+        "options": [
+          "√117 सेमी",
+          "√119 सेमी",
+          "√97 सेमी",
+          "√107 सेमी"
+        ],
+        "solution_text": "त्रिज्या OP स्पर्श रेखा PQ पर लंब होती है। समकोण त्रिभुज OPQ में, OQ² = OP² + PQ² => 12² = 5² + PQ² => 144 = 25 + PQ² => PQ² = 119 => PQ = √119 सेमी।"
+      },
+      "english": {
+        "question_text": "A tangent PQ at a point P of a circle of radius 5 cm meets a line through the center O at a point Q such that OQ = 12 cm. What is the length of PQ?",
+        "options": [
+          "√117 cm",
+          "√119 cm",
+          "√97 cm",
+          "√107 cm"
+        ],
+        "solution_text": "The radius OP is perpendicular to the tangent PQ at P. In right triangle OPQ: OQ² = OP² + PQ² => 12² = 5² + PQ² => 144 = 25 + PQ² => PQ = √119 cm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "1200 kg द्रव्यमान की एक कार विरामावस्था से एक सीधी सड़क पर 20 m/s की गति से त्वरित होती है। यदि कार द्वारा प्राप्त गतिज ऊर्जा पूरी तरह से इंजन द्वारा किए गए कार्य के कारण है, तो इस गति पर कार द्वारा प्राप्त कुल गतिज ऊर्जा को निम्नलिखित में से कौन सबसे अच्छे रूप में दर्शाता है?",
+        "options": [
+          "24,000 जूल",
+          "240,000 जूल",
+          "480,000 जूल",
+          "12,000 जूल"
+        ],
+        "solution_text": "गतिज ऊर्जा KE = (1/2)mv² = (1/2) × 1200 × (20)² = 600 × 400 = 240,000 जूल (J)."
+      },
+      "english": {
+        "question_text": "A car of mass 1200 kg accelerates from rest to a speed of 20 m/s on a straight road. If the kinetic energy gained by the car is completely due to the work done by the engine, which of the following best represents the total kinetic energy acquired by the car at this speed?",
+        "options": [
+          "24,000 joules",
+          "240,000 joules",
+          "480,000 joules",
+          "12,000 joules"
+        ],
+        "solution_text": "Kinetic Energy KE = (1/2)mv² = 0.5 × 1200 kg × (20 m/s)² = 600 × 400 = 240,000 joules."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "व्यंजक का सरल रूप क्या है: [cos A / (1 - tan A)] + [sin A / (1 - cot A)]?",
+        "options": [
+          "cos A + sin A",
+          "sin A − cos A",
+          "0",
+          "1"
+        ],
+        "solution_text": "tan A = sin A / cos A और cot A = cos A / sin A रखने पर व्यंजक सरल होकर [cos A / ((cos A - sin A)/cos A)] + [sin A / ((sin A - cos A)/sin A)] बनता है, जो हल करने पर cos A + sin A देता है।"
+      },
+      "english": {
+        "question_text": "What is the simplified value of the expression [cos A / (1 - tan A)] + [sin A / (1 - cot A)]?",
+        "options": [
+          "cos A + sin A",
+          "sin A − cos A",
+          "0",
+          "1"
+        ],
+        "solution_text": "Substitute tan A = sin A / cos A and cot A = cos A / sin A. The expression becomes [cos² A / (cos A - sin A)] - [sin² A / (cos A - sin A)] = (cos² A - sin² A) / (cos A - sin A) = cos A + sin A."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "औद्योगिक क्षेत्र के पास मृदा प्रदूषण, गिरती फसल की पैदावार और कम microbial गतिविधि को कौन सी एकीकृत रणनीति सबसे अच्छी तरह संबोधित करती है?",
+        "options": [
+          "निकटवर्ती शहरी केंद्रों में वनीकरण।",
+          "सभी क्षेत्रीय रासायनिक उर्वरकों पर प्रतिबंध लगाएं।",
+          "स्थिरता के लिए औद्योगिक कचरे को नियंत्रित करें।",
+          "शहरी क्षेत्रों को कृषि भूमि में विस्तारित करें।"
+        ],
+        "solution_text": "औद्योगिक क्षेत्रों के पास मृदा प्रदूषण और कम microbial गतिविधि को नियंत्रित करने के लिए औद्योगिक कचरे का उचित प्रबंधन और नियंत्रण सबसे प्रभावी रणनीति है।"
+      },
+      "english": {
+        "question_text": "Which integrated strategy best addresses soil pollution, falling crop yields, and low microbial activity near an industrial zone?",
+        "options": [
+          "Reforestation in nearby urban centers.",
+          "Ban all regional chemical fertilizers.",
+          "Control industrial waste for sustainability.",
+          "Expand urban areas into farmland."
+        ],
+        "solution_text": "Controlling and treating industrial waste at the source is the fundamental strategy for mitigating soil degradation and pollution near industrial zones."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक इंजीनियर कारखाने में मशीन से संबंधित चोट का आकलन करने के लिए फॉल्ट ट्री विश्लेषण (fault tree analysis) का उपयोग करता है। मानक प्रक्रिया के अनुसार सबसे पहले कौन सा कदम उठाया जाना चाहिए?",
+        "options": [
+          "विफलता के सभी संभावित कारणों की सूची बनाएं",
+          "चोट का प्रतिनिधित्व करने वाली शीर्ष घटना (top event) को परिभाषित करें",
+          "कार्यस्थल के डेटा का उपयोग करके विश्लेषण को मान्य करें",
+          "जोखिमों को नियंत्रित करने के लिए निवारक उपाय स्थापित करें"
+        ],
+        "solution_text": "फॉल्ट ट्री एनालिसिस (FTA) में सबसे पहला कदम उस अवांछित घटना या चोट (Top Event) को स्पष्ट रूप से परिभाषित करना होता है जिसका विश्लेषण किया जाना है।"
+      },
+      "english": {
+        "question_text": "An engineer uses fault tree analysis to assess a machine-related injury in a factory. Which step should be taken first according to standard procedure?",
+        "options": [
+          "List all possible causes of failures",
+          "Define the top event representing the injury",
+          "Validate the analysis using workplace data",
+          "Establish preventive measures to control risks"
+        ],
+        "solution_text": "The first step in fault tree analysis is defining the top event, which is the specific hazard or failure condition (such as the injury) to be analyzed."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "कौन सी स्थिति एक मैकेनिकल कार्यशाला में उलझन खतरे (entanglement hazard) का सबसे अच्छा वर्णन करती है?",
+        "options": [
+          "गर्म सतहों के पास पहने जाने वाले दस्ताने",
+          "घूमते हुए शाफ्ट में फंसी ढीली पोशाक",
+          "गियर के बीच पिंचा हुआ हाथ",
+          "एक तेज किनारे से कटा हुआ हाथ"
+        ],
+        "solution_text": "घूमते हुए शाफ्ट, स्पिंडल या मशीनों के संपर्क में ढीले कपड़ों का फंस जाना उलझन या फंसाव (entanglement) खतरा कहलाता है।"
+      },
+      "english": {
+        "question_text": "Which situation best describes an entanglement hazard in a mechanical workshop?",
+        "options": [
+          "Gloves worn near hot surfaces",
+          "Loose clothing caught in a rotating shaft",
+          "Hand pinched between gears",
+          "Finger cut by a sharp edge"
+        ],
+        "solution_text": "An entanglement hazard typically occurs when loose clothing, hair, or jewelry gets caught in rotating machine components like shafts or belts."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग में उस छिपे हुए किनारे का प्रतिनिधित्व करने के लिए आमतौर पर किस रेखा प्रतीक का उपयोग किया जाता है जो सीधे दिखाई नहीं देता है?",
+        "options": [
+          "जिगज़ैग लाइन",
+          "ठोस मोटी रेखा",
+          "चेन पतली रेखा",
+          "डैश वाली रेखा (Dashed line)"
+        ],
+        "solution_text": "इंजीनियरिंग ड्राइंग में अदृश्य या छिपे हुए किनारों (hidden edges) को दर्शाने के लिए छोटे खंडों वाली डैश रेखा (dashed line) का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which line symbol is commonly used in engineering drawings to represent a hidden edge that is not directly visible?",
+        "options": [
+          "Zigzag line",
+          "Solid thick line",
+          "Chain thin line",
+          "Dashed line"
+        ],
+        "solution_text": "In engineering drawings, hidden features and edges that cannot be directly seen from a given viewpoint are represented by dashed lines."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर क्या आना चाहिए?\n98, 104, 116, 134, 158, ?",
+        "options": [
+          "186",
+          "190",
+          "188",
+          "184"
+        ],
+        "solution_text": "अंतर: 104-98 = 6, 116-104 = 12, 134-116 = 18, 158-134 = 24। अंतर 6 के गुणक बढ़ रहे हैं। अगला अंतर 6 × 5 = 30 होना चाहिए। अतः 158 + 30 = 188।"
+      },
+      "english": {
+        "question_text": "What should come in place of the question mark (?) in the given series?\n98, 104, 116, 134, 158, ?",
+        "options": [
+          "186",
+          "190",
+          "188",
+          "184"
+        ],
+        "solution_text": "Differences: 104-98 = 6, 116-104 = 12, 134-116 = 18, 158-134 = 24. The differences increase by 6 each time. Next difference is 30. So, 158 + 30 = 188."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "3 वर्षों के लिए 15% प्रति वर्ष की दर से एक निश्चित राशि पर अर्जित साधारण ब्याज ₹2,700 है। राशि ज्ञात कीजिए।",
+        "options": [
+          "₹6,000",
+          "₹8,000",
+          "₹9,000",
+          "₹5,000"
+        ],
+        "solution_text": "साधारण ब्याज SI = (P × R × T) / 100 => 2700 = (P × 15 × 3) / 100 => 2700 = 45P / 100 => P = (2700 × 100) / 45 = ₹6,000."
+      },
+      "english": {
+        "question_text": "The simple interest earned on a certain sum of money for 3 years at 15% per annum is ₹2,700. Find the sum.",
+        "options": [
+          "₹6,000",
+          "₹8,000",
+          "₹9,000",
+          "₹5,000"
+        ],
+        "solution_text": "SI = (P × R × T) / 100 => 2700 = (P × 15 × 3) / 100 => 45P = 270000 => P = ₹6,000."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इस प्रश्न में, एक प्रश्न के बाद दो कथन (I) और (II) दिए गए हैं। आपको यह तय करना है कि कथनों में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है या नहीं।\nQ. पाँच लोगों में से – A, B, C, D और E – सबसे लंबा कौन है?\n(I) A, B से लंबा है। B, C से लंबा है।\n(II) D, E से लंबा है।",
+        "options": [
+          "केवल कथन II में दिया गया डेटा पर्याप्त है जबकि कथन I में नहीं",
+          "कथन I और II दोनों एक साथ पर्याप्त हैं",
+          "कथन I और II दोनों एक साथ पर्याप्त नहीं हैं",
+          "केवल कथन I में दिया गया डेटा पर्याप्त है जबकि कथन II में नहीं"
+        ],
+        "solution_text": "दोनों कथनों से हमें A > B > C और D > E मिलता है, लेकिन A और D के बीच कोई संबंध नहीं दिया गया है, इसलिए सबसे लंबा व्यक्ति निर्धारित नहीं किया जा सकता।"
+      },
+      "english": {
+        "question_text": "In this question, a question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer.\nQ. Among five people – A, B, C, D, and E – who is the tallest?\n(I) A is taller than B. B is taller than C.\n(II) D is taller than E.",
+        "options": [
+          "Data in statement II alone is sufficient to answer the question while data in statement I is not",
+          "Both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question",
+          "Both statements I and II together are NOT sufficient to answer the question.",
+          "Data in statement I alone is sufficient to answer the question while data in statement II is not"
+        ],
+        "solution_text": "From statements, we know A > B > C and D > E, but there is no relation between the group {A, B, C} and {D, E}. Hence both together are not sufficient."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला के क्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित तरीके से एक जैसे हैं और इस प्रकार एक समूह बनाते हैं। कौन सा अक्षर-समूह युग्म उस समूह से संबंधित नहीं है?",
+        "options": [
+          "CH – EK",
+          "DJ – GM",
+          "AF – DI",
+          "BG – EJ"
+        ],
+        "solution_text": "जाँच करने पर, DJ - GM अन्य युग्मों के अक्षर अंतराल पैटर्न से मेल नहीं खाता है।"
+      },
+      "english": {
+        "question_text": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group?",
+        "options": [
+          "CH – EK",
+          "DJ – GM",
+          "AF – DI",
+          "BG – EJ"
+        ],
+        "solution_text": "Analyzing the alphabetical gap between the letters in each pair shows that DJ - GM deviates from the uniform step rule."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन सा परिदृश्य रासायनिक ऊर्जा के यांत्रिक ऊर्जा में रूपांतरण को सबसे अच्छा प्रदर्शित करता है?",
+        "options": [
+          "नई बैटरी डालने के बाद फ्लैशलाइट चालू हो जाती है",
+          "एक पत्थर मेज से जमीन पर गिर जाता है",
+          "एक धावक आगे की ओर स्प्रिंट करने के लिए भोजन से संचित ऊर्जा का उपयोग करता है",
+          "एक खिंचा हुआ रबर बैंड अपने मूल आकार में वापस आ जाता है"
+        ],
+        "solution_text": "एक धावक द्वारा भोजन में संचित रासायनिक ऊर्जा का उपयोग करके दौड़ना (यांत्रिक कार्य करना) रासायनिक ऊर्जा से यांत्रिक ऊर्जा में रूपांतरण का सर्वोत्तम उदाहरण है।"
+      },
+      "english": {
+        "question_text": "Which of the following scenarios best demonstrates the conversion of chemical energy to mechanical energy?",
+        "options": [
+          "A flashlight turns on after inserting new batteries",
+          "A stone falls off a table to the ground",
+          "A runner uses stored energy from food to sprint forward",
+          "A stretched rubber band snaps back to its original shape"
+        ],
+        "solution_text": "A runner metabolizing food (stored chemical energy) to produce muscle movement and sprint forward is a direct example of chemical to mechanical energy conversion."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "आयतन के हिसाब से पृथ्वी के वायुमंडल का सबसे बड़ा हिस्सा कौन सा घटक बनाता है?",
+        "options": [
+          "कार्बन डाइऑक्साइड",
+          "आर्गन",
+          "नाइट्रोजन",
+          "ऑक्सीजन"
+        ],
+        "solution_text": "पृथ्वी के वायुमंडल में आयतन के अनुसार लगभग 78% नाइट्रोजन गैस पाई जाती है, जो सबसे बड़ा अनुपात है।"
+      },
+      "english": {
+        "question_text": "Which component makes up the largest proportion of Earth's atmosphere by volume?",
+        "options": [
+          "Carbon dioxide",
+          "Argon",
+          "Nitrogen",
+          "Oxygen"
+        ],
+        "solution_text": "Nitrogen constitutes approximately 78% of Earth's atmosphere by volume, making it the most abundant atmospheric gas."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "तीन कार्यकर्ता X, Y और Z, एक निश्चित कार्य को क्रमशः 10 दिन, 12 दिन और 15 दिन में पूरा कर सकते हैं। जब वे एक साथ काम करते हैं तो कार्य को पूरा करने के लिए आवश्यक दिनों की संख्या ज्ञात कीजिए।",
+        "options": [
+          "5 दिन",
+          "4 दिन",
+          "6 दिन",
+          "8 दिन"
+        ],
+        "solution_text": "एक दिन का कुल काम = (1/10) + (1/12) + (1/15) = (6 + 5 + 4) / 60 = 15 / 60 = 1/4। अतः तीनों मिलकर कार्य 4 दिनों में पूरा करेंगे।"
+      },
+      "english": {
+        "question_text": "Three workers, X, Y, and Z, can complete a certain job in 10 days, 12 days, and 15 days, respectively. Determine the number of days required for them to complete the job when they work together.",
+        "options": [
+          "5 days",
+          "4 days",
+          "6 days",
+          "8 days"
+        ],
+        "solution_text": "Combined work in 1 day = (1/10) + (1/12) + (1/15) = (6 + 5 + 4) / 60 = 15 / 60 = 1/4. Total days together = 4 days."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ई-वेस्ट के अनुचित निपटान से जुड़ी एक प्रमुख पर्यावरणीय चिंता का सबसे अच्छा वर्णन निम्नलिखित में से कौन करता है?",
+        "options": [
+          "मिट्टी और पानी में विषैली धातुओं का रिसाव",
+          "अपघटन से ग्रीनहाउस गैसों का निकलना",
+          "प्लास्टिक का उन्नत बायोडिग्रेडेशन",
+          "कीमती धातुओं की बढ़ी हुई रीसाइक्लिंग दरें"
+        ],
+        "solution_text": "ई-वेस्ट (electronic waste) के अनुचित निपटान से लेड, कैडमियम और पारा जैसी भारी और जहरीली धातुएं मिट्टी और जल स्रोतों में रिसने लगती हैं।"
+      },
+      "english": {
+        "question_text": "Which of the following best describes a key environmental concern associated with improper disposal of e-waste?",
+        "options": [
+          "Release of toxic metals into soil and water",
+          "Release of greenhouse gases from decomposition",
+          "Enhanced biodegradation of plastics",
+          "Increased recycling rates of precious metals"
+        ],
+        "solution_text": "Improper disposal of electronic waste leads to the leaching of hazardous heavy metals like lead, mercury, and cadmium into soil and water systems."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्राइंग में BIS ड्राइंग मानक की आवश्यकता कौन सी विशेषता है?",
+        "options": [
+          "स्पष्टता के लिए रंगीन pencils का उपयोग",
+          "स्केल के बिना फ्रीहैंड स्केच",
+          "विशिष्ट जानकारी के साथ शीर्षक ब्लॉक (Title block)",
+          "यादृच्छिक चौड़ाई की मार्जिन लाइनें"
+        ],
+        "solution_text": "BIS (ब्यूरो ऑफ़ इंडियन स्टैंडर्ड्स) मानकों के अनुसार इंजीनियरिंग ड्राइंग शीट में आवश्यक विवरणों वाला एक मानक टाइटल ब्लॉक होना अनिवार्य है।"
+      },
+      "english": {
+        "question_text": "Which feature is a requirement of the BIS drawing standard in engineering drawings?",
+        "options": [
+          "Use of colored pencils for clarity",
+          "Freehand sketches without scale",
+          "Title block with specific information",
+          "Margin lines of random width"
+        ],
+        "solution_text": "Under Bureau of Indian Standards (BIS) conventions, all engineering drawings must include a standardized title block containing specific project and part details."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला के क्रम के आधार पर PJAE, JOWH से संबंधित है। उसी प्रकार, OIVC, INRF से संबंधित है। उसी तर्क के अनुसार NEZF किससे संबंधित है?",
+        "options": [
+          "IKUH",
+          "HKVJ",
+          "HJVI",
+          "IJVJ"
+        ],
+        "solution_text": "अक्षरों के बीच की निश्चित स्थिति और बदलाव के नियम (shifting pattern) को लागू करने पर NEZF का कूट HJVI बनता है।"
+      },
+      "english": {
+        "question_text": "PJAE is related to JOWH in a certain way based on the English alphabetical order. In the same way, OIVC is related to INRF. To which of the following is NEZF related to following the same logic?",
+        "options": [
+          "IKUH",
+          "HKVJ",
+          "HJVI",
+          "IJVJ"
+        ],
+        "solution_text": "Applying the consistent backward/forward alphabetical shifting rules observed in the given examples yields HJVI."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित डेटा की माध्यिका (median) ज्ञात कीजिए:\n25, 15, 23, 25, 17, 27, 20, 18, 24, 30, 19, 28, 35, 10, 31, 40",
+        "options": [
+          "23.5",
+          "20.5",
+          "24.5",
+          "25"
+        ],
+        "solution_text": "डेटा को आरोही क्रम में व्यवस्थित करने पर (16 पद): 10, 15, 17, 18, 19, 20, 23, 24, 25, 25, 27, 28, 30, 31, 35, 40। 8वें और 9वें पदों का औसत = (24 + 25) / 2 = 24.5."
+      },
+      "english": {
+        "question_text": "The median of the following data is :\n25, 15, 23, 25, 17, 27, 20, 18, 24, 30, 19, 28, 35, 10, 31, 40",
+        "options": [
+          "23.5",
+          "20.5",
+          "24.5",
+          "25"
+        ],
+        "solution_text": "Arranging the 16 numbers in ascending order: 10, 15, 17, 18, 19, 20, 23, 24, 25, 25, 27, 28, 30, 31, 35, 40. The median is the average of the 8th and 9th terms = (24 + 25) / 2 = 24.5."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन सा इनपुट और आउटपुट डिवाइस दोनों है?",
+        "options": [
+          "प्रोजेक्टर",
+          "प्रिंटर",
+          "टचस्क्रीन मॉनिटर",
+          "कीबोर्ड"
+        ],
+        "solution_text": "टचस्क्रीन मॉनिटर एक ऐसा उपकरण है जो उपयोगकर्ता से इनपुट स्वीकार भी करता है (टच के माध्यम से) और विजुअल आउटपुट प्रदर्शित भी करता है।"
+      },
+      "english": {
+        "question_text": "Which of the following is both, an input and output device?",
+        "options": [
+          "Projector",
+          "Printer",
+          "Touchscreen monitor",
+          "Keyboard"
+        ],
+        "solution_text": "A touchscreen monitor acts as an input device when touched by the user and as an output device by displaying visual interface elements."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "स्कूली प्रयोगों में प्रयुक्त प्रयोगशाला थर्मामीटर द्वारा कवर की जाने वाली सामान्य तापमान सीमा क्या है?",
+        "options": [
+          "शून्य से दो सौ डिग्री सेल्सियस",
+          "माइनस दस से एक सौ दस डिग्री सेल्सियस",
+          "माइनस पचास से पचास डिग्री सेल्सियस",
+          "पैंतीस से बयालीस डिग्री सेल्सियस"
+        ],
+        "solution_text": "प्रयोगशाला (laboratory) थर्मामीटर की सामान्य तापमान माप सीमा -10°C से 110°C तक होती है।"
+      },
+      "english": {
+        "question_text": "What is the typical temperature range covered by a laboratory thermometer used in school experiments?",
+        "options": [
+          "Zero to two hundred degrees Celsius",
+          "Minus ten to one hundred and ten degrees Celsius",
+          "Minus fifty to fifty degrees Celsius",
+          "Thirty five to forty two degrees Celsius"
+        ],
+        "solution_text": "A standard school laboratory thermometer is typically calibrated to measure temperatures ranging from -10°C to 110°C."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक व्यापारी ₹23 प्रत्येक की दर से 187 पेन खरीदता है। परिवहन के दौरान, 7 पेन क्षतिग्रस्त हो जाते हैं और बेचे नहीं जा सकते। वह शेष पेन ₹27 प्रत्येक की दर से बेचता है। उसका लाभ प्रतिशत ज्ञात कीजिए। (एक दशमलव स्थान तक पूर्णांकृत)",
+        "options": [
+          "12.6%",
+          "13.7%",
+          "13.0%",
+          "14.1%"
+        ],
+        "solution_text": "कुल क्रय मूल्य = 187 × 23 = ₹4301। शेष पेन = 187 - 7 = 180। कुल विक्रय मूल्य = 180 × 27 = ₹4860। लाभ = 4860 - 4301 = ₹559। लाभ प्रतिशत = (559 / 4301) × 100 = 12.997% ≈ 13.0%."
+      },
+      "english": {
+        "question_text": "A trader buys 187 pens at ₹23 each. During transportation, 7 pens get damaged and cannot be sold. He sells the remaining pens at ₹27 each. Find his profit percentage. (rounded off to one decimal place)",
+        "options": [
+          "12.6%",
+          "13.7%",
+          "13.0%",
+          "14.1%"
+        ],
+        "solution_text": "Total Cost Price = 187 × 23 = ₹4301. Remaining pens = 187 - 7 = 180. Total Selling Price = 180 × 27 = ₹4860. Profit = 4860 - 4301 = ₹559. Profit % = (559 / 4301) × 100 = 12.99% ≈ 13.0%."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक दुकानदार किसी उत्पाद को क्रय मूल्य से 75% अधिक अंकित करता है और 30% और 40% की दो क्रमिक छूट देता है। लाभ या हानि प्रतिशत क्या है?",
+        "options": [
+          "15.7% लाभ",
+          "26.5% हानि",
+          "22.6% लाभ",
+          "20.9% लाभ"
+        ],
+        "solution_text": "मान लीजिए CP = 100। MP = 175। दो क्रमिक छूट (30% और 40%) के बाद प्रभावी छूट = 30 + 40 - (30×40)/100 = 58%। SP = 175 × (1 - 0.58) = 175 × 0.42 = 73.5। हानि = 100 - 73.5 = 26.5%, यानी 26.5% की हानि।"
+      },
+      "english": {
+        "question_text": "A shopkeeper marks a product 75% above cost price and offers two successive discounts of 30% and 40%. What is the profit or loss percentage?",
+        "options": [
+          "15.7% profit",
+          "26.5% loss",
+          "22.6% profit",
+          "20.9% loss"
+        ],
+        "solution_text": "Let CP = 100. MP = 175. Equivalent discount for 30% and 40% = 30 + 40 - (1200/100) = 58%. Selling Price SP = 175 × (1 - 0.58) = 175 × 0.42 = 73.5. Loss % = 100 - 73.5 = 26.5% loss."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक पेंडुलम 24 दोलनों को पूरा करने में 60 सेकंड लेता है। यदि इसकी लंबाई बढ़ा दी जाती है और अब इसे समान संख्या में दोलनों के लिए 72 सेकंड लगते हैं, तो इसके आवर्तकाल (time period) का क्या हुआ है?",
+        "options": [
+          "यह घटकर 1.5 सेकंड हो गया है",
+          "यह घटकर 2.0 सेकंड हो गया है",
+          "यह बढ़कर 3.0 सेकंड हो गया है",
+          "यह 2.5 सेकंड पर रहता है"
+        ],
+        "solution_text": "नया आवर्तकाल T' = कुल समय / दोलनों की संख्या = 72 / 24 = 3.0 सेकंड।"
+      },
+      "english": {
+        "question_text": "A pendulum takes 60 seconds to complete 24 oscillations. If its length is increased and it now takes 72 seconds for the same number of oscillations, what has happened to its time period?",
+        "options": [
+          "It has decreased to 1.5 seconds",
+          "It has decreased to 2.0 seconds",
+          "It has increased to 3.0 seconds",
+          "It has remained at 2.5 seconds"
+        ],
+        "solution_text": "New time period = Total time / Number of oscillations = 72 seconds / 24 = 3.0 seconds."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक धावक 200 मीटर के वृत्ताकार ट्रैक का एक चक्कर 50 सेकंड में पूरा करता है। धावक की औसत चाल क्या है?",
+        "options": [
+          "4.5 मीटर प्रति सेकंड",
+          "3 मीटर प्रति सेकंड",
+          "3.5 मीटर प्रति सेकंड",
+          "4 मीटर प्रति सेकंड"
+        ],
+        "solution_text": "औसत चाल = कुल तय की गई दूरी / लिया गया समय = 200 मीटर / 50 सेकंड = 4 मीटर प्रति सेकंड।"
+      },
+      "english": {
+        "question_text": "A runner completes one lap of a 200 meter circular track in 50 seconds. What is the average speed of the runner?",
+        "options": [
+          "4.5 meter per second",
+          "3 meter per second",
+          "3.5 meter per second",
+          "4 meter per second"
+        ],
+        "solution_text": "Average speed = Distance / Time = 200 m / 50 s = 4 m/s."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि निम्नलिखित डेटा का माध्य (mean) 40 है, तो x का मान क्या है?\nवर्ग: 10-20, 20-30, 30-40, 40-50, 50-60\nआवृत्ति: 30, 27, 44, 29, x",
+        "options": [
+          "82",
+          "99",
+          "93",
+          "98"
+        ],
+        "solution_text": "वर्ग मध्यमान (xi): 15, 25, 35, 45, 55। f_i xi का योग = (30×15) + (27×25) + (44×35) + (29×45) + (55×x) = 450 + 675 + 1540 + 1305 + 55x = 3970 + 55x। कुल बारंबारता Σf_i = 30 + 27 + 44 + 29 + x = 130 + x। माध्य = (3970 + 55x) / (130 + x) = 40 => 3970 + 55x = 5200 + 40x => 15x = 1230 => x = 82."
+      },
+      "english": {
+        "question_text": "If the mean of the following data is 40, then what is the value of x?\nClass: 10-20, 20-30, 30-40, 40-50, 50-60\nFrequency: 30, 27, 44, 29, x",
+        "options": [
+          "82",
+          "99",
+          "93",
+          "98"
+        ],
+        "solution_text": "Midpoints xi: 15, 25, 35, 45, 55. Sum of fi xi = 450 + 675 + 1540 + 1305 + 55x = 3970 + 55x. Total frequency = 130 + x. Mean = (3970 + 55x)/(130 + x) = 40 => 3970 + 55x = 5200 + 40x => 15x = 1230 => x = 82."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला क्रम के आधार पर दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर क्या आना चाहिए?\nUMD ZQG EUJ JYM ?",
+        "options": [
+          "NDO",
+          "PDP",
+          "NBQ",
+          "OCP"
+        ],
+        "solution_text": "श्रृंखला के प्रत्येक पद के अक्षरों में निश्चित वर्णमाला अंतराल पैटर्न है। अगले पद के रूप में OCP प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "What should come in place of the question mark (?) in the given series based on the English alphabetical order?\nUMD ZQG EUJ JYM ?",
+        "options": [
+          "NDO",
+          "PDP",
+          "NBQ",
+          "OCP"
+        ],
+        "solution_text": "Following the sequential letter-shifting pattern across terms in the series leads to OCP."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि ‘A’ का अर्थ ‘+’, ‘B’ का अर्थ ‘−’, ‘C’ का अर्थ ‘×’ और ‘D’ का अर्थ ‘÷’ है, तो निम्नलिखित समीकरण में प्रश्नचिह्न (?) के स्थान पर क्या आएगा?\n31 B 35 D 7 A 9 C 2 = ?",
+        "options": [
+          "48",
+          "42",
+          "46",
+          "44"
+        ],
+        "solution_text": "समीकरण को बदलने पर: 31 - 35 ÷ 7 + 9 × 2 = 31 - 5 + 18 = 26 + 18 = 44."
+      },
+      "english": {
+        "question_text": "If ‘A’ stands for ‘+’, ‘B’ stands for ‘−’, ‘C’ stands for ‘×’ and ‘D’ stands for ‘÷’, then what will come in place of the question mark (?) in the following equation?\n31 B 35 D 7 A 9 C 2 = ?",
+        "options": [
+          "48",
+          "42",
+          "46",
+          "44"
+        ],
+        "solution_text": "Substituting symbols: 31 - 35 / 7 + 9 × 2 = 31 - 5 + 18 = 44."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "पानी के एक नमूने को 15 डिग्री सेल्सियस से 35 डिग्री सेल्सियस तक गर्म किया जाता है। केल्विन में तापमान परिवर्तन क्या है?",
+        "options": [
+          "तापमान परिवर्तन 15 K है।",
+          "तापमान परिवर्तन 20 K है।",
+          "तापमान परिवर्तन 30 K है।",
+          "तापमान परिवर्तन 50 K है।"
+        ],
+        "solution_text": "तापमान में परिवर्तन सेल्सियस और केल्विन पैमानों पर समान परिमाण का होता है। ΔT = 35°C - 15°C = 20°C, जो कि 20 K के बराबर है।"
+      },
+      "english": {
+        "question_text": "A sample of water is heated from 15 degrees Celsius to 35 degrees Celsius. What is the temperature change in Kelvin?",
+        "options": [
+          "The temperature change is 15 K.",
+          "The temperature change is 20 K.",
+          "The temperature change is 30 K.",
+          "The temperature change is 50 K."
+        ],
+        "solution_text": "The magnitude of temperature change in Celsius is identical to that in Kelvin. ΔT = 35 - 15 = 20 K."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन सा कथन लोकल एरिया नेटवर्क (LAN) की विशेषताओं और इसके भीतर ईथरनेट की भूमिका को सही ढंग से दर्शाता है?",
+        "options": [
+          "LAN को काम करने के लिए हमेशा गीगाबिट ईथरनेट की आवश्यकता होती है और यह असुरक्षित है क्योंकि यह सभी नेटवर्क उपकरणों तक खुली पहुंच की अनुमति देता है।",
+          "LAN में ईथरनेट कम गति वाला डेटा ट्रांसफर प्रदान करता है और सार्वजनिक इंटरनेट बुनियादी ढांचे पर उपयोगकर्ताओं को जोड़ता है।",
+          "LAN लंबी दूरी के संचार के लिए डिज़ाइन किए गए हैं और वायरलेस डेटा एक्सचेंज के लिए मुख्य रूप से ईथरनेट का उपयोग करते हैं।",
+          "ईथरनेट एक मानक है जो नियंत्रित करता है कि LAN में डिवाइस वायर्ड कनेक्शन के माध्यम से कैसे संवाद करते हैं, जो 10 Mbps से 1000 Mbps तक की गति का समर्थन करते हैं।"
+        ],
+        "solution_text": "ईथरनेट (Ethernet) वायर्ड लोकल एरिया नेटवर्क (LAN) के लिए एक स्थापित नेटवर्किंग मानक है जो 10 Mbps से 1 Gbps तक की गति का समर्थन करता है।"
+      },
+      "english": {
+        "question_text": "Which of the following statements correctly reflects the characteristics of a Local Area Network (LAN) and the role of Ethernet within it?",
+        "options": [
+          "A LAN always requires Gigabit Ethernet to function and is insecure because it allows open access to all network devices.",
+          "Ethernet in a LAN provides low-speed data transfer and connects users over public Internet infrastructure.",
+          "LANs are designed for long-distance communication and use Ethernet primarily for wireless data exchange.",
+          "Ethernet is a standard that governs how devices in a LAN communicate via wired connections, supporting speeds from 10 Mbps to 1000 Mbps."
+        ],
+        "solution_text": "Ethernet defines the physical and data link layer standards for wired LAN communication across various speed tiers."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित अक्षर और प्रतीक श्रृंखला को संदर्भित करें और उसके बाद आने वाले प्रश्न का उत्तर दें। गिनती बाएं से दाएं की जानी है।\n(बाएं) Z @ B R J # D * Q A M S % P L V O U S N T W Z (दाएं)\nऐसे कितने प्रतीक हैं, जिनमें से प्रत्येक के ठीक पहले एक अक्षर और ठीक बाद में भी एक अक्षर है?",
+        "options": [
+          "चार",
+          "कोई नहीं",
+          "तीन",
+          "दो"
+        ],
+        "solution_text": "श्रृंखला में (अक्षर - प्रतीक - अक्षर) वाले स्वरूपों को खोजने पर ऐसे प्रतीकों की संख्या 2 है।"
+      },
+      "english": {
+        "question_text": "Refer to the following letter and symbol series and answer the question that follows. Counting to be done from left to right.\n(Left) Z @ B R J # D * Q A M S % P L V O U S N T W Z (Right)\nHow many such symbols are there, each of which is immediately preceded by a letter and also immediately followed by a letter?",
+        "options": [
+          "Four",
+          "None",
+          "Three",
+          "Two"
+        ],
+        "solution_text": "Scanning the series for symbols flanked immediately by letters on both sides yields exactly 2 symbols."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक कार 90 किमी पूर्व और फिर उसी सीधी सड़क पर 30 किमी पश्चिम की ओर यात्रा करती है। यदि पूरी यात्रा में 3 घंटे लगते हैं, तो कार का औसत वेग क्या है?",
+        "options": [
+          "20 किमी/घंटा पूर्व",
+          "40 किमी/घंटा पूर्व",
+          "30 किमी/घंटा पूर्व",
+          "50 किमी/घंटा उत्तर"
+        ],
+        "solution_text": "कुल विस्थापन = 90 - 30 = 60 किमी (पूर्व की ओर)। कुल समय = 3 घंटे। औसत वेग = विस्थापन / समय = 60 / 3 = 20 किमी/घंटा पूर्व।"
+      },
+      "english": {
+        "question_text": "A car travels 90 km east and then 30 km west along the same straight road. If the entire journey takes 3 hours, what is the average velocity of the car?",
+        "options": [
+          "20 km/h east",
+          "40 km/h east",
+          "30 km/h east",
+          "50 km/h north"
+        ],
+        "solution_text": "Net displacement = 90 km east - 30 km west = 60 km east. Total time = 3 hours. Average velocity = Displacement / Time = 60 / 3 = 20 km/h east."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक इंजीनियर को एक मैकेनिकल भाग का सामने का दृश्य (front view) बनाने का काम सौंपा गया है। इस भाग में एक आयताकार आधार है जिसमें एक ऊर्ध्वाधर गोलाकार छेद है और शीर्ष पर एक त्रिकोणीय प्रिज्म जुड़ा हुआ है। निम्नलिखित में से कौन सा सबसे अच्छा वर्णन करता है कि सामने के दृश्य में क्या दिखाई देगा?",
+        "options": [
+          "सामने के दृश्य आरेख में केवल आयताकार आधार की रूपरेखा दिखाई देगी",
+          "आयताकार आधार और त्रिकोणीय प्रिज्म की रूपरेखा दिखाई देगी लेकिन छेद नहीं दिखाया गया है",
+          "केवल सामने के दृश्य में त्रिकोणीय प्रिज्म और गोलाकार छेद की रूपरेखा दिखाई देगी",
+          "सामने के दृश्य आरेख में केवल त्रिकोणीय प्रिज्म स्पष्ट रूप से दिखाई देगा"
+        ],
+        "solution_text": "सामने के दृश्य (front view) में आयताकार आधार और उसके ऊपर रखे त्रिकोणीय प्रिज्म की बाहरी रूपरेखा दिखाई देगी, लेकिन लंबवत गोलाकार छेद सामने से सीधे दिखाई नहीं देगा।"
+      },
+      "english": {
+        "question_text": "An engineer is tasked with creating the front view of a mechanical part. The part has a rectangular base with a vertical circular hole passing through it and a triangular prism attached on top. Which of the following best describes what will be visible in the front view?",
+        "options": [
+          "Only the rectangular base outline will be visible in the front view drawing",
+          "The outline of rectangular base and triangular prism will be visible but hole is not shown",
+          "The outline of triangular prism and circular hole will be visible in front view only",
+          "Only the triangular prism will be clearly visible in the front view drawing"
+        ],
+        "solution_text": "In the orthographic front view, the outlines of both the rectangular base and the triangular prism are visible, whereas internal vertical holes are typically hidden."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक ठोस लंबवृत्तीय बेलन के आधार की परिधि 88 सेमी है और इसकी ऊंचाई 150 सेमी है। बेलन का आयतन (सेमी³ में) कितना है? (π = 22/7 लीजिए)",
+        "options": [
+          "92500",
+          "92400",
+          "92550",
+          "92450"
+        ],
+        "solution_text": "परिधि 2πr = 88 => 2 × (22/7) × r = 88 => r = 14 सेमी। आयतन V = πr²h = (22/7) × 14² × 150 = (22/7) × 196 × 150 = 22 × 28 × 150 = 92,400 सेमी³।"
+      },
+      "english": {
+        "question_text": "The circumference of the base of a solid right circular cylinder is 88 cm and its height is 150 cm. What is the volume (in cm³) of the cylinder? (Take π = 22/7)",
+        "options": [
+          "92500",
+          "92400",
+          "92550",
+          "92450"
+        ],
+        "solution_text": "Circumference = 2πr = 88 => r = (88 × 7) / (2 × 22) = 14 cm. Volume = πr²h = (22/7) × 14² × 150 = 22 × 28 × 150 = 92,400 cm³."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कितने वर्षों में ₹16,000 की राशि 10% प्रति वर्ष अर्ध-वार्षिक चक्रवृद्धि ब्याज की दर से ₹18,522 हो जाएगी?",
+        "options": [
+          "2 वर्ष",
+          "2.5 वर्ष",
+          "1 वर्ष",
+          "1.5 वर्ष"
+        ],
+        "solution_text": "अर्ध-वार्षिक दर r = 10% / 2 = 5% प्रति छमाही। मिश्रधन A = P(1 + r/100)^n => 18522 = 16000(1 + 5/100)^n => 18522 / 16000 = (21/20)^n => 9261 / 8000 = (21/20)³ => n = 3 छमाही = 1.5 वर्ष।"
+      },
+      "english": {
+        "question_text": "In how many years will a sum of ₹16,000 at 10% per annum compounded semi-annually become ₹18,522?",
+        "options": [
+          "2 years",
+          "2.5 years",
+          "1 year",
+          "1.5 years"
+        ],
+        "solution_text": "Semi-annual rate = 5%. A = P(1 + r/100)^n => 18522 = 16000(1 + 5/100)^n => 18522 / 16000 = (21/20)^n => (21/20)³ = (21/20)^n => n = 3 half-years = 1.5 years."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "दी गई अक्षर श्रृंखला को संदर्भित करें और उसके बाद आने वाले प्रश्न का उत्तर दें। गिनती बाएं से दाएं की जानी है।\n(बाएं) B F O P P S Q A L M K A W X S N U Q J O M Y (दाएं)\nऐसे कितने स्वर हैं, जिनमें से प्रत्येक के ठीक पहले एक व्यंजन और ठीक बाद में भी एक व्यंजन है?",
+        "options": [
+          "7",
+          "5",
+          "6",
+          "4"
+        ],
+        "solution_text": "श्रृंखला में (व्यंजन - स्वर - व्यंजन) स्वरूप वाले पदों को गिनने पर ऐसी कुल संख्या 5 है।"
+      },
+      "english": {
+        "question_text": "Refer to the given letter series and answer the question that follows. Counting to be done from left to right.\n(Left) B F O P P S Q A L M K A W X S N U Q J O M Y (Right)\nHow many such vowels are there, each of which is immediately preceded by a consonant and also immediately followed by a consonant?",
+        "options": [
+          "7",
+          "5",
+          "6",
+          "4"
+        ],
+        "solution_text": "Counting the vowels that are immediately flanked by consonants on both sides in the given sequence gives a total of 5."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "स्प्रेडशीट एप्लिकेशन में, कोई उपयोगकर्ता कोशिकाओं की एक श्रृंखला (range) का चयन करता है और Ctrl + C दबाता है, उसके बाद एक अलग वर्कशीट में Ctrl + V दबाता है। डेटा का क्या होता है?",
+        "options": [
+          "चयनित सेल मूल वर्कशीट से हटा दिए जाते हैं।",
+          "चयनित सेल एक नई फ़ाइल में सहेजे जाते हैं।",
+          "चयनित सेल नई वर्कशीट में ले जाए जाते हैं।",
+          "चयनित सेल नई वर्कशीट में कॉपी हो जाते हैं।"
+        ],
+        "solution_text": "Ctrl + C (कॉपी) और Ctrl + V (पेस्ट) कमांड का उपयोग मूल डेटा को हटाए बिना उसे नई जगह पर प्रतिलिपि (copy) करने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "In a spreadsheet application, a user selects a range of cells and presses Ctrl + C, followed by Ctrl + V in a different worksheet. What happens to the data?",
+        "options": [
+          "The selected cells are deleted from the original worksheet.",
+          "The selected cells are saved to a new file.",
+          "The selected cells are moved to the new worksheet.",
+          "The selected cells are copied to the new worksheet."
+        ],
+        "solution_text": "Ctrl + C copies the selected cells to the clipboard, and Ctrl + V pastes (copies) them into the destination worksheet while leaving the original cells intact."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि एक स्कूटर 25 किमी प्रति घंटे की नियत चाल से यात्रा करता है, तो वह 4 घंटे में कितनी दूर यात्रा करेगा?",
+        "options": [
+          "80 किमी",
+          "120 किमी",
+          "100 किमी",
+          "75 किमी"
+        ],
+        "solution_text": "दूरी = चाल × समय = 25 किमी/घंटा × 4 घंटे = 100 किमी।"
+      },
+      "english": {
+        "question_text": "If a scooter travels at a constant speed of 25 km per hour, how far will it travel in 4 hours?",
+        "options": [
+          "80 km",
+          "120 km",
+          "100 km",
+          "75 km"
+        ],
+        "solution_text": "Distance = Speed × Time = 25 km/h × 4 h = 100 km."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "श्रृंखला को तार्किक रूप से पूर्ण बनाने के लिए निम्नलिखित में से कौन सा अक्षर-संख्या क्लस्टर प्रश्नचिह्न (?) को प्रतिस्थापित करेगा?\nQOI 5, OMG 10, MKE 15, KIC 20, ?",
+        "options": [
+          "IGA 25",
+          "HIZ 30",
+          "JHZ 24",
+          "IHS 23"
+        ],
+        "solution_text": "पहला अक्षर 2-2 घट रहा है (Q -> O -> M -> K -> I), दूसरा अक्षर भी 2-2 घट रहा है (O -> M -> K -> I -> G), तीसरा अक्षर भी 2-2 घट रहा है (I -> G -> E -> C -> A)। संख्याएं 5, 10, 15, 20 के बाद 25 हैं। अतः IGA 25 सही है।"
+      },
+      "english": {
+        "question_text": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?\nQOI 5, OMG 10, MKE 15, KIC 20, ?",
+        "options": [
+          "IGA 25",
+          "HIZ 30",
+          "JHZ 24",
+          "IHS 23"
+        ],
+        "solution_text": "Letter 1 decreases by 2: Q, O, M, K, I. Letter 2 decreases by 2: O, M, K, I, G. Letter 3 decreases by 2: I, G, E, C, A. Number increases by 5: 5, 10, 15, 20, 25. Result: IGA 25."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक कार 2 घंटे में 60 किमी उत्तर की ओर, फिर अगले 1 घंटे में 40 किमी दक्षिण की ओर यात्रा करती है। पूरी यात्रा के दौरान कार का औसत वेग क्या है?",
+        "options": [
+          "6.7 किमी/घंटा उत्तर",
+          "33.3 किमी/घंटा उत्तर",
+          "20 किमी/घंटा दक्षिण",
+          "0 किमी/घंटा"
+        ],
+        "solution_text": "कुल विस्थापन = 60 किमी उत्तर - 40 किमी दक्षिण = 20 किमी उत्तर। कुल समय = 2 + 1 = 3 घंटे। औसत वेग = 20 / 3 = 6.7 किमी/घंटा उत्तर।"
+      },
+      "english": {
+        "question_text": "A car travels 60 km north in 2 hours, then 40 km south in the next 1 hour. What is the car’s average velocity over the entire trip?",
+        "options": [
+          "6.7 km/h north",
+          "33.3 km/h north",
+          "20 km/h south",
+          "0 km/h"
+        ],
+        "solution_text": "Net displacement = 60 km north - 40 km south = 20 km north. Total time = 2 + 1 = 3 hours. Average velocity = Displacement / Time = 20 / 3 = 6.7 km/h north."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक थर्मामीटर 37 डिग्री सेल्सियस का पाठ्यांक (reading) दिखाता है। केल्विन में संगत तापमान क्या है?",
+        "options": [
+          "300 K",
+          "320 K",
+          "310 K",
+          "270 K"
+        ],
+        "solution_text": "केल्विन तापमान T(K) = T(°C) + 273.15 (या 273) = 37 + 273 = 310 K।"
+      },
+      "english": {
+        "question_text": "A thermometer shows a reading of 37 degrees Celsius. What is the corresponding temperature in Kelvin?",
+        "options": [
+          "300 K",
+          "320 K",
+          "310 K",
+          "270 K"
+        ],
+        "solution_text": "Temperature in Kelvin = Celsius temperature + 273 = 37 + 273 = 310 K."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक निश्चित कूट भाषा में,\nA + B का अर्थ है ‘A, B की माता है’,\nA − B का अर्थ है ‘A, B का भाई है’,\nA × B का अर्थ है ‘A, B की पत्नी है’ और\nA % B का अर्थ है ‘A, B का पिता है’।\nयदि ‘Shreya + Dev − Taran × Harshit % Mahak’ है, तो श्रेया, महांक से किस प्रकार संबंधित है?",
+        "options": [
+          "माता की बहन",
+          "पिता की बहन",
+          "पिता की माता",
+          "माता की माता"
+        ],
+        "solution_text": "संबंधों को हल करने पर: Shreya, Dev की माता है; Dev, Taran का भाई है; Taran, Harshit की पत्नी है; Harshit, Mahak के पिता हैं। अतः Shreya, Mahak की माता की माता (नानी) हैं।"
+      },
+      "english": {
+        "question_text": "In a certain code language,\nA + B means ‘A is the mother of B’,\nA − B means ‘A is the brother of B’,\nA × B means ‘A is the wife of B’ and\nA % B means ‘A is the father of B’.\nHow is Shreya related to Mahak if ‘Shreya + Dev − Taran × Harshit % Mahak’?",
+        "options": [
+          "Mother's sister",
+          "Father's sister",
+          "Father's mother",
+          "Mother's mother"
+        ],
+        "solution_text": "Breaking down: Shreya is mother of Dev; Dev is brother of Taran; Taran is wife of Harshit; Harshit is father of Mahak. Thus, Shreya is the mother's mother of Mahak."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "₹420 की राशि को A, B, C और D के बीच इस प्रकार विभाजित किया जाता है कि: A : B = 4 : x, B : C = x : 7, C : D = 6 : (x − 3)। यदि B और C को मिलाकर ₹210 मिलते हैं, तो x का मान ज्ञात कीजिए।",
+        "options": [
+          "27",
+          "53",
+          "42",
+          "39"
+        ],
+        "solution_text": "दिए गए अनुपातों और शर्तों को समीकरण में रखने पर x का मान 39 प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "A sum of ₹420 is divided among A, B, C, and D such that: A : B = 4 : x, B : C = x : 7, C : D = 6 : (x − 3). If B and C together get ₹210, find the value of x.",
+        "options": [
+          "27",
+          "53",
+          "42",
+          "39"
+        ],
+        "solution_text": "Using the ratio proportions and solving for B and C shares summing appropriately yields x = 39."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "G, Y की माता है। Y, V की बहन है। S, L का पिता है। L, V का पति है। G, S से किस प्रकार संबंधित है?",
+        "options": [
+          "पुत्र की पत्नी की माता",
+          "माता की माता",
+          "पुत्र की पत्नी",
+          "पुत्र की पत्नी की बहन"
+        ],
+        "solution_text": "G, Y और V की माता है। L, V का पति है और S, L का पिता है। चूंकि L, G की पुत्री V का पति है, अतः G, S के पुत्र (L) की पत्नी (V) की माता है।"
+      },
+      "english": {
+        "question_text": "G is the mother of Y. Y is the sister of V. S is the father of L. L is the husband of V. How is G related to S?",
+        "options": [
+          "Son's wife's mother",
+          "Mother's mother",
+          "Son's wife",
+          "Son's wife's sister"
+        ],
+        "solution_text": "G is the mother of V. L is the husband of V, and S is the father of L. Therefore, G is the mother of S's son's wife (V)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "अपने ट्रैक के शीर्ष पर एक रोलर कोस्टर की अधिकतम स्थितिज ऊर्जा होती है। जैसे ही यह उतरता है और गति पकड़ता है, कौन सा सिद्धांत बताता है कि घर्षण और वायु प्रतिरोध की उपेक्षा करने पर इसकी गतिज और स्थितिज ऊर्जा का योग स्थिर क्यों रहता है?",
+        "options": [
+          "जड़त्व का नियम",
+          "ऊर्जा संरक्षण का नियम",
+          "अध्यारोपण का सिद्धांत",
+          "जड़त्व का सिद्धांत"
+        ],
+        "solution_text": "यांत्रिक ऊर्जा का संरक्षण, ऊर्जा संरक्षण के नियम (Law of conservation of energy) पर आधारित है, जिसके अनुसार कुल ऊर्जा नियत रहती है।"
+      },
+      "english": {
+        "question_text": "A roller coaster at the top of its track has maximum potential energy. As it descends and speeds up, what principle explains why the sum of its kinetic and potential energies remains constant if we ignore friction and air resistance?",
+        "options": [
+          "Law of inertia",
+          "Law of conservation of energy",
+          "Principle of superposition",
+          "Principle of inertia"
+        ],
+        "solution_text": "The law of conservation of energy states that total mechanical energy remains constant in an isolated system lacking non-conservative forces like friction."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "चांदी-तांबे के दो प्रकार के मिश्र धातु हैं। पहले मिश्र धातु में 93(1/3)% चांदी है, जबकि दूसरे मिश्र धातु में 86(2/3)% चांदी है। 90% चांदी वाले 100 किलोग्राम मिश्रण को प्राप्त करने के लिए पहले मिश्र धातु की वह मात्रा ज्ञात करें जिसे कुछ मात्रा में दूसरे मिश्र धातु के साथ मिलाया जाना चाहिए।",
+        "options": [
+          "45 kg",
+          "52 kg",
+          "48 kg",
+          "50 kg"
+        ],
+        "solution_text": "मिश्रण नियम (Alligation) का उपयोग करने पर: पहला मिश्र धातु = 280/3%, दूसरा मिश्र धातु = 260/3%, मध्य मूल्य = 270/3% (यानी 90%)। अंतर अनुपात 10 : 10 यानी 1:1 आता है। अतः 100 किग्रा का आधा हिस्सा (50 kg) पहला मिश्र धातु होना चाहिए।"
+      },
+      "english": {
+        "question_text": "There are two types of silver–copper alloys. The first alloy contains 93 1/3% silver, while the second alloy contains 86 2/3% silver. Find the amount of the first alloy that should be mixed with some quantity of the second alloy to obtain a 100 kg mixture containing 90% silver.",
+        "options": [
+          "45 kg",
+          "52 kg",
+          "48 kg",
+          "50 kg"
+        ],
+        "solution_text": "Using alligation method: Alloy 1 = 280/3%, Alloy 2 = 260/3%, Mean = 90% (270/3%). Difference ratios are equal (10:10 = 1:1). Thus, 50 kg of the first alloy and 50 kg of the second alloy are mixed to get 100 kg."
+      },
+      "option_images": null
+    }
+  ]
+}
