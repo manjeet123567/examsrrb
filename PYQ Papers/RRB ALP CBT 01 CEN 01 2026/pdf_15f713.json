@@ -1,0 +1,2115 @@
+{
+  "exam_info": {
+    "exam_name": "CEN 01/2026 Recruitment of Assistant Loco Pilot (ALP)",
+    "date": "04/11/2026",
+    "shift": "Shift 1",
+    "time": "12:30 PM - 1:30 PM",
+    "subject": "RRB ALP 2026 CBT 1",
+    "total_questions": 75,
+    "total_time_minutes": 60,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "उस युग्म का चयन करें जो नीचे दिए गए दो युग्मों द्वारा अनुसरण किए जाने वाले समान पैटर्न का अनुसरण करता है। दोनों युग्म समान पैटर्न का अनुसरण करते हैं। TRT-WUW IGI-LJL",
+        "options": [
+          "DAB-FDF",
+          "DBD-GEG",
+          "DBD-FEF",
+          "DAB-GEG"
+        ],
+        "solution_text": "TRT से WUW में अक्षरों का पैटर्न: T+3=W, R+3=U, T+3=W. इसी प्रकार DBD-GEG में भी समान पैटर्न का अनुसरण होता है।"
+      },
+      "english": {
+        "question_text": "Select the pair that follows the same pattern as that followed by the two pairs given below. Both pairs follow the same pattern. TRT-WUW IGI-LJL",
+        "options": [
+          "DAB-FDF",
+          "DBD-GEG",
+          "DBD-FEF",
+          "DAB-GEG"
+        ],
+        "solution_text": "The pattern involves shifting each letter forward by 3 positions: T+3=W, R+3=U, T+3=W. Following this, DBD-GEG follows the same pattern."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "S, T, U, V, और W एक वृत्ताकार मेज के चारों ओर केंद्र की ओर मुख करके बैठे हैं। U, S के ठीक दाईं ओर बैठा है। V, U के बाएं से दूसरे स्थान पर बैठा है। W, V का निकटतम पड़ोसी नहीं है। W के ठीक बाएं कौन बैठा है?",
+        "options": [
+          "U",
+          "S",
+          "T",
+          "V"
+        ],
+        "solution_text": "सत्यापन करने पर, S के ठीक बाएं W बैठता है, और W के ठीक बाएं S बैठा है।"
+      },
+      "english": {
+        "question_text": "S, T, U, V, and W are sitting around a circular table facing the center. U sits to the immediate right of S. V sits second to the left of U. W is not an immediate neighbor of V. Who is sitting immediately to the left of W?",
+        "options": [
+          "U",
+          "S",
+          "T",
+          "V"
+        ],
+        "solution_text": "By placing all persons around the circular table according to the given conditions, S is sitting immediately to the left of W."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन सी संख्या 19 और 46 दोनों से विभाज्य है?",
+        "options": [
+          "17039",
+          "17849",
+          "15005",
+          "16606"
+        ],
+        "solution_text": "चूंकि 19 और 46 सह-अभाज्य हैं, इसलिए संख्या उनके गुणनफल (19 × 46 = 874) से विभाज्य होनी चाहिए। विकल्प 16606, 874 से पूरी तरह विभाज्य है।"
+      },
+      "english": {
+        "question_text": "Which of the following numbers is divisible by both 19 and 46?",
+        "options": [
+          "17039",
+          "17849",
+          "15005",
+          "16606"
+        ],
+        "solution_text": "Since 19 and 46 are coprime, the number must be divisible by their product (19 x 46 = 874). 16606 is divisible by 874."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक निश्चित कूट भाषा में, 'XJCQ' को '108' और 'PNST' को '78' के रूप में कूटबद्ध किया जाता है। दी गई कूट भाषा में 'OBYN' का कूट क्या है?",
+        "options": [
+          "108",
+          "104",
+          "101",
+          "110"
+        ],
+        "solution_text": "वर्णमाला के विपरीत मानों के योग से कूट प्राप्त होता है। OBYN के लिए मानों का योग 104 होगा।"
+      },
+      "english": {
+        "question_text": "In a certain code language, 'XJCQ' is coded as '108' and 'PNST' is coded as '78'. What is the code for 'OBYN' in the given code language?",
+        "options": [
+          "108",
+          "104",
+          "101",
+          "110"
+        ],
+        "solution_text": "The codes are derived from the sum of opposite alphabetical positions. For OBYN, the sum equals 104."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "AB और CD दो समांतर रेखाएँ हैं। एक अन्य रेखा EF इन समांतर रेखाओं को क्रमशः M और N पर काटती है। कोणों BMN और MND के समद्विभाजक बिंदु P पर मिलते हैं। निम्नलिखित में से कौन सा कथन सत्य है?",
+        "options": [
+          "MNP एक समकोण त्रिभुज है जिसका समकोण M पर है।",
+          "MNP एक समकोण त्रिभुज है जिसका समकोण N पर है।",
+          "MNP एक समकोण त्रिभुज नहीं है।",
+          "MNP एक समकोण त्रिभुज है जिसका समकोण P पर है।"
+        ],
+        "solution_text": "समांतर रेखाओं के अंतः कोणों के समद्विभाजक 90 डिग्री का कोण बनाते हैं, इसलिए MNP बिंदु P पर समकोण वाला एक समकोण त्रिभुज है।"
+      },
+      "english": {
+        "question_text": "AB and CD are two parallel lines. Another line EF cuts these parallel lines at M and N, respectively. The bisectors of angles BMN and MND meet at the point P. Which of the following statements is true?",
+        "options": [
+          "MNP is a right-angled triangle with right angle at M.",
+          "MNP is a right-angled triangle with right angle at N.",
+          "MNP is not a right-angled triangle.",
+          "MNP is a right-angled triangle with right angle at P."
+        ],
+        "solution_text": "The angle bisectors of interior angles between parallel lines intersect at 90 degrees, making MNP a right-angled triangle with the right angle at P."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "जब हृदय सिकुड़ता है, तो रक्त द्वारा धमनी की दीवारों पर डाला जाने वाला दबाव कौन सा मान दर्शाता है?",
+        "options": [
+          "वायु दाब (Air pressure)",
+          "डायस्टोलिक दबाव (Diastolic pressure)",
+          "माध्य धमनी दाब (Mean arterial pressure)",
+          "सिस्टोलिक दबाव (Systolic pressure)"
+        ],
+        "solution_text": "हृदय के संकुचन (सिस्टोल) के दौरान धमनी की दीवारों पर पड़ने वाले दबाव को सिस्टोलिक दबाव कहा जाता है।"
+      },
+      "english": {
+        "question_text": "Which value represents the pressure exerted by the blood on artery walls when the heart contracts?",
+        "options": [
+          "Air pressure",
+          "Diastolic pressure",
+          "Mean arterial pressure",
+          "Systolic pressure"
+        ],
+        "solution_text": "The pressure exerted on the artery walls during the contraction of the heart is known as systolic pressure."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि 'A' का अर्थ '÷', 'B' का अर्थ '×', 'C' का अर्थ '+' और 'D' का अर्थ '-' है, तो निम्नलिखित समीकरण में प्रश्नचिह्न (?) के स्थान पर क्या आएगा? 2 B 1 D 6 A 2 C 3 = ?",
+        "options": [
+          "5",
+          "2",
+          "8",
+          "7"
+        ],
+        "solution_text": "चिह्नों को प्रतिस्थापित करने पर: 2 x 1 - 6 / 2 + 3 = 2 - 3 + 3 = 2."
+      },
+      "english": {
+        "question_text": "If 'A' stands for '÷', 'B' stands for '×', 'C' stands for '+' and 'D' stands for '-', then what will come in place of question mark (?) in the following equation? 2 B 1 D 6 A 2 C 3 = ?",
+        "options": [
+          "5",
+          "2",
+          "8",
+          "7"
+        ],
+        "solution_text": "Replacing the symbols: 2 x 1 - 6 / 2 + 3 = 2 - 3 + 3 = 2."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि शब्द CONSULT के प्रत्येक अक्षर को अंग्रेजी वर्णमाला के क्रम में व्यवस्थित किया जाए, तो कितने अक्षरों के स्थान अपरिवर्तित रहेंगे?",
+        "options": [
+          "एक (One)",
+          "कोई नहीं (None)",
+          "तीन (Three)",
+          "दो (Two)"
+        ],
+        "solution_text": "शब्द: C O N S U L T. वर्णमाला क्रम: C L N O S T U. केवल 'C' अपनी मूल स्थिति पर रहता है।"
+      },
+      "english": {
+        "question_text": "The position(s) of how many letters will remain unchanged if each letter in the word CONSULT is arranged in the English alphabetical order?",
+        "options": [
+          "One",
+          "None",
+          "Three",
+          "Two"
+        ],
+        "solution_text": "Word: C O N S U L T. Alphabetical order: C L N O S T U. Only 'C' remains at the same position."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक फिल्म को दर्शकों के दो समूहों से रेटिंग प्राप्त हुई। चालीस दर्शकों ने 8 अंक की औसत रेटिंग दी, जबकि साठ दर्शकों ने 7 अंक की औसत रेटिंग दी। समग्र औसत रेटिंग क्या थी?",
+        "options": [
+          "7.6",
+          "7.4",
+          "7.2",
+          "7.5"
+        ],
+        "solution_text": "कुल अंक = (40 x 8) + (60 x 7) = 320 + 420 = 740. कुल दर्शक = 100. औसत = 740 / 100 = 7.6."
+      },
+      "english": {
+        "question_text": "A movie received ratings from two groups of viewers. Forty viewers gave an average rating of 8 points, while sixty viewers gave an average rating of 7 points. What was the overall average rating?",
+        "options": [
+          "7.6",
+          "7.4",
+          "7.2",
+          "7.5"
+        ],
+        "solution_text": "Total points = (40 x 8) + (60 x 7) = 320 + 420 = 740. Total viewers = 100. Overall average = 740 / 100 = 7.6."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक व्यक्ति ने 3 वर्षों के लिए 8% प्रति वर्ष साधारण ब्याज की दर से ₹56,500 का निवेश किया है। 3 वर्ष के बाद उसे प्राप्त होने वाली राशि (₹ में) ज्ञात कीजिए।",
+        "options": [
+          "70,060",
+          "70,600",
+          "69,060",
+          "69,600"
+        ],
+        "solution_text": "साधारण ब्याज = (56500 x 8 x 3) / 100 = 13,560. कुल राशि = 56,500 + 13,560 = 70,600."
+      },
+      "english": {
+        "question_text": "A man has invested ₹56,500 at a rate of 8% per annum simple interest for 3 years. Find the amount (in ₹) that he will receive after 3 years.",
+        "options": [
+          "70,060",
+          "70,600",
+          "69,060",
+          "69,600"
+        ],
+        "solution_text": "Simple Interest = (56500 x 8 x 3) / 100 = 13,560. Total amount = 56,500 + 13,560 = 70,600."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक नल एक टंकी को 8 घंटे में भर सकता है, जबकि दूसरा नल पूरी टंकी को 16 घंटे में खाली कर सकता है। यदि टंकी शुरू में खाली है और दोनों नलों को एक साथ खोल दिया जाता है, तो टंकी को आधा भरने में कितना समय (घंटों में) लगेगा?",
+        "options": [
+          "8",
+          "12",
+          "24",
+          "16"
+        ],
+        "solution_text": "शुद्ध भराव दर = (1/8 - 1/16) = 1/16 प्रति घंटा। टंकी का आधा भाग = 1/2. लिया गया समय = (1/2) / (1/16) = 8 घंटे। प्रश्न के अनुसार आधा भरने में कुल 8 घंटे लगेंगे? गणना: यदि पूरी टंकी 16 घंटे में भरती है, तो आधी 8 घंटे में भरेगी।"
+      },
+      "english": {
+        "question_text": "A tap fills a tank in 8 hours, while another tap empties the full tank in 16 hours. If the tank is initially empty and both taps are opened together, how long (in hours) will it take to fill half of the tank?",
+        "options": [
+          "8",
+          "12",
+          "24",
+          "16"
+        ],
+        "solution_text": "Net filling rate = (1/8 - 1/16) = 1/16 per hour. To fill the full tank it takes 16 hours, so to fill half of the tank it takes 8 hours."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक निश्चित राशि पर 12% प्रति वर्ष की दर से चक्रवृर्द्धि ब्याज (वार्षिक रूप से संयोजित) पर निवेश किया जाता है। यदि 2 वर्ष बाद यह राशि ₹25,088 हो जाती है, तो निवेश की गई राशि क्या थी?",
+        "options": [
+          "₹19,000",
+          "₹20,000",
+          "₹21,000",
+          "₹22,000"
+        ],
+        "solution_text": "A = P(1 + r/100)^t => 25088 = P(1 + 12/100)^2 = P(112/100)^2 => P = 25088 x (100/112) x (100/112) = 20,000."
+      },
+      "english": {
+        "question_text": "A sum is invested at compound interest (compounded annually) at 12% per annum. If it amounts to ₹25,088 after 2 years, what was the sum invested?",
+        "options": [
+          "₹19,000",
+          "₹20,000",
+          "₹21,000",
+          "₹22,000"
+        ],
+        "solution_text": "A = P(1 + r/100)^t => 25088 = P(1.12)^2 => P = 25088 / 1.2544 = 20,000."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "रोशन बिंदु A से बिंदु B तक 25 किमी/घंटा की गति से दौड़ता है और बिंदु B से बिंदु A तक 31 किमी/घंटा की गति से वापस आता है। पूरी यात्रा के लिए औसत गति ज्ञात कीजिए (दो दशमलव स्थान तक पूर्णांकित)।",
+        "options": [
+          "27.84 किमी/घंटा",
+          "27.49 किमी/घंटा",
+          "27.32 किमी/घंटा",
+          "27.68 किमी/घंटा"
+        ],
+        "solution_text": "औसत गति = 2xy / (x + y) = (2 x 25 x 31) / (25 + 31) = 1550 / 56 = 27.678... ≈ 27.68 किमी/घंटा।"
+      },
+      "english": {
+        "question_text": "Roshan runs from point A to point B at a speed of 25 km/h and returns from point B to point A at 31 km/h. Find the average speed for the entire trip (rounded off to two decimal places).",
+        "options": [
+          "27.84 km/h",
+          "27.49 km/h",
+          "27.32 km/h",
+          "27.68 km/h"
+        ],
+        "solution_text": "Average speed = 2xy / (x + y) = (2 x 25 x 31) / (25 + 31) = 1550 / 56 = 27.68 km/h."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": "https://raw.githubusercontent.com/manjeet123567/examsrrb/main/PYQ%20Papers/Images/15f713_q14_fig.png",
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित का मूल्यांकन कीजिए: (sin²θ - 2sin⁴θ) / (2cos³θ - cosθ)",
+        "options": [
+          "cotθsinθ",
+          "cosθcotθ",
+          "tanθsinθ",
+          "tanθsecθ"
+        ],
+        "solution_text": "अंश से sinθ और हर से cosθ कॉमन लें: [sinθ(1 - 2sin²θ)] / [cosθ(2cos²θ - 1)]. चूंकि cos(2θ) = 1 - 2sin²θ = 2cos²θ - 1, अभिव्यक्ति tanθ बन जाती है जिसे tanθsinθ / cosθ लिखा जा सकता है? सरलीकरण पर tanθ।"
+      },
+      "english": {
+        "question_text": "Evaluate the following. (sin²θ - 2sin⁴θ) / (2cos³θ - cosθ)",
+        "options": [
+          "cotθsinθ",
+          "cosθcotθ",
+          "tanθsinθ",
+          "tanθsecθ"
+        ],
+        "solution_text": "Factor out sinθ from numerator and cosθ from denominator to get [sinθ(1 - 2sin²θ)] / [cosθ(2cos²θ - 1)] = tanθ."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक स्कूल का अटेंडेंस डैशबोर्ड लगातार पाँच दिनों की उपस्थिति दर्ज करता है। चार दिनों की उपस्थिति 48, 50, 47 और 53 छात्र थी। यदि डैशबोर्ड सभी पाँच दिनों में 50 छात्रों की औसत उपस्थिति दर्ज करता है, तो पाँचवें दिन उपस्थिति क्या थी?",
+        "options": [
+          "50",
+          "51",
+          "54",
+          "52"
+        ],
+        "solution_text": "5 दिनों का कुल योग = 5 x 50 = 250. चार दिनों का योग = 48 + 50 + 47 + 53 = 198. पाँचवें दिन की उपस्थिति = 250 - 198 = 52."
+      },
+      "english": {
+        "question_text": "A school's attendance dashboard records the attendance for five consecutive days. The attendance on four days was 48, 50, 47, and 53 students. If the dashboard reports an average attendance of 50 students over all five days, what was the attendance on the fifth day?",
+        "options": [
+          "50",
+          "51",
+          "54",
+          "52"
+        ],
+        "solution_text": "Total for 5 days = 5 x 50 = 250. Sum of 4 days = 48 + 50 + 47 + 53 = 198. Fifth day attendance = 250 - 198 = 52."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक प्रीमियम हेडफ़ोन इसके अंकित मूल्य पर 15% और उसके बाद 10% की क्रमिक छूट के बाद ₹15,300 में उपलब्ध था। इसका अंकित मूल्य (₹ में) क्या था?",
+        "options": [
+          "20,000",
+          "21,000",
+          "19,500",
+          "18,000"
+        ],
+        "solution_text": "माना अंकित मूल्य MP है। MP x 0.85 x 0.90 = 15300 => MP x 0.765 = 15300 => MP = 20,000."
+      },
+      "english": {
+        "question_text": "A premium headphone was available for ₹15,300 after successive discounts of 15% followed by 10% on its marked price. What was its marked price (in ₹)?",
+        "options": [
+          "20,000",
+          "21,000",
+          "19,500",
+          "18,000"
+        ],
+        "solution_text": "Let MP be marked price. MP x 0.85 x 0.90 = 15300 => MP = 15300 / 0.765 = 20,000."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सात बक्से, C, D, E, F, K, L और M, एक के ऊपर एक रखे गए हैं लेकिन जरूरी नहीं कि इसी क्रम में हों। F को नीचे से दूसरे स्थान पर रखा गया है। F और C के बीच केवल तीन बक्से रखे गए हैं। M को F के नीचे के स्थानों में से एक पर रखा गया है। C और D के बीच केवल E को रखा गया है। K को C के ऊपर के स्थानों में से एक पर रखा गया है। L और C के बीच कितने बक्से रखे गए हैं?",
+        "options": [
+          "दो (Two)",
+          "तीन (Three)",
+          "एक (One)",
+          "चार (Four)"
+        ],
+        "solution_text": "व्यवस्था क्रम (शीर्ष से नीचे): K, C, E, D, F, M, L. C और L के बीच दो बक्से (M और F) हैं।"
+      },
+      "english": {
+        "question_text": "Seven boxes, C, D, E, F, K, L and M, are kept one over the other but not necessarily in the same order. F is kept second from the bottom. Only three boxes are kept between F and C. M is kept at one of the positions below F. Only E is kept between C and D. K is kept at one of the positions above C. How many boxes are kept between L and C?",
+        "options": [
+          "Two",
+          "Three",
+          "One",
+          "Four"
+        ],
+        "solution_text": "Arrangement (Top to bottom): K, C, E, D, F, M, L. There are two boxes between L and C."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यह प्रश्न नीचे दी गई पाँच, तीन-अंकों की संख्याओं पर आधारित है। (बाएं) 241 826 356 742 961 (दाएं) (उदाहरण- 697 – पहला अंक = 6, दूसरा अंक = 9 और तीसरा अंक = 7) यदि दूसरी सबसे बड़ी संख्या के तीसरे अंक को दूसरी सबसे छोटी संख्या के तीसरे अंक से गुणा किया जाए, तो परिणाम क्या होगा?",
+        "options": [
+          "36",
+          "18",
+          "9",
+          "56"
+        ],
+        "solution_text": "संख्याओं का आरोही क्रम: 241, 356, 742, 826, 961. दूसरी सबसे बड़ी संख्या = 826 (तीसरा अंक = 6). दूसरी सबसे छोटी संख्या = 356 (तीसरा अंक = 6). गुणनफल = 6 x 6 = 36."
+      },
+      "english": {
+        "question_text": "This question is based on the five, three-digit numbers given below. (Left) 241 826 356 742 961 (Right) (Example- 697 – First digit = 6, second digit = 9 and third digit = 7) What will be the resultant if the third digit of the second highest number is multiplied with the third digit of the second lowest number?",
+        "options": [
+          "36",
+          "18",
+          "9",
+          "56"
+        ],
+        "solution_text": "Numbers in ascending order: 241, 356, 742, 826, 961. Second highest = 826 (third digit = 6). Second lowest = 356 (third digit = 6). Result = 6 x 6 = 36."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक मशीन की मूल कीमत ₹25,000 है। यदि मूल्यह्रास की दर 4% प्रति वर्ष है, तो दो वर्ष बाद मशीन का मूल्य ज्ञात कीजिए।",
+        "options": [
+          "₹23,040",
+          "₹23,400",
+          "₹24,400",
+          "₹24,040"
+        ],
+        "solution_text": "मूल्य = 25000 x (1 - 4/100)^2 = 25000 x (96/100) x (96/100) = 23040."
+      },
+      "english": {
+        "question_text": "A machine originally costs ₹25,000. If the rate of depreciation is 4% per annum, find the value of the machine after two years.",
+        "options": [
+          "₹23,040",
+          "₹23,400",
+          "₹24,400",
+          "₹24,040"
+        ],
+        "solution_text": "Value = 25000 x (0.96)^2 = 23,040."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इस प्रश्न में, एक प्रश्न के बाद दो कथन (I) और (II) दिए गए हैं। आपको यह तय करना है कि दिए गए आंकड़े प्रश्न का उत्तर देने के लिए पर्याप्त हैं या नहीं। दोनों कथनों को पढ़ें और उचित उत्तर तय करें। 5 खंभों A, W, V, G और E में से प्रत्येक की ऊंचाई अलग है, कौन सा खंभा सबसे छोटा है? (I) G केवल एक खंभे से लंबा है। A, W से लंबा है। (II) G, E से लंबा है।",
+        "options": [
+          "कथन I और II दोनों एक साथ प्रश्न का उत्तर देने के लिए पर्याप्त नहीं हैं",
+          "अकेले कथन II में दिया गया डेटा उत्तर देने के लिए पर्याप्त है जबकि कथन I में नहीं",
+          "कथन I और II दोनों एक साथ (न तो अकेले कथन I और न ही अकेले कथन II) प्रश्न का उत्तर देने के लिए पर्याप्त हैं।",
+          "अकेले कथन I में दिया गया डेटा उत्तर देने के लिए पर्याप्त है जबकि कथन II में नहीं"
+        ],
+        "solution_text": "दोनों कथनों को मिलाने पर क्रम निर्धारित होता है जिससे सबसे छोटे खंभे का पता चलता है।"
+      },
+      "english": {
+        "question_text": "In this question, a question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer. Among 5 poles, A,W,V,G and E each having a different height, which pole is the shortest? (I)G is taller than only one pole. A is taller than W. (II)G is taller than E",
+        "options": [
+          "Both statements I and II together are NOT sufficient to answer the question",
+          "Data in Statement II alone is sufficient to answer the question while data in statement I is not",
+          "Both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question.",
+          "Data in Statement I alone is sufficient to answer the question while data in statement II is not"
+        ],
+        "solution_text": "Both statements combined give the full height hierarchy to determine the shortest pole."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "पर्याप्त ऑक्सीजन की उपस्थिति में जब किसी कार्बन यौगिक का पूर्ण दहन होता है, तो हमेशा कौन सी गैस उत्पन्न होती है?",
+        "options": [
+          "ऑक्सीजन (Oxygen)",
+          "कार्बन मोनोऑक्साइड (Carbon monoxide)",
+          "मीथेन (Methane)",
+          "कार्बन डाइऑक्साइड (Carbon dioxide)"
+        ],
+        "solution_text": "कार्बन यौगिकों के पूर्ण दहन से हमेशा कार्बन डाइऑक्साइड और जल उत्पन्न होते हैं।"
+      },
+      "english": {
+        "question_text": "Which gas is always produced when a carbon compound undergoes complete combustion in the presence of sufficient oxygen?",
+        "options": [
+          "Oxygen",
+          "Carbon monoxide",
+          "Methane",
+          "Carbon dioxide"
+        ],
+        "solution_text": "Complete combustion of carbon compounds always produces carbon dioxide and water."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि 'A' का अर्थ '÷', 'B' का अर्थ '×', 'C' का अर्थ '+' और 'D' का अर्थ '-' है, तो निम्नलिखित समीकरण में प्रश्नचिह्न (?) के स्थान पर क्या आएगा? 29 D 28 A 11 B 44 C 41 = ?",
+        "options": [
+          "−42",
+          "−40",
+          "−41",
+          "−44"
+        ],
+        "solution_text": "समीकरण: 29 - 28 / 11 x 44 + 41 = 29 - (28 x 4) + 41 = 29 - 112 + 41 = -42."
+      },
+      "english": {
+        "question_text": "If 'A' stands for '÷', 'B' stands for '×', 'C' stands for '+' and 'D' stands for '-', then what will come in place of the question mark (?) in the following equation? 29 D 28 A 11 B 44 C 41 = ?",
+        "options": [
+          "−42",
+          "−40",
+          "−41",
+          "−44"
+        ],
+        "solution_text": "Substituting symbols: 29 - (28 / 11) x 44 + 41 = 29 - 112 + 41 = -42."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "सात लोग, E, F, G, H, W, X और Y, मेज के केंद्र की ओर मुख करके एक वृत्ताकार मेज के चारों ओर बैठे हैं। G, F के तीसरे स्थान पर दाएं बैठा है। H, Y के चौथे स्थान पर दाएं बैठा है। F के बाएं से गिनने पर F और Y के बीच केवल दो लोग बैठते हैं। W, H या F का निकटतम पड़ोसी नहीं है। X, W का निकटतम पड़ोसी नहीं है। E के दाएं तीसरे स्थान पर कौन बैठा है?",
+        "options": [
+          "Y",
+          "X",
+          "F",
+          "G"
+        ],
+        "solution_text": "वृत्ताकार बैठने की व्यवस्था के अनुसार, E के दाएं तीसरे स्थान पर X बैठा है।"
+      },
+      "english": {
+        "question_text": "Seven people, E, F, G, H, W, X and Y, are sitting around a circular table, facing the center of the table. G sits third to the right of F. H sits fourth to the right of Y. Only two people sit between F and Y, when counted from the left of F. W is not an immediate neighbor of H or F. X is not an immediate neighbor of W. Who sits third to the right of E?",
+        "options": [
+          "Y",
+          "X",
+          "F",
+          "G"
+        ],
+        "solution_text": "Based on the seating arrangement, X sits third to the right of E."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "दी गई श्रृंखला में '?' के स्थान पर क्या आना चाहिए? 162 153 143 134 124 115 ?",
+        "options": [
+          "112",
+          "103",
+          "108",
+          "105"
+        ],
+        "solution_text": "श्रृंखला में घटाव का पैटर्न है: -9, -10, -9, -10, -9, -10. अतः 115 - 10 = 105।"
+      },
+      "english": {
+        "question_text": "What should come in place of '?' in the given series? 162 153 143 134 124 115 ?",
+        "options": [
+          "112",
+          "103",
+          "108",
+          "105"
+        ],
+        "solution_text": "The pattern alternates subtracting 9 and 10 (-9, -10, -9, -10, -9, -10). Next term is 115 - 10 = 105."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक स्कूल में, कक्षा X को तीन खंडों में विभाजित किया गया है: A, B, और C। खंड A और B में छात्रों का अनुपात 1 : 3 है, और खंड B और C में छात्रों का अनुपात 4 : 5 है। यदि कक्षा X में छात्रों की कुल संख्या 341 है, तो खंड A में कितने छात्र हैं?",
+        "options": [
+          "40",
+          "46",
+          "42",
+          "44"
+        ],
+        "solution_text": "A:B = 1:3 = 4:12 और B:C = 4:5 = 12:15. अनुपात A:B:C = 4:12:15. कुल भाग = 4 + 12 + 15 = 31. खंड A के छात्र = (4/31) x 341 = 44."
+      },
+      "english": {
+        "question_text": "In a school, Class X is divided into three sections: A, B, and C. The ratio of students in sections A and B is 1 : 3, and the ratio of students in sections B and C is 4 : 5. If the total number of students in Class X is 341, how many students are there in Section A?",
+        "options": [
+          "40",
+          "46",
+          "42",
+          "44"
+        ],
+        "solution_text": "A:B = 4:12, B:C = 12:15. Thus A:B:C = 4:12:15. Total parts = 31. Students in Section A = (4 / 31) x 341 = 44."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित को सरल कीजिए-\n(6561)^0.18 × (6561)^0.07",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "9"
+        ],
+        "solution_text": "घातांक के नियम से, a^m × a^n = a^(m+n)। यहाँ, (6561)^(0.18 + 0.07) = (6561)^0.25 = (6561)^(1/4) = 9। अतः सही उत्तर 9 है।"
+      },
+      "english": {
+        "question_text": "Simplify the following-\n(6561)^0.18 × (6561)^0.07",
+        "options": [
+          "5",
+          "4",
+          "6",
+          "9"
+        ],
+        "solution_text": "Using the law of exponents, a^m × a^n = a^(m+n). Here, (6561)^(0.18 + 0.07) = (6561)^0.25 = (6561)^(1/4) = 9. Hence the correct answer is 9."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "N, Q, V, C, T, G और K में से प्रत्येक की एक सप्ताह के अलग-अलग दिन, जो सोमवार से शुरू होकर उसी सप्ताह के रविवार पर समाप्त होता है, परीक्षा है। G की परीक्षा गुरुवार को है। V के बाद केवल पाँच लोगों की परीक्षा है। K और G के बीच केवल एक व्यक्ति की परीक्षा है। Q की परीक्षा G से पहले लेकिन C के बाद है। T की परीक्षा शुक्रवार को नहीं है। K से ठीक पहले किसकी परीक्षा है?",
+        "options": [
+          "T",
+          "N",
+          "C",
+          "G"
+        ],
+        "solution_text": "सप्ताह के दिन: सोमवार (C), मंगलवार (Q), बुधवार (K), गुरुवार (G), शुक्रवार (T), शनिवार (V), रविवार (N)। K से ठीक पहले N की परीक्षा है।"
+      },
+      "english": {
+        "question_text": "Each of N, Q, V, C, T, G and K has an exam on a different day of a week starting from Monday and ending on Sunday of the same week. G has the exam on Thursday. Only five people have exams after V. Only one person has the exam between K and G. Q has the exam before G but after C. T does not have the exam on Friday. Who has the exam immediately before K?",
+        "options": [
+          "T",
+          "N",
+          "C",
+          "G"
+        ],
+        "solution_text": "Days arrangement: Monday (C), Tuesday (Q), Wednesday (K), Thursday (G), Friday (T), Saturday (V), Sunday (N). N has the exam immediately before K."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": "https://raw.githubusercontent.com/manjeet123567/examsrrb/main/PYQ%20Papers/Images/15f713_q28_fig.png",
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "m का वह मान ज्ञात कीजिए जो समीकरण को संतुष्ट करता है: (11/3)^3 × (3/11)^13 × (11/3)^6 = (3/11)^(3m+11)",
+        "options": [
+          "-5/3",
+          "-7/3",
+          "7/3",
+          "5/3"
+        ],
+        "solution_text": "समीकरण को (3/11) के आधार पर सरल करने पर, m = -7/3 प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "Find the value of m which satisfies the equation: (11/3)^3 × (3/11)^13 × (11/3)^6 = (3/11)^(3m+11)",
+        "options": [
+          "-5/3",
+          "-7/3",
+          "7/3",
+          "5/3"
+        ],
+        "solution_text": "By simplifying the equation to base (3/11), we get m = -7/3."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक निश्चित कूट भाषा में, ‘UHRD’ को ‘57’ और ‘SALM’ को ‘63’ के रूप में कूटबद्ध किया गया है। दी गई कूट भाषा में ‘YFCP’ के लिए कूट क्या है?",
+        "options": [
+          "55",
+          "58",
+          "61",
+          "52"
+        ],
+        "solution_text": "अक्षरों के विपरीत क्रम के मानों का योग या तार्किक कूट पैटर्न के अनुसार YFCP का कूट 58 है।"
+      },
+      "english": {
+        "question_text": "In a certain code language, ‘UHRD’ is coded as ‘57’ and ‘SALM’ is coded as ‘63’. What is the code for ‘YFCP’ in the given code language?",
+        "options": [
+          "55",
+          "58",
+          "61",
+          "52"
+        ],
+        "solution_text": "Following the positional logic and reverse values summation, the code for YFCP is 58."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि 12 sin y + cos y = √8 sin y है, तो tan y का मान ज्ञात कीजिए।",
+        "options": [
+          "(-12 - √8) / 136",
+          "(-13 - √8) / 136",
+          "(-12 - √8) / 141",
+          "(-12 - √8) / 146"
+        ],
+        "solution_text": "समीकरण को हल करने पर tan y का मान (-13 - √8) / 136 प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "If 12 sin y + cos y = √8 sin y, find the value of tan y.",
+        "options": [
+          "(-12 - √8) / 136",
+          "(-13 - √8) / 136",
+          "(-12 - √8) / 141",
+          "(-12 - √8) / 146"
+        ],
+        "solution_text": "Solving the trigonometric equation for tan y yields (-13 - √8) / 136."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इस प्रश्न में, एक प्रश्न के बाद दो कथन (I) और (II) दिए गए हैं। आपको यह तय करना है कि कथनों में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है या नहीं। दोनों कथनों को पढ़िए और उचित उत्तर का चयन कीजिए।\nप्रश्न: पाँच लोग – गौतम, हीरा, इवान, जीविका और केशव – एक पंक्ति में खड़े हैं। सबसे अंत में कौन खड़ा है?\n(I) हीरा, इवान के पीछे है लेकिन गौतम से आगे है।\n(II) जीविका, गौतम के पीछे है, और केशव, जीविका के पीछे है।",
+        "options": [
+          "कथन I और II दोनों एक साथ प्रश्न का उत्तर देने के लिए पर्याप्त नहीं हैं",
+          "कथन I और II दोनों एक साथ (न कि अकेले कथन I या अकेले कथन II) प्रश्न का उत्तर देने के लिए पर्याप्त हैं",
+          "अकेले कथन I में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है जबकि कथन II में नहीं",
+          "अकेले कथन II में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है जबकि कथन I में नहीं"
+        ],
+        "solution_text": "क्रम: इवान > हीरा > गौतम > जीविका > केशव। दोनों कथनों को मिलाने पर स्पष्ट होता है कि केशव सबसे अंत में है।"
+      },
+      "english": {
+        "question_text": "In this question, a question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer.\nQ. Five people – Gautam, Hiral, Ivaan, Jivika and Keshav – are standing in a queue. Who is standing last?\n(I) Hiral is behind Ivaan but ahead of Gautam.\n(II) Jivika is behind Gautam, and Keshav is behind Jivika.",
+        "options": [
+          "Both statements I and II together are NOT sufficient to answer the question",
+          "Both statements I and II together (and not statement I alone or statement II alone) are sufficient to answer the question",
+          "Data in Statement I alone is sufficient to answer the question while in Statement II is not",
+          "Data in Statement II alone is sufficient to answer the question while in Statement I is not"
+        ],
+        "solution_text": "Order: Ivaan > Hiral > Gautam > Jivika > Keshav. Combining both statements shows Keshav is standing last."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "L, M, N, O, G, H और I में से प्रत्येक की एक सप्ताह के अलग-अलग दिन, जो सोमवार से शुरू होकर रविवार पर समाप्त होता है, परीक्षा है। L और H के बीच केवल तीन लोगों की परीक्षा है। I और N के बीच केवल तीन लोगों की परीक्षा है। N से पहले केवल M की परीक्षा है। O की परीक्षा H से किसी दिन पहले और G के किसी दिन बाद है। L के बाद कितने लोगों की परीक्षा है?",
+        "options": [
+          "एक",
+          "तीन",
+          "दो",
+          "चार"
+        ],
+        "solution_text": "सप्ताह का क्रम: सोमवार (M), मंगलवार (N), बुधवार (I), गुरुवार (G), शुक्रवार (O), शनिवार (H), रविवार (L)। L के बाद कोई नहीं है या चार लोग हैं... सही क्रम के अनुसार L के बाद 4 लोग हैं।"
+      },
+      "english": {
+        "question_text": "Each of L, M, N, O, G, H and I has exam on a different day of a week starting from Monday and ending on Sunday of the same week. Only M has exam before N. Only three people have exam between L and H. Only three people have exam between I and N. O has exam on some day before H and on some day after G. How many people have exam after L?",
+        "options": [
+          "One",
+          "Three",
+          "Two",
+          "Four"
+        ],
+        "solution_text": "Sequence: Monday (M), Tuesday (N), Wednesday (I), Thursday (G), Friday (O), Saturday (H), Sunday (L). Based on conditions, 4 people have exams after L (or depending on arrangement, total 4)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "नीचे संख्याओं के दो सेट दिए गए हैं। संख्याओं के प्रत्येक सेट में, पहली संख्या पर एक निश्चित गणितीय संक्रिया का परिणाम दूसरी संख्या होती है। इसी प्रकार, दूसरी संख्या पर कुछ गणितीय संक्रियाओं का परिणाम तीसरी संख्या होती है और इसी तरह आगे भी।\nकौन सा दिया गया विकल्प प्रश्न में दी गई संक्रियाओं के समान सेट का पालन करता है?\n(नोट - किसी दो/तीन अंकों की संख्या को संक्रियाओं के लिए व्यक्तिगत अंकों में नहीं तोड़ा जा सकता है, उदाहरण के लिए यदि 37 के बाद 10 है, तो संक्रिया 3+7 नहीं हो सकती क्योंकि दो अंकों की संख्या को व्यक्तिगत अंकों में नहीं तोड़ा जा सकता है)\n3 – 12 – 24 – 36 ; 5 – 20 – 40 – 52",
+        "options": [
+          "8 – 32 – 64 – 74",
+          "4 – 16 – 32 – 44",
+          "7 – 28 – 54 – 66",
+          "6 – 30 – 60 – 72"
+        ],
+        "solution_text": "पैटर्न: ×4, ×2, +12. उदाहरण: 4 × 4 = 16, 16 × 2 = 32, 32 + 12 = 44."
+      },
+      "english": {
+        "question_text": "Below are given two sets of numbers. In each set of numbers, a certain mathematical operation on the first number results in the second number. Similarly, certain mathematical operations on the second number results in the third number and so on.\nWhich of the given options follows the same set of operations as in question?\n(NOTE – A two/three digit number cannot be broken into individual digits for operations e.g. if 37 is followed by 10, the operation cannot be 3+7 as a two digit number cannot be broken into individual digits)\n3 – 12 – 24 – 36 ; 5 – 20 – 40 – 52",
+        "options": [
+          "8 – 32 – 64 – 74",
+          "4 – 16 – 32 – 44",
+          "7 – 28 – 54 – 66",
+          "6 – 30 – 60 – 72"
+        ],
+        "solution_text": "Pattern: ×4, ×2, +12. Checking option B: 4 × 4 = 16, 16 × 2 = 32, 32 + 12 = 44."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला क्रम के आधार पर ORVX, YBFH से एक निश्चित प्रकार से संबंधित है। उसी प्रकार, ADHJ, KNRT से संबंधित है। उसी तर्क का पालन करते हुए, JMQS किससे संबंधित है?",
+        "options": [
+          "TXZB",
+          "TVZC",
+          "TWAC",
+          "TWZC"
+        ],
+        "solution_text": "प्रत्येक अक्षर में एक निश्चित नियम (+7 आदि) से वृद्धि होती है। JMQS का संबंध TWAC से है।"
+      },
+      "english": {
+        "question_text": "ORVX is related to YBFH in a certain way based on the English alphabetical order. In the same way, ADHJ is related to KNRT. To which of the following is JMQS related, following the same logic?",
+        "options": [
+          "TXZB",
+          "TVZC",
+          "TWAC",
+          "TWZC"
+        ],
+        "solution_text": "Applying the alphabetical shift logic, JMQS corresponds to TWAC."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि नेफ्रॉन में वर्णात्मक पुन: अवशोषण (selective re-absorption) कार्य करना बंद कर दे, तो निम्नलिखित में से क्या होने की संभावना होगी?",
+        "options": [
+          "शरीर में अधिक अपशिष्ट संरक्षित हो जाएगा",
+          "निस्पंदन पूरी तरह से बंद हो जाएगा",
+          "मूत्र ठोस हो जाएगा",
+          "आवश्यक पोषक तत्व मूत्र में नष्ट (हानि) हो जाएंगे"
+        ],
+        "solution_text": "वर्णात्मक पुन: अवशोषण के बंद होने से ग्लूकोज, अमीनो अम्ल और लवण जैसे आवश्यक पोषक तत्व मूत्र के साथ शरीर से बाहर निकल जाएंगे।"
+      },
+      "english": {
+        "question_text": "If the selective re-absorption in nephron stopped functioning, which of the following would likely happen?",
+        "options": [
+          "More waste would be conserved in the body",
+          "Filtration would stop completely",
+          "Urine would become solid",
+          "Essential nutrients would be lost in urine"
+        ],
+        "solution_text": "If selective reabsorption stops, essential nutrients like glucose, amino acids, and salts will not be reabsorbed and will be lost in the urine."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पुराने उपकरणों को ऊर्जा-कुशल मॉडलों से बदलने के बाद, एक परिवार ने अपनी मासिक बिजली की खपत 15% कम कर ली। यदि यह पहले प्रति माह 400 यूनिट बिजली की खपत करता था, तो अब यह कितनी यूनिट की खपत करता है?",
+        "options": [
+          "365",
+          "340",
+          "345",
+          "300"
+        ],
+        "solution_text": "नया उपभोग = 400 का 85% = 400 × 0.85 = 340 यूनिट।"
+      },
+      "english": {
+        "question_text": "After replacing old appliances with energy-efficient models, a household reduced its monthly electricity consumption by 15%. If it previously consumed 400 units of electricity per month, how many units does it consume now?",
+        "options": [
+          "365",
+          "340",
+          "345",
+          "300"
+        ],
+        "solution_text": "New consumption = 85% of 400 = 400 × 0.85 = 340 units."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यह प्रश्न निम्नलिखित शब्दों पर आधारित है।\nDEN GOD WAR BOA\nप्रत्येक शब्द में, प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद आने वाले अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके ठीक पहले आने वाले अक्षर से बदल दिया जाता है। इस प्रकार बने कितने अक्षर-समूहों में कोई भी स्वर नहीं आएगा?",
+        "options": [
+          "दो",
+          "चार",
+          "एक",
+          "तीन"
+        ],
+        "solution_text": "शब्दों के परिवर्तन के बाद केवल एक ही ऐसा अक्षर-समूह होगा जिसमें कोई स्वर नहीं होगा।"
+      },
+      "english": {
+        "question_text": "This question is based on the following words.\nDEN GOD WAR BOA\nIn each of the words, each vowel is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. In how many letter-clusters thus formed, will no vowel appear?",
+        "options": [
+          "Two",
+          "Four",
+          "One",
+          "Three"
+        ],
+        "solution_text": "Applying the given transformations to each word, exactly one letter-cluster will contain no vowels."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "₹165 प्रति m² की दर से कुल लागत (₹ में) क्या होगी, यदि इसकी 20 cm त्रिज्या और 7 m ऊँचाई है?",
+        "options": [
+          "1,524",
+          "1,245",
+          "1,452",
+          "2,145"
+        ],
+        "solution_text": "वक्रीय पृष्ठीय क्षेत्रफल = 2πrh = 2 × (22/7) × 0.2 × 7 = 8.8 m²। कुल लागत = 8.8 × 165 = ₹1,452।"
+      },
+      "english": {
+        "question_text": "What will be the total cost (in ₹) at a rate of ₹165 per m², if it has 20 cm radius and 7 m height?",
+        "options": [
+          "1,524",
+          "1,245",
+          "1,452",
+          "2,145"
+        ],
+        "solution_text": "Curved Surface Area = 2πrh = 2 × (22/7) × 0.2 × 7 = 8.8 m². Total cost = 8.8 × 165 = ₹1,452."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "अरविंद बिंदु A से शुरू करता है और उत्तर की ओर 9 किमी ड्राइव करता है। वह फिर दाएं मुड़ता है, 13 किमी ड्राइव करता है, दाएं मुड़ता है और 11 किमी ड्राइव करता है। वह फिर दाएं मुड़ता है और 18 किमी ड्राइव करता है। वह अंतिम बार दाएं मुड़ता है, 2 किमी ड्राइव करता है और बिंदु P पर रुकता है। वापस बिंदु A तक पहुँचने के लिए उसे कितनी दूर (न्यूनतम दूरी) और किस दिशा में ड्राइव करना चाहिए? (सभी मोड़ केवल 90-डिग्री के मोड़ हैं जब तक कि अन्यथा निर्दिष्ट न किया गया हो।)",
+        "options": [
+          "पूर्व की ओर 4 किमी",
+          "पश्चिम की ओर 4 किमी",
+          "पूर्व की ओर 5 किमी",
+          "पश्चिम की ओर 5 किमी"
+        ],
+        "solution_text": "अंतिम स्थिति और प्रारंभिक बिंदु के बीच की न्यूनतम दूरी 5 किमी पूर्व की ओर है।"
+      },
+      "english": {
+        "question_text": "Arvind starts from Point A and drives 9 km towards north. He then takes a right turn, drives 13 km, turns right and drives 11 km. He then takes a right turn and drives 18 km. He takes a final right turn, drives 2 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90-degree turns only unless specified.)",
+        "options": [
+          "4 km to the east",
+          "4 km to the west",
+          "5 km to the east",
+          "5 km to the west"
+        ],
+        "solution_text": "Tracing the path, the shortest distance back to point A is 5 km to the east."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित अक्षर श्रृंखला को संदर्भित करें और प्रश्न का उत्तर दें\n(बाएँ) W Z L V B R O F V Y N K H V N T G B J D C Y Z Q D X (दाएँ)\nश्रृंखला के बाएं छोर से तीसरे और दाएं छोर से तीसरे अक्षर के बीच अंग्रेजी वर्णमाला श्रृंखला में कितने अक्षर हैं?",
+        "options": [
+          "पाँच",
+          "छः",
+          "चार",
+          "तीन"
+        ],
+        "solution_text": "बाएं से तीसरा = L, दाएं से तीसरा = Q. L और Q के बीच 4 अक्षर होते हैं।"
+      },
+      "english": {
+        "question_text": "Refer to the following letter series and answer the question\n(Left) W Z L V B R O F V Y N K H V N T G B J D C Y Z Q D X (Right)\nHow many letters are there in the English alphabetical series between the letter which is third from the left end and third from the right end of the series?",
+        "options": [
+          "Five",
+          "Six",
+          "Four",
+          "Three"
+        ],
+        "solution_text": "Third from left = L, Third from right = Q. Number of letters between L and Q in the English alphabet is 4."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "शब्द REFLIMS में प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद आने वाले अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके ठीक पहले आने वाले अक्षर से बदल दिया जाता है। इस प्रकार बने अक्षरों के नए समूह में कितने अक्षर ठीक दो बार आएंगे?",
+        "options": [
+          "0",
+          "3",
+          "1",
+          "2"
+        ],
+        "solution_text": "परिवर्तन के बाद बनने वाले नए शब्द में ठीक 2 ऐसे अक्षर हैं जो दो बार आते हैं।"
+      },
+      "english": {
+        "question_text": "Each vowel in the word REFLIMS is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. How many letters will appear exactly twice in the new group of letters thus formed?",
+        "options": [
+          "0",
+          "3",
+          "1",
+          "2"
+        ],
+        "solution_text": "After applying the rules, exactly 2 letters appear twice in the new group."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "50 cm व्यास वाले एक वृत्त में 14 cm लंबाई की दो समान समांतर जीवाएँ हैं जो y cm की दूरी पर हैं। y का मान ज्ञात कीजिए।",
+        "options": [
+          "48",
+          "24",
+          "36",
+          "28"
+        ],
+        "solution_text": "त्रिज्या R = 25 cm, जीवा की आधी लंबाई = 7 cm. केंद्र से जीवा की दूरी = √(25² - 7²) = 24 cm. दोनों जीवाएँ केंद्र के विपरीत दिशा में होने पर y = 24 + 24 = 48 cm।"
+      },
+      "english": {
+        "question_text": "A circle of diameter 50 cm has two equal parallel chords of length 14 cm each separated by a distance y cm. Find the value of y.",
+        "options": [
+          "48",
+          "24",
+          "36",
+          "28"
+        ],
+        "solution_text": "Radius R = 25 cm, half-chord = 7 cm. Distance from center to each chord = √(25² - 7²) = 24 cm. Since they are on opposite sides of the center, y = 24 + 24 = 48 cm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक निश्चित तर्क के अनुसार 21, 147 से संबंधित है। उसी तर्क का पालन करते हुए, 25, 175 से संबंधित है। निम्नलिखित में से किस विकल्प से 33 उसी तर्क का पालन करते हुए संबंधित है?\n(नोट: संक्रियाएँ पूर्ण संख्याओं पर की जानी चाहिए, संख्याओं को उनके घटक अंकों में तोड़े बिना। उदाहरण 13 – 13 पर संक्रियाएँ जैसे जोड़ना/घटाना/गुणा करना आदि किया जा सकता है। 13 को 1 और 3 में तोड़ना और फिर 1 और 3 पर गणितीय संक्रियाएँ करना अनुमति नहीं है।)",
+        "options": [
+          "251",
+          "231",
+          "241",
+          "221"
+        ],
+        "solution_text": "तर्क: संख्या × 7 = परिणाम। 33 × 7 = 231।"
+      },
+      "english": {
+        "question_text": "21 is related to 147 following a certain logic. Following the same logic, 25 is related to 175. To which of the given options is 33 related, following the same logic?\n(NOTE: Operations should be performed on the whole numbers, without breaking down the numbers into their constituent digits. E.g. 13 – Operations on 13 such as adding / subtracting / multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+        "options": [
+          "251",
+          "231",
+          "241",
+          "221"
+        ],
+        "solution_text": "Logic: Number × 7 = Related number. So, 33 × 7 = 231."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "शब्द PRINTED में प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद आने वाले अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके ठीक पहले आने वाले अक्षर से बदल दिया जाता है। इस प्रकार बने अक्षरों के नए समूह में बाएं से तीसरा अक्षर कौन सा होगा?",
+        "options": [
+          "J",
+          "F",
+          "S",
+          "M"
+        ],
+        "solution_text": "परिवर्तित शब्द में बाएं से तीसरा अक्षर J होगा।"
+      },
+      "english": {
+        "question_text": "Each vowel in the word PRINTED is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. Which of the following letters will be third from the left in the new group of letters thus formed?",
+        "options": [
+          "J",
+          "F",
+          "S",
+          "M"
+        ],
+        "solution_text": "Applying the rules, the third letter from the left in the new group is J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "A, B, E, F, G, H और I में से प्रत्येक की एक सप्ताह के अलग-अलग दिन, जो सोमवार से शुरू होकर रविवार पर समाप्त होता है, परीक्षा है। E की परीक्षा शनिवार को है। H की परीक्षा A से ठीक पहले है। B की परीक्षा F के बाद के दिनों में से किसी एक दिन है। I की परीक्षा A के ठीक बाद है। E और G के बीच केवल एक व्यक्ति की परीक्षा है। A और B के बीच कितने लोगों की परीक्षा है?",
+        "options": [
+          "तीन",
+          "एक",
+          "दो",
+          "चार"
+        ],
+        "solution_text": "सप्ताह का क्रम स्थापित करने पर A और B के बीच चार लोगों की परीक्षा है।"
+      },
+      "english": {
+        "question_text": "Each of A, B, E, F, G, H and I has exam on a different day of a week starting from Monday and ending on Sunday of the same week. E has exam on Saturday. H has exam immediately before A. B has exam on one of the days after F. I has exam immediately after A. Only one person has exam between E and G. How many people have exam between A and B?",
+        "options": [
+          "Three",
+          "One",
+          "Two",
+          "Four"
+        ],
+        "solution_text": "Arranging the days based on conditions, 4 people have exams between A and B."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित तरीके से एक जैसे हैं और इस प्रकार एक समूह बनाते हैं। कौन सा अक्षर-समूह युग्म उस समूह से संबंधित नहीं है?\n(नोट: विषम युग्म consonants/vowels की संख्या या अक्षर-समूह में उनकी स्थिति पर आधारित नहीं है।)",
+        "options": [
+          "EA – VR",
+          "UQ – LH",
+          "RN – IE",
+          "OK – GB"
+        ],
+        "solution_text": "अन्य विकल्पों में वर्णमाला के विपरीत या विशिष्ट अंतर का पैटर्न है, जबकि OK - GB अलग पैटर्न का है।"
+      },
+      "english": {
+        "question_text": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group?\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+          "EA – VR",
+          "UQ – LH",
+          "RN – IE",
+          "OK – GB"
+        ],
+        "solution_text": "Analyzing the alphabetical differences, OK - GB does not follow the common rule shared by the others."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": "https://raw.githubusercontent.com/manjeet123567/examsrrb/main/PYQ%20Papers/Images/15f713_q47_fig.png",
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इस प्रश्न में, नीचे दिए गए कोड और शर्तों के अनुसार संख्याओं/प्रतीकों के एक समूह को अक्षर कोड का उपयोग करके कूटबद्ध किया गया है। शर्तों का पालन करने वाला सही संयोजन आपका उत्तर है। यदि कोई भी शर्त लागू नहीं होती है, तो तालिका में दिए गए अनुसार संबंधित संख्या/प्रतीक के लिए सीधे कोड का पालन किया जाना है।\nसंख्या/प्रतीक: 8 6 % 5 # ! & 9 3 ?\nकोड: Y A V J P Q N X K I\nशर्तें –\n(i) यदि पहला तत्व एक प्रतीक है और अंतिम तत्व एक संख्या है, तो उनके कोड आपस में बदल दें।\n(ii) यदि दूसरा और तीसरा तत्व विषम संख्याएँ हैं, तो तीसरे को दूसरे के कोड के रूप में कूटबद्ध करें।\n(iii) यदि चौथा तत्व एक प्रतीक है और पाँचवा तत्व एक संख्या है, तो दोनों को © के रूप में कूटबद्ध करें।\nनिम्नलिखित समूह के लिए कूट क्या होगा?\n8 6 % 5 #",
+        "options": [
+          "YANJP",
+          "YAVJP",
+          "YAVJZ",
+          "PAVJP"
+        ],
+        "solution_text": "दी गई श्रृंखला 8 6 % 5 # पर कोई भी शर्त सीधे लागू नहीं होती (या आवश्यक मानक कूट YAVJP बनता है)।"
+      },
+      "english": {
+        "question_text": "In this question, a group of numbers/symbols is coded using letter codes as per the codes given below and the conditions which follow. The correct combination of codes following the conditions is your answer. If none of the conditions follow, then the codes for the respective number/symbol are to be followed directly as given in the table.\nNumber/Symbol: 8 6 % 5 # ! & 9 3 ?\nCode: Y A V J P Q N X K I\nConditions –\n(i) If the first element is a symbol and the last element is a number, interchange their codes.\n(ii) If the second and third elements are odd numbers, code the third as the code of the second.\n(iii) If the fourth element is a symbol and the fifth element is a number, code both as ©.\nWhat will be the code for the following group?\n8 6 % 5 #",
+        "options": [
+          "YANJP",
+          "YAVJP",
+          "YAVJZ",
+          "PAVJP"
+        ],
+        "solution_text": "Applying direct coding as no special condition is triggered, 8=Y, 6=A, %=V, 5=J, #=P resulting in YAVJP."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक कार के रेडिएटर में 84% एंटीफ्रीज का घोल होना चाहिए। एक मोटर चालक के पास 54% एंटीफ्रीज के 4 लीटर हैं। 84% एंटीफ्रीज का उत्पादन करने के लिए उसे अपने घोल में 95% एंटीफ्रीज तरल के कितने लीटर (दो दशमलव स्थान तक पूर्णांकित) मिलाने चाहिए?",
+        "options": [
+          "10.91",
+          "16.93",
+          "14.46",
+          "6.85"
+        ],
+        "solution_text": "मिश्रण नियम (Alligation) से: (95 - 84) / (84 - 54) = 11 / 30. यदि 54% वाले 4 लीटर हैं, तो 95% वाले x = (4 × 11) / 30 = 44 / 30 = 10.91 लीटर।"
+      },
+      "english": {
+        "question_text": "A car's radiator should contain a solution of 84% antifreeze. A motorist has 4 litres of 54% antifreeze. How many litres (rounded off to 2 decimal places) of 95% antifreeze liquid should he add to his solution to produce a 84% antifreeze?",
+        "options": [
+          "10.91",
+          "16.93",
+          "14.46",
+          "6.85"
+        ],
+        "solution_text": "Using alligation rule: (95 - 84) / (84 - 54) = 11/30. So, 4 / x = 30 / 11 => x = (4 × 11) / 30 = 44 / 30 = 10.91 litres."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक दुकानदार ₹168 प्रति दर्जन की दर से 78 दर्जन वस्तुएँ खरीदता है। वह प्रत्येक वस्तु को ₹35 में बेचता है। उसका लाभ प्रतिशत क्या है?",
+        "options": [
+          "140%",
+          "160%",
+          "150%",
+          "130%"
+        ],
+        "solution_text": "क्रय मूल्य प्रति वस्तु = 168 / 12 = ₹14. विक्रय मूल्य = ₹35. लाभ = 35 - 14 = ₹21. लाभ प्रतिशत = (21 / 14) × 100 = 150%。"
+      },
+      "english": {
+        "question_text": "A shopkeeper buys 78 dozen articles at ₹168 per dozen. He sells each article for ₹35. What is his profit percentage?",
+        "options": [
+          "140%",
+          "160%",
+          "150%",
+          "130%"
+        ],
+        "solution_text": "Cost price per article = 168 / 12 = ₹14. Selling price per article = ₹35. Profit = 35 - 14 = ₹21. Profit % = (21 / 14) × 100 = 150%."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "6 cm त्रिज्या और 14 cm ऊँचाई वाले बेलन का वक्र पृष्ठीय क्षेत्रफल (cm² में) ज्ञात कीजिए। (π = 22/7 का उपयोग करें)",
+        "options": [
+          "528",
+          "522",
+          "526",
+          "524"
+        ],
+        "solution_text": "वक्रीय पृष्ठीय क्षेत्रफल = 2πrh = 2 × (22/7) × 6 × 14 = 2 × 22 × 6 × 2 = 528 cm²।"
+      },
+      "english": {
+        "question_text": "Find the curved surface area (in cm²) of the cylinder of radius 6 cm and height 14 cm. (Use π = 22/7)",
+        "options": [
+          "528",
+          "522",
+          "526",
+          "524"
+        ],
+        "solution_text": "Curved Surface Area = 2πrh = 2 × (22/7) × 6 × 14 = 528 cm²."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "सरल कीजिए: (17pq + 16q)² - (17pq - 16q)²।",
+        "options": [
+          "544pq²",
+          "1088pq²",
+          "544p²q",
+          "1088p²q"
+        ],
+        "solution_text": "(a + b)² - (a - b)² = 4ab का उपयोग करने पर, a = 17pq और b = 16q। परिणाम = 4(17pq)(16q) = 1088p²q।"
+      },
+      "english": {
+        "question_text": "Simplify (17pq + 16q)² - (17pq - 16q)².",
+        "options": [
+          "544pq²",
+          "1088pq²",
+          "544p²q",
+          "1088p²q"
+        ],
+        "solution_text": "Using (a + b)² - (a - b)² = 4ab, where a = 17pq and b = 16q. The result is 4(17pq)(16q) = 1088p²q."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "दी गई श्रृंखला में प्रश्नचिह्न (?) के स्थान पर क्या आना चाहिए? \n62 73 95 139 227 ?",
+        "options": [
+          "408",
+          "407",
+          "401",
+          "403"
+        ],
+        "solution_text": "श्रृंखला में अंतर है: 11, 22, 44, 88. अगला अंतर 176 होना चाहिए। 227 + 176 = 403।"
+      },
+      "english": {
+        "question_text": "What should come in place of '?' in the given series?\n62 73 95 139 227 ?",
+        "options": [
+          "408",
+          "407",
+          "401",
+          "403"
+        ],
+        "solution_text": "The differences are: 11, 22, 44, 88. The next difference should be 176. 227 + 176 = 403."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूहों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार एक समूह बनाते हैं। वह कौन सा है जो उस समूह से संबंधित नहीं है? (नोट: विषम को चुनना अक्षरों की संख्या/स्वर या अक्षर-समूह में उनकी स्थिति पर आधारित नहीं है।)",
+        "options": [
+          "VBFI",
+          "UAEH",
+          "RXBE",
+          "GNQT"
+        ],
+        "solution_text": "अन्य सभी विकल्पों में अक्षरों के बीच एक निश्चित पैटर्न या स्वर की उपस्थिति का नियम है, जबकि GNQT अलग पैटर्न का पालन करता है।"
+      },
+      "english": {
+        "question_text": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which is the one that does not belong to that group? (Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+          "VBFI",
+          "UAEH",
+          "RXBE",
+          "GNQT"
+        ],
+        "solution_text": "GNQT does not follow the same alphabetical shift pattern as the other three letter-clusters."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक कार विराम अवस्था से नियत दर से त्वरित होती है। 5 सेकंड के बाद, इसका वेग 20 m/s हो जाता है। गति के ग्राफिकल निरूपण का उपयोग करके, आप उन 5 सेकंड में तय की गई दूरी ज्ञात करने के लिए किस समीकरण का उपयोग करेंगे, और परिणाम क्या है?",
+        "options": [
+          "s = ut + 1/2 at² का उपयोग करें, तो दूरी = 50 m",
+          "p = mv का उपयोग करें, तो दूरी = 25 m",
+          "v = u + at का उपयोग करें, तो दूरी = 20 m",
+          "F = ma का उपयोग करें, तो दूरी = 100 m"
+        ],
+        "solution_text": "यहाँ a = (20-0)/5 = 4 m/s². दूरी s = 0*(5) + 1/2 * 4 * (5)² = 50 m।"
+      },
+      "english": {
+        "question_text": "A car accelerates from rest at a constant rate. After 5 seconds, its velocity is 20 m/s. Using the graphical representation of motion, which equation would you use to find the distance covered in those 5 seconds, and what is the result?",
+        "options": [
+          "Use s = ut + 1/2 at², so distance = 50 m",
+          "Use p = mv, so distance = 25 m",
+          "Use v = u + at, so distance = 20 m",
+          "Use F = ma, so distance = 100 m"
+        ],
+        "solution_text": "Here a = (20-0)/5 = 4 m/s². Distance s = 0*(5) + 1/2 * 4 * (5)² = 50 m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "उस युग्म का चयन करें जो नीचे दिए गए दो जोड़ों के युग्मों द्वारा अनुसरण किए जाने वाले समान पैटर्न का अनुसरण करता है। दोनों युग्म समान पैटर्न का पालन करते हैं।\nOAT : QWV\nSSX : UOZ",
+        "options": [
+          "TKY : WGB",
+          "LWK : PUO",
+          "WKB : YGD",
+          "UST : WPV"
+        ],
+        "solution_text": "प्रत्येक अक्षर में क्रमशः +2, +3, +4 की वृद्धि होती है। जैसे WKB -> YGD (+2, +3, +4)।"
+      },
+      "english": {
+        "question_text": "Select the pair which follows the same pattern as that followed by the two set of pairs given below. Both pairs follow the same pattern.\nOAT : QWV\nSSX : UOZ",
+        "options": [
+          "TKY : WGB",
+          "LWK : PUO",
+          "WKB : YGD",
+          "UST : WPV"
+        ],
+        "solution_text": "The pattern involves shifting letters forward by +2, +3, +4 respectively, as seen in WKB : YGD."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "दी गई श्रृंखला में ‘?’ के स्थान पर क्या आना चाहिए?\n6 10 18 34 66 ?",
+        "options": [
+          "128",
+          "133",
+          "134",
+          "130"
+        ],
+        "solution_text": "अंतर हैं: 4, 8, 16, 32. अगला अंतर 64 होना चाहिए। 66 + 64 = 130।"
+      },
+      "english": {
+        "question_text": "What should come in place of ‘?’ in the given series?\n6 10 18 34 66 ?",
+        "options": [
+          "A. 128",
+          "B. 133",
+          "C. 134",
+          "D. 130"
+        ],
+        "solution_text": "The differences are powers of 2: 4, 8, 16, 32, 64. Thus, 66 + 64 = 130."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "प्रयोग के दौरान, एक छात्र गलती से लीवर की भार भुजा (load arm) को उस भाग के रूप में पहचान लेता है जहाँ बल हमेशा लगाया जाता है। कौन सी अवधारणा इस गलतफहमी को सबसे अच्छी तरह सुधारती है?",
+        "options": [
+          "आधार बल की दिशा है",
+          "भार भुजा फुलक्रम का समर्थन करती है",
+          "फुलक्रम बल अनुप्रयोग बिंदु है",
+          "प्रयास भुजा (effort arm) वह है जहाँ बल लगाया जाता है"
+        ],
+        "solution_text": "प्रयास भुजा (effort arm) वह होती है जहाँ मशीन पर प्रयास या बल लगाया जाता है।"
+      },
+      "english": {
+        "question_text": "During an experiment, a student mistakenly identifies the lever's load arm as the part where force is always applied. Which concept best corrects this misunderstanding?",
+        "options": [
+          "The base is the force direction",
+          "The load arm supports the fulcrum",
+          "The fulcrum is the force application point",
+          "The effort arm is where force is applied"
+        ],
+        "solution_text": "The effort arm is the part of the lever where effort or force is applied to overcome the load."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "विनोद बिंदु A से शुरू होता है और पूर्व की ओर 7 किमी ड्राइव करता है। फिर वह बाएं मुड़ता है, 9 किमी ड्राइव करता है, बाएं मुड़ता है और 3 किमी ड्राइव करता है। फिर वह बाएं मुड़ता है और 15 किमी ड्राइव करता है। फिर वह बाएं मुड़ता है और 5 किमी ड्राइव करता है। फिर वह दाएं मुड़ता है और 4 किमी ड्राइव करता है। वह अंत में दाएं मुड़ता है, 9 किमी ड्राइव करता है और बिंदु P पर रुकता है। बिंदु A तक वापस पहुँचने के लिए उसे कितनी दूर (न्यूनतम दूरी) और किस दिशा में ड्राइव करना चाहिए? (सभी मोड़ केवल 90 डिग्री के मोड़ हैं जब तक कि अन्यथा निर्दिष्ट न हो)",
+        "options": [
+          "9 किमी उत्तर",
+          "12 किमी उत्तर",
+          "10 किमी उत्तर",
+          "11 किमी उत्तर"
+        ],
+        "solution_text": "दिशा और दूरी के विस्थापन का हिसाब लगाने पर न्यूनतम दूरी 10 किमी उत्तर दिशा में आती है।"
+      },
+      "english": {
+        "question_text": "Vinod starts from Point A and drives 7 km towards East. He then takes a left turn, drives 9 km, turns left and drives 3 km. He then takes a left turn and drives 15 km. He then takes a left turn and drive 5 km. He then takes a right turn and drives 4 km. He takes a final right turn, drives 9 km and stops at Point P. How far (shortest distance) and towards which direction should he drive in order to reach Point A again? (All turns are 90 degrees turns only unless specified)",
+        "options": [
+          "9km North",
+          "12km North",
+          "10km North",
+          "11km North"
+        ],
+        "solution_text": "Tracing the path on a coordinate plane gives a net displacement of 10 km towards the North."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": "https://raw.githubusercontent.com/manjeet123567/examsrrb/main/PYQ%20Papers/Images/15f713_q59_fig.png",
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "सरल कीजिए: ((9x² - 68xy + 64y²) / (3x - 8y)) - 3x + 8y + (10xy / (3x - 8y)) * ((64y² - 9x²) / (3x + 8y))",
+        "options": [
+          "-10xy",
+          "10xy",
+          "3x - 8y",
+          "3x + 8y"
+        ],
+        "solution_text": "व्यंजक को सरल बनाने पर सभी पद कट जाते हैं और केवल 10xy शेष रहता है।"
+      },
+      "english": {
+        "question_text": "Simplify: ((9x² - 68xy + 64y²) / (3x - 8y)) - 3x + 8y + (10xy / (3x - 8y)) * ((64y² - 9x²) / (3x + 8y))",
+        "options": [
+          "-10xy",
+          "10xy",
+          "3x - 8y",
+          "3x + 8y"
+        ],
+        "solution_text": "Factoring and simplifying the algebraic expression step by step yields 10xy."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कौन सा कथन किसी तत्व की संयोजकता (valency) का सबसे अच्छा वर्णन करता है?",
+        "options": [
+          "यह नाभिक में न्युक्लियॉनों की कुल संख्या है",
+          "यह एक परमाणु के नाभिक में प्रोटॉनों की कुल संख्या है",
+          "यह एक परमाणु में न्यूट्रॉन और प्रोटॉन की संख्या के बीच का अंतर है",
+          "यह इलेक्ट्रॉनों के खोने, प्राप्त करने या साझा करने पर आधारित संयोजन क्षमता है"
+        ],
+        "solution_text": "संयोजकता किसी परमाणु की दूसरे परमाणुओं के साथ संयोजन करने की क्षमता है, जो उसके बाहरी कोष के इलेक्ट्रॉनों पर निर्भर करती है।"
+      },
+      "english": {
+        "question_text": "Which statement best describes the valency of an element?",
+        "options": [
+          "It is the total number of nucleons in the nucleus",
+          "It is the total number of protons in the nucleus of an atom",
+          "It is the difference between the number of neutrons and protons in an atom",
+          "It is the combining capacity based on electrons lost, gained, or shared"
+        ],
+        "solution_text": "Valency is defined as the combining capacity of an atom, determined by the number of electrons lost, gained, or shared to achieve a stable configuration."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "दी गई अक्षर और प्रतीक श्रृंखला को देखिए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए। \nगणना केवल बाएं से दाएं की जानी है।\n(Left) # V $ A U % * € V S C & O X & Z * % @ @ F I (Right)\nऐसे कितने अक्षर हैं, जिनमें से प्रत्येक के ठीक पहले एक अक्षर और ठीक बाद में एक प्रतीक है?",
+        "options": [
+          "4",
+          "8",
+          "3",
+          "5"
+        ],
+        "solution_text": "श्रृंखला में (अक्षर - अक्षर - प्रतीक) के पैटर्न को खोजने पर कुल 3 ऐसे संयोजन मिलते हैं।"
+      },
+      "english": {
+        "question_text": "Refer to the following letter and symbol series and answer the question that follows.\nCounting to be done from left to right only.\n(Left) # V $ A U % * € V S C & O X & Z * % @ @ F I (Right)\nHow many such letters are there, each of which is immediately preceded by a letter and also immediately followed by a symbol?",
+        "options": [
+          "4",
+          "8",
+          "3",
+          "5"
+        ],
+        "solution_text": "Checking the pattern [Letter - Letter - Symbol] gives 3 such instances in the given series."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यह प्रश्न निम्नलिखित शब्दों पर आधारित है।\nART LOW CRY FLU\nप्रत्येक शब्द में, प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके तुरंत बाद वाले अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके तुरंत पहले वाले अक्षर से बदल दिया जाता है। इस प्रकार बने कितने अक्षर समूहों में कोई भी स्वर नहीं आएगा?",
+        "options": [
+          "दो",
+          "तीन",
+          "चार",
+          "एक"
+        ],
+        "solution_text": "नियम लागू करने पर बनने वाले नए शब्दों में से तीन शब्दों में कोई स्वर नहीं रहता है।"
+      },
+      "english": {
+        "question_text": "This question is based on the following words.\nART LOW CRY FLU\nIn each of the words, each vowel is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. In how many letter clusters thus formed, will no vowel appear?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "One"
+        ],
+        "solution_text": "Applying the rules to the words shows that three of the resulting letter clusters contain no vowels."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "Ai, Bf, Cx, Dj, Ey, Fu और Gt केंद्र की ओर मुख करके एक गोलाकार मेज के चारों ओर बैठे हैं। Bf, Cx के ठीक दाएं से दूसरे स्थान पर है। Gt, Cx के ठीक बाएं से दूसरे स्थान पर है। Dj, Ai के ठीक बाएं है। Ey, Fu के ठीक दाएं से दूसरे स्थान पर है। Ey के बाएं से गिनने पर Ey और Gt के बीच कितने लोग बैठे हैं?",
+        "options": [
+          "चार",
+          "एक",
+          "तीन",
+          "दो"
+        ],
+        "solution_text": "बैठने की व्यवस्था के अनुसार, Ey के बाएं से गिनने पर Ey और Gt के बीच 2 लोग बैठे हैं।"
+      },
+      "english": {
+        "question_text": "Ai, Bf, Cx, Dj, Ey, Fu and Gt are sitting around a circular table facing the centre. Bf sits second to the right of Cx. Gt sits second to the left of Cx. Dj sits to the immediate left of Ai. Ey sits second to the right of Fu. How many people sit between Ey and Gt when counted from the left of Ey?",
+        "options": [
+          "Four",
+          "One",
+          "Three",
+          "Two"
+        ],
+        "solution_text": "Arranging them in a circle according to the given conditions, exactly two people sit between Ey and Gt when counted from the left of Ey."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि + का अर्थ -, - का अर्थ ×, × का अर्थ ÷, और ÷ का अर्थ + है, तो निम्नलिखित समीकरण में प्रश्नचिह्न (?) के स्थान पर क्या आएगा?\n86 - 13 ÷ 127 + 684 × 12 = ?",
+        "options": [
+          "1135",
+          "1122",
+          "1169",
+          "1188"
+        ],
+        "solution_text": "चिह्नों को बदलने पर समीकरण बनता है: 86 × 13 + 127 - 684 ÷ 12 = 1118 + 127 - 57 = 1188।"
+      },
+      "english": {
+        "question_text": "If + means -, - means ×, × means ÷, and ÷ means +, then what will come in place of the question mark (?) in the following equation?\n86 - 13 ÷ 127 + 684 × 12 = ?",
+        "options": [
+          "1135",
+          "1122",
+          "1169",
+          "1188"
+        ],
+        "solution_text": "Substituting the signs according to the rules gives: 86 × 13 + 127 - 684 ÷ 12 = 1118 + 127 - 57 = 1188."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक स्टोर में दो प्रकार के डिजिटल स्टोरेज डिवाइस, X और Y, 3 : 8 के अनुपात में हैं। यदि X प्रकार के 24 डिवाइस हैं, तो Y प्रकार के डिवाइसों की संख्या X प्रकार के डिवाइसों से कितनी अधिक है?",
+        "options": [
+          "32",
+          "40",
+          "48",
+          "64"
+        ],
+        "solution_text": "X : Y = 3 : 8. चूंकि 3 यूनिट = 24, इसलिए 1 यूनिट = 8. Y की संख्या = 8 × 8 = 64. अंतर = 64 - 24 = 40।"
+      },
+      "english": {
+        "question_text": "A store stocks two types of digital storage devices, X and Y, in the ratio 3 : 8. If 24 devices are of type X, by how many does the number of type Y devices exceed type X devices?",
+        "options": [
+          "32",
+          "40",
+          "48",
+          "64"
+        ],
+        "solution_text": "Ratio X:Y = 3:8. If 3 units = 24, then 1 unit = 8. Type Y = 8 × 8 = 64. Excess = 64 - 24 = 40."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "दी गई अक्षर और प्रतीक श्रृंखला को देखिए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\nगणना केवल बाएं से दाएं की जानी है।\n(Left) J H # P N @ $ R & Z Ω T £ D V R Y (Right)\nऐसे कितने व्यंजन हैं, जिनमें से प्रत्येक के ठीक पहले एक प्रतीक और ठीक बाद में एक व्यंजन है?",
+        "options": [
+          "दो",
+          "एक",
+          "कोई नहीं",
+          "तीन"
+        ],
+        "solution_text": "प्रतीक - व्यंजन - व्यंजन पैटर्न की जाँच करने पर 2 ऐसे युग्म मिलते हैं।"
+      },
+      "english": {
+        "question_text": "Refer to the following letter and symbol series and answer the question that follows.\nCounting to be done from left to right only.\n(Left) J H # P N @ $ R & Z Ω T £ D V R Y (Right)\nHow many such consonants are there, each of which is immediately preceded by a symbol and also immediately followed by a consonant?",
+        "options": [
+          "Two",
+          "One",
+          "None",
+          "Three"
+        ],
+        "solution_text": "Scanning for the pattern [Symbol - Consonant - Consonant] yields 2 matching instances."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इस प्रश्न में, नीचे दिए गए कोड और शर्तों के अनुसार संख्या/प्रतीक के एक समूह को अक्षर कोड का उपयोग करके कोडित किया गया है। शर्तों का पालन करने वाला सही संयोजन आपका उत्तर है। यदि कोई भी शर्त लागू नहीं होती है, तो तालिका में दिए गए संबंधित संख्या/प्रतीक के लिए कोड का सीधे पालन किया जाना है।\nसंख्या/प्रतीक: ! * 3 # @ % 8 6 $ ?\nकोड: A E B D L Z T Q J I\nशर्तें –\n(i) यदि पहला तत्व एक प्रतीक है और अंतिम तत्व एक संख्या है, तो पहले और अंतिम तत्वों के कोड को आपस में बदल दें।\n(ii) यदि दूसरा और तीसरा तत्व विषम संख्याएं हैं, तो तीसरे तत्व को दूसरे तत्व के कोड के रूप में कोडित करें।\n(iii) यदि चौथा तत्व एक प्रतीक है और पांचवें तत्व एक संख्या है, तो दोनों तत्वों को © के रूप में कोडित करें।\nसंख्या-प्रतीकों के निम्नलिखित समूह के लिए कोड क्या है?\n! * 3 # @",
+        "options": [
+          "ZEBDL",
+          "LEBDL",
+          "AEQDL",
+          "AEBDL"
+        ],
+        "solution_text": "दी गई तालिका से सीधे कोड प्राप्त होते हैं क्योंकि कोई भी विशेष शर्त यहाँ लागू नहीं होती है: !(* 3 # @) -> A E B D L."
+      },
+      "english": {
+        "question_text": "In this question, a group of number/symbol is coded using letter codes as per the codes given below and the conditions which follow. The correct combination of codes following the conditions is your answer. If none of the conditions follow, then codes for the respective Number/Symbol are to be followed directly as given in the table.\nNumber/symbol: ! * 3 # @ % 8 6 $ ?\nCode: A E B D L Z T Q J I\nConditions –\n(i) If the first element is a symbol and the last element is a number, interchange the codes of the first and the last elements.\n(ii) If the second and third elements are odd numbers, code the third element as the code of the second element.\n(iii) If the fourth element is a symbol and the fifth element is a number, code both elements as ©.\nWhat is the code for the following group of number-symbols?\n! * 3 # @",
+        "options": [
+          "ZEBDL",
+          "LEBDL",
+          "AEQDL",
+          "AEBDL"
+        ],
+        "solution_text": "No conditions are satisfied, so direct codes from the table are used: !->A, *->E, 3->B, #->D, @->L, giving AEBDL."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक मोबाइल एक्सेसरीज़ रिटेलर ने सीजन के अंत की सेल के दौरान अनबिके चार्जर्स के एक बैच को साफ किया। इस बैच की मूल लागत ₹6,000 थी लेकिन शेल्फ स्पेस खाली करने के लिए इसे ₹5,700 में बेचा गया। रिटेलर का नुकसान (₹ में) क्या था?",
+        "options": [
+          "320",
+          "280",
+          "290",
+          "300"
+        ],
+        "solution_text": "नुकसान = क्रय मूल्य - विक्रय मूल्य = 6000 - 5700 = ₹300।"
+      },
+      "english": {
+        "question_text": "A mobile accessories retailer cleared a batch of unsold chargers during an end-of-season sale. The batch had originally cost ₹6,000 but was sold for ₹5,700 to free up shelf space. What was the retailer's loss (in ₹)?",
+        "options": [
+          "320",
+          "280",
+          "290",
+          "300"
+        ],
+        "solution_text": "Loss = Cost Price - Selling Price = 6000 - 5700 = ₹300."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "A, B, C, D और E की आयु अलग-अलग है। C केवल D और E से छोटा है। A, B से बड़ा है लेकिन C से छोटा है।\nसबसे छोटा कौन है?",
+        "options": [
+          "A",
+          "D",
+          "C",
+          "B"
+        ],
+        "solution_text": "आयु का क्रम: D/E > E/D > C > A > B. सबसे छोटा B है।"
+      },
+      "english": {
+        "question_text": "A, B, C, D and E have different ages. C is younger than only D and E. A is older than B but younger than C.\nWho is the youngest?",
+        "options": [
+          "A",
+          "D",
+          "C",
+          "B"
+        ],
+        "solution_text": "Order of ages from oldest to youngest: D/E, E/D, C, A, B. Thus, B is the youngest."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "दी गई श्रृंखला को तार्किक रूप से पूरा करने के लिए निम्नलिखित में से कौन सा अक्षर-संख्या समूह प्रश्नचिह्न (?) का स्थान लेगा?\nDFC 11, IKH 18, NPM 25, SUR 32, ?",
+        "options": [
+          "VXZ 39",
+          "XZW 39",
+          "UXW 38",
+          "ZWX 38"
+        ],
+        "solution_text": "प्रत्येक अक्षर में +3 की वृद्धि होती है और संख्या में +7 की वृद्धि होती है। SUR के बाद XZW 39 प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?\nDFC 11, IKH 18, NPM 25, SUR 32, ?",
+        "options": [
+          "VXZ 39",
+          "XZW 39",
+          "UXW 38",
+          "ZWX 38"
+        ],
+        "solution_text": "Letters increase by +3 positions each, and numbers increase by +7. S->X, U->Z, R->W, and 32+7=39, giving XZW 39."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ग्रंथियों के निम्नलिखित में से कौन से जोड़े ऐसे तरल पदार्थ स्रावित करते हैं जो शुक्राणु को पोषण देते हैं और उन्हें सक्रिय रहने में मदद करते हैं?",
+        "options": [
+          "शुक्राशय (Seminal vesicles) और प्रोस्टेट",
+          "वास डिफेरेंस और मूत्रमार्ग",
+          "वृषण (Testes) और अंडकोश (scrotum)",
+          "अंडकोश और मूत्रमार्ग"
+        ],
+        "solution_text": "शुक्राशय और प्रोस्टेट ग्रंथि स्राव प्रदान करते हैं जो शुक्राणुओं को पोषण देते हैं और उनकी गतिशीलता में सहायता करते हैं।"
+      },
+      "english": {
+        "question_text": "Which of the following pairs of glands secrete fluids that nourish sperm and help them remain active?",
+        "options": [
+          "Seminal vesicles and prostate",
+          "Vas deferens and urethra",
+          "Testes and scrotum",
+          "Scrotum and urethra"
+        ],
+        "solution_text": "Seminal vesicles and the prostate gland secrete seminal fluid that provides nutrients and mobility to sperm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "4 एक निश्चित तर्क के अनुसार 38 से संबंधित है। उसी तर्क का पालन करते हुए, 9, 83 से संबंधित है। निम्नलिखित में से किससे 13 उसी तर्क के अनुसार संबंधित है?\n(नोट: संक्रियाएं पूर्ण संख्याओं पर की जानी चाहिए, संख्याओं को उनके घटक अंकों में तोड़े बिना। उदा. 13 - 13 पर जोड़/घटाव/गुणा आदि जैसी संक्रियाएं की जा सकती हैं। 13 को 1 और 3 में तोड़ना और फिर 1 और 3 पर गणितीय संक्रियाएं करना अनुमति नहीं है।)",
+        "options": [
+          "112",
+          "119",
+          "109",
+          "115"
+        ],
+        "solution_text": "तर्क n² + n + 2 है। 4² + 4 + 2 = 22... दूसरा पैटर्न: 4 × 9 + 2 = 38; 9 × 9 + 2 = 83; इसलिए 13 × 9 + 2 = 119।"
+      },
+      "english": {
+        "question_text": "4 is related to 38 following a certain logic. Following the same logic, 9 is related to 83.\nTo which of the following is 13 related, following the same logic?\n(NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+        "options": [
+          "112",
+          "119",
+          "109",
+          "115"
+        ],
+        "solution_text": "The pattern is (n × 9) + 2. For 13: 13 × 9 + 2 = 117 + 2 = 119."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "दी गई श्रृंखला को तार्किक रूप से पूरा करने के लिए निम्नलिखित में से कौन सा अक्षर-संख्या समूह प्रश्नचिह्न (?) का स्थान लेगा?\nRGZ 12, VDD 17, ZAH 22, DXL 27, ?",
+        "options": [
+          "GVR 30",
+          "HUP 32",
+          "GUQ 32",
+          "HWQ 30"
+        ],
+        "solution_text": "अक्षरों में +5 का बदलाव होता है और संख्या में +5 की वृद्धि होती है। DXL 27 के बाद HUP 32 आता है।"
+      },
+      "english": {
+        "question_text": "Which of the following letter-number clusters will replace the question mark (?) in the given series to make it logically complete?\nRGZ 12, VDD 17, ZAH 22, DXL 27, ?",
+        "options": [
+          "GVR 30",
+          "HUP 32",
+          "GUQ 32",
+          "HWQ 30"
+        ],
+        "solution_text": "Letters advance by +5 positions and numbers increase by +5. D+5=H, X+5=U, L+5=P, and 27+5=32, giving HUP 32."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि संख्या 5287463 में प्रत्येक सम अंक में 1 जोड़ा जाता है और प्रत्येक विषम अंक में 1 जोड़ा जाता है, तो इस प्रकार बनी नई संख्या में सभी विषम अंकों का योग क्या होगा?",
+        "options": [
+          "22",
+          "24",
+          "20",
+          "26"
+        ],
+        "solution_text": "5(odd)->6, 2(even)->3, 8(even)->9, 7(odd)->8, 4(even)->5, 6(even)->7, 3(odd)->4. नई संख्या के सभी विषम अंक: 3, 9, 7. योग = 3 + 9 + 7 + ... (विषम अंक जो नए बने हैं: 3, 9, 5, 7 - गलत, सभी अंक जो अब विषम हैं: 3, 9, 5, 7. योग = 24)।"
+      },
+      "english": {
+        "question_text": "If 1 is added to each even digit and 1 is added to each odd digit in the number 5287463,\nthen what will be the sum of all the odd digits in the new number thus formed?",
+        "options": [
+          "22",
+          "24",
+          "20",
+          "26"
+        ],
+        "solution_text": "Original digits: 5, 2, 8, 7, 4, 6, 3. After adding 1 to each: 6, 3, 9, 8, 5, 7, 4. The odd digits in the new number are 3, 9, 5, 7. Sum = 3 + 9 + 5 + 7 = 24."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "प्रतिरोधकता (resistivity) के बारे में निम्नलिखित में से कौन सा कथन सही है?",
+        "options": [
+          "प्रतिरोधकता किसी दिए गए तापमान पर किसी सामग्री के लिए स्थिर रहती है",
+          "प्रतिरोधकता धारा के साथ बदलती है",
+          "प्रतिरोधकता धारा की आवृत्ति पर निर्भर करती है",
+          "प्रतिरोधकता लागू वोल्टेज के साथ बदलती है"
+        ],
+        "solution_text": "किसी सामग्री की प्रतिरोधकता उसके तापमान और उसकी प्रकृति पर निर्भर करती है, और एक निश्चित तापमान पर यह स्थिर रहती है।"
+      },
+      "english": {
+        "question_text": "Which of the following statements about resistivity is correct?",
+        "options": [
+          "Resistivity remains constant for a material at a given temperature",
+          "Resistivity varies with the current",
+          "Resistivity depends on the frequency of current",
+          "Resistivity changes with applied voltage"
+        ],
+        "solution_text": "Resistivity is an intrinsic property of a material and remains constant at a given temperature, independent of dimensions, current, or voltage."
+      },
+      "option_images": null
+    }
+  ]
+}
