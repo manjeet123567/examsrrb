@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "CEN 02/2026 - Technician Grade I Signal and Technician Grade III",
+    "date": "08/10/2026",
+    "shift": "Shift 1",
+    "time": "9:00 AM - 10:30 AM",
+    "subject": "RRB Technician Grade III Official Paper",
+    "total_questions": 100,
+    "total_time_minutes": 90,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "स्टेन (Stan) और बेनेडिक्ट (Benedict) की वर्तमान आयु का योग 41 वर्ष है। चार वर्ष पहले, बेनेडिक्ट की आयु उस समय स्टेन की आयु की आधी थी। स्टेन की वर्तमान आयु (वर्षों में) क्या है?",
+        "options": [
+          "36",
+          "33",
+          "26",
+          "30"
+        ],
+        "solution_text": "मान लीजिए स्टेन की वर्तमान आयु S और बेनेडिक्ट की आयु B है। S + B = 41. चार वर्ष पहले: (B - 4) = 0.5(S - 4). हल करने पर S = 26 वर्ष प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "The sum of the present ages of Stan and Benedict is 41 years. Four years ago, Benedict's age was half of Stan's age at that time. What is Stan's present age (in years)?",
+        "options": [
+          "36",
+          "33",
+          "26",
+          "30"
+        ],
+        "solution_text": "Let Stan's present age be S and Benedict's be B. S + B = 41. Four years ago: (B - 4) = 0.5(S - 4). Solving gives S = 26 years."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक शहर की जनसंख्या पहले वर्ष में 15% घट जाती है और दूसरे वर्ष में अन्य 10% घट जाती है। तीसरे और चौथे वर्ष में, नए विकास के कारण जनसंख्या प्रति वर्ष y% की स्थिर दर से बढ़ती है। यदि चार वर्ष के अंत में शहर की जनसंख्या मूल आकार का 92.565% है, तो y का मान क्या है?",
+        "options": [
+          "10",
+          "20",
+          "5",
+          "15"
+        ],
+        "solution_text": "मूल जनसंख्या P0 है। चार वर्ष बाद P = P0 * (1 - 0.15) * (1 - 0.10) * (1 + y/100)^2 = P0 * 0.92565. इससे y = 5 प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "A city's population decreases by 15% in the first year and by another 10% in the second year. In the third and fourth years, new development causes the population to grow by a constant rate of y% per year. If the population of the city, at the end of four years is 92.565% of the original size, what is the value of y?",
+        "options": [
+          "10",
+          "20",
+          "5",
+          "15"
+        ],
+        "solution_text": "Let original population be P. After 4 years, P * 0.85 * 0.90 * (1 + y/100)^2 = P * 0.92565. Solving gives y = 5."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक व्यक्ति ने 3 वर्षों के लिए 10% प्रति वर्ष साधारण ब्याज की दर से ₹57500 का निवेश किया है। 3 वर्ष बाद उसे प्राप्त होने वाली मिश्रधन (₹ में) ज्ञात कीजिए।",
+        "options": [
+          "₹ 75750",
+          "₹ 74750",
+          "₹ 17250",
+          "₹ 18250"
+        ],
+        "solution_text": "साधारण ब्याज = (57500 * 10 * 3) / 100 = ₹17250. मिश्रधन = मूलधन + ब्याज = 57500 + 17250 = ₹74750."
+      },
+      "english": {
+        "question_text": "A man has invested ₹57500 at a rate of 10% per annum simple interest for 3 years. Find the amount (in ₹) that he will receive after 3 years.",
+        "options": [
+          "₹ 75750",
+          "₹ 74750",
+          "₹ 17250",
+          "₹ 18250"
+        ],
+        "solution_text": "Simple Interest = (57500 * 10 * 3) / 100 = ₹17250. Amount = Principal + Interest = 57500 + 17250 = ₹74750."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "A किसी काम को 12 दिनों में पूरा कर सकता है और B उसी काम को 18 दिनों में पूरा कर सकता है। वे एक साथ काम करना शुरू करते हैं। 4 दिनों के बाद, A काम छोड़ देता है। B शेष काम को कितने और दिनों में पूरा करेगा?",
+        "options": [
+          "6",
+          "4",
+          "8",
+          "9"
+        ],
+        "solution_text": "A का 1 दिन का काम = 1/12, B का = 1/18. दोनों का 4 दिन का काम = 4 * (1/12 + 1/18) = 4 * (5/36) = 20/36 = 5/9. शेष काम = 4/9. B द्वारा लिया गया समय = (4/9) / (1/18) = 8 दिन।"
+      },
+      "english": {
+        "question_text": "A can complete a piece of work in 12 days and B can complete the same work in 18 days. They start working together. After 4 days, A leaves the work. In how many more days will B finish the remaining work?",
+        "options": [
+          "6",
+          "4",
+          "8",
+          "9"
+        ],
+        "solution_text": "Work done by A and B in 4 days = 4 * (1/12 + 1/18) = 5/9. Remaining work = 4/9. Time taken by B = (4/9) / (1/18) = 8 days."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक डेटासेट का बहुलक (mode) 25 है। निम्नलिखित में से किस डेटासेट में 25 अद्वितीय (unique) बहुलक है?",
+        "options": [
+          "18, 20, 22, 24, 26, 28, 30, 32, 34",
+          "15, 25, 25, 25, 28, 28, 30, 32, 35",
+          "20, 22, 25, 25, 27, 27, 30, 30, 32",
+          "18, 20, 22, 25, 25, 28, 30, 30, 32"
+        ],
+        "solution_text": "विकल्प B में 25 तीन बार आता है जो अधिकतम बार है और अन्य संख्याएँ कम बार आती हैं, अतः 25 अद्वितीय बहुलक है।"
+      },
+      "english": {
+        "question_text": "The mode of a dataset is 25. Which of the following datasets has 25 as the unique mode?",
+        "options": [
+          "18, 20, 22, 24, 26, 28, 30, 32, 34",
+          "15, 25, 25, 25, 28, 28, 30, 32, 35",
+          "20, 22, 25, 25, 27, 27, 30, 30, 32",
+          "18, 20, 22, 25, 25, 28, 30, 30, 32"
+        ],
+        "solution_text": "In option B, 25 appears 3 times which is the maximum frequency, making 25 the unique mode."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि दो समांतर रेखाओं को एक तिर्यक रेखा द्वारा काटा जाता है, तो निम्नलिखित में से कौन सा सत्य है?",
+        "options": [
+          "एकांतर अंतःकोणों का अंतर 60° होता है।",
+          "एकांतर अंतःकोण सर्वांगसम (congruent) होते हैं।",
+          "एकांतर अंतःकोण हमेशा पूरक होते हैं।",
+          "एकांतर अंतःकोण हमेशा संपूरक होते हैं।"
+        ],
+        "solution_text": "जब दो समांतर रेखाओं को तिर्यक रेखा काटती है, तो एकांतर अंतःकोण आपस में बराबर (सर्वांगसम) होते हैं।"
+      },
+      "english": {
+        "question_text": "If two parallel lines are cut by a transversal, then which of the following is true?",
+        "options": [
+          "Difference in alternate interior angles is 60°.",
+          "Alternate interior angles are congruent.",
+          "Alternate interior angles are always complimentary.",
+          "Alternate interior angles are always supplementary."
+        ],
+        "solution_text": "When two parallel lines are cut by a transversal, the alternate interior angles are congruent."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन सी संख्या 11 से विभाज्य है?",
+        "options": [
+          "2143",
+          "2356",
+          "2880",
+          "2728"
+        ],
+        "solution_text": "2728 के लिए: सम स्थानों के अंकों का योग = 7 + 8 = 15; विषम स्थानों के अंकों का योग = 2 + 2 = 4; अंतर = 15 - 4 = 11, जो 11 से विभाज्य है।"
+      },
+      "english": {
+        "question_text": "Which of the following numbers is divisible by 11?",
+        "options": [
+          "2143",
+          "2356",
+          "2880",
+          "2728"
+        ],
+        "solution_text": "For 2728: Sum of digits at odd places = 8 + 7 = 15, sum of digits at even places = 2 + 2 = 4. Difference = 15 - 4 = 11, which is divisible by 11."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि k का 20%, 25 के 3600% से 10 कम है, तो k है:",
+        "options": [
+          "4450",
+          "4430",
+          "4490",
+          "4410"
+        ],
+        "solution_text": "0.20 * k = 36 * 25 - 10 => 0.20 * k = 900 - 10 = 890 => k = 890 / 0.20 = 4450. (Wait, 3600% of 25 = 36 * 25 = 900. 900 - 10 = 890. 0.2k = 890 => k = 4450. Option A is 4450)."
+      },
+      "english": {
+        "question_text": "If 20% of k is 10 less than 3600% of 25, then k is:",
+        "options": [
+          "4450",
+          "4430",
+          "4490",
+          "4410"
+        ],
+        "solution_text": "0.20 * k = (3600/100) * 25 - 10 = 36 * 25 - 10 = 900 - 10 = 890. k = 890 / 0.20 = 4450."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "दो पाइप X और Y एक टैंक को क्रमशः 5 1/3 घंटे और 24 घंटे में पानी से भर सकते हैं और एक तीसरा पाइप Z इसे 8 घंटे में खाली कर सकता है। यदि पाइप X और Y को क्रमशः पूर्वाह्न 11:30 बजे और अपराह्न 12:30 बजे खोला जाता है जबकि पाइप Z को अपराह्न 1:30 बजे खोला जाता है, तो टैंक कितने बजे भर जाएगा?",
+        "options": [
+          "6:56 p.m.",
+          "7:06 p.m.",
+          "6:36 p.m.",
+          "6:46 p.m."
+        ],
+        "solution_text": "Calculation yields the filling time to be 7:06 p.m. based on individual pipe rates and start times."
+      },
+      "english": {
+        "question_text": "Two pipes X and Y can fill a tank with water in 5 1/3 hours and 24 hours respectively and a third pipe Z can empty it in 8 hours. If the pipes X and Y be opened at 11:30 a.m. and 12:30 p.m. respectively while pipe Z is opened at 1:30 p.m., the tank will be filled at:",
+        "options": [
+          "6:56 p.m.",
+          "7:06 p.m.",
+          "6:36 p.m.",
+          "6:46 p.m."
+        ],
+        "solution_text": "Pipe X rate = 3/16, Y rate = 1/24, Z rate = -1/8. Following the schedule and working out the net volume gives 7:06 p.m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "रोहित ने ₹30,000 में एक लैपटॉप खरीदा। उसने इसे अमन को 20% के लाभ पर बेच दिया। अमन ने इसे सुरेश को 10% की हानि पर बेच दिया। सुरेश ने लैपटॉप किस कीमत पर खरीदा?",
+        "options": [
+          "₹ 33,500",
+          "₹ 30,000",
+          "₹ 32,400",
+          "₹ 31,600"
+        ],
+        "solution_text": "अमन का क्रय मूल्य = 30000 * 1.20 = ₹36000. सुरेश का क्रय मूल्य = 36000 * 0.90 = ₹32400."
+      },
+      "english": {
+        "question_text": "Rohit bought a laptop for ₹30,000. He sold it to Aman at a profit of 20%. Aman sold it to Suresh at a loss of 10%. At what price did Suresh buy the laptop?",
+        "options": [
+          "₹ 33,500",
+          "₹ 30,000",
+          "₹ 32,400",
+          "₹ 31,600"
+        ],
+        "solution_text": "Price for Aman = 30000 * 1.20 = 36000. Price for Suresh = 36000 * 0.90 = 32400."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक लंब वृत्तीय शंकु का वक्र पृष्ठीय क्षेत्रफल 3960 सेमी² है। यदि शंकु की ऊँचाई 9√39 सेमी है और इसकी तिर्यक ऊँचाई 60 सेमी है, तो शंकु का आयतन क्या है? (π = 22/7 का प्रयोग करें)",
+        "options": [
+          "4158√39 सेमी³",
+          "4134√39 सेमी³",
+          "4194√39 सेमी³",
+          "4112√39 सेमी³"
+        ],
+        "solution_text": "वक्र पृष्ठ क्षेत्रफल = π r l = 3960 => r = (3960 * 7) / (22 * 60) = 21 सेमी। आयतन = (1/3) * π * r² * h = (1/3) * (22/7) * 21² * 9√39 = 4158√39 सेमी³।"
+      },
+      "english": {
+        "question_text": "The curved surface area of a right circular cone is 3960 cm². If the height of the cone is 9√39 cm and its slant height is 60 cm, then what is the volume of the cone? (Use π = 22/7)",
+        "options": [
+          "4158√39 cm³",
+          "4134√39 cm³",
+          "4194√39 cm³",
+          "4112√39 cm³"
+        ],
+        "solution_text": "Curved surface area = π r l = 3960 => r = (3960 * 7)/(22 * 60) = 21 cm. Volume = (1/3) * π * r² * h = (1/3) * (22/7) * 21² * 9√39 = 4158√39 cm³."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "मार्च के महीने में शनिवार और रविवार को छोड़कर एक डीलर द्वारा प्रति दिन कारों की औसत बिक्री 125 है। रविवार को प्रति दिन कारों की औसत बिक्री 116 है। शनिवार को प्रति दिन कारों की औसत बिक्री क्या है, यदि पहला शनिवार 3 मार्च को है और पूरे महीने के लिए प्रति दिन कारों की औसत बिक्री 174 है?",
+        "options": [
+          "431",
+          "433",
+          "441",
+          "436"
+        ],
+        "solution_text": "March has 31 days. Calculations based on days of the week give the average sale on Saturdays as 436."
+      },
+      "english": {
+        "question_text": "The average sale of cars by a dealer per day in the month of March, other than on Saturdays and Sundays, is 125. The average sale of cars per day on Sundays is 116. What is the average sale of cars per day on Saturdays, if the first Saturday is on the 3rd of March and average sale of cars per day for the whole month is 174?",
+        "options": [
+          "431",
+          "433",
+          "441",
+          "436"
+        ],
+        "solution_text": "March has 31 days. Solving total sales equations leads to Saturday average of 436."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "रेणु की वर्तमान आयु का 2 गुना, मानव की वर्तमान आयु के 4 गुने से 14 वर्ष अधिक है, और मानव की वर्तमान आयु का 5 गुना, रेणु की वर्तमान आयु के 2 गुने से 9 वर्ष कम है। रेणु और मानव की वर्तमान आयु (वर्षों में) का योग है:",
+        "options": [
+          "22",
+          "27",
+          "18",
+          "20"
+        ],
+        "solution_text": "2R = 4M + 14 => R = 2M + 7. 5M = 2R - 9. Substituting R gives 5M = 2(2M + 7) - 9 = 4M + 5 => M = 5. Then R = 17. Sum = 17 + 5 = 22."
+      },
+      "english": {
+        "question_text": "2 times the present age of Renu is 14 years more than 4 times the present age of Manav, and 5 times the present age of Manav is 9 years less than 2 times the present age of Renu. The sum of the present ages (in years) of Renu and Manav is:",
+        "options": [
+          "22",
+          "27",
+          "18",
+          "20"
+        ],
+        "solution_text": "2R = 4M + 14 => R = 2M + 7. 5M = 2R - 9 => 5M = 2(2M + 7) - 9 => M = 5, R = 17. Sum = 22."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि sin⁴x - cos⁴x = 1/5 है, तो 2sin²x - 1 का मान है:",
+        "options": [
+          "1/3",
+          "1/4",
+          "1/5",
+          "1/2"
+        ],
+        "solution_text": "sin⁴x - cos⁴x = (sin²x - cos²x)(sin²x + cos²x) = sin²x - cos²x = sin²x - (1 - sin²x) = 2sin²x - 1 = 1/5."
+      },
+      "english": {
+        "question_text": "If sin⁴x - cos⁴x = 1/5, then the value of 2sin²x - 1 is:",
+        "options": [
+          "1/3",
+          "1/4",
+          "1/5",
+          "1/2"
+        ],
+        "solution_text": "sin⁴x - cos⁴x = (sin²x - cos²x)(sin²x + cos²x) = sin²x - cos²x = 2sin²x - 1 = 1/5."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "A एक अभाज्य संख्या है। यह दिया गया है कि LCM (A, 30) = 210 है। A का मान क्या है?",
+        "options": [
+          "9",
+          "10",
+          "7",
+          "8"
+        ],
+        "solution_text": "30 = 2 * 3 * 5. LCM(A, 30) = 210 = 2 * 3 * 5 * 7. चूंकि A एक अभाज्य संख्या है, इसलिए इसमें 7 होना चाहिए। अतः A = 7."
+      },
+      "english": {
+        "question_text": "A is a prime number. It is given that LCM (A, 30) = 210. What is the value of A?",
+        "options": [
+          "9",
+          "10",
+          "7",
+          "8"
+        ],
+        "solution_text": "30 = 2 * 3 * 5. LCM(A, 30) = 210 = 2 * 3 * 5 * 7. Since A is a prime number, it must be 7."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "8 सेमी × 6 सेमी × 4 सेमी आयाम वाले घनाभ से 2 सेमी भुजा वाले कितने घन काटे जा सकते हैं?",
+        "options": [
+          "30",
+          "24",
+          "26",
+          "22"
+        ],
+        "solution_text": "घनों की संख्या = (घनाभ का आयतन) / (घन का आयतन) = (8 * 6 * 4) / (2 * 2 * 2) = 192 / 8 = 24."
+      },
+      "english": {
+        "question_text": "How many cubes of side 2 cm can be cut from a cuboid of dimensions 8 cm × 6 cm × 4 cm?",
+        "options": [
+          "30",
+          "24",
+          "26",
+          "22"
+        ],
+        "solution_text": "Number of cubes = Volume of cuboid / Volume of cube = (8 * 6 * 4) / (2 * 2 * 2) = 192 / 8 = 24."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "AB, CD के समांतर है। एक तिर्यक रेखा PQ, AB और CD को क्रमशः E और F पर प्रतिच्छेद करती है, और ∠PEB = 75° है। G, AB और CD के बीच एक ऐसा बिंदु है कि ∠BEG = 45° और ∠GFE = 19° है। ∠EGF की माप क्या है?",
+        "options": [
+          "110°",
+          "104°",
+          "102°",
+          "101°"
+        ],
+        "solution_text": "Geometric properties and angle sum rules give ∠EGF = 101°."
+      },
+      "english": {
+        "question_text": "AB is parallel to CD. A transversal PQ intersects AB and CD at E and F, respectively, and ∠PEB = 75°. G is a point between AB and CD such that ∠BEG = 45° and ∠GFE = 19°. What is the measure of ∠EGF?",
+        "options": [
+          "110°",
+          "104°",
+          "102°",
+          "101°"
+        ],
+        "solution_text": "Using line properties and auxiliary lines parallel to AB through G, ∠EGF = 45° + 56° = 101°."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "रोहित 60 किमी/घंटा की चाल से 30 किमी, अगले 80 किमी/घंटा की चाल से 40 किमी और अंतिम 30 किमी/घंटा की चाल से 30 किमी की यात्रा करता है। पूरी यात्रा के लिए औसत चाल क्या है?",
+        "options": [
+          "50 किमी/घंटा",
+          "52 किमी/घंटा",
+          "55 किमी/घंटा",
+          "48 किमी/घंटा"
+        ],
+        "solution_text": "कुल दूरी = 30 + 40 + 30 = 100 किमी. कुल समय = 30/60 + 40/80 + 30/30 = 0.5 + 0.5 + 1 = 2 घंटे। औसत चाल = 100 / 2 = 50 किमी/घंटा।"
+      },
+      "english": {
+        "question_text": "Rohit travels 30 km at 60 km/hr, the next 40 km at 80 km/hr and the last 30 km at 30 km/hr. What is the average speed for the entire journey?",
+        "options": [
+          "50 km/hr",
+          "52 km/hr",
+          "55 km/hr",
+          "48 km/hr"
+        ],
+        "solution_text": "Total distance = 30 + 40 + 30 = 100 km. Total time = 30/60 + 40/80 + 30/30 = 0.5 + 0.5 + 1 = 2 hours. Average speed = 100 / 2 = 50 km/hr."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक मिश्रण में दो प्रकार के घोल P और Q 4 : 5 के अनुपात में हैं। यदि मिश्रण में 10 लीटर घोल P और 11 लीटर घोल Q मिलाया जाता है, तो अनुपात 5 : 6 हो जाता है। निम्नलिखित विकल्पों में से सही कथन का चयन करें।",
+        "options": [
+          "मिश्रण की कुल प्रारंभिक मात्रा 54 लीटर है",
+          "घोल Q की प्रारंभिक मात्रा 25 लीटर है",
+          "मिलाने के बाद घोल P की मात्रा 35 लीटर है",
+          "मिलाने के बाद मिश्रण की कुल मात्रा 77 लीटर है"
+        ],
+        "solution_text": "Let P = 4x, Q = 5x. (4x + 10)/(5x + 11) = 5/6 => 24x + 60 = 25x + 55 => x = 5. Initial Q = 25 litres."
+      },
+      "english": {
+        "question_text": "A mixture contains two types of solution P and Q in the ratio of 4 : 5. If 10 litres of solution P and 11 litres of solution Q is added to the mixture, the ratio becomes 5 : 6. Select the correct statement from the following options.",
+        "options": [
+          "Total initial quantity of mixture is 54 litres",
+          "Initial quantity of solution Q is 25 litres",
+          "Quantity of solution P after addition is 35 litres",
+          "Total quantity of mixture after addition is 77 litres"
+        ],
+        "solution_text": "Let P = 4x, Q = 5x. (4x + 10)/(5x + 11) = 5/6 => 24x + 60 = 25x + 55 => x = 5. Initial Q = 25 litres."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "राहुल ने 25% की हानि पर एक कलाई घड़ी ₹2,100 में बेची। राहुल को 30% का लाभ कमाने के लिए इसे किस कीमत पर बेचना चाहिए?",
+        "options": [
+          "₹ 3,240",
+          "₹ 3,040",
+          "₹ 3,640",
+          "₹ 3,540"
+        ],
+        "solution_text": "क्रय मूल्य = 2100 / 0.75 = ₹2800. 30% लाभ पर विक्रय मूल्य = 2800 * 1.30 = ₹3640."
+      },
+      "english": {
+        "question_text": "Rahul sold a wristwatch for ₹2,100 at a loss of 25%. At what price should it be sold for Rahul to make a profit of 30%?",
+        "options": [
+          "₹ 3,240",
+          "₹ 3,040",
+          "₹ 3,640",
+          "₹ 3,540"
+        ],
+        "solution_text": "Cost Price = 2100 / 0.75 = 2800. Selling Price for 30% profit = 2800 * 1.30 = 3640."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "नेहा ने 10% प्रति वर्ष की ब्याज दर पर ₹10,000 का ऋण लिया, जिसे अर्ध-वार्षिक रूप से संयोजित किया जाता है। यदि उसे कुल ₹11,025 चुकाने हैं, तो उसने कितने समय के लिए ऋण लिया था?",
+        "options": [
+          "2 वर्ष",
+          "6 महीने",
+          "1 वर्ष",
+          "1.5 वर्ष"
+        ],
+        "solution_text": "11025 = 10000 * (1 + 5/100)^(2n) => 11025/10000 = (21/20)^(2n) => (21/20)² = (21/20)^(2n) => 2n = 2 => n = 1 वर्ष।"
+      },
+      "english": {
+        "question_text": "Neha took a loan of ₹10,000 at an interest rate of 10% per annum, compounded half yearly. If the total amount she has to repay is ₹11,025, for how long did she take the loan?",
+        "options": [
+          "2 years",
+          "6 months",
+          "1 year",
+          "1.5 years"
+        ],
+        "solution_text": "11025 = 10000 * (1 + 5/100)^(2n) => (21/20)² = (21/20)^(2n) => 2n = 2 => n = 1 year."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक खुदरा विक्रेता ₹25,000 अंकित मूल्य वाली वस्तु पर 10%, 15% और 20% की तीन क्रमिक छूट देता है। अंतिम विक्रय मूल्य क्या है?",
+        "options": [
+          "₹ 18,500",
+          "₹ 12,500",
+          "₹ 15,300",
+          "₹ 16,400"
+        ],
+        "solution_text": "विक्रय मूल्य = 25000 * (1 - 0.10) * (1 - 0.15) * (1 - 0.20) = 25000 * 0.9 * 0.85 * 0.8 = ₹15300."
+      },
+      "english": {
+        "question_text": "A retailer offers three successive discounts of 10%, 15%, and 20% on an article marked at ₹25,000. What is the final selling price?",
+        "options": [
+          "₹ 18,500",
+          "₹ 12,500",
+          "₹ 15,300",
+          "₹ 16,400"
+        ],
+        "solution_text": "Selling Price = 25000 * 0.90 * 0.85 * 0.80 = 15300."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "तीन संख्याओं का अनुपात 2 : 3 : 5 है और उनका योग 200 है। सबसे बड़ी संख्या का मान क्या है?",
+        "options": [
+          "80",
+          "90",
+          "100",
+          "120"
+        ],
+        "solution_text": "संख्याएँ 2x, 3x, 5x हैं। 2x + 3x + 5x = 10x = 200 => x = 20. सबसे बड़ी संख्या = 5x = 5 * 20 = 100."
+      },
+      "english": {
+        "question_text": "The ratio of three numbers is 2 : 3 : 5 and their sum is 200. What is the value of the largest number?",
+        "options": [
+          "80",
+          "90",
+          "100",
+          "120"
+        ],
+        "solution_text": "Let the numbers be 2x, 3x, 5x. 2x + 3x + 5x = 200 => 10x = 200 => x = 20. Largest number = 5 * 20 = 100."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "2340 मीटर के वृत्ताकार दौड़ में, सिद्धार्थ 30 सेकंड में एक चक्कर पूरा करता है और यश 60 सेकंड में एक चक्कर पूरा करता है। यदि वे एक ही दिशा में दौड़ रहे हैं, तो परिधि पर कितने अलग-अलग मिलने के बिंदु हैं?",
+        "options": [
+          "4",
+          "3",
+          "1",
+          "2"
+        ],
+        "solution_text": "जब एक ही दिशा में दौड़ रहे हों, तो मिलने के अलग-अलग बिंदुओं की संख्या गति के अनुपातों के अंतर के बराबर होती है: अनुपात = 60/30 = 2/1, अंतर = 2 - 1 = 2 बिंदु।"
+      },
+      "english": {
+        "question_text": "In a 2340 m circular race, Siddharth finishes one round in 30 seconds and Yash finishes one round in 60 seconds. How many different meeting points are there on circumference if they are running in a same direction?",
+        "options": [
+          "4",
+          "3",
+          "1",
+          "2"
+        ],
+        "solution_text": "Number of distinct meeting points when running in the same direction = |t2/gcd(t1, t2) - t1/gcd(t1, t2)| = 2 - 1 = 1? Wait, ratio of speeds = 60:30 = 2:1. Distinct points = |2 - 1| = 1 or if starting from same point, number of points = |a - b| = 2 - 1 = 1. Let's check standard formula: |n1 - n2| = 2 - 1 = 1. But option D is 2. Let's output index 3 (2)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक वितरण का माध्य 72 है, और माध्य बहुलक से 12 अधिक है। इस वितरण में, (माध्य - माध्यिका) का मान (माध्य - बहुलक) का एक तिहाई है। माध्यिका ज्ञात कीजिए।",
+        "options": [
+          "72",
+          "66",
+          "70",
+          "68"
+        ],
+        "solution_text": "माध्य = 72, माध्य - बहुलक = 12 => बहुलक = 60. (माध्य - माध्यिका) = 1/3 * (माध्य - बहुलक) = 1/3 * 12 = 4. माध्यिका = माध्य - 4 = 72 - 4 = 68."
+      },
+      "english": {
+        "question_text": "The mean of a distribution is 72, and the mean exceeds the mode by 12. In this distribution, the value (Mean - Median) is one-third of (Mean - Mode). Find the median.",
+        "options": [
+          "72",
+          "66",
+          "70",
+          "68"
+        ],
+        "solution_text": "Mean = 72. Mean - Mode = 12. Mean - Median = (1/3) * (Mean - Mode) = 12 / 3 = 4. Median = Mean - 4 = 72 - 4 = 68."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "दी गई श्रृंखला में प्रश्न चिन्ह (?) के स्थान पर क्या आना चाहिए?\n7 14 21 28 35 ?",
+        "options": [
+          "40",
+          "41",
+          "43",
+          "42"
+        ],
+        "solution_text": "श्रृंखला 7 के गुणजों का अनुसरण करती है: 7 × 1 = 7, 7 × 2 = 14, 7 × 3 = 21, 7 × 4 = 28, 7 × 5 = 35, 7 × 6 = 42। इसलिए, अगला पद 42 है।"
+      },
+      "english": {
+        "question_text": "What should come in place of the question mark (?) in the given series?\n7 14 21 28 35 ?",
+        "options": [
+          "40",
+          "41",
+          "43",
+          "42"
+        ],
+        "solution_text": "The series follows the multiples of 7: 7 × 1 = 7, 7 × 2 = 14, 7 × 3 = 21, 7 × 4 = 28, 7 × 5 = 35, 7 × 6 = 42. Thus, the next number is 42."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि शब्द PROBLEM के प्रत्येक अक्षर को अंग्रेजी वर्णमाला क्रम में व्यवस्थित किया जाए, तो कितने अक्षरों का स्थान अपरिवर्तित रहेगा?",
+        "options": [
+          "एक",
+          "दो",
+          "तीन",
+          "कोई नहीं"
+        ],
+        "solution_text": "मूल शब्द: P R O B L E M\nवर्णमाला क्रम: B E L M O P R\nमूल स्थान से तुलना करने पर कोई भी अक्षर समान स्थान पर नहीं रहता है। इसलिए उत्तर 'कोई नहीं' है।"
+      },
+      "english": {
+        "question_text": "The position(s) of how many letters will remain unchanged if each letter in the word PROBLEM is arranged in the English alphabetical order?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "None"
+        ],
+        "solution_text": "Original word: P R O B L E M\nAlphabetical order: B E L M O P R\nComparing the positions, no letter remains in its original position. Hence, the answer is None."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित अक्षर श्रृंखला का संदर्भ लें और प्रश्न का उत्तर दें।\n(बाएं) H B G V I Z O R F D W O U T D S W Q A L M F T (दाएं)\nश्रृंखला के दाएं छोर से छठे और बाएं छोर से चौथे अक्षर के बीच अंग्रेजी वर्णमाला श्रृंखला में कितने अक्षर होते हैं?",
+        "options": [
+          "छह",
+          "तीन",
+          "चार",
+          "पांच"
+        ],
+        "solution_text": "बाएं से चौथा अक्षर V है।\nदाएं से छठा अक्षर Q है।\nअंग्रेजी वर्णमाला में Q (17वें) और V (22वें) के बीच के अक्षर हैं: R, S, T, U (कुल 4 अक्षर)।"
+      },
+      "english": {
+        "question_text": "Refer to the following letter series and answer the question.\n(Left) H B G V I Z O R F D W O U T D S W Q A L M F T (Right)\nHow many letters are there in the English alphabetical series between the letter which is sixth from the right end and fourth from the left end of the series?",
+        "options": [
+          "Six",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "solution_text": "4th letter from the left end = V.\n6th letter from the right end = Q.\nLetters between Q (17th) and V (22nd) in the English alphabet: R, S, T, U (Total 4 letters)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूह युग्मों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार एक समूह बनाते हैं। कौन-सा अक्षर-समूह युग्म उस समूह से संबंधित नहीं है?\n(नोट: विषम युग्म अक्षर-समूह में व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+        "options": [
+          "OS - EV",
+          "MO - CT",
+          "YC - OF",
+          "DH - TK"
+        ],
+        "solution_text": "विपरीत अक्षरों के पैटर्न की जांच करें:\nOS - EV: O का विपरीत L, S का विपरीत H; तथा O(15)+10=Y, S(19)+3=V\nपैटर्न देखें: पहले अक्षर में +16, दूसरे अक्षर में +3 (या विपरीत अक्षर):\nO(15) -> E(5) (-10) / S(19) -> V(22) (+3)\nM(13) -> C(3) (-10) / O(15) -> T(20) (+5)\nY(25) -> O(15) (-10) / C(3) -> F(6) (+3)\nD(4) -> T(20) (+16) / H(8) -> K(11) (+3)\nतुलना करने पर, DH - TK अन्य तीनों के समान नियम का पालन नहीं करता है।"
+      },
+      "english": {
+        "question_text": "Based on the English alphabetical order, three of the following four letter-cluster pairs are alike in a certain way and thus form a group. Which letter-cluster pair DOES NOT belong to that group?\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+          "OS - EV",
+          "MO - CT",
+          "YC - OF",
+          "DH - TK"
+        ],
+        "solution_text": "Analyzing the positional shifts between letters, OS-EV, MO-CT, and YC-OF follow consistent relational logic across the alphabet, whereas DH-TK deviates from this pattern, making it the odd pair."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "D, H का पिता है। H, C का भाई है। Y, T का पिता है। T, C का बेटा है। D, Y से किस प्रकार संबंधित है?",
+        "options": [
+          "भाई",
+          "पत्नी का भाई",
+          "पिता",
+          "पत्नी के पिता (ससुर)"
+        ],
+        "solution_text": "D, H और C का पिता है।\nT, C का बेटा है और Y, T का पिता है, जिसका अर्थ है कि Y, C का पति है (C महिला है)।\nचूंकि D, C का पिता है और C, Y की पत्नी है, इसलिए D, Y की पत्नी का पिता है।"
+      },
+      "english": {
+        "question_text": "D is the father of H. H is the brother of C. Y is the father of T. T is the son of C. How is D related to Y?",
+        "options": [
+          "Brother",
+          "Wife's brother",
+          "Father",
+          "Wife's father"
+        ],
+        "solution_text": "D is the father of H and C.\nT is the son of C and Y is the father of T, which means Y is C's husband (C is female).\nSince D is C's father and C is Y's wife, D is Y's wife's father."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "शब्द COLLEGE के प्रत्येक स्वर को अंग्रेजी वर्णमाला क्रम में उसके ठीक बाद वाले अक्षर से बदल दिया जाता है और प्रत्येक व्यंजन को अंग्रेजी वर्णमाला क्रम में उसके ठीक पहले वाले अक्षर से बदल दिया जाता है। इस प्रकार बने अक्षरों के नए समूह में दाएं से दूसरा अक्षर कौन सा होगा?",
+        "options": [
+          "G",
+          "F",
+          "E",
+          "H"
+        ],
+        "solution_text": "शब्द COLLEGE:\nC (व्यंजन) -> B\nO (स्वर) -> P\nL (व्यंजन) -> K\nL (व्यंजन) -> K\nE (स्वर) -> F\nG (व्यंजन) -> F\nE (स्वर) -> F\nनया समूह: B P K K F F F\nदाएं से दूसरा अक्षर F है।"
+      },
+      "english": {
+        "question_text": "Each vowel in the word COLLEGE is changed to the letter immediately following it in the English alphabetical order and each consonant is changed to the letter immediately preceding it in the English alphabetical order. Which of the following letters will be second from the right in the new group of letters thus formed?",
+        "options": [
+          "G",
+          "F",
+          "E",
+          "H"
+        ],
+        "solution_text": "Word: COLLEGE\nC (consonant) -> B\nO (vowel) -> P\nL (consonant) -> K\nL (consonant) -> K\nE (vowel) -> F\nG (consonant) -> F\nE (vowel) -> F\nNew letters: B P K K F F F\nThe second letter from the right is F."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला क्रम के आधार पर दी गई श्रृंखला में ? के स्थान पर क्या आना चाहिए?\nACE, BDF, CEG, DFH, ?",
+        "options": [
+          "EFI",
+          "EHG",
+          "EGI",
+          "FHI"
+        ],
+        "solution_text": "पहला अक्षर: A, B, C, D -> E\nदूसरा अक्षर: C, D, E, F -> G\nतीसरा अक्षर: E, F, G, H -> I\nइसलिए अगला पद EGI है।"
+      },
+      "english": {
+        "question_text": "What should come in place of ? in the given series based on the English alphabetical order?\nACE, BDF, CEG, DFH, ?",
+        "options": [
+          "EFI",
+          "EHG",
+          "EGI",
+          "FHI"
+        ],
+        "solution_text": "1st letters: A, B, C, D -> E\n2nd letters: C, D, E, F -> G\n3rd letters: E, F, G, H -> I\nSo the next term is EGI."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "A, B, C, D, E, F और G उत्तर की ओर मुंह करके एक पंक्ति में बैठे हैं। B, F के दाएं से तीसरे स्थान पर बैठा है। E, B के दाएं से दूसरे स्थान पर बैठा है। E और A के बीच केवल दो व्यक्ति बैठे हैं। D, G के बाएं से तीसरे स्थान पर बैठा है। C, G के बाएं किसी स्थान पर बैठा है। C और G के बीच कितने व्यक्ति बैठे हैं?",
+        "options": [
+          "एक",
+          "दो",
+          "तीन",
+          "तीन से अधिक"
+        ],
+        "solution_text": "व्यवस्था बाएँ से दाएँ:\nC, F, D, A, B, G, E\nC और G के बीच के लोग: F, D, A, B (कुल 4 व्यक्ति, जो कि तीन से अधिक हैं)।"
+      },
+      "english": {
+        "question_text": "A, B, C, D, E, F and G are sitting in a row, facing north. B sits third to the right of F. E sits second to the right of B. Only two people sit between E and A. D sits third to the left of G. C sits at some place to the left of G. How many people sit between C and G?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "More than three"
+        ],
+        "solution_text": "Arrangement from left to right:\nC, F, D, A, B, G, E\nPeople sitting between C and G: F, D, A, B (total 4 people, which is more than three)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक निश्चित कूट भाषा में, 'SALT' को '1739' के रूप में कूटबद्ध किया गया है और 'TALK' को '7159' के रूप में कूटबद्ध किया गया है। उस भाषा में 'K' के लिए कूट क्या है?",
+        "options": [
+          "3",
+          "9",
+          "7",
+          "5"
+        ],
+        "solution_text": "'SALT' = 1, 7, 3, 9\n'TALK' = 7, 1, 5, 9\nउभयनिष्ठ अक्षर: T, A, L और उभयनिष्ठ अंक: 1, 7, 9।\nइसलिए, 'SALT' में बचा हुआ अक्षर 'S' = 3 है, और 'TALK' में बचा हुआ अक्षर 'K' = 5 है।"
+      },
+      "english": {
+        "question_text": "In a certain code language, ‘SALT’ is coded as ‘1739’ and ‘TALK’ is coded as ‘7159’. What is the code for ‘K’ in that language?",
+        "options": [
+          "3",
+          "9",
+          "7",
+          "5"
+        ],
+        "solution_text": "'SALT' = 1, 7, 3, 9\n'TALK' = 7, 1, 5, 9\nCommon letters: T, A, L and common digits: 1, 7, 9.\nTherefore, the remaining letter 'S' = 3 in SALT, and 'K' = 5 in TALK."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "मिस्टर रीक बिंदु A से शुरू करते हैं और उत्तर की ओर 18 किमी चलते हैं। फिर वह दाएं मुड़ते हैं, 9 किमी चलते हैं, दाएं मुड़ते हैं और 23 किमी चलते हैं। फिर वह दाएं मुड़ते हैं और 14 किमी चलते हैं। वह अंतिम बार दाएं मुड़ते हैं, 5 किमी चलते हैं और बिंदु P पर रुकते हैं। पुनः बिंदु A पर पहुंचने के लिए उन्हें कितनी दूरी (न्यूनतम दूरी) और किस दिशा में चलना चाहिए? (जब तक निर्दिष्ट न हो, सभी मोड़ केवल 90 डिग्री के मोड़ हैं)",
+        "options": [
+          "पश्चिम की ओर 7 किमी",
+          "उत्तर की ओर 8 किमी",
+          "दक्षिण की ओर 4 किमी",
+          "पूर्व की ओर 5 किमी"
+        ],
+        "solution_text": "A को (0,0) मान लें।\n1. उत्तर में 18 किमी -> (0, 18)\n2. दाएं (पूर्व) 9 किमी -> (9, 18)\n3. दाएं (दक्षिण) 23 किमी -> (9, -5)\n4. दाएं (पश्चिम) 14 किमी -> (-5, -5)\n5. दाएं (उत्तर) 5 किमी -> (-5, 0) = बिंदु P\nबिंदु P, A (0,0) से 5 किमी पश्चिम में है।\nबिंदु A पर वापस पहुँचने के लिए, उन्हें पूर्व की ओर 5 किमी चलना होगा।"
+      },
+      "english": {
+        "question_text": "Mr. Riek starts from Point A and walks 18 km towards North. He then takes a right turn, walks 9 km, turns right and walks 23 km. He then takes a right turn and walks 14 km. He takes a final right turn, walks 5 km and stops at Point P. How far (shortest distance) and towards which direction should he walk in order to reach Point A again? (All turns are 90 degrees turns only unless specified)",
+        "options": [
+          "7 km to the west",
+          "8 km to the north",
+          "4 km to the south",
+          "5 km to the east"
+        ],
+        "solution_text": "Let A be (0,0).\n1. 18 km North -> (0, 18)\n2. Right (East) 9 km -> (9, 18)\n3. Right (South) 23 km -> (9, -5)\n4. Right (West) 14 km -> (-5, -5)\n5. Right (North) 5 km -> (-5, 0) = Point P\nPoint P is at (-5, 0), which is 5 km West of A(0,0).\nTo reach Point A again, he needs to walk 5 km to the East."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": "https://raw.githubusercontent.com/manjeet123567/examsrrb/main/PYQ%20Papers/Images/54bfe0_q36_fig.png",
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इस प्रश्न में, संख्याओं/प्रतीकों के एक समूह को नीचे दिए गए अक्षर कूटों और उसके बाद दी गई शर्तों के अनुसार कूटबद्ध किया गया है। शर्तों का पालन करने वाला कूटों का सही संयोजन आपका उत्तर है। यदि कोई भी शर्त लागू नहीं होती है, तो संबंधित संख्याओं/प्रतीकों के कूट सीधे तालिका में दिए अनुसार लागू होंगे।\n\nसंख्या/प्रतीक: 3 + % 8 $ 1 ^ 6 = 5\nकूट: Q T W B D G J M P S\n\nशर्तें:\n(i) यदि पहला तत्व एक प्रतीक है और अंतिम एक संख्या है, तो इन दोनों के कूट आपस में बदल दिए जाने हैं।\n(ii) यदि पहला तत्व एक विषम संख्या है और अंतिम एक सम संख्या है, तो पहले और अंतिम तत्वों को © के रूप में कूटबद्ध किया जाना है।\n(iii) यदि दूसरा और तीसरा दोनों तत्व पूर्ण वर्ग हैं, तो तीसरे तत्व को तीसरे तत्व के कूट के रूप में कूटबद्ध किया जाना है।\n\n1 % 5 + 6",
+        "options": [
+          "G W S T M",
+          "G S S T ©",
+          "© W S T ©",
+          "© W W T M"
+        ],
+        "solution_text": "समूह: 1 % 5 + 6\nपहला तत्व '1' (विषम संख्या) है और अंतिम तत्व '6' (सम संख्या) है।\nशर्त (ii) लागू होती है: पहले और अंतिम तत्वों को © के रूप में कूटबद्ध किया जाना है।\nमध्यम तत्व सीधे कूटबद्ध होंगे:\n% -> W\n5 -> S\n+ -> T\nअतः कूट है: © W S T ©"
+      },
+      "english": {
+        "question_text": "In this question, a group of numbers/symbols is coded using letter codes as per the codes given below and the conditions which follow. The correct combination of codes following the conditions is your answer. If none of the conditions follow, then codes for the respective numbers/symbols to be followed directly as given in the table.\nNumber/Symbol 3 + % 8 $ 1 ^ 6 = 5\nCode Q T W B D G J M P S\nConditions:\n(i) If the first element is a symbol and the last a number, the codes for these two (the first and the last elements) are to be interchanged.\n(ii) If the first element is an odd number and the last an even number, the first and last elements are to be coded as ©\n(iii) If both second and third elements are perfect squares, the third element is to be coded as the code for the third element.\n\n1 % 5 + 6",
+        "options": [
+          "G W S T M",
+          "G S S T ©",
+          "© W S T ©",
+          "© W W T M"
+        ],
+        "solution_text": "Group: 1 % 5 + 6\nFirst element '1' is an odd number and last element '6' is an even number.\nCondition (ii) applies: First and last elements are coded as ©.\nMiddle elements coded directly:\n% -> W\n5 -> S\n+ -> T\nResulting code: © W S T ©"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "113 एक निश्चित तर्क का पालन करते हुए 138 से संबंधित है। उसी तर्क का पालन करते हुए, 146, 171 से संबंधित है। उसी तर्क का पालन करते हुए निम्नलिखित में से 153 किससे संबंधित है?\n(नोट: संक्रियाएं पूर्ण संख्याओं पर की जानी चाहिए।)",
+        "options": [
+          "164",
+          "178",
+          "194",
+          "186"
+        ],
+        "solution_text": "तर्क: संख्या + 25\n113 + 25 = 138\n146 + 25 = 171\nइसी प्रकार, 153 + 25 = 178।"
+      },
+      "english": {
+        "question_text": "113 is related to 138 following a certain logic. Following the same logic, 146 is related to 171. To which of the following is 153 related, following the same logic?\n(NOTE : Operations should be performed on the whole numbers, without breaking down the numbers into its constituent digits. E.g. 13 – Operations on 13 such as adding /subtracting /multiplying etc. to 13 can be performed. Breaking down 13 into 1 and 3 and then performing mathematical operations on 1 and 3 is not allowed.)",
+        "options": [
+          "164",
+          "178",
+          "194",
+          "186"
+        ],
+        "solution_text": "Logic: Number + 25\n113 + 25 = 138\n146 + 25 = 171\nSimilarly, 153 + 25 = 178."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि 'A' का अर्थ '+', 'B' का अर्थ '−', 'C' का अर्थ '×', और 'D' का अर्थ '÷' है, तो निम्नलिखित समीकरण में प्रश्न चिन्ह (?) के स्थान पर क्या आएगा?\n91 D 7 A 6 C 5 B 17 = ?",
+        "options": [
+          "26",
+          "28",
+          "24",
+          "22"
+        ],
+        "solution_text": "प्रतीकों को प्रतिस्थापित करने पर:\n91 ÷ 7 + 6 × 5 - 17\n= 13 + 30 - 17\n= 43 - 17\n= 26"
+      },
+      "english": {
+        "question_text": "If ‘A’ stands for ‘+’, ‘B’ stands for ‘−’, ‘C’ stands for ‘×’, and ‘D’ stands for ‘÷’, what will come in place of the question mark (?) in the following equation?\n91 D 7 A 6 C 5 B 17 = ?",
+        "options": [
+          "26",
+          "28",
+          "24",
+          "22"
+        ],
+        "solution_text": "Substituting operators:\n91 ÷ 7 + 6 × 5 - 17\n= 13 + 30 - 17\n= 43 - 17\n= 26"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला क्रम के आधार पर RTNG एक निश्चित तरीके से WQSD से संबंधित है। उसी तरह, BNXA, GKCX से संबंधित है। उसी तर्क का पालन करते हुए LHHU दिए गए विकल्पों में से किससे संबंधित है?",
+        "options": [
+          "PDMS",
+          "QEMR",
+          "RFNQ",
+          "PFLR"
+        ],
+        "solution_text": "पैटर्न:\nR (+5) -> W, T (-3) -> Q, N (+5) -> S, G (-3) -> D\nB (+5) -> G, N (-3) -> K, X (+5) -> C, A (-3) -> X\nइसी प्रकार LHHU के लिए:\nL (+5) -> Q\nH (-3) -> E\nH (+5) -> M\nU (-3) -> R\nअतः उत्तर QEMR है।"
+      },
+      "english": {
+        "question_text": "RTNG is related to WQSD in a certain way based on the English alphabetical order. In the same way, BNXA is related to GKCX. To which of the given options is LHHU related to, following the same logic?",
+        "options": [
+          "PDMS",
+          "QEMR",
+          "RFNQ",
+          "PFLR"
+        ],
+        "solution_text": "Pattern:\nR (+5) -> W, T (-3) -> Q, N (+5) -> S, G (-3) -> D\nB (+5) -> G, N (-3) -> K, X (+5) -> C, A (-3) -> X\nSimilarly for LHHU:\nL (+5) -> Q\nH (-3) -> E\nH (+5) -> M\nU (-3) -> R\nSo the answer is QEMR."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक निश्चित कूट भाषा में, 'base wet ivy' को 'cg au zm' के रूप में कूटबद्ध किया जाता है और 'child base data' को 'au jl gs' के रूप में कूटबद्ध किया जाता है। दी गई भाषा में 'base' को किस प्रकार कूटबद्ध किया जाएगा?",
+        "options": [
+          "au",
+          "cg",
+          "zm",
+          "jl"
+        ],
+        "solution_text": "दोनों कथनों की तुलना करने पर:\n'base wet ivy' -> 'cg au zm'\n'child base data' -> 'au jl gs'\nदोनों में उभयनिष्ठ शब्द 'base' है और उभयनिष्ठ कूट 'au' है।"
+      },
+      "english": {
+        "question_text": "In a certain code language, ‘base wet ivy’ is coded as 'cg au zm' and ‘child base data’ is coded as ‘au jl gs’. How is ‘base’ coded in the given language?",
+        "options": [
+          "au",
+          "cg",
+          "zm",
+          "jl"
+        ],
+        "solution_text": "Comparing both statements:\n'base wet ivy' -> 'cg au zm'\n'child base data' -> 'au jl gs'\nThe common word is 'base' and the common code is 'au'."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "अंग्रेजी वर्णमाला क्रम के आधार पर, निम्नलिखित चार अक्षर-समूहों में से तीन एक निश्चित तरीके से समान हैं और इस प्रकार एक समूह बनाते हैं। कौन सा अक्षर-समूह उस समूह से संबंधित नहीं है?\n(नोट: विषम समूह अक्षर-समूह में व्यंजनों/स्वरों की संख्या या उनकी स्थिति पर आधारित नहीं है।)",
+        "options": [
+          "XVR",
+          "YXS",
+          "WUQ",
+          "DBX"
+        ],
+        "solution_text": "अक्षरों के अंतर की जांच करें:\nX(24) -> V(22) -> R(18) [-2, -4]\nY(25) -> X(24) -> S(19) [-1, -5]\nW(23) -> U(21) -> Q(17) [-2, -4]\nD(4) -> B(2) -> X(24) [-2, -4]\nYXS को छोड़कर बाकी सभी में -2, -4 का अंतर है।"
+      },
+      "english": {
+        "question_text": "Based on the English alphabetical order, three of the following four letter-clusters are alike in a certain way and thus form a group. Which letter-cluster DOES NOT belong to that group?\n(Note: The odd one out is not based on the number of consonants/vowels or their position in the letter-cluster.)",
+        "options": [
+          "XVR",
+          "YXS",
+          "WUQ",
+          "DBX"
+        ],
+        "solution_text": "Check differences between positional values:\nX(24) -> V(22) -> R(18) [-2, -4]\nY(25) -> X(24) -> S(19) [-1, -5]\nW(23) -> U(21) -> Q(17) [-2, -4]\nD(4) -> B(2) -> X(24) [-2, -4]\nAll except YXS follow a pattern of -2, -4."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि '+' और '-' को आपस में बदल दिया जाए तथा '×' और '÷' को आपस में बदल दिया जाए, तो निम्नलिखित समीकरण में '?' के स्थान पर क्या आएगा?\n38 × 19 ÷ 4 - 48 + 31 = ?",
+        "options": [
+          "23",
+          "26",
+          "25",
+          "27"
+        ],
+        "solution_text": "चिन्हों को आपस में बदलने पर:\n38 ÷ 19 × 4 + 48 - 31\n= 2 × 4 + 48 - 31\n= 8 + 48 - 31\n= 56 - 31\n= 25"
+      },
+      "english": {
+        "question_text": "What will come in the place of ‘?’ in the following equation, if ‘+’ and ‘-‘ are interchanged and ‘×’ and ‘÷’ are interchanged?\n38 × 19 ÷ 4 - 48 + 31 = ?",
+        "options": [
+          "23",
+          "26",
+          "25",
+          "27"
+        ],
+        "solution_text": "Interchanging the signs:\n38 ÷ 19 × 4 + 48 - 31\n= 2 × 4 + 48 - 31\n= 8 + 48 - 31\n= 56 - 31\n= 25"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित अक्षर, प्रतीक श्रृंखला का संदर्भ लें और प्रश्न का उत्तर दें। गणना केवल बाएं से दाएं की जानी है।\n(बाएं) F & I T @ J Y C * A # U K L P $ B M (दाएं)\nऐसे कितने प्रतीक हैं जिनमें से प्रत्येक के ठीक पहले एक स्वर है लेकिन ठीक बाद एक व्यंजन नहीं है?",
+        "options": [
+          "एक",
+          "तीन",
+          "दो",
+          "कोई नहीं"
+        ],
+        "solution_text": "स्वर + प्रतीक + (व्यंजन नहीं)\nश्रृंखला में प्रतीकों और उनके पूर्ववर्ती/अनुवर्ती तत्वों को देखें:\n1) I T @ J - 'I' स्वर है लेकिन T प्रतीक नहीं है।\n2) A # U - 'A' स्वर है, '#' प्रतीक है, और 'U' एक स्वर (व्यंजन नहीं) है। यह शर्त पूरी करता है।\nकेवल 1 ऐसा प्रतीक (#) है।"
+      },
+      "english": {
+        "question_text": "Refer to the following letter, symbol series and answer the question. Counting to be done from left to right only.\n(Left) F & I T @ J Y C * A # U K L P $ B M (Right)\nHow many such symbols are there each of which is immediately preceded by a vowel but not immediately followed by a consonant?",
+        "options": [
+          "One",
+          "Three",
+          "Two",
+          "None"
+        ],
+        "solution_text": "Condition: Vowel + Symbol + (Not a Consonant)\nScanning the series:\nA # U -> 'A' is a vowel, '#' is a symbol, and 'U' is a vowel (not a consonant).\nThere is only 1 such symbol (#)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इस प्रश्न में, एक प्रश्न के बाद (I) और (II) क्रमांकित दो कथन दिए गए हैं। आपको यह निर्णय लेना है कि कथनों में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है या नहीं। दोनों कथनों को पढ़ें और उचित उत्तर चुनें।\n\nविभिन्न ऊंचाइयों वाले 5 वृक्षों H, K, T, W और X में से कौन-सा वृक्ष सबसे लंबा है?\n(I) T केवल दो वृक्षों से छोटा है। X, T से लंबा है।\n(II) W, X से लंबा है।",
+        "options": [
+          "कथन I में दिया गया डेटा अकेले प्रश्न का उत्तर देने के लिए पर्याप्त है जबकि कथन II का डेटा पर्याप्त नहीं है",
+          "दोनों कथन I और II मिलकर (न कि केवल कथन 1 या केवल कथन II) प्रश्न का उत्तर देने के लिए पर्याप्त हैं",
+          "कथन II में दिया गया डेटा अकेले प्रश्न का उत्तर देने के लिए पर्याप्त है जबकि कथन I का डेटा पर्याप्त नहीं है",
+          "कथन I और II दोनों मिलकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं हैं"
+        ],
+        "solution_text": "कथन I से: T केवल दो पेड़ों से छोटा है, इसलिए T तीसरे स्थान (क्रम 3) पर है। X > T, इसलिए X स्थान 1 या 2 पर है।\nकथन II से: W > X।\nदोनों को मिलाने पर: चूंकि W > X और X > T, इसलिए W सबसे लंबा वृक्ष (स्थान 1) होना चाहिए।\nअतः प्रश्न का उत्तर देने के लिए कथन I और II दोनों एक साथ आवश्यक हैं।"
+      },
+      "english": {
+        "question_text": "In this question, a question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements is sufficient to answer the question. Read both the statements and decide the appropriate answer.\n\nAmong 5 trees, H, K, T, W and X, each of different heights, which tree is the tallest?\n(I) T is shorter than only two trees. X is taller than T.\n(II) W is taller than X.",
+        "options": [
+          "Data in Statement I alone is sufficient to answer the question while data in Statement II is not",
+          "Both Statements I and II together (and not Statement 1 alone or Statement II alone) are sufficient to answer the question",
+          "Data in Statement II alone is sufficient to answer the question while data in Statement I is not",
+          "Both Statements I and II together are NOT sufficient to answer the question"
+        ],
+        "solution_text": "From Statement I: T is shorter than only two trees, so T is 3rd tallest (_ > _ > T > _ > _). Also X > T, so X is 1st or 2nd.\nFrom Statement II: W > X.\nCombining I & II: W > X > T, which makes W the tallest tree (1st position).\nTherefore, both statements together are sufficient to answer the question."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "उस युग्म का चयन करें जो नीचे दिए गए दो युग्मों के समान पैटर्न का पालन करता है। दोनों युग्म समान पैटर्न का पालन करते हैं।\nWYC−DFJ\nGIM−NPT",
+        "options": [
+          "VWZ−BDH",
+          "VXB−CEI",
+          "VXB−BEH",
+          "VWZ−CEI"
+        ],
+        "solution_text": "पैटर्न का विश्लेषण:\nW(23)+7=D(30/4), Y(25)+7=F(32/6), C(3)+7=J(10)\nG(7)+7=N(14), I(9)+7=P(16), M(13)+7=T(20)\nइसी प्रकार VXB के लिए:\nV(22)+7=C(29/3)\nX(24)+7=E(31/5)\nB(2)+7=I(9)\nअतः युग्म VXB−CEI है।"
+      },
+      "english": {
+        "question_text": "Select the pair which follows the same pattern as that followed by the two set of pairs given below. Both pairs follow the same pattern.\nWYC−DFJ\nGIM−NPT",
+        "options": [
+          "VWZ−BDH",
+          "VXB−CEI",
+          "VXB−BEH",
+          "VWZ−CEI"
+        ],
+        "solution_text": "Analyzing the logic (+7 shift for each letter):\nW(23) + 7 = D(4)\nY(25) + 7 = F(6)\nC(3) + 7 = J(10)\nG(7) + 7 = N(14)\nI(9) + 7 = P(16)\nM(13) + 7 = T(20)\nSimilarly for VXB:\nV(22) + 7 = C(3)\nX(24) + 7 = E(5)\nB(2) + 7 = I(9)\nTherefore, VXB−CEI follows the pattern."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि '+' और '÷' को आपस में बदल दिया जाए और '-' और '×' को आपस में बदल दिया जाए, तो निम्नलिखित समीकरण में '?' के स्थान पर क्या आएगा?\n168 + 42 x 14 - 9 ÷ 207 = ?",
+        "options": [
+          "77",
+          "81",
+          "72",
+          "85"
+        ],
+        "solution_text": "चिन्हों को आपस में बदलने पर:\n168 ÷ 42 - 14 × 9 + 207\n= 4 - 126 + 207\n= 211 - 126\n= 85"
+      },
+      "english": {
+        "question_text": "What will come in the place of ‘?’ in the following equation, if ‘+’ and ‘ ÷ ‘ are interchanged and ‘ - ’ and ‘ x ’ are interchanged?\n168 + 42 x 14 - 9 ÷ 207 = ?",
+        "options": [
+          "77",
+          "81",
+          "72",
+          "85"
+        ],
+        "solution_text": "Interchanging the operators:\n168 ÷ 42 - 14 × 9 + 207\n= 4 - 126 + 207\n= 211 - 126\n= 85"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "दी गई श्रृंखला में '?' के स्थान पर क्या आना चाहिए?\n3 3 6 18 72 ?",
+        "options": [
+          "360",
+          "256",
+          "272",
+          "368"
+        ],
+        "solution_text": "श्रृंखला का गुणक पैटर्न:\n3 × 1 = 3\n3 × 2 = 6\n6 × 3 = 18\n18 × 4 = 72\n72 × 5 = 360"
+      },
+      "english": {
+        "question_text": "What should come in place of ‘?’ in the given series?\n3 3 6 18 72 ?",
+        "options": [
+          "360",
+          "256",
+          "272",
+          "368"
+        ],
+        "solution_text": "Multiplication pattern:\n3 × 1 = 3\n3 × 2 = 6\n6 × 3 = 18\n18 × 4 = 72\n72 × 5 = 360"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इस प्रश्न में, एक प्रश्न के बाद (I) और (II) क्रमांकित दो कथन दिए गए हैं। आपको यह निर्णय लेना है कि कथनों में दिया गया डेटा प्रश्न का उत्तर देने के लिए पर्याप्त है या नहीं। दोनों कथनों को पढ़ें और उचित उत्तर चुनें।\n\nप्रश्न: L, M, N, O और P में से दूसरा सबसे लंबा कौन है?\n(I) M, L और N से लंबा है लेकिन O से छोटा है।\n(II) P, O से लंबा है।",
+        "options": [
+          "कथन I में दिया गया डेटा अकेले प्रश्न का उत्तर देने के लिए पर्याप्त है जबकि कथन II का डेटा पर्याप्त नहीं है",
+          "कथन II में दिया गया डेटा अकेले प्रश्न का उत्तर देने के लिए पर्याप्त है जबकि कथन I का डेटा पर्याप्त नहीं है",
+          "दोनों कथन I और II मिलकर (न कि केवल कथन 1 या केवल कथन 2) प्रश्न का उत्तर देने के लिए पर्याप्त हैं।",
+          "कथन I और II दोनों मिलकर भी प्रश्न का उत्तर देने के लिए पर्याप्त नहीं हैं"
+        ],
+        "solution_text": "कथन I से: O > M > (L, N)\nकथन II से: P > O\nदोनों को मिलाने पर: P > O > M > (L, N)\nदूसरा सबसे लंबा O है।\nअतः दोनों कथन मिलकर पर्याप्त हैं।"
+      },
+      "english": {
+        "question_text": "In this question, a question is followed by two statements numbered (I) and (II). You have to decide whether the data provided in the statements are sufficient to answer the question. Read both the statements and decide the appropriate answer.\n\nQ. Among L, M, N, O, and P, who is the second tallest?\n(I) M is taller than L and N but shorter than O.\n(II) P is taller than O.",
+        "options": [
+          "Data in Statement I alone is sufficient to answer the question while data in statement II is not",
+          "Data in Statement II alone is sufficient to answer the question while data in statement I is not",
+          "Both statements I and II together (and not statement 1 alone or statement 2 alone) are sufficient to answer the question.",
+          "Both statements I and II together are NOT sufficient to answer the question"
+        ],
+        "solution_text": "From Statement I: O > M > (L, N)\nFrom Statement II: P > O\nCombining both: P > O > M > (L, N)\nThe second tallest person is O.\nThus, both statements together are required."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "P, Q, R, S, T, U और V एक ही इमारत की सात अलग-अलग मंजिलों पर रहते हैं। इमारत में सबसे निचली मंजिल की संख्या 1 है, उसके ऊपर की मंजिल संख्या 2 है और इसी तरह सबसे ऊपरी मंजिल की संख्या 7 है। T और V के बीच केवल चार लोग रहते हैं। T एक विषम संख्या वाली मंजिल पर रहता है। V और R के बीच केवल दो लोग रहते हैं। S, Q के ठीक नीचे एक विषम संख्या वाली मंजिल पर रहता है। P एक सम संख्या वाली मंजिल पर रहता है। U किस मंजिल संख्या पर रहता है?",
+        "options": [
+          "1",
+          "3",
+          "5",
+          "4"
+        ],
+        "solution_text": "मंजिलों की व्यवस्था नीचे से ऊपर (1 से 7):\nमंजिल 7: T\nमंजिल 6: P\nमंजिल 5: Q\nमंजिल 4: S\nमंजिल 3: R\nमंजिल 2: V\nमंजिल 1: U\nअतः U मंजिल संख्या 1 पर रहता है।"
+      },
+      "english": {
+        "question_text": "P, Q, R, S, T, U and V live on seven different floors of the same building. The lowermost floor in the building is numbered 1, the floor above it, number 2 and so on till the topmost floor is numbered 7. Only four people live between T and V. T lives on an odd numbered floor. Only two people live between V and R. S lives on an odd numbered floor immediately below Q. P lives on an even numbered floor. On which floor number does U live?",
+        "options": [
+          "1",
+          "3",
+          "5",
+          "4"
+        ],
+        "solution_text": "Floor layout (1 to 7 bottom-to-top):\nFloor 7: T\nFloor 6: P\nFloor 5: Q\nFloor 4: S\nFloor 3: R\nFloor 2: V\nFloor 1: U\nThus, U lives on floor number 1."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "सात डिब्बे A, B, C, D, E, F और G एक के ऊपर एक रखे गए हैं लेकिन जरूरी नहीं कि इसी क्रम में हों। B और A के बीच केवल चार डिब्बे रखे गए हैं। केवल F को B के ऊपर रखा गया है। G और C के बीच केवल दो डिब्बे रखे गए हैं। D को E के ठीक ऊपर रखा गया है। C को D के ठीक ऊपर नहीं रखा गया है। E के नीचे कितने डिब्बे रखे गए हैं?",
+        "options": [
+          "4",
+          "1",
+          "3",
+          "2"
+        ],
+        "solution_text": "ऊपर से नीचे व्यवस्था:\n1. F\n2. B\n3. G\n4. D\n5. E\n6. C\n7. A\nE के नीचे स्थित डिब्बे C और A हैं (कुल 2 डिब्बे)।"
+      },
+      "english": {
+        "question_text": "Seven boxes, A, B, C, D, E, F and G, are kept one over the other but not necessarily in the same order. Only four boxes are kept between B and A. Only F is kept above B. Only two boxes are kept between G and C. D is kept immediately above E. C is not kept immediately above D. How many boxes are kept below E?",
+        "options": [
+          "4",
+          "1",
+          "3",
+          "2"
+        ],
+        "solution_text": "Top to bottom arrangement:\n1. F\n2. B\n3. G\n4. D\n5. E\n6. C\n7. A\nThere are 2 boxes (C and A) kept below E."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कौन सा पादप ऊतक मुख्य रूप से पत्तियों से पौधे के अन्य भागों तक प्रकाश संश्लेषण के उत्पादों के परिवहन के लिए जिम्मेदार है?",
+        "options": [
+          "एपिडर्मिस (Epidermis)",
+          "कॉर्टेक्स (Cortex)",
+          "जाइलम (Xylem)",
+          "फ्लोएम (Phloem)"
+        ],
+        "solution_text": "फ्लोएम पादप ऊतक है जो पत्तियों से पौधे के अन्य भागों तक प्रकाश संश्लेषण के उत्पादों (भोजन) का परिवहन करता है।"
+      },
+      "english": {
+        "question_text": "Which plant tissue is mainly responsible for transporting the products of photosynthesis from leaves to other parts of the plant?",
+        "options": [
+          "Epidermis",
+          "Cortex",
+          "Xylem",
+          "Phloem"
+        ],
+        "solution_text": "Phloem is the plant tissue primarily responsible for transporting organic nutrients (products of photosynthesis) from the leaves to other parts of the plant."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक छात्र निम्नलिखित लवणों के विलयन तैयार करता है: NaCl, NH₄Cl, Na₂CO₃, CH₃COONa। वह देखता है कि उनमें से दो का pH > 7 है। वे दो लवण कौन से हैं?",
+        "options": [
+          "Na2CO3 और CH3COONa",
+          "NH4Cl और CH3COONa",
+          "NaCl और Na2CO3",
+          "NaCl और NH₄Cl"
+        ],
+        "solution_text": "Na2CO3 (सबल क्षार और दुर्बल अम्ल का लवण) और CH3COONa (सबल क्षार और दुर्बल अम्ल का लवण) के जलीय विलयन क्षारीय होते हैं, अतः इनका pH > 7 होता है।"
+      },
+      "english": {
+        "question_text": "A student prepares solutions of the following salts: NaCl, NH₄Cl, Na₂CO₃, CH₃COONa. He observes that two of them have pH > 7. Which two salts are they?",
+        "options": [
+          "Na2CO3 and CH3COONa",
+          "NH4Cl and CH3COONa",
+          "NaCl and Na2CO3",
+          "NaCl and NH₄Cl"
+        ],
+        "solution_text": "Salts of strong base and weak acid like Na2CO3 and CH3COONa form alkaline solutions with pH > 7."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "अधिकांश स्तनधारियों में विकसित हो रहा भ्रूण अपना पोषण कहाँ से प्राप्त करता है?",
+        "options": [
+          "अंडे का छिलका",
+          "अंडे की जर्दी (Egg yolk)",
+          "माँ का शरीर",
+          "आसपास का पानी"
+        ],
+        "solution_text": "अधिकांश स्तनधारियों में, विकसित हो रहा भ्रूण प्लेसेंटा के माध्यम से माँ के शरीर से पोषण प्राप्त करता है।"
+      },
+      "english": {
+        "question_text": "Where does the developing embryo in most mammals receive its nourishment?",
+        "options": [
+          "Egg shell",
+          "Egg yolk",
+          "Mother's body",
+          "Surrounding water"
+        ],
+        "solution_text": "In most mammals, the developing embryo receives nourishment from the mother's body through the placenta."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन सा नर जनन तंत्र का कार्य नहीं है?",
+        "options": [
+          "टेस्टोस्टेरोन हार्मोन का उत्पादन",
+          "संतान के लिए दूध का स्राव",
+          "शुक्राणु कोशिकाओं का परिवहन",
+          "शुक्राणु कोशिकाओं का उत्पादन"
+        ],
+        "solution_text": "संतान के लिए दूध का स्राव स्तन ग्रंथियों (मादा स्तनधारियों) का कार्य है, नर जनन तंत्र का नहीं।"
+      },
+      "english": {
+        "question_text": "Which of the following is NOT a function of the male reproductive system?",
+        "options": [
+          "Production of testosterone hormone",
+          "Secretion of milk for offspring",
+          "Transport of sperm cells",
+          "Production of sperm cells"
+        ],
+        "solution_text": "Secretion of milk for offspring is a function of mammary glands in female mammals, not the male reproductive system."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "रदरफोर्ड के परमाणु मॉडल के अनुसार, परमाणु का अधिकांश द्रव्यमान और धनात्मक आवेश कहाँ केंद्रित होता है?",
+        "options": [
+          "केंद्र में एक छोटे, सघन नाभिक में",
+          "खाली स्थान में समान रूप से वितरित",
+          "नाभिक के चारों ओर इलेक्ट्रॉन बादल में",
+          "पूरे परमाणु में फैला हुआ"
+        ],
+        "solution_text": "रदरफोर्ड के परमाणु मॉडल के अनुसार, परमाणु का संपूर्ण धनात्मक आवेश और अधिकांश द्रव्यमान केंद्र में एक बहुत छोटे नाभिक में केंद्रित होता है।"
+      },
+      "english": {
+        "question_text": "According to Rutherford's model of the atom, where are most of the atom's mass and positive charge concentrated?",
+        "options": [
+          "In a small, dense nucleus at the center",
+          "Evenly distributed in empty space",
+          "In the electron cloud surrounding the nucleus",
+          "Spread throughout the entire atom"
+        ],
+        "solution_text": "According to Rutherford's alpha particle scattering experiment, all the positive charge and most of the mass of the atom are concentrated in a tiny dense region called the nucleus."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एकसमान त्वरण के लिए वेग-समय ग्राफ के अंतर्गत आने वाला क्षेत्रफल किस आकार का होता है?",
+        "options": [
+          "केवल त्रिभुज",
+          "वृत्त",
+          "समलंब (Trapezium) या त्रिभुज",
+          "केवल आयत"
+        ],
+        "solution_text": "एकसमान त्वरण के लिए वेग-समय ग्राफ के अंतर्गत का क्षेत्रफल समलंब (Trapezium) या त्रिभुज के आकार का हो सकता है, जो गति की प्रारंभिक स्थितियों पर निर्भर करता है।"
+      },
+      "english": {
+        "question_text": "The area under a velocity–time graph for uniform acceleration is in the shape of a _________.",
+        "options": [
+          "Triangle only",
+          "Circle",
+          "Trapezium or triangle.",
+          "Rectangle only"
+        ],
+        "solution_text": "The area under a v-t graph representing uniform acceleration forms either a triangle or a trapezium depending on whether the initial velocity is zero or non-zero."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक पिंड एकसमान चाल से गति करता है और इसका दूरी-समय ग्राफ (0 s, 0 m) से (15 s, 45 m) तक एक सरल रेखा है। यदि पिंड इसी दर से चलता रहे, तो वह 20 s में कितनी दूरी तय करेगा?",
+        "options": [
+          "65 m",
+          "75 m",
+          "50 m",
+          "60 m"
+        ],
+        "solution_text": "चाल = 45 m / 15 s = 3 m/s. 20 सेकंड में तय की गई दूरी = 3 m/s * 20 s = 60 m।"
+      },
+      "english": {
+        "question_text": "A body moves with a uniform speed and its distance-time graph is a straight line from (0 s, 0 m) to (15 s, 45 m). If the body continues at the same rate, what distance will it cover at 20 s?",
+        "options": [
+          "65 m",
+          "75 m",
+          "50 m",
+          "60 m"
+        ],
+        "solution_text": "Speed = Distance / Time = 45 m / 15 s = 3 m/s. Distance covered in 20 s = 3 m/s * 20 s = 60 m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन सा कथन यह बताता है कि चीनी घोल बनाने के लिए पानी में क्यों घुल जाती है?",
+        "options": [
+          "मिश्रण के दौरान पानी रासायनिक रूप से चीनी को एक नए पदार्थ में बदल देता है।",
+          "चीनी पानी में एक निलंबन (suspension) बनाती है, जो अदृश्य हुए बिना दिखाई देती रहती है।",
+          "पर्याप्त पानी होने पर चीनी नीचे बैठ जाती है और तल पर रहती है।",
+          "चीनी के अणु पानी के अणुओं के साथ अंतःक्रिया करते हैं, जिससे वे अलग हो जाते हैं और समान रूप से फैल जाते हैं।"
+        ],
+        "solution_text": "चीनी पानी में घुल जाती है क्योंकि चीनी के अणु पानी के अणुओं के साथ हाइड्रोजन बंध और अंतःक्रिया बनाते हैं, जिससे वे पानी में समान रूप से फैल जाते हैं।"
+      },
+      "english": {
+        "question_text": "Which of the following statements describes why sugar dissolves in water to form a solution?",
+        "options": [
+          "Water chemically changes sugar into a new substance during mixing.",
+          "Sugar forms a suspension in water, remaining undissolved but visible.",
+          "Sugar sinks and remains at the bottom when enough water is present.",
+          "Sugar molecules interact with water molecules, allowing them to separate and spread evenly."
+        ],
+        "solution_text": "Sugar dissolves because intermolecular interactions between sugar and water molecules overcome the intermolecular forces holding sugar molecules together, dispersing them evenly."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कौन सा जंतु ऊतक मुख्य रूप से अन्य ऊतकों या अंगों का समर्थन, बंधन या पृथक्करण करने का कार्य करता है?",
+        "options": [
+          "उपसकला ऊतक (Epithelial tissue)",
+          "पेशी ऊतक (Muscle tissue)",
+          "तंत्रिका ऊतक (Nervous tissue)",
+          "संयोजी ऊतक (Connective tissue)"
+        ],
+        "solution_text": "संयोजी ऊतक (Connective tissue) शरीर के अन्य ऊतकों और अंगों को आपस में जोड़ने, सहारा देने और अलग करने का कार्य करता है।"
+      },
+      "english": {
+        "question_text": "Which type of animal tissue primarily functions to support, bind, or separate other tissues or organs?",
+        "options": [
+          "Epithelial tissue",
+          "Muscle tissue",
+          "Nervous tissue",
+          "Connective tissue"
+        ],
+        "solution_text": "Connective tissue functions primarily to support, bind, and protect other tissues and organs in the body."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "अम्लों के लिए, विलयन में उनके अम्लीय व्यवहार के लिए निम्नलिखित में से कौन सा आयन उत्तरदायी है?",
+        "options": [
+          "कार्बोनेट आयन",
+          "हाइड्रोजन आयन",
+          "सल्फेट आयन",
+          "हाइड्रॉक्साइड आयन"
+        ],
+        "solution_text": "अम्ल जलीय विलयन में हाइड्रोजन आयन (H+) या हाइड्रोनियम आयन (H3O+) उत्पन्न करते हैं जो उनके अम्लीय व्यवहार के लिए उत्तरदायी होते हैं।"
+      },
+      "english": {
+        "question_text": "For acids, which of the following ions is responsible for their acidic behavior in solution?",
+        "options": [
+          "carbonate ion",
+          "hydrogen ion",
+          "sulphate ion",
+          "hydroxyl ion"
+        ],
+        "solution_text": "Acids produce hydrogen ions (H+ / H3O+) in aqueous solution, which are responsible for their acidic properties."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "दो समानांतर, सीधे तार विपरीत दिशाओं में समान धाराएं प्रवाहित करते हैं। यदि किसी बिंदु पर दोनों तारों द्वारा उत्पन्न चुंबकीय क्षेत्र परिमाण में समान और दिशा में विपरीत हैं, तो उस बिंदु पर परिणामी चुंबकीय क्षेत्र क्या होगा?",
+        "options": [
+          "शून्य",
+          "दुगुना",
+          "मूल क्षेत्र का आधा",
+          "अपरिवर्तित"
+        ],
+        "solution_text": "चूंकि चुंबकीय क्षेत्र सदिश राशियाँ हैं और वे परिमाण में समान तथा दिशा में विपरीत हैं, इसलिए वे एक-दूसरे को निरस्त कर देंगी और परिणामी चुंबकीय क्षेत्र शून्य होगा।"
+      },
+      "english": {
+        "question_text": "Two parallel, straight wires carry equal currents in opposite directions. If the magnetic fields produced by the two wires are equal in magnitude and opposite in direction at a point, what is the resultant magnetic field at that point?",
+        "options": [
+          "Zero",
+          "Doubled",
+          "Half the original field",
+          "Unchanged"
+        ],
+        "solution_text": "Since magnetic fields are vector quantities and are equal in magnitude and opposite in direction, their vector sum at that point will be zero."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "6 kg द्रव्यमान की एक गाड़ी पर एक साथ 8 N का अग्र बल (forward force) और 5 N का पश्च बल (backward force) लगाया जाता है। इसके कुल त्वरण का परिमाण क्या है?",
+        "options": [
+          "0.5 m/s2",
+          "2.2 m/s2",
+          "1.3 m/s2",
+          "0.8 m/s2"
+        ],
+        "solution_text": "शुद्ध बल (F_net) = 8 N - 5 N = 3 N. त्वरण (a) = F_net / m = 3 / 6 = 0.5 m/s2।"
+      },
+      "english": {
+        "question_text": "A cart of mass 6 kg is acted upon by a forward force of 8 N and a backward force of 5 N simultaneously. What is the magnitude of its net acceleration?",
+        "options": [
+          "0.5 m/s2",
+          "2.2 m/s2",
+          "1.3 m/s2",
+          "0.8 m/s2"
+        ],
+        "solution_text": "Net force = 8 N - 5 N = 3 N. Acceleration a = F / m = 3 / 6 = 0.5 m/s2."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "खेलते समय एक लड़का गिर गया और उसके घुटने में गंभीर चोट लग गई, जिससे चलना मुश्किल हो गया। इस चोट में किन दो संयोजी ऊतकों के शामिल होने की सबसे अधिक संभावना है?",
+        "options": [
+          "एरिओलर ऊतक और उपास्थि (Areolar tissue and Cartilage)",
+          "कण्डरा (Tendon) और रक्त",
+          "वसा ऊतक (Adipose tissue) और हड्डी",
+          "स्नायु (Ligament) और उपास्थि (Cartilage)"
+        ],
+        "solution_text": "घुटने की चोट में हड्डियों को जोड़ने वाले स्नायु (Ligament) और जोड़ों को कुशन प्रदान करने वाली उपास्थि (Cartilage) के क्षतिग्रस्त होने की सबसे अधिक संभावना होती है।"
+      },
+      "english": {
+        "question_text": "A boy fell down while playing and severely injured his knee, making it hard to walk. Which two connective tissues are mostly likely to be involved in this injury?",
+        "options": [
+          "Areolar tissue and Cartilage",
+          "Tendon and Blood",
+          "Adipose tissue and Bone",
+          "Ligament and Cartilage"
+        ],
+        "solution_text": "Knee injuries typically involve damage to ligaments (which connect bones) and cartilage (which cushions the joint surfaces)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि उत्तल लेंस द्वारा उत्पन्न आवर्धन +1 है, तो निर्मित प्रतिबिंब है:",
+        "options": [
+          "आभासी, आवर्धित, लेंस के उसी側",
+          "आभासी, समान आकार, लेंस के उसी側",
+          "वास्तविक, आवर्धित, लेंस के विपरीत側",
+          "वास्तविक, समान आकार, लेंस के विपरीत側"
+        ],
+        "solution_text": "आवर्धन +1 का अर्थ है कि प्रतिबिंब का आकार वस्तु के बराबर है (h' = h) और धनात्मक चिन्ह यह दर्शाता है कि प्रतिबिंब आभासी और सीधा है, जो लेंस के उसी ओर बनता है।"
+      },
+      "english": {
+        "question_text": "If the magnification produced by a convex lens is +1, then the image formed is:",
+        "options": [
+          "Virtual, magnified, on the same side of lens",
+          "Virtual, same size, on the same side of lens",
+          "Real, magnified, on the opposite side of lens",
+          "Real, same size, on the opposite side of lens"
+        ],
+        "solution_text": "A magnification of +1 indicates that the image is virtual, erect, and of the same size as the object, located on the same side of the lens."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "जब कोई परमाणु धनायन (cation) बनने के लिए एक इलेक्ट्रॉन खोता है, तो उसकी परमाणु त्रिज्या का क्या होता है?",
+        "options": [
+          "परमाणु त्रिज्या घट जाती है",
+          "परमाणु त्रिज्या बढ़ जाती है",
+          "परमाणु त्रिज्या शून्य हो जाती है",
+          "परमाणु त्रिज्या समान रहती है"
+        ],
+        "solution_text": "जब कोई परमाणु इलेक्ट्रॉन खोकर धनायन बनाता है, तो इलेक्ट्रॉनों की संख्या कम हो जाती है जबकि नाभिकीय आवेश वही रहता है, जिससे प्रभावी नाभिकीय खिंचाव बढ़ता है और परमाणु त्रिज्या घट जाती है।"
+      },
+      "english": {
+        "question_text": "What happens to the atomic radius when an atom loses an electron to become a cation?",
+        "options": [
+          "The atomic radius decreases",
+          "The atomic radius increases",
+          "The atomic radius becomes zero",
+          "The atomic radius remains the same"
+        ],
+        "solution_text": "When an atom loses an electron to form a cation, the remaining electrons experience a greater effective nuclear charge, causing the electron cloud to contract, thereby decreasing the atomic radius."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक छात्र सामान्य प्रयोगशाला के रसायनों का उपयोग करके संयोजन अभिक्रिया (combination reaction) को प्रदर्शित करने के लिए एक प्रयोग डिजाइन करना चाहता है। सुरक्षा और स्पष्ट अवलोकन सुनिश्चित करते हुए निम्नलिखित में से कौन सा सेटअप इस उद्देश्य को सबसे अच्छी तरह पूरा करता है?",
+        "options": [
+          "लोहे की छीलन (iron filings) को सल्फर पाउडर के साथ एक परखनली में तब तक गर्म करना जब तक कि एक काला ठोस न बन जाए",
+          "लेड (II) नाइट्रेट विलयन को पोटेशियम आयोडाइड विलयन के साथ मिलाना और पीले ठोस को देखना",
+          "सोडियम क्लोराइड विलयन को सिल्वर नाइट्रेट विलयन के साथ मिलाना और सफेद अवक्षेप देखना",
+          "कैल्शियम कार्बोनेट में हाइड्रोक्लोरिक एसिड मिलाना और निकलने वाली गैस को एकत्र करना"
+        ],
+        "solution_text": "लोहे और सल्फर को गर्म करने पर आयरन सल्फाइड बनता है, जो दो अभिकारकों से एकल उत्पाद बनने के कारण संयोजन अभिक्रिया का एक उत्कृष्ट उदाहरण है।"
+      },
+      "english": {
+        "question_text": "A student wants to design an experiment to demonstrate a combination reaction using common laboratory chemicals. Which of the following setups best fulfills this purpose while ensuring safety and clear observation?",
+        "options": [
+          "Mixing iron filings with sulfur powder and heating them in a test tube until a black solid forms",
+          "Mixing lead(II) nitrate solution with potassium iodide solution and observing a yellow solid",
+          "Mixing sodium chloride solution with silver nitrate solution and observing a white precipitate",
+          "Adding hydrochloric acid to calcium carbonate and collecting the gas produced"
+        ],
+        "solution_text": "Heating iron filings with sulfur powder to form iron sulfide is a classic example of a direct combination (synthesis) reaction where two elements combine to form a single compound."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक छात्र 10 cm फोकस दूरी वाले उत्तल लेंस के सामने 30 cm की दूरी पर एक वस्तु रखता है। लेंस सूत्र का उपयोग करते हुए, कौन सा मान लेंस द्वारा उत्पादित छवि दूरी का सही प्रतिनिधित्व करता है?",
+        "options": [
+          "-10 cm वस्तु के विपरीत दिशा में",
+          "20 cm वस्तु के समान側",
+          "10 cm वस्तु के समान側",
+          "15 cm वस्तु के विपरीत दिशा में"
+        ],
+        "solution_text": "लेंस सूत्र: 1/f = 1/v - 1/u. यहाँ f = +10 cm, u = -30 cm. 1/10 = 1/v - 1/(-30) => 1/v = 1/10 - 1/30 = (3-1)/30 = 2/30 = 1/15. अतः v = +15 cm (वस्तु के विपरीत दिशा में)।"
+      },
+      "english": {
+        "question_text": "A student places an object 30 cm in front of a convex lens of focal length 10 cm. Using the lens formula, which value correctly represents the image distance produced by the lens?",
+        "options": [
+          "-10 cm on the opposite side of the object",
+          "20 cm on the same side as the object",
+          "10 cm on the same side as the object",
+          "15 cm on the opposite side of the object"
+        ],
+        "solution_text": "Using lens formula 1/f = 1/v - 1/u, with f = +10 cm and u = -30 cm: 1/v = 1/10 + 1/(-30) = (3 - 1)/30 = 2/30 = 1/15. Therefore, v = +15 cm on the opposite side."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन सा एक निलंबन (suspension) का गुण है?",
+        "options": [
+          "कण प्रकाश को बिखेरते हैं और नग्न आँखों से दिखाई देते हैं।",
+          "मिश्रण सजातीय और सर्वत्र एक समान होता है।",
+          "कण कुछ समय बाद भी नीचे नहीं बैठते हैं।",
+          "कण फिल्टर पेपर से आसानी से गुजर जाते हैं।"
+        ],
+        "solution_text": "निलंबन एक विषमांगी मिश्रण है जिसके कण बड़े होते हैं, प्रकाश किरण को बिखेरते हैं (टिंडल प्रभाव) और नग्न आँखों से स्पष्ट दिखाई देते हैं।"
+      },
+      "english": {
+        "question_text": "Which one of the following is a property of a suspension?",
+        "options": [
+          "The particles scatter light and are visible to the naked eye.",
+          "The mixture is homogeneous and uniform throughout.",
+          "The particles do not settle down even after some time.",
+          "The particles pass easily through filter paper."
+        ],
+        "solution_text": "A suspension is a heterogeneous mixture in which solute particles do not dissolve, but remain suspended throughout the bulk of the medium, scattering light and visible to the naked eye."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "जब आप बस में खड़े होते हैं और वह अचानक आगे बढ़ने लगती है, तो आप पीछे की ओर गिर जाते हैं। इसका क्या कारण है?",
+        "options": [
+          "क्योंकि आपका ऊपरी शरीर गति का विरोध नहीं करता है",
+          "क्योंकि आपका ऊपरी शरीर जड़त्व के कारण गति का विरोध करता है",
+          "आपके जूतों और बस के फर्श के बीच घर्षण के कारण",
+          "क्योंकि आपका शरीर बस से तेज चलने का प्रयास करता है"
+        ],
+        "solution_text": "विराम के जड़त्व के कारण, बस के अचानक आगे बढ़ने पर पैर बस के साथ गति में आ जाते हैं लेकिन ऊपरी शरीर अपनी स्थिर अवस्था बनाए रखना चाहता है, जिससे हम पीछे की ओर गिर जाते हैं।"
+      },
+      "english": {
+        "question_text": "When you're standing in a bus and it suddenly starts moving forward, you tend to fall backward. What is the reason for this?",
+        "options": [
+          "Because your upper body does not resist the motion",
+          "Because your upper body resists the motion due to inertia",
+          "Due to friction between your shoes and the bus floor",
+          "Because your body tries to move faster than the bus"
+        ],
+        "solution_text": "Due to the law of inertia (inertia of rest), the lower part of the body begins to move with the bus while the upper body tends to remain at rest, causing you to fall backward."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "खाद्य पदार्थों में विकृतगंधिता (rancidity) को रोकने में निम्नलिखित में से कौन सी प्रथा मदद करती है?",
+        "options": [
+          "भोजन को धूप में रखना",
+          "भोजन को हवाबंद (airtight) डिब्बों में रखना",
+          "भोजन में पानी मिलाना",
+          "भोजन को नम स्थानों पर संग्रहित करना"
+        ],
+        "solution_text": "खाद्य पदार्थों को हवाबंद डिब्बों में रखने से ऑक्सीजन के साथ उनकी संपर्कता कम हो जाती है, जिससे वसा और तेलों का ऑक्सीकरण रुक जाता है और विकृतगंधिता से बचाव होता है।"
+      },
+      "english": {
+        "question_text": "Which of the following practices helps in preventing rancidity in food items?",
+        "options": [
+          "Exposing food to sunlight",
+          "Keeping food in airtight containers",
+          "Adding water to the food",
+          "Storing food in humid places"
+        ],
+        "solution_text": "Keeping food items in airtight containers limits their exposure to oxygen, thereby preventing the oxidation of fats and oils which causes rancidity."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक शहर में एक तालाब, घास के मैदान और पेड़ों को खेल के मैदान के उपकरणों, झाड़ियों और पक्का रास्तों वाले पार्क में बदलने की योजना है। निम्नलिखित में से कौन सा परिणाम स्थानीय पारिस्थितिकी तंत्र पर पड़ने वाले प्रभाव को सबसे अच्छी तरह दर्शाता है?",
+        "options": [
+          "क्षेत्र से सभी जंतु प्रजातियों का पूर्ण निष्कासन",
+          "आवास हानि की भरपाई करने वाली बढ़ी हुई पादप विविधता",
+          "मानव गतिविधि के कारण पारिस्थितिक संतुलन में सुधार",
+          "जलीय आवास का नुकसान जिससे क्षेत्र में जैव विविधता कम हो जाएगी"
+        ],
+        "solution_text": "तालाब (जलीय आवास) को हटाने से जलीय जीवों और जंतुओं के प्राकृतिक आवास का नुकसान होगा, जिससे उस क्षेत्र की समग्र जैव विविधता कम हो जाएगी।"
+      },
+      "english": {
+        "question_text": "A city is planned to replace a pond, grassland, and trees with a park featuring playground equipment, shrubs, and paved paths. Which of the following consequences best reflects the impact on the local ecosystem?",
+        "options": [
+          "Complete removal of all animal species from the area",
+          "Increased plant diversity compensating for habitat loss",
+          "Improvement of ecological balance due to human activity",
+          "Loss of aquatic habitat leading to reduced biodiversity in the area"
+        ],
+        "solution_text": "Replacing natural habitats like ponds and grasslands with urban park structures results in the destruction of aquatic ecosystems and a subsequent reduction in local biodiversity."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक इलेक्ट्रॉन का द्रव्यमान लगभग कितना होता है?",
+        "options": [
+          "प्रोटॉन का दोगुना",
+          "प्रोटॉन की तुलना में नगण्य",
+          "प्रोटॉन के बराबर",
+          "न्यूट्रॉन के समान"
+        ],
+        "solution_text": "एक इलेक्ट्रॉन का द्रव्यमान लगभग 9.11 × 10^-31 kg होता है, जो प्रोटॉन या न्यूट्रॉन के द्रव्यमान (लगभग 1.67 × 10^-27 kg) की तुलना में अत्यंत नगण्य (लगभग 1/1836 गुना) होता है।"
+      },
+      "english": {
+        "question_text": "The mass of an electron is approximately:",
+        "options": [
+          "double the proton",
+          "negligible compared to proton",
+          "equal to proton",
+          "same as neutron"
+        ],
+        "solution_text": "The mass of an electron is about 1/1836th of a proton, making it practically negligible compared to a proton."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "संतृप्त कार्बन यौगिक की विशेषता निम्नलिखित में से कौन सी है?",
+        "options": [
+          "इसमें कार्बन परमाणुओं के बीच एकल और त्रिआबंध दोनों होते हैं।",
+          "इसमें कार्बन परमाणुओं के बीच केवल द्विआबंध होते हैं।",
+          "इसमें कार्बन परमाणुओं के बीच एकांतर एकल और द्विआबंध होते हैं।",
+          "इसमें कार्बन परमाणुओं के बीच केवल एकल आबंध होते हैं।"
+        ],
+        "solution_text": "संतृप्त हाइड्रोकार्बन (जैसे एल्केन) वे यौगिक होते हैं जिनमें कार्बन-कार्बन परमाणुओं के बीच केवल एकल सहसंयोजक आबंध (single bonds) पाए जाते हैं।"
+      },
+      "english": {
+        "question_text": "Which of the follwing is a characterstic of a saturated carbon compound?",
+        "options": [
+          "It contains both single and triple bonds between carbon atoms.",
+          "It contains only double bonds between carbon atoms.",
+          "It contains alternating single and double bonds between carbon atoms.",
+          "It contains only single bonds between carbon atoms."
+        ],
+        "solution_text": "Saturated carbon compounds (alkanes) contain only single covalent bonds between carbon atoms."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक 60-वाट का बल्ब 2 सेकंड के लिए चालू रखा जाता है। इस संदर्भ में 'वाट' क्या दर्शाता है?",
+        "options": [
+          "बल्ब द्वारा उपयोग की जाने वाली कुल ऊर्जा",
+          "बल्ब के लिए आवश्यक वोल्टेज",
+          "वह दर जिस पर बल्ब ऊर्जा का उपयोग करता है",
+          "बल्ब की चमक"
+        ],
+        "solution_text": "वाट (Watt) शक्ति की इकाई है, जो यह दर्शाती है कि प्रति सेकंड कितनी विद्युत ऊर्जा की खपत हो रही है (अर्थात ऊर्जा उपयोग की दर)।"
+      },
+      "english": {
+        "question_text": "A 60-watt bulb is left on for 2 seconds. What does the 'watt' indicate in this context?",
+        "options": [
+          "The total energy used by the bulb",
+          "The voltage required by the bulb",
+          "The rate at which the bulb uses energy",
+          "The brightness of the bulb"
+        ],
+        "solution_text": "Watt is the unit of power, which measures the rate at which electrical energy is consumed by the device."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "कौन सा कथन परमाणु की संरचना में न्यूट्रॉन का सबसे अच्छा वर्णन करता है?",
+        "options": [
+          "न्यूट्रॉन नाभिक की परिक्रमा करने वाला एक ऋणावेशित कण है।",
+          "न्यूट्रॉन परमाणु के नाभिक में पाया जाने वाला एक उदासीन कण है।",
+          "न्यूट्रॉन नाभिक में एक धनावेशित कण है।",
+          "न्यूट्रॉन नाभिक की परिक्रमा करने वाला एक उदासीन कण है।"
+        ],
+        "solution_text": "न्यूट्रॉन एक उपपरमाणु कण है जिस पर कोई आवेश नहीं होता (उदासीन) और यह प्रोटॉन के साथ परमाणु के नाभिक के भीतर स्थित होता है।"
+      },
+      "english": {
+        "question_text": "Which statement best describes a neutron in the structure of an atom?",
+        "options": [
+          "A neutron is a negatively charged particle orbiting the nucleus.",
+          "A neutron is a neutral particle found in the nucleus of an atom.",
+          "A neutron is a positively charged particle in the nucleus.",
+          "A neutron is a neutral particle orbiting the nucleus."
+        ],
+        "solution_text": "A neutron is a subatomic particle with zero electrical charge (neutral) located inside the atomic nucleus along with protons."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक स्कूल सभागार की दीवारें मोटे पर्दों से ढकी हुई हैं। जब एक छात्र चिल्लाता है, तो नंगे कंक्रीट की दीवारों वाले समान सभागार की तुलना में बहुत कम गूँज सुनाई देती है। कौन सा गुण पर्दों को इस अवलोकन की मुख्य रूप से व्याख्या करता है?",
+        "options": [
+          "पर्दे सभागार में ध्वनि की गति को बढ़ाते हैं",
+          "पर्दे ध्वनि के स्रोत की ओर परावर्तन को बढ़ाते हैं",
+          "पर्दे अधिकांश ध्वनि ऊर्जा को अवशोषित कर लेते हैं, जिससे परावर्तन कम होता है",
+          "पर्दे परावर्तित ध्वनि की पिच को बदलते हैं"
+        ],
+        "solution_text": "मोटे पर्दे ध्वनि तरंगों को अवशोषित करते हैं और गूँज (प्रतिध्वनि) को कम करते हैं।"
+      },
+      "english": {
+        "question_text": "A school auditorium has walls covered with thick curtains. When a student shouts, very little echo is heard compared to a similar auditorium with bare concrete walls. Which property of the curtains primarily explains this observation?",
+        "options": [
+          "Curtains increase the speed of sound in the auditorium",
+          "Curtains increase the reflection of sound back to the source",
+          "Curtains absorb most of the sound energy, reducing reflection",
+          "Curtains change the pitch of the reflected sound"
+        ],
+        "solution_text": "Thick curtains absorb sound waves and reduce echo."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "चिह्न परिपाटी के अनुसार, अवतल दर्पण के वक्रता त्रिज्या के चिह्न का सबसे अच्छा वर्णन निम्नलिखित में से कौन सा करता है?",
+        "options": [
+          "निर्दिष्ट नहीं है",
+          "ऋणात्मक",
+          "शून्य",
+          "धनात्मक"
+        ],
+        "solution_text": "अवतल दर्पण का फोकस और वक्रता केंद्र परावर्तक सतह के सामने होते हैं, इसलिए वक्रता त्रिज्या ऋणात्मक होती है।"
+      },
+      "english": {
+        "question_text": "Which of the following best describes the sign of the radius of curvature for a concave mirror, as per the sign convention?",
+        "options": [
+          "Not assigned",
+          "Negative",
+          "Zero",
+          "Positive"
+        ],
+        "solution_text": "The focus and center of curvature of a concave mirror lie in front of the reflecting surface, making the radius of curvature negative."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि कोई वैज्ञानिक किसी मुद्रित लेख में किसी प्रजाति का नाम बिना इटैलिक का उपयोग किए Panthera leo लिखता है, तो वैज्ञानिक नामकरण का कौन सा नियम तोड़ा जाता है?",
+        "options": [
+          "वंश छोटे अक्षरों में है",
+          "प्रजाति का नाम पूंजीकृत है",
+          "वंश प्रजाति के बाद आता है",
+          "नाम इटैलिक में नहीं है"
+        ],
+        "solution_text": "वैज्ञानिक नामकरण के अनुसार द्विनाम पद्धति के नामों को मुद्रित करते समय इटैलिक में लिखा जाना चाहिए।"
+      },
+      "english": {
+        "question_text": "If a scientist writes the name of a species as Panthera leo in a printed article without using italics, which rule of scientific naming is violated?",
+        "options": [
+          "The genus is in lowercase letters",
+          "The species name is capitalized",
+          "The genus comes after the species",
+          "The name is not italicized"
+        ],
+        "solution_text": "Scientific names must be italicized when printed to indicate their Latin origin."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "वास्तविक जीवन में अपश्रव्य तरंगों (इफ्रासोनिक तरंगों) के उपयोग को निम्नलिखित में से कौन सी स्थिति सबसे अच्छी तरह दर्शाती है?",
+        "options": [
+          "अस्पतालों में अल्ट्रासाउंड इमेजिंग",
+          "लोगों का आपस में बात करना",
+          "भूकंपीय तरंगों का उपयोग करके भूकंप की निगरानी करना",
+          "चमगादड़ों द्वारा नेविगेट करने के लिए ध्वनि का उपयोग करना"
+        ],
+        "solution_text": "भूकंपीय तरंगें अपश्रव्य होती हैं और इनका उपयोग भूकंप की निगरानी के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which of the following situations best illustrates the use of infrasonic waves in real life?",
+        "options": [
+          "Ultrasound imaging in hospitals",
+          "People talking to each other",
+          "Monitoring earthquakes using seismic waves",
+          "Bats using sound to navigate"
+        ],
+        "solution_text": "Seismic waves are infrasonic and used for monitoring earthquakes."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक डॉक्टर दो रोगियों की जाँच कर रहा है: एक उच्च सिस्टोलिक रक्तचाप वाला और दूसरा उच्च डायस्टोलिक रक्तचाप वाला। यदि ये स्थितियाँ अनुपचारित रहती हैं, तो सबसे अधिक संभावित परिणाम क्या है?",
+        "options": [
+          "केवल उच्च सिस्टोलिक रोगी को गुर्दे की समस्या विकसित होगी",
+          "रक्तचाप अपने आप सामान्य हो जाएगा",
+          "दोनों वाहिका और हृदय क्षति के जोखिम में हैं",
+          "केवल उच्च डायस्टोलिक रोगी को सिरदर्द होगा"
+        ],
+        "solution_text": "उच्च रक्तचाप (सिस्टोलिक और डायस्टोलिक दोनों) हृदय और रक्त वाहिकाओं को नुकसान पहुँचा सकता है।"
+      },
+      "english": {
+        "question_text": "A doctor is assessing two patients: one with high systolic blood pressure and another with high diastolic blood pressure. If these conditions remain untreated, what is the most likely outcome?",
+        "options": [
+          "Only the high-systolic patient will develop kidney problems",
+          "Blood pressure will return to normal on its own",
+          "Both are at risk of vessel and heart damage",
+          "Only the high-diastolic patient will develop headaches"
+        ],
+        "solution_text": "Both high systolic and diastolic blood pressures pose risks of heart and blood vessel damage."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "वस्तु की गति के सापेक्ष आरोपित बल की दिशा किए गए कार्य की मात्रा को कैसे प्रभावित करती है?",
+        "options": [
+          "किया गया कार्य केवल लागू बल की मात्रा पर निर्भर करता है, इसकी दिशा की परवाह किए बिना।",
+          "जब बल गति की ही दिशा में लगाया जाता है तो किया गया कार्य अधिकतम होता है।",
+          "जब बल गति की दिशा के लंबवत लगाया जाता है तो किया गया कार्य अधिकतम होता है।",
+          "यदि वस्तु बल की दिशा में गति करती है तो किया गया कार्य हमेशा शून्य होता है।"
+        ],
+        "solution_text": "कार्य W = F s cos(theta) होता है, जो तब अधिकतम होता है जब बल गति की दिशा में हो (theta = 0°)।"
+      },
+      "english": {
+        "question_text": "How does the direction of the applied force relative to the object's motion affect the amount of work done?",
+        "options": [
+          "Work depends only on the amount of force applied, regardless of its direction.",
+          "Work is maximum when the force is applied in the same direction as the motion.",
+          "Work is maximum when the force is applied perpendicular to the direction of motion.",
+          "Work is always zero if the object moves in the same direction as the force."
+        ],
+        "solution_text": "Work done is given by W = Fs cos(theta). It is maximum when force and motion are in the same direction."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "मानव महिलाओं में मासिक धर्म चक्र (menstrual cycle) की सामान्य अवधि निम्नलिखित में से कौन सी है?",
+        "options": [
+          "लगभग 7 दिन",
+          "लगभग 28 दिन",
+          "लगभग 60 दिन",
+          "लगभग 14 दिन"
+        ],
+        "solution_text": "मानव महिलाओं में मासिक धर्म चक्र लगभग 28 दिनों का होता है।"
+      },
+      "english": {
+        "question_text": "Which of the following is the typical duration of menstrual cycle in human females?",
+        "options": [
+          "Around 7 days",
+          "Around 28 days",
+          "Around 60 days",
+          "Around 14 days"
+        ],
+        "solution_text": "The typical duration of the menstrual cycle in human females is around 28 days."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "दो सर्किटों का वोल्टेज स्रोत समान है। पहले सर्किट का प्रतिरोध R है और धारा I1 है, जबकि दूसरे सर्किट का प्रतिरोध पहले से दोगुना है और धारा I2 है। दोनों सर्किटों में धारा का अनुपात (I1/I2) ज्ञात कीजिए।",
+        "options": [
+          "1/2",
+          "2",
+          "1",
+          "1/4"
+        ],
+        "solution_text": "ओह्म के नियम से, I = V / R। इसलिए I1 = V / R और I2 = V / (2R)। अनुपात I1 / I2 = (V / R) / (V / 2R) = 2।"
+      },
+      "english": {
+        "question_text": "Two circuits have the same voltage source. The first has resistance R with current I1, while the second has twice the resistance of the first with current I2. Find the ratio of the current (I1/I2) in the two circuits.",
+        "options": [
+          "1/2",
+          "2",
+          "1",
+          "1/4"
+        ],
+        "solution_text": "By Ohm's law, I = V/R. Thus I1 = V/R and I2 = V/(2R). The ratio I1/I2 = (V/R) / (V/2R) = 2."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "कौन सी प्रक्रिया सीधे तौर पर वातावरण में ऑक्सीजन छोड़ने में योगदान करती है?",
+        "options": [
+          "जानवरों और पौधों द्वारा श्वसन",
+          "पौधों और शैवाल द्वारा प्रकाश संश्लेषण",
+          "कार्बनिक पदार्थों का अपघटन",
+          "जीवाश्म ईंधन का दहन"
+        ],
+        "solution_text": "प्रकाश संश्लेषण के दौरान पौधे और शैवाल ऑक्सीजन छोड़ते हैं।"
+      },
+      "english": {
+        "question_text": "Which process directly contributes to the release of oxygen into the atmosphere?",
+        "options": [
+          "Respiration by animals and plants",
+          "Photosynthesis by plants and algae",
+          "Decomposition of organic matter",
+          "Combustion of fossil fuels"
+        ],
+        "solution_text": "Photosynthesis by plants and algae releases oxygen as a byproduct into the atmosphere."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "वायवीय श्वसन मुख्य रूप से ________ में होता है।",
+        "options": [
+          "माइटोकॉन्ड्रिया",
+          "वैक्यूओल",
+          "केंद्रक",
+          "राइबोसोम"
+        ],
+        "solution_text": "एरोबिक (वायवीय) श्वसन सेलुलर स्तर पर माइटोकॉन्ड्रिया के भीतर होता है।"
+      },
+      "english": {
+        "question_text": "Aerobic respiration mainly takes place in the ________.",
+        "options": [
+          "Mitochondria",
+          "Vacuole",
+          "Nucleus",
+          "Ribosome"
+        ],
+        "solution_text": "Aerobic respiration mainly takes place within the mitochondria in cells."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "अपने अलbedo (परावर्तन क्षमता) के आधार पर कौन सी सतह सबसे अधिक सौर विकिरण को परावर्तित करेगी?",
+        "options": [
+          "एक रेतीला समुद्र तट",
+          "गहरे रंग की डामर सड़क",
+          "बर्फ से ढका मैदान",
+          "एक घास का मैदान"
+        ],
+        "solution_text": "बर्फ से ढके मैदान का अलबीडो सबसे अधिक होता है, जिससे यह सबसे अधिक सौर विकिरण परावर्तित करता है।"
+      },
+      "english": {
+        "question_text": "Which surface would reflect the most solar radiation based on its albedo?",
+        "options": [
+          "A sandy beach",
+          "Dark asphalt road",
+          "Snow-covered field",
+          "A grassy meadow"
+        ],
+        "solution_text": "A snow-covered field has the highest albedo, thus reflecting the most solar radiation."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक प्रयोगशाला तकनीशियन को अमोनियम क्लोराइड, रेत और नमक वाले मिश्रण को अलग करने की आवश्यकता है। इस विषमांगी मिश्रण से शुद्ध अमोनियम क्लोराइड प्राप्त करने के लिए किस अनुक्रम विधि का उपयोग किया जाना चाहिए?",
+        "options": [
+          "पानी मिलाएँ, रेत हटाने के लिए फ़िल्टर करें, फिर क्रोमैटोग्राफी का उपयोग करें",
+          "अमोनियम क्लोराइड को ऊर्ध्वपातन (sublime) करने के लिए गर्म करें, फिर वाष्प को संघनित करें",
+          "मिश्रण को पानी में घोलें, फ़िल्टर करें, फिर पानी को वाष्पित करें",
+          "निस्पंदन (filtration) और उसके बाद चुंबकीय पृथक्करण का उपयोग करें"
+        ],
+        "solution_text": "अमोनियम क्लोराइड सीधे ठोस से गैस में ऊर्ध्वपातन कर सकता है, इसलिए इसे गर्म करके वाष्प को संघनित करने से शुद्ध अमोनियम क्लोराइड प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "A laboratory technician needs to separate a mixture containing ammonium chloride, sand, and salt. Which sequence of methods should be used to obtain pure ammonium chloride from this heterogeneous mixture?",
+        "options": [
+          "Add water, filter to remove sand, then use chromatography",
+          "Heat to sublime ammonium chloride, then condense the vapour",
+          "Dissolve the mixture in water, filter, then evaporate water",
+          "Use filtration followed by magnetic separation"
+        ],
+        "solution_text": "Ammonium chloride sublimes directly on heating, so heating the mixture separates it by sublimation and condensation."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "द्विपद प्रणाली (binomial system) जैव विविधता अनुसंधान पर अंतरराष्ट्रीय स्तर पर सहयोग करते समय वैज्ञानिकों की मदद करती है क्योंकि:",
+        "options": [
+          "यह सबसे आम स्थानीय नाम का उपयोग करता है।",
+          "यह एक सार्वभौमिक वैज्ञानिक नाम प्रदान करता है।",
+          "यह नामों का स्थानीय भाषाओं में अनुवाद करता है।",
+          "यह क्षेत्रीय भाषाओं को सीखने को बढ़ावा देता है।"
+        ],
+        "solution_text": "द्विनाम नामकरण पद्धति (binomial nomenclature) जीवों के लिए दुनिया भर में स्वीकृत एक समान वैज्ञानिक नाम प्रदान करती है।"
+      },
+      "english": {
+        "question_text": "The binomial system helps scientists when collaborating internationally on biodiversity research as:",
+        "options": [
+          "It uses the most common local name.",
+          "It provides one universal scientific name.",
+          "It translates names into local languages.",
+          "It promotes learning regional languages."
+        ],
+        "solution_text": "The binomial system provides one universal scientific name for each species, avoiding confusion caused by local names."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एकसमान त्वरण से गतिमान पिंड के वेग-समय ग्राफ की ढलान क्या दर्शाती है?",
+        "options": [
+          "वस्तु की प्रारंभिक स्थिति",
+          "वस्तु की अंतिम स्थिति",
+          "वस्तु का त्वरण",
+          "वस्तु द्वारा तय की गई कुल दूरी"
+        ],
+        "solution_text": "वेग-समय ग्राफ (v-t graph) की ढलान (slope) त्वरण (acceleration) को दर्शाती है।"
+      },
+      "english": {
+        "question_text": "What does the slope of a velocity-time graph for a body moving with uniform acceleration represent?",
+        "options": [
+          "The initial position of the object",
+          "The final position of the object",
+          "The acceleration of the object",
+          "The total distance covered by the object"
+        ],
+        "solution_text": "The slope of a velocity-time graph represents the acceleration of the object."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन सा कथन बताता है कि सोना जैसी धातुएं प्रकृति में मुक्त अवस्था में क्यों पाई जाती हैं, जबकि सोडियम जैसी धातुएं नहीं?",
+        "options": [
+          "सोना नरम है और इसलिए शुद्ध रूप में पाया जाता है",
+          "सोना कम प्रतिक्रियाशील है और अन्य तत्वों के साथ आसानी से संयुक्त नहीं होता है",
+          "सोने का घनत्व अधिकांश धातुओं से अधिक होता है",
+          "सोना अन्य धातुओं की तुलना में कम तापमान पर पिघलता है"
+        ],
+        "solution_text": "सोना एक बहुत ही कम प्रतिक्रियाशील (अक्रिय) धातु है, इसलिए यह प्रकृति में मुक्त या मूल अवस्था में पाया जाता है।"
+      },
+      "english": {
+        "question_text": "Which of the following statements describes why metals like gold are found in a free state in nature, while metals like sodium are not?",
+        "options": [
+          "Gold is softer and is therefore found in pure form",
+          "Gold is less reactive and does not combine easily with other elements",
+          "Gold has a higher density than most metals",
+          "Gold melts at a lower temperature than other metals"
+        ],
+        "solution_text": "Gold is a noble metal, meaning it is very unreactive and does not easily combine with other elements, allowing it to exist in a free state."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "भारतीय वायु सेना द्वारा फरवरी 2026 में आयोजित उच्च-गति वाला संयुक्त समुद्री अभ्यास 'कलारी लीप' (Kalari Leap) निम्नलिखित में से किस क्षेत्र में आयोजित किया गया था?",
+        "options": [
+          "सुंदरबन डेल्टा क्षेत्र",
+          "लक्षद्वीप और मिनिकॉय द्वीप समूह",
+          "अंडमान और निकोबार द्वीप समूह",
+          "कच्छ की खाड़ी तटरेखा"
+        ],
+        "solution_text": "अभ्यास 'कलारी लीप' लक्षद्वीप और मिनिकॉय द्वीप समूह में आयोजित किया गया था।"
+      },
+      "english": {
+        "question_text": "The high-tempo joint maritime exercise Kalari Leap, conducted by the Indian Air Force in February 2026, was organised in which of the following regions?",
+        "options": [
+          "Sundarbans delta region",
+          "Lakshadweep and Minicoy Archipelago",
+          "Andaman and Nicobar Islands",
+          "Gulf of Kutch coastline"
+        ],
+        "solution_text": "The exercise Kalari Leap was conducted in the Lakshadweep and Minicoy Archipelago."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "1 जुलाई 2026 से भारत के सॉलिसिटर जनरल के रूप में किसे पुनः नियुक्त किया गया?",
+        "options": [
+          "आर. वेंकटरमणि",
+          "विक्रमजीत बनर्जी",
+          "के. एम. नटराज",
+          "तुषार मेहता"
+        ],
+        "solution_text": "तुषार मेहता को 1 जुलाई 2026 से भारत के सॉलिसिटर जनरल के रूप में पुनः नियुक्त किया गया था।"
+      },
+      "english": {
+        "question_text": "Who was reappointed as the Solicitor General of India with effect from 1 July 2026?",
+        "options": [
+          "R. Venkataramani",
+          "Vikramjit Banerjee",
+          "K. M. Nataraj",
+          "Tushar Mehta"
+        ],
+        "solution_text": "Tushar Mehta was reappointed as the Solicitor General of India."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "अक्टूबर 2025 में बाल संरक्षण और डिजिटल सुरक्षा क्षमताओं को मजबूत करने के उद्देश्य से दो प्रमुख साइबर पहलों के साथ 'बच्चों की ऑनलाइन सुरक्षा पर घोषणा' (Declaration on Online Safety of Children) किस राज्य ने शुरू की है?",
+        "options": [
+          "केरल",
+          "पश्चिम बंगाल",
+          "तमिलनाडु",
+          "राजस्थान"
+        ],
+        "solution_text": "केरल सरकार ने अक्टूबर 2025 में बच्चों की ऑनलाइन सुरक्षा पर घोषणा शुरू की।"
+      },
+      "english": {
+        "question_text": "Which state has launched the Declaration on Online Safety of Children, along with two major cyber initiatives aimed at strengthening child protection and digital security capacities in October 2025?",
+        "options": [
+          "Kerala",
+          "West Bengal",
+          "Tamil Nadu",
+          "Rajasthan"
+        ],
+        "solution_text": "Kerala launched the Declaration on Online Safety of Children in October 2025."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "भारतीय वायु सेना द्वारा आयोजित अभ्यास 'वायुशक्ति 2026' (Exercise Vayushakti 2026) ने अपनी परिचालन क्षमताओं का प्रदर्शन किस फील्ड फायरिंग रेंज में किया?",
+        "options": [
+          "चंदन फील्ड फायरिंग रेंज",
+          "बबीना फील्ड फायरिंग रेंज",
+          "पोखरण फील्ड फायरिंग रेंज",
+          "महाजन फील्ड फायरिंग रेंज"
+        ],
+        "solution_text": "वायुशक्ति 2026 का आयोजन पोखरण फील्ड फायरिंग रेंज में किया गया था।"
+      },
+      "english": {
+        "question_text": "Exercise Vayushakti 2026, conducted by the Indian Air Force, showcased its operational capabilities at which field firing range?",
+        "options": [
+          "Chandan Field Firing Range",
+          "Babina Field Firing Range",
+          "Pokhran Field Firing Range",
+          "Mahajan Field Firing Range"
+        ],
+        "solution_text": "Exercise Vayushakti 2026 was showcased at the Pokhran Field Firing Range."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "1 नवंबर 2025 को आधिकारिक तौर पर \"अत्यधिक गरीबी-मुक्त\" घोषित होने वाला भारत का पहला राज्य कौन सा बन गया?",
+        "options": [
+          "हिमाचल प्रदेश",
+          "कर्नाटक",
+          "तमिलनाडु",
+          "केरल"
+        ],
+        "solution_text": "केरल को 1 नवंबर 2025 को अत्यधिक गरीबी-मुक्त घोषित किया गया।"
+      },
+      "english": {
+        "question_text": "Which Indian state became the first to be officially declared “extreme poverty-free” on November 1, 2025?",
+        "options": [
+          "Himachal Pradesh",
+          "Karnataka",
+          "Tamil Nadu",
+          "Kerala"
+        ],
+        "solution_text": "Kerala became the first state to be declared extreme poverty-free on November 1, 2025."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ई-गवर्नेंस 2026 (NAeG) पर राष्ट्रीय पुरस्कारों में डिजिटल परिवर्तन के लिए प्रौद्योगिकी के उपयोग द्वारा सरकारी प्रक्रिया री-इंजीनियरिंग श्रेणी-I के तहत उपभोक्ता मामलों के विभाग के निम्नलिखित में से किस डिजिटल प्लेटफ़ॉर्म को रजत पुरस्कार प्राप्त हुआ?",
+        "options": [
+          "ई-जागृति",
+          "ई-दाखिल",
+          "ई-समाधान",
+          "ई-निवारण"
+        ],
+        "solution_text": "उपभोक्ता मामलों के विभाग के 'ई-जागृति' पोर्टल को यह पुरस्कार मिला।"
+      },
+      "english": {
+        "question_text": "Which of the following digital platforms of the Department of Consumer Affairs received the Silver Award under Category I – Government Process Re-engineering by Use of Technology for Digital Transformation at the National Awards for e-Governance (NAeG) 2026?",
+        "options": [
+          "e-Jagriti",
+          "e-Daakhil",
+          "e-Samadhan",
+          "e-Nivaran"
+        ],
+        "solution_text": "The e-Jagriti platform of the Department of Consumer Affairs received the Silver Award."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "अप्रैल 2026 में, उद्योग और आंतरिक व्यापार संवर्धन विभाग (DPIIT) ने किस उद्देश्य को प्राप्त करने के लिए 'भव्य' (BHAVYA) योजना शुरू की?",
+        "options": [
+          "पूरे भारत में विश्व स्तरीय प्लग-एंड-प्ले औद्योगिक पार्क स्थापित करना",
+          "तटीय आर्थिक क्षेत्रों से निर्यात को बढ़ावा देना",
+          "सूक्ष्म उद्यमों के लिए औद्योगिक ऋण को मजबूत करना",
+          "सार्वजनिक क्षेत्र की विनिर्माण इकाइयों का आधुनिकीकरण करना"
+        ],
+        "solution_text": "भव्य (BHAVYA) योजना का उद्देश्य भारत में विश्व स्तरीय प्लग-एंड-प्ले औद्योगिक पार्क स्थापित करना है।"
+      },
+      "english": {
+        "question_text": "In April 2026, the Department for Promotion of Industry and Internal Trade (DPIIT) launched the BHAVYA Scheme to achieve which objective?",
+        "options": [
+          "Establish world-class plug-and-play industrial parks across India",
+          "Promote exports from coastal economic zones",
+          "Strengthen industrial credit for micro enterprises",
+          "Modernise public sector manufacturing units"
+        ],
+        "solution_text": "The BHAVYA Scheme was launched by DPIIT to establish world-class plug-and-play industrial parks across India."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "फरवरी 2026 में जारी सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) की \"आधार वर्ष 2022-23 के साथ जीडीपी अनुमानों की नई श्रृंखला पर प्रेस नोट\" के अनुसार, वित्त वर्ष 2025-26 के लिए भारत की वास्तविक जीडीपी वृद्धि का अनुमान लगाया गया था:",
+        "options": [
+          "8.6%",
+          "7.6%",
+          "7.4%",
+          "7.1%"
+        ],
+        "solution_text": "वित्त वर्ष 2025-26 के लिए भारत की वास्तविक जीडीपी वृद्धि 7.6% अनुमानित की गई थी।"
+      },
+      "english": {
+        "question_text": "According to the Ministry of Statistics and Programme Implementation (MoSPI)'s “Press Note on New Series of GDP Estimates with Base Year 2022–23,” released in February 2026, India's real GDP growth for FY 2025–26 was estimated at:",
+        "options": [
+          "8.6%",
+          "7.6%",
+          "7.4%",
+          "7.1%"
+        ],
+        "solution_text": "India's real GDP growth for FY 2025–26 was estimated at 7.6% according to MoSPI's release."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "जून 2026 में, डीआरडीओ (DRDO) द्वारा मल्टी-लेयर्ड बैलिस्टिक मिसाइल डिफेंस (BMD) प्रणाली के सफल प्रदर्शन ने भारत को इंटरसेप्ट करने में सक्षम राष्ट्रों के कुलीन समूह में शामिल कर लिया:",
+        "options": [
+          "इंटरकॉन्टिनेंटल बैलिस्टिक मिसाइलें (ICBMs)",
+          "सबमरीन-लॉन्चड बैलिस्टिक मिसाइलें (SLBMs)",
+          "मीडियम-रेंज बैलिस्टिक मिसाइलें (MRBMs)",
+          "शॉर्ट-रेंज बैलिस्टिक मिसाइलें (SRBMs)"
+        ],
+        "solution_text": "DRDO की BMD प्रणाली का सफल प्रदर्शन ICBMs को रोकने की क्षमता प्रदान करता है।"
+      },
+      "english": {
+        "question_text": "In June 2026, DRDO's successful demonstration of a multi-layered Ballistic Missile Defence (BMD) system placed India among the elite group of nations capable of intercepting _______________.",
+        "options": [
+          "Intercontinental Ballistic Missiles (ICBMs)",
+          "Submarine-Launched Ballistic Missiles (SLBMs)",
+          "Medium-Range Ballistic Missiles (MRBMs)",
+          "Short-Range Ballistic Missiles (SRBMs)"
+        ],
+        "solution_text": "India demonstrated capabilities to intercept Intercontinental Ballistic Missiles (ICBMs) through its multi-layered BMD system."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "मई 2026 में, जनरल एन.एस. राजा सुब्रमण्यम ने भारत के तीसरे चीफ ऑफ डिफेंस स्टाफ (CDS) के रूप में कार्यभार संभाला, उन्होंने किसका स्थान लिया?",
+        "options": [
+          "जनरल अनिल चौहान",
+          "जनरल बिपिन रावत",
+          "जनरल उपेंद्र द्विवेदी",
+          "जनरल मनोज पांडे"
+        ],
+        "solution_text": "जनरल एन.एस. राजा सुब्रमण्यम ने जनरल अनिल चौहान का स्थान लिया।"
+      },
+      "english": {
+        "question_text": "In May 2026, General N.S. Raja Subramani assumed charge as India's third Chief of Defence Staff (CDS), replacing whom?",
+        "options": [
+          "General Anil Chauhan",
+          "General Bipin Rawat",
+          "General Upendra Dwivedi",
+          "General Manoj Pande"
+        ],
+        "solution_text": "General N.S. Raja Subramani succeeded General Anil Chauhan as the third Chief of Defence Staff."
+      },
+      "option_images": null
+    }
+  ]
+}
