@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "BSED - Engineering Drawing",
+    "date": "2026-12-07",
+    "shift": "Full Syllabus Practice Set (Text-Only)",
+    "time": "90 Minutes",
+    "subject": "Engineering Drawing Set 2",
+    "total_questions": 100,
+    "total_time_minutes": 90,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग को सामान्यतः किस वर्ग के पेशेवरों की सार्वभौमिक भाषा के रूप में जाना जाता है?",
+        "options": [
+          "डॉक्टर",
+          "वकील",
+          "इंजीनियर",
+          "लेखाकार"
+        ],
+        "solution_text": "इंजीनियरिंग ड्रॉइंग एक सार्वभौमिक ग्राफिकल भाषा है जिसका उपयोग दुनिया भर के इंजीनियर और कारीगर तकनीकी विवरणों के संचार के लिए करते हैं।"
+      },
+      "english": {
+        "question_text": "Engineering drawing is commonly known as the universal language of which group of professionals?",
+        "options": [
+          "Doctors",
+          "Lawyers",
+          "Engineers",
+          "Accountants"
+        ],
+        "solution_text": "Engineering drawing is a universal graphical language used by engineers and craftsmen worldwide to communicate technical details without spoken-language barriers."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग अभ्यास (Engineering Drawing Practice) के लिए एकसमान विधियों की अनुशंसा करने वाली ब्रिटिश स्टैंडर्ड्स इंस्टीट्यूशन की पुस्तिका कौन-सी है?",
+        "options": [
+          "BS 108:1980",
+          "BS 308:1972",
+          "BS 450:1990",
+          "BS 900:1985"
+        ],
+        "solution_text": "व्याख्या में एकरूपता सुनिश्चित करने के लिए ब्रिटिश स्टैंडर्ड्स इंस्टीट्यूशन ने BS 308:1972 (इंजीनियरिंग ड्रॉइंग प्रैक्टिस) पुस्तिका तैयार की है।"
+      },
+      "english": {
+        "question_text": "Which British Standards Institution booklet recommends uniform methods for Engineering Drawing Practice?",
+        "options": [
+          "BS 108:1980",
+          "BS 308:1972",
+          "BS 450:1990",
+          "BS 900:1985"
+        ],
+        "solution_text": "To ensure uniformity of interpretation, the British Standards Institution prepared the booklet BS 308:1972 (Engineering Drawing Practice)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक सार्वभौमिक भाषा के रूप में इंजीनियरिंग ड्रॉइंग की 'वर्णमाला' (alphabets) किससे बनती है?",
+        "options": [
+          "विभिन्न प्रकार की रेखाएँ",
+          "विभिन्न रंगों की स्याही",
+          "विभिन्न ग्रेड के कागज",
+          "विभिन्न आकार के रबड़"
+        ],
+        "solution_text": "इंजीनियरिंग ड्रॉइंग में विभिन्न प्रकार की रेखाएँ इसकी वर्णमाला बनाती हैं, जिनसे किसी भाग या घटक के सभी विवरण स्पष्ट रूप से दर्शाए जाते हैं।"
+      },
+      "english": {
+        "question_text": "What forms the 'alphabets' of engineering drawing as a universal language?",
+        "options": [
+          "Different types of lines",
+          "Different colors of ink",
+          "Different grades of paper",
+          "Different sizes of erasers"
+        ],
+        "solution_text": "In engineering drawing, different types of lines make up its alphabets, enabling craftsmen and engineers to define product features accurately."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग के मूल सिद्धांतों के अनुसार ड्रॉइंग के दो मूल प्रकार कौन-से हैं?",
+        "options": [
+          "रफ और फाइनल ड्रॉइंग",
+          "मैनुअल और डिजिटल ड्रॉइंग",
+          "2D और 3D ड्रॉइंग",
+          "कलात्मक और तकनीकी ड्रॉइंग"
+        ],
+        "solution_text": "ड्रॉइंग के दो मूल प्रकार होते हैं: कलात्मक (Artistic) और तकनीकी (Technical) ड्रॉइंग। तकनीकी ड्रॉइंग में विमाएँ, नोट्स और विनिर्देश शामिल होते हैं।"
+      },
+      "english": {
+        "question_text": "What are the two basic types of drawings mentioned in engineering drawing fundamentals?",
+        "options": [
+          "Rough and Final drawings",
+          "Manual and Digital drawings",
+          "2D and 3D drawings",
+          "Artistic and Technical drawings"
+        ],
+        "solution_text": "There are two basic types of drawings: Artistic drawings and Technical drawings. Technical drawings contain dimensions, notes, and specifications."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "IS:10811:1983 के अनुसार A0 ड्रॉइंग शीट का अनट्रिम्ड (untrimmed) आकार (मिमी में) कितना होता है?",
+        "options": [
+          "841 × 1189",
+          "625 × 880",
+          "450 × 625",
+          "880 × 1230"
+        ],
+        "solution_text": "IS:10811:1983 के अनुसार किनारों को फटने से बचाने के लिए थोड़े बड़े अनट्रिम्ड शीट उपयोग किए जाते हैं; A0 का अनट्रिम्ड आकार 880 × 1230 मिमी (ट्रिम्ड: 841 × 1189 मिमी) होता है।"
+      },
+      "english": {
+        "question_text": "What is the untrimmed size (in mm) of an A0 drawing sheet as per IS:10811:1983?",
+        "options": [
+          "841 × 1189",
+          "625 × 880",
+          "450 × 625",
+          "880 × 1230"
+        ],
+        "solution_text": "As per IS:10811:1983, slightly larger untrimmed sheets are preferred during handling to prevent edge tearing; for A0, the untrimmed size is 880 × 1230 mm (trimmed: 841 × 1189 mm)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "A1 ड्रॉइंग शीट का ट्रिम्ड (trimmed) आकार (मिमी में) क्या होता है?",
+        "options": [
+          "841 × 1189",
+          "594 × 841",
+          "420 × 594",
+          "625 × 880"
+        ],
+        "solution_text": "तालिका 1 (IS:10811:1983) के अनुसार A1 ड्रॉइंग शीट का ट्रिम्ड आकार 594 × 841 मिमी और अनट्रिम्ड आकार 625 × 880 मिमी होता है।"
+      },
+      "english": {
+        "question_text": "What is the trimmed size (in mm) of an A1 drawing sheet?",
+        "options": [
+          "841 × 1189",
+          "594 × 841",
+          "420 × 594",
+          "625 × 880"
+        ],
+        "solution_text": "According to Table 1 (IS:10811:1983), an A1 drawing sheet has a trimmed size of 594 × 841 mm and an untrimmed size of 625 × 880 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "A3 ड्रॉइंग शीट का ट्रिम्ड आकार (मिमी में) कितना होता है?",
+        "options": [
+          "297 × 420",
+          "330 × 450",
+          "210 × 297",
+          "420 × 594"
+        ],
+        "solution_text": "IS:10811:1983 के अनुसार A3 ड्रॉइंग शीट का ट्रिम्ड आकार 297 × 420 मिमी और अनट्रिम्ड आकार 330 × 450 मिमी होता है।"
+      },
+      "english": {
+        "question_text": "What is the trimmed size (in mm) of an A3 drawing sheet?",
+        "options": [
+          "297 × 420",
+          "330 × 450",
+          "210 × 297",
+          "420 × 594"
+        ],
+        "solution_text": "As per IS:10811:1983, an A3 drawing sheet has a trimmed size of 297 × 420 mm and an untrimmed size of 330 × 450 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "A0–A5 श्रृंखला की सबसे छोटी मानक ड्रॉइंग शीट कौन-सी है और इसका ट्रिम्ड आकार (मिमी में) क्या है?",
+        "options": [
+          "A4 (210 × 297)",
+          "A5 (165 × 240)",
+          "A5 (148 × 210)",
+          "A3 (297 × 420)"
+        ],
+        "solution_text": "A0 से A5 श्रृंखला में A0 सबसे बड़ी और A5 सबसे छोटी शीट होती है, जिसका ट्रिम्ड आकार 148 × 210 मिमी (अनट्रिम्ड: 165 × 240 मिमी) होता है।"
+      },
+      "english": {
+        "question_text": "Which is the smallest standard drawing sheet in the A0–A5 series, and what is its trimmed size (in mm)?",
+        "options": [
+          "A4 (210 × 297)",
+          "A5 (165 × 240)",
+          "A5 (148 × 210)",
+          "A3 (297 × 420)"
+        ],
+        "solution_text": "In the standard A0 to A5 series, A0 is the largest and A5 is the smallest, with a trimmed size of 148 × 210 mm (untrimmed: 165 × 240 mm)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "कौन-सा भारतीय मानक (IS) ड्रॉइंग शीट के वांछित ट्रिम्ड और अनट्रिम्ड आकार निर्दिष्ट करता है?",
+        "options": [
+          "IS:1444:1989",
+          "IS:10811:1983",
+          "IS:1360:1989",
+          "IS:9609:1983"
+        ],
+        "solution_text": "IS:10811:1983 ड्रॉइंग शीट (A0 से A5) के मानक ट्रिम्ड और अनट्रिम्ड आकारों का पदनाम निर्धारित करता है।"
+      },
+      "english": {
+        "question_text": "Which Indian Standard specifies the preferred trimmed and untrimmed sizes of drawing sheets?",
+        "options": [
+          "IS:1444:1989",
+          "IS:10811:1983",
+          "IS:1360:1989",
+          "IS:9609:1983"
+        ],
+        "solution_text": "IS:10811:1983 lays down the designation of preferred trimmed and untrimmed sizes of drawing sheets (A0 to A5)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "A0 ड्रॉइंग शीट का ट्रिम्ड (trimmed) आकार (मिमी में) क्या होता है?",
+        "options": [
+          "841 × 1189",
+          "594 × 841",
+          "420 × 594",
+          "880 × 1230"
+        ],
+        "solution_text": "IS:10811:1983 के अनुसार A0 शीट का ट्रिम्ड आकार 841 × 1189 मिमी होता है, जबकि अनट्रिम्ड आकार 880 × 1230 मिमी होता है।"
+      },
+      "english": {
+        "question_text": "What is the trimmed size (in mm) of an A0 drawing sheet?",
+        "options": [
+          "841 × 1189",
+          "594 × 841",
+          "420 × 594",
+          "880 × 1230"
+        ],
+        "solution_text": "As per IS:10811:1983, the trimmed size of an A0 sheet is 841 × 1189 mm, while its untrimmed size is 880 × 1230 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "A2 ड्रॉइंग शीट का ट्रिम्ड आकार (मिमी में) कितना होता है?",
+        "options": [
+          "594 × 841",
+          "297 × 420",
+          "420 × 594",
+          "450 × 625"
+        ],
+        "solution_text": "A2 ड्रॉइंग शीट का ट्रिम्ड आकार 420 × 594 मिमी और अनट्रिम्ड आकार 450 × 625 मिमी होता है।"
+      },
+      "english": {
+        "question_text": "What is the trimmed size (in mm) of an A2 drawing sheet?",
+        "options": [
+          "594 × 841",
+          "297 × 420",
+          "420 × 594",
+          "450 × 625"
+        ],
+        "solution_text": "An A2 drawing sheet has a trimmed size of 420 × 594 mm and an untrimmed size of 450 × 625 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "A4 ड्रॉइंग शीट का ट्रिम्ड आकार (मिमी में) क्या होता है?",
+        "options": [
+          "148 × 210",
+          "210 × 297",
+          "240 × 330",
+          "297 × 420"
+        ],
+        "solution_text": "A4 ड्रॉइंग शीट का मानक ट्रिम्ड आकार 210 × 297 मिमी और अनट्रिम्ड आकार 240 × 330 मिमी होता है।"
+      },
+      "english": {
+        "question_text": "What is the trimmed size (in mm) of an A4 drawing sheet?",
+        "options": [
+          "148 × 210",
+          "210 × 297",
+          "240 × 330",
+          "297 × 420"
+        ],
+        "solution_text": "The standard trimmed size of an A4 sheet is 210 × 297 mm, and its untrimmed size is 240 × 330 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी भी मानक A-श्रृंखला की ड्रॉइंग शीट की दो संलग्न भुजाओं के बीच का अनुपात क्या होता है?",
+        "options": [
+          "1 : 2",
+          "1 : 1.5",
+          "1 : √3",
+          "1 : √2"
+        ],
+        "solution_text": "मानक ड्रॉइंग शीट की दो भुजाओं का अनुपात एक वर्ग की भुजा और उसके विकर्ण के अनुपात के समान अर्थात् 1 : √2 होता है।"
+      },
+      "english": {
+        "question_text": "What is the ratio between the two adjacent sides of any standard A-series drawing sheet?",
+        "options": [
+          "1 : 2",
+          "1 : 1.5",
+          "1 : √3",
+          "1 : √2"
+        ],
+        "solution_text": "The relationship between the two sides of a standard drawing sheet is the same as that between a side of a square and its diagonal, i.e., 1 : √2."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ड्रॉइंग शीट की विशेष विस्तारित श्रृंखला (Special elongated series) में A3 × 3 का आकार (मिमी में) क्या है?",
+        "options": [
+          "420 × 891",
+          "420 × 1189",
+          "297 × 630",
+          "297 × 841"
+        ],
+        "solution_text": "विशेष विस्तारित श्रृंखला के अनुसार A3 × 3 शीट का आकार 420 × 891 मिमी तथा A3 × 4 का आकार 420 × 1189 मिमी होता है।"
+      },
+      "english": {
+        "question_text": "In the special elongated series of drawing sheets, what is the size (in mm) of A3 × 3?",
+        "options": [
+          "420 × 891",
+          "420 × 1189",
+          "297 × 630",
+          "297 × 841"
+        ],
+        "solution_text": "In the special elongated series (Table 2), A3 × 3 has a size of 420 × 891 mm, and A3 × 4 is 420 × 1189 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पेंसिल लेआउट और वर्किंग ड्रॉइंग के लिए किस रंग का ड्रॉइंग पेपर सबसे उपयुक्त होता है?",
+        "options": [
+          "चमकीला नीला कागज",
+          "चमकदार सफेद कागज",
+          "क्रीम रंग का कागज",
+          "गहरा धूसर कागज"
+        ],
+        "solution_text": "पेंसिल लेआउट और वर्किंग ड्रॉइंग के लिए क्रीम रंग का कागज सबसे उपयुक्त होता है, जबकि तैयार ड्रॉइंग और चार्ट के लिए सफेद कागज का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which colour of drawing paper is best suited for pencil layouts and working drawings?",
+        "options": [
+          "Bright blue paper",
+          "Glossy white paper",
+          "Cream-coloured paper",
+          "Dark grey paper"
+        ],
+        "solution_text": "Cream-coloured papers are best suited for pencil layouts and working drawings, whereas white drawing papers (that do not turn yellow) are used for finished drawings and charts."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "A3 या मानक इंजीनियरिंग ड्रॉइंग शीट पर टाइटल ब्लॉक (Title block) किस स्थान पर बनाया जाता है?",
+        "options": [
+          "ऊपरी बाएँ कोने में",
+          "निचले दाएँ कोने में",
+          "ऊपरी दाएँ कोने में",
+          "निचले बाएँ कोने में"
+        ],
+        "solution_text": "BIS मानक के अनुसार टाइटल ब्लॉक हमेशा ड्रॉइंग शीट के बॉर्डर फ्रेम के भीतर निचले दाएँ कोने (bottom right-hand corner) में बनाया जाता है।"
+      },
+      "english": {
+        "question_text": "Where is the title block positioned on an A3 or standard engineering drawing sheet?",
+        "options": [
+          "Top left-hand corner",
+          "Bottom right-hand corner",
+          "Top right-hand corner",
+          "Bottom left-hand corner"
+        ],
+        "solution_text": "As per BIS standards, the title block is always drawn at the bottom right-hand corner of the drawing sheet inside the border frame."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "पाठ्यपुस्तक में दर्शाए गए संस्थानों के लिए मानक टाइटल ब्लॉक - 1 की कुल विमा (लंबाई × ऊँचाई) क्या है?",
+        "options": [
+          "185 मिमी × 65 मिमी",
+          "150 मिमी × 50 मिमी",
+          "200 मिमी × 80 मिमी",
+          "120 मिमी × 40 मिमी"
+        ],
+        "solution_text": "NIMI पाठ्यक्रम (टाइटल ब्लॉक - 1, चित्र 2) के अनुसार मानक टाइटल ब्लॉक की लंबाई 185 मिमी और ऊँचाई 65 मिमी होती है।"
+      },
+      "english": {
+        "question_text": "What is the standard overall dimension (width × height) of Title Block - 1 used in ITI institutes as shown in the textbook?",
+        "options": [
+          "185 mm × 65 mm",
+          "150 mm × 50 mm",
+          "200 mm × 80 mm",
+          "120 mm × 40 mm"
+        ],
+        "solution_text": "In the NIMI syllabus (Title Block - 1, Fig 2), the title block measures 185 mm in length and 65 mm in height."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "मानक ड्रॉइंग बोर्ड के पदनाम और आकार किस भारतीय मानक के अनुसार निर्धारित किए जाते हैं?",
+        "options": [
+          "IS:1360-1989",
+          "IS:1361-1988",
+          "IS:1444-1989",
+          "IS:10711"
+        ],
+        "solution_text": "मानक ड्रॉइंग बोर्ड (D0, D1, D2, D3) का पदनाम और आकार IS:1444-1989 के अनुसार निर्धारित किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which Indian Standard specifies the designation and sizes of standard drawing boards?",
+        "options": [
+          "IS:1360-1989",
+          "IS:1361-1988",
+          "IS:1444-1989",
+          "IS:10711"
+        ],
+        "solution_text": "Standard drawing boards (D0, D1, D2, D3) are designated as per IS:1444-1989."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "IS:1444-1989 के अनुसार D2 ड्रॉइंग बोर्ड का आकार (मिमी में) क्या होता है?",
+        "options": [
+          "1000 × 700 × 25",
+          "700 × 500 × 15",
+          "500 × 350 × 15",
+          "1500 × 1000 × 25"
+        ],
+        "solution_text": "IS:1444-1989 के अनुसार D0 = 1500×1000×25 मिमी, D1 = 1000×700×25 मिमी, D2 = 700×500×15 मिमी तथा D3 = 500×350×15 मिमी होता है।"
+      },
+      "english": {
+        "question_text": "What is the size (in mm) of a D2 drawing board as per IS:1444-1989?",
+        "options": [
+          "1000 × 700 × 25",
+          "700 × 500 × 15",
+          "500 × 350 × 15",
+          "1500 × 1000 × 25"
+        ],
+        "solution_text": "According to IS:1444-1989, D0 is 1500×1000×25 mm, D1 is 1000×700×25 mm, D2 is 700×500×15 mm, and D3 is 500×350×15 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ड्रॉइंग बोर्ड के पीछे स्लॉटेड जोड़ों में स्क्रू के साथ दो बैटन (battens) क्यों लगाए जाते हैं?",
+        "options": [
+          "बोर्ड को भारी बनाने के लिए",
+          "ड्रॉइंग पिन रखने के लिए",
+          "T-स्क्वायर जोड़ने के लिए",
+          "ऐंठन (warping) रोकने तथा नमी से प्रसार व संकुचन की अनुमति देने के लिए"
+        ],
+        "solution_text": "स्लॉटेड जोड़ों में लगे दो बैटन लकड़ी की पट्टियों को ऐंठने (warping) से रोकते हैं और वातावरण की नमी के कारण होने वाले प्रसार व संकुचन की सुविधा देते हैं।"
+      },
+      "english": {
+        "question_text": "Why are two battens fastened to the back of a drawing board with screws in slotted joints?",
+        "options": [
+          "To make the board heavier",
+          "To hold drawing pins",
+          "To attach the T-square",
+          "To prevent warping while allowing expansion and contraction"
+        ],
+        "solution_text": "Two battens fastened in slotted joints prevent warping of the wooden strips while permitting expansion and contraction due to atmospheric moisture changes."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ड्रॉइंग बोर्ड के एक छोटे किनारे पर कौन-सा कठोर लकड़ी का सीधा किनारा (working edge) लगाया जाता है?",
+        "options": [
+          "आबनूस किनारा (Ebony edge)",
+          "सागौन किनारा (Teak edge)",
+          "प्लाईवुड किनारा",
+          "मेसोनाइट किनारा"
+        ],
+        "solution_text": "ड्रॉइंग बोर्ड के एक छोटे किनारे पर कठोर लकड़ी का बिल्कुल सीधा 'आबनूस किनारा' (ebony edge) लगाया जाता है, जिस पर T-स्क्वायर का हेड फिसलता है।"
+      },
+      "english": {
+        "question_text": "Which hardwood edge is fitted perfectly straight on one of the shorter edges of a drawing board?",
+        "options": [
+          "Ebony edge",
+          "Teak edge",
+          "Plywood edge",
+          "Masonite edge"
+        ],
+        "solution_text": "One of the shorter edges of the drawing board is provided with a perfectly straight hardwood 'ebony edge', against which the T-square head slides."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "IS:1360-1989 के अनुसार T1 टी-स्क्वायर (T-square) के ब्लेड की लंबाई (मिमी में) कितनी होती है?",
+        "options": [
+          "1500 मिमी",
+          "700 मिमी",
+          "1000 मिमी",
+          "500 मिमी"
+        ],
+        "solution_text": "IS:1360-1989 के अनुसार मानक टी-स्क्वायर ब्लेड की लंबाई: T0 = 1500 मिमी, T1 = 1000 मिमी, T2 = 700 मिमी और T3 = 500 मिमी होती है।"
+      },
+      "english": {
+        "question_text": "What is the blade length (in mm) of a T1 T-square as per IS:1360-1989?",
+        "options": [
+          "1500 mm",
+          "700 mm",
+          "1000 mm",
+          "500 mm"
+        ],
+        "solution_text": "As per IS:1360-1989, standard T-square blade lengths are: T0 = 1500 mm, T1 = 1000 mm, T2 = 700 mm, and T3 = 500 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "टी-स्क्वायर के ब्लेड का वर्किंग एज उसके हेड (स्टॉक) से किस कोण पर जुड़ा होता है?",
+        "options": [
+          "45°",
+          "90°",
+          "60°",
+          "120°"
+        ],
+        "solution_text": "टी-स्क्वायर का ब्लेड उसके हेड/स्टॉक पर इस प्रकार कसा होता है कि ब्लेड का वर्किंग एज हेड के ठीक समकोण (90°) पर रहता है।"
+      },
+      "english": {
+        "question_text": "At what angle is the working edge of a T-square blade screwed to its head (stock)?",
+        "options": [
+          "45°",
+          "90°",
+          "60°",
+          "120°"
+        ],
+        "solution_text": "The blade of a T-square is screwed to the head/stock such that the working edge of the blade is strictly at a right angle (90°) to the head."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कौन-सा ड्राफ्टिंग उपकरण T-स्क्वायर, सेट स्क्वायर, प्रोट्रैक्टर और स्केल चारों का कार्य एक साथ करता है?",
+        "options": [
+          "मिनी ड्राफ्टर",
+          "फ्रेंच कर्व",
+          "ड्रॉप स्प्रिंग बो कम्पास",
+          "इरेज़िंग शील्ड"
+        ],
+        "solution_text": "मिनी ड्राफ्टर (तथा ड्राफ्टिंग मशीन) में T-स्क्वायर, सेट स्क्वायर, प्रोट्रैक्टर और स्केल का संयोजन होता है, जिससे ड्रॉइंग तेज और सटीक बनती है।"
+      },
+      "english": {
+        "question_text": "Which drafting instrument combines the functions of a T-square, set square, protractor, and scales into a single device?",
+        "options": [
+          "Mini drafter",
+          "French curve",
+          "Drop spring bow compass",
+          "Erasing shield"
+        ],
+        "solution_text": "A mini drafter (and drafting machine) combines the functions of a T-square, set square, protractor, and scales to draw quickly and accurately."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ड्राफ्टिंग मशीन के प्रोट्रैक्टर हेड का स्प्रिंग-लोडेड क्लच हैंडल स्वचालित रूप से कितने कोण के अंतराल पर लॉक होता है?",
+        "options": [
+          "5° अंतराल",
+          "10° अंतराल",
+          "15° अंतराल",
+          "30° अंतराल"
+        ],
+        "solution_text": "ड्राफ्टिंग मशीन के प्रोट्रैक्टर हेड में स्प्रिंग-लोडेड क्लच हैंडल होता है जो 15° के अंतराल पर स्वचालित रूप से घूमता और लॉक होता है (कुल 180° तक घूम सकता है)।"
+      },
+      "english": {
+        "question_text": "At what angular intervals does the spring-loaded clutch handle of a drafting machine protractor head lock automatically?",
+        "options": [
+          "5° intervals",
+          "10° intervals",
+          "15° intervals",
+          "30° intervals"
+        ],
+        "solution_text": "The protractor head of a drafting machine has a spring-loaded clutch relieving handle that rotates and automatically locks at 15° intervals (capable of rotating 180°)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "विभिन्न आकार के छोटे छिद्रों वाली कौन-सी पतली धातु की शीट पास की रेखाओं को नुकसान पहुँचाए बिना किसी रेखा को मिटाने के लिए उपयोग की जाती है?",
+        "options": [
+          "फ्रेंच कर्व",
+          "सेट स्क्वायर",
+          "स्टेंसिल प्लेट",
+          "इरेज़िंग शील्ड"
+        ],
+        "solution_text": "इरेज़िंग शील्ड विभिन्न आकार के छोटे छिद्रों वाली पतली धातु की शीट है जिसका उपयोग आसपास की रेखाओं को बचाते हुए किसी विशेष रेखा को मिटाने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which thin metallic sheet with small openings of different shapes is used to erase a specific line without damaging nearby lines?",
+        "options": [
+          "French curve",
+          "Set square",
+          "Stencil plate",
+          "Erasing shield"
+        ],
+        "solution_text": "An erasing shield is a thin metallic sheet with small openings of various sizes and shapes used to protect surrounding lines while erasing a specific line."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ऐसे चिकने वक्र (curves) या चाप खींचने के लिए कौन-सा उपकरण सबसे उपयुक्त है जिन्हें परकार (compass) से नहीं खींचा जा सकता?",
+        "options": [
+          "डिवाइडर",
+          "फ्रेंच कर्व (French curves)",
+          "टी-स्क्वायर",
+          "चाँदा (Protractor)"
+        ],
+        "solution_text": "फ्रेंच कर्व (पारदर्शी सेलुलॉइड से बने, 6, 12, 16 के सेट में उपलब्ध) का उपयोग ऐसे चिकने वक्र व चाप खींचने के लिए किया जाता है जो परकार से नहीं खींचे जा सकते।"
+      },
+      "english": {
+        "question_text": "Which instrument is best suited for drawing smooth non-circular curves and arcs that cannot be drawn with a compass?",
+        "options": [
+          "Divider",
+          "French curves",
+          "T-square",
+          "Protractor"
+        ],
+        "solution_text": "French curves (made of transparent celluloid without bevel edges, available in sets of 6, 12, 16) are used to draw smooth irregular curves and arcs."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "रिवेट छेद या ड्रिल किए गए छेद जैसे अनेक एकसमान छोटे वृत्त खींचने के लिए कौन-सा उपकरण विशेष रूप से बनाया गया है?",
+        "options": [
+          "ड्रॉप स्प्रिंग बो पेंसिल/पेन",
+          "लेंथनिंग बार सहित बड़ा कम्पास",
+          "इंकिंग रूलिंग पेन",
+          "बड़ा डिवाइडर"
+        ],
+        "solution_text": "ड्रॉप स्प्रिंग बो पेंसिल और पेन को रिवेट छेद तथा ड्रिल/रीम किए गए छेदों जैसे अनेक एकसमान छोटे वृत्त खींचने के लिए बनाया जाता है।"
+      },
+      "english": {
+        "question_text": "Which instrument is specially designed for drawing multiple identical small circles such as rivet holes or drilled holes?",
+        "options": [
+          "Drop spring bow pencil/pen",
+          "Large compass with lengthening bar",
+          "Inking ruling pen",
+          "Large divider"
+        ],
+        "solution_text": "Drop spring bow pencil and pen instruments are designed for drawing multiple identical small circles like rivet holes and drilled/reamed holes."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "कम्पास से संकेंद्रित वृत्त (concentric circles) खींचते समय क्या नियम अपनाया जाता है?",
+        "options": [
+          "सबसे बड़ा वृत्त पहले खींचें",
+          "कम्पास से पहले डिवाइडर का उपयोग करें",
+          "केंद्र का छेद घिसने (बड़ा होने) से पहले छोटे वृत्त पहले खींचें",
+          "हमेशा लेंथनिंग बार का उपयोग करें"
+        ],
+        "solution_text": "नियम के अनुसार, संकेंद्रित वृत्त खींचते समय केंद्र का छेद घिसने से पहले छोटे वृत्तों को पहले खींचा जाना चाहिए।"
+      },
+      "english": {
+        "question_text": "What is the golden rule when drawing concentric circles using a compass?",
+        "options": [
+          "Draw the largest circle first",
+          "Use a divider before the compass",
+          "Draw the small circles first before the centre hole gets worn",
+          "Always use a lengthening bar"
+        ],
+        "solution_text": "As a rule, while drawing concentric circles, small circles should be drawn first before the centre hole gets worn out by repeated compass needle placement."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "मानक ड्रॉइंग पेंसिल ग्रेड में सबसे कठोर ग्रेड और सबसे मुलायम ग्रेड कौन-सा होता है?",
+        "options": [
+          "सबसे कठोर: 7H, सबसे मुलायम: 9B",
+          "सबसे कठोर: 9H, सबसे मुलायम: 7B",
+          "सबसे कठोर: 6H, सबसे मुलायम: 6B",
+          "सबसे कठोर: 4H, सबसे मुलायम: 4B"
+        ],
+        "solution_text": "ड्रॉइंग पेंसिल में 9H सबसे कठोर ग्रेड और 7B सबसे मुलायम ग्रेड होता है। कंस्ट्रक्शन लाइनों के लिए 2H/3H तथा लेटरिंग व ऑब्जेक्ट लाइनों के लिए H ग्रेड का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "Among standard drawing pencil grades, which is the hardest grade and which is the softest grade?",
+        "options": [
+          "Hardest: 7H, Softest: 9B",
+          "Hardest: 9H, Softest: 7B",
+          "Hardest: 6H, Softest: 6B",
+          "Hardest: 4H, Softest: 4B"
+        ],
+        "solution_text": "In engineering drawing, pencils are graded by lead hardness: 9H is the hardest pencil grade and 7B is the softest pencil grade. For construction lines 2H/3H is used, and for lettering/object lines grade H is used."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "दृश्य बाहरी रेखाओं (visible outlines) और दृश्य किनारों को दर्शाने के लिए किस प्रकार की रेखा (टाइप A, 0.5 मिमी) का उपयोग किया जाता है?",
+        "options": [
+          "सतत मोटी रेखा (Continuous thick)",
+          "सतत पतली रेखा (Continuous thin)",
+          "डैश पतली रेखा (Dashed thin)",
+          "चेन पतली रेखा (Chain thin)"
+        ],
+        "solution_text": "BIS तालिका 1 के अनुसार, टाइप A (सतत मोटी रेखा, 0.5 मिमी) का उपयोग दृश्य बाहरी रेखाओं (A1) और दृश्य किनारों (A2) के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which type of line (Type A, 0.5 mm) is used to represent visible outlines and visible edges?",
+        "options": [
+          "Continuous thick line",
+          "Continuous thin line",
+          "Dashed thin line",
+          "Chain thin line"
+        ],
+        "solution_text": "As per BIS Table 1 (Types of lines), Type A (Continuous thick line, 0.5 mm) is used for visible outlines (A1) and visible edges (A2)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "विमा रेखाओं (dimension lines), एक्सटेंशन रेखाओं, लीडर रेखाओं और हैचिंग के लिए किस प्रकार की रेखा का उपयोग किया जाता है?",
+        "options": [
+          "सतत मोटी रेखा (टाइप A)",
+          "डैश मोटी रेखा (टाइप E)",
+          "सतत पतली सीधी रेखा (टाइप B)",
+          "चेन मोटी रेखा (टाइप J)"
+        ],
+        "solution_text": "टाइप B (सतत पतली सीधी रेखा, 0.2 मिमी) का उपयोग विमा रेखाओं, एक्सटेंशन रेखाओं, लीडर रेखाओं, हैचिंग, शॉर्ट सेंटर लाइन और थ्रेड लाइन के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which type of line is used for dimension lines, extension lines, leader lines, and hatching?",
+        "options": [
+          "Continuous thick (Type A)",
+          "Dashed thick (Type E)",
+          "Continuous thin straight (Type B)",
+          "Chain thick (Type J)"
+        ],
+        "solution_text": "Type B (Continuous thin straight line, 0.2 mm) is used for imaginary lines of intersection, dimension lines, projection/extension lines, leader lines, hatching, short centre lines, and thread lines."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग में छिपी हुई बाहरी रेखाओं (hidden outlines) और छिपे हुए किनारों को दर्शाने के लिए किस प्रकार की रेखा का उपयोग किया जाता है?",
+        "options": [
+          "चेन पतली रेखा",
+          "डैश मोटी या डैश पतली रेखा",
+          "सतत पतली फ्रीहैंड रेखा",
+          "चेन पतली डबल-डैश रेखा"
+        ],
+        "solution_text": "छिपी हुई बाहरी रेखाओं और किनारों को डैश मोटी (टाइप E, 0.3 मिमी) या डैश पतली (टाइप F, 0.2 मिमी) रेखा से दर्शाया जाता है।"
+      },
+      "english": {
+        "question_text": "Which type of line is used to represent hidden outlines and hidden edges in an engineering drawing?",
+        "options": [
+          "Chain thin line",
+          "Dashed thick or dashed thin line",
+          "Continuous thin freehand line",
+          "Chain thin double-dashed line"
+        ],
+        "solution_text": "Hidden outlines and hidden edges are represented by Dashed thick (Type E, 0.3 mm) or Dashed thin (Type F, 0.2 mm) lines. Only one style should be used on a single drawing."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग में कटिंग प्लेन (cutting planes) को दर्शाने के लिए किस प्रकार की रेखा (टाइप H, 0.3 मिमी) का उपयोग किया जाता है?",
+        "options": [
+          "सतत मोटी रेखा",
+          "डैश पतली रेखा",
+          "चेन पतली डबल-डैश रेखा",
+          "चेन पतली, सिरों और दिशा परिवर्तन पर मोटी रेखा"
+        ],
+        "solution_text": "टाइप H रेखा (चेन पतली, सिरों और दिशा परिवर्तन पर मोटी, 0.3 मिमी) का उपयोग विशेष रूप से कटिंग प्लेन (H1) को दर्शाने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which type of line (Type H, 0.3 mm) is used to represent cutting planes in engineering drawings?",
+        "options": [
+          "Continuous thick line",
+          "Dashed thin line",
+          "Chain thin double-dashed line",
+          "Chain thin, thick at ends and changes of direction"
+        ],
+        "solution_text": "Type H line (Chain thin, thick at ends and changes of direction, 0.3 mm) is specifically used to represent cutting planes (H1)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "चेन पतली रेखा (टाइप G, 0.2 मिमी) का क्या उपयोग है?",
+        "options": [
+          "केंद्र रेखाएँ, समरूपता की रेखाएँ और प्रक्षेप पथ",
+          "कटिंग प्लेन",
+          "आंशिक दृश्यों की सीमाएँ",
+          "छिपे हुए किनारे"
+        ],
+        "solution_text": "टाइप G (चेन पतली रेखा, 0.2 मिमी) का उपयोग केंद्र रेखाओं (G1), समरूपता की रेखाओं (G2) और प्रक्षेप पथों (G3) के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "What is the application of a Chain thin line (Type G, 0.2 mm)?",
+        "options": [
+          "Centre lines, lines of symmetry, and trajectories",
+          "Cutting planes",
+          "Limits of partial views",
+          "Hidden edges"
+        ],
+        "solution_text": "Type G (Chain thin line, 0.2 mm) is used for Centre lines (G1), Lines of symmetry (G2), and Trajectories (G3)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "संलग्न भागों की रूपरेखा, चलायमान भागों की चरम स्थितियाँ और सेंट्रॉइडल रेखाएँ दर्शाने के लिए किस प्रकार की रेखा का उपयोग होता है?",
+        "options": [
+          "चेन मोटी (टाइप J)",
+          "ज़िग-ज़ैग वाली सतत पतली (टाइप D)",
+          "चेन पतली डबल-डैश (टाइप K)",
+          "डैश पतली (टाइप F)"
+        ],
+        "solution_text": "टाइप K (चेन पतली डबल-डैश रेखा, 0.2 मिमी) का उपयोग संलग्न भागों की रूपरेखा, चलायमान भागों की चरम स्थितियों तथा सेंट्रॉइडल रेखाओं के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which line type is used to show outlines of adjacent parts, extreme positions of movable parts, and centroidal lines?",
+        "options": [
+          "Chain thick (Type J)",
+          "Continuous thin with zig-zags (Type D)",
+          "Chain thin double-dashed (Type K)",
+          "Dashed thin (Type F)"
+        ],
+        "solution_text": "Type K (Chain thin double-dashed line, 0.2 mm) is used for outlines of adjacent parts (K1), alternative/extreme positions of movable parts (K2), centroidal lines (K3), initial outlines prior to forming (K4), and parts in front of the cutting plane (K5)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "टाइप D रेखा (ज़िग-ज़ैग वाली सतत पतली सीधी रेखा) विशेष रूप से किसके लिए उपयुक्त है?",
+        "options": [
+          "हाथ से बनी कलात्मक ड्रॉइंग",
+          "मशीनों द्वारा ड्रॉइंग के निर्माण के लिए",
+          "छिपे हुए किनारों को दर्शाने के लिए",
+          "विशेष सतह उपचार दर्शाने के लिए"
+        ],
+        "solution_text": "तालिका 1 के नोट के अनुसार, टाइप D रेखा (ज़िग-ज़ैग वाली सतत पतली सीधी रेखा) मशीनों द्वारा ड्रॉइंग तैयार करने के लिए उपयुक्त होती है।"
+      },
+      "english": {
+        "question_text": "Which type of line (Type D, Continuous thin straight with zig-zags) is specially suited for?",
+        "options": [
+          "Hand-sketched artistic drawings",
+          "Production of drawings by machines",
+          "Representing hidden edges",
+          "Showing special surface treatments"
+        ],
+        "solution_text": "As noted in Table 1, Type D (Continuous thin straight line with zig-zags, 0.2 mm) is suited for the production of drawings by machines (CAD/plotters)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ऐसी रेखाओं या सतहों को दर्शाने के लिए जिन पर कोई विशेष आवश्यकता (special requirement) लागू होती है, किस रेखा का उपयोग किया जाता है?",
+        "options": [
+          "टाइप B (सतत पतली)",
+          "टाइप C (सतत पतली फ्रीहैंड)",
+          "टाइप G (चेन पतली)",
+          "टाइप J (चेन मोटी)"
+        ],
+        "solution_text": "टाइप J (चेन मोटी रेखा, 0.5 मिमी) का उपयोग उन रेखाओं या सतहों को दर्शाने के लिए किया जाता है जिन पर कोई विशेष आवश्यकता लागू होती है।"
+      },
+      "english": {
+        "question_text": "Which line type is used to indicate lines or surfaces to which a special requirement applies?",
+        "options": [
+          "Type B (Continuous thin)",
+          "Type C (Continuous thin freehand)",
+          "Type G (Chain thin)",
+          "Type J (Chain thick)"
+        ],
+        "solution_text": "Type J (Chain thick line, 0.5 mm) is used for the indication of lines or surfaces to which a special requirement applies (J1)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग में कारीगरों (craftsmen) के लिए कौन-सी रेखा मोटाई रेंज वांछित (preferred) होती है?",
+        "options": [
+          "0.5 मिमी",
+          "1.2 मिमी",
+          "0.05 मिमी",
+          "2.0 मिमी"
+        ],
+        "solution_text": "तालिका 1 के अनुसार, कारीगरों के लिए 0.5 मिमी की रेखा मोटाई रेंज सबसे उपयुक्त मानी जाती है।"
+      },
+      "english": {
+        "question_text": "What is the preferred line thickness range for craftsmen in engineering drawing?",
+        "options": [
+          "0.5 mm",
+          "1.2 mm",
+          "0.05 mm",
+          "2.0 mm"
+        ],
+        "solution_text": "As stated below Table 1, for craftsmen a 0.5 mm line thickness range is preferred."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "फ्रीहैंड स्केचिंग के लिए पेंसिल की नोक को किस आकार में छीला जाना चाहिए?",
+        "options": [
+          "छेनी (Chisel) आकार",
+          "चपटा आयताकार आकार",
+          "शंक्वाकार (Conical) आकार",
+          "वेज (Wedge) आकार"
+        ],
+        "solution_text": "फ्रीहैंड स्केचिंग में H या HB जैसी मुलायम ग्रेड की पेंसिल की नोक को विभिन्न गहराई की रेखाएँ खींचने के लिए शंक्वाकार (conical) आकार में छीला जाता है।"
+      },
+      "english": {
+        "question_text": "For freehand sketching, how should the pencil point be sharpened?",
+        "options": [
+          "Chisel shape",
+          "Flat rectangular shape",
+          "Conical shape",
+          "Wedge shape"
+        ],
+        "solution_text": "For freehand sketching using soft-grade pencils (H, HB), the pencil points should be sharpened to a conical shape for drawing different darknesses."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "जब एक समकोण त्रिभुज को समकोण बनाने वाली उसकी किसी एक भुजा के परितः घुमाया जाता है, तो कौन-सा ठोस बनता है?",
+        "options": [
+          "बेलन (Cylinder)",
+          "शंकु (Cone)",
+          "गोला (Sphere)",
+          "प्रिज्म (Prism)"
+        ],
+        "solution_text": "जब कोई समकोण त्रिभुज समकोण बनाने वाली एक भुजा के परितः घूमता है, तो शंकु (Cone) बनता है जिसमें एक वृत्ताकार आधार और तिरछी वक्र सतह होती है।"
+      },
+      "english": {
+        "question_text": "Which solid is generated when a right-angled triangle revolves about one of its sides forming the right angle?",
+        "options": [
+          "Cylinder",
+          "Cone",
+          "Sphere",
+          "Prism"
+        ],
+        "solution_text": "When a right-angled triangle revolves about one of its sides forming the right angle, a cone is generated. It has a circular base and a slant curved surface."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "जब एक अर्धवृत्त अपने व्यास के परितः घूमता है तो कौन-सा ज्यामितीय ठोस बनता है जिसकी कोई समतल सतह नहीं होती?",
+        "options": [
+          "गोला (Sphere)",
+          "शंकु (Cone)",
+          "बेलन (Cylinder)",
+          "छिन्नक (Frustum)"
+        ],
+        "solution_text": "जब एक अर्धवृत्त अपने व्यास के परितः घूमता है तो गोला (Sphere) बनता है। गोले की कोई भी समतल सतह नहीं होती है।"
+      },
+      "english": {
+        "question_text": "Which geometrical solid is generated when a semi-circle revolves about its diameter and has no flat surface?",
+        "options": [
+          "Sphere",
+          "Cone",
+          "Cylinder",
+          "Frustum"
+        ],
+        "solution_text": "When a semi-circle revolves about its diameter, a sphere is generated. A sphere has no flat surface."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "जब किसी पिरामिड या शंकु को उसके आधार के समानांतर काटा जाता है और ऊपरी भाग हटा दिया जाता है, तो शेष निचले भाग को क्या कहते हैं?",
+        "options": [
+          "ट्रंकेटेड ठोस (Truncated solid)",
+          "शीर्ष (Apex)",
+          "प्रिज्म",
+          "छिन्नक (Frustum)"
+        ],
+        "solution_text": "जब किसी पिरामिड या शंकु को आधार के समानांतर तल से काटकर ऊपरी भाग हटा दिया जाता है, तो शेष निचले भाग को छिन्नक (Frustum) कहते हैं।"
+      },
+      "english": {
+        "question_text": "What is the remaining bottom portion called when a pyramid or cone is cut parallel to its base and the top portion is removed?",
+        "options": [
+          "Truncated solid",
+          "Apex",
+          "Prism",
+          "Frustum"
+        ],
+        "solution_text": "When a pyramid or cone is cut by a plane parallel to its base and the top portion is removed, the remaining bottom portion is called the frustum."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि किसी पिरामिड या शंकु को उसके अक्ष/आधार के साथ किसी कोण पर झुके तल से काटा जाए, तो उसे क्या कहा जाता है?",
+        "options": [
+          "छिन्नक (Frustum)",
+          "तिर्यक प्रिज्म",
+          "ट्रंकेटेड पिरामिड या शंकु",
+          "नियमित बहुफलक"
+        ],
+        "solution_text": "यदि काटने वाला तल आधार या अक्ष के साथ किसी कोण पर झुका हो, तो शेष भाग को ट्रंकेटेड (Truncated) पिरामिड या शंकु कहा जाता है।"
+      },
+      "english": {
+        "question_text": "What is a pyramid or cone called if it is cut by a plane inclined at an angle to its axis/base?",
+        "options": [
+          "Frustum",
+          "Oblique prism",
+          "Truncated pyramid or cone",
+          "Regular polyhedron"
+        ],
+        "solution_text": "If the cutting plane is inclined at an angle to the axis or base (not parallel to the base), the remaining portion is called a truncated pyramid or truncated cone."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "पिरामिड में वह उभयनिष्ठ बिंदु जहाँ सभी तिरछे त्रिभुजाकार फलक मिलते हैं, क्या कहलाता है?",
+        "options": [
+          "केंद्रक (Centroid)",
+          "शीर्ष (Apex)",
+          "फोकस",
+          "अक्ष (Axis)"
+        ],
+        "solution_text": "पिरामिड के सभी तिरछे त्रिभुजाकार फलक एक उभयनिष्ठ बिंदु पर मिलते हैं जिसे शीर्ष (Apex) कहते हैं। आधार के केंद्र को शीर्ष से मिलाने वाली रेखा अक्ष (Axis) कहलाती है।"
+      },
+      "english": {
+        "question_text": "In a pyramid, what is the common point where all slant triangular faces meet called?",
+        "options": [
+          "Centroid",
+          "Apex",
+          "Focus",
+          "Axis"
+        ],
+        "solution_text": "All slant triangular faces of a pyramid meet at a common point called the Apex. The imaginary line joining the centre of the base to the apex is called the Axis."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग में उपयोग होने वाले पारदर्शी सेलुलॉइड/प्लास्टिक सेट स्क्वायर किस भारतीय मानक के अंतर्गत निर्दिष्ट हैं?",
+        "options": [
+          "IS:1444-1989",
+          "IS:1361-1988",
+          "IS:1360-1989",
+          "IS:10811-1983"
+        ],
+        "solution_text": "सेट स्क्वायर IS:1361-1988 के अंतर्गत निर्दिष्ट हैं। एबोनाइट की तुलना में पारदर्शी सेलुलॉइड या प्लास्टिक सेट स्क्वायर को प्राथमिकता दी जाती है।"
+      },
+      "english": {
+        "question_text": "Which Indian Standard specifies transparent celluloid/plastic set squares used in engineering drawing?",
+        "options": [
+          "IS:1444-1989",
+          "IS:1361-1988",
+          "IS:1360-1989",
+          "IS:10811-1983"
+        ],
+        "solution_text": "Set squares are specified under IS:1361-1988. Transparent celluloid or plastic set squares are preferred over ebonite ones."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सामान्य उपयोग के लिए 30°–60° सेट स्क्वायर और 45° सेट स्क्वायर की सुविधाजनक मानक लंबाई क्रमशः कितनी होती है?",
+        "options": [
+          "250 मिमी और 200 मिमी",
+          "150 मिमी और 100 मिमी",
+          "300 मिमी और 250 मिमी",
+          "200 मिमी और 150 मिमी"
+        ],
+        "solution_text": "अभ्यास 1.1.05 के अनुसार 250 मिमी लंबाई का 60°–30° सेट स्क्वायर और 200 मिमी लंबाई का 45° सेट स्क्वायर उपयोग के लिए सबसे सुविधाजनक होता है।"
+      },
+      "english": {
+        "question_text": "What are the convenient standard lengths for a 30°–60° set square and a 45° set square respectively?",
+        "options": [
+          "250 mm and 200 mm",
+          "150 mm and 100 mm",
+          "300 mm and 250 mm",
+          "200 mm and 150 mm"
+        ],
+        "solution_text": "As per Exercise 1.1.05, a 60° & 30° set square of 250 mm length and a 45° set square of 200 mm length are most convenient for general drawing use."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ऑटोमैटिक (मैकेनिकल) या क्लच पेंसिल के लिए सामान्यतः किन मानक लेड व्यास (मिमी में) का उपयोग किया जाता है?",
+        "options": [
+          "0.1, 0.2, 0.4, 0.6",
+          "1.0, 1.5, 2.0, 2.5",
+          "0.3, 0.5, 0.7, 0.9",
+          "0.25, 0.5, 0.75, 1.0"
+        ],
+        "solution_text": "ऑटोमैटिक (मैकेनिकल) या क्लच पेंसिल 0.3, 0.5, 0.7 या 0.9 मिमी लेड व्यास में उपलब्ध होती हैं और बिना छीले एकसमान मोटाई की रेखाएँ खींचती हैं।"
+      },
+      "english": {
+        "question_text": "Which standard lead diameters (in mm) are commonly available for automatic (mechanical) or clutch pencils?",
+        "options": [
+          "0.1, 0.2, 0.4, 0.6",
+          "1.0, 1.5, 2.0, 2.5",
+          "0.3, 0.5, 0.7, 0.9",
+          "0.25, 0.5, 0.75, 1.0"
+        ],
+        "solution_text": "Automatic (mechanical) or clutch pencils are available in standard lead diameters of 0.3, 0.5, 0.7, or 0.9 mm and produce lines of uniform width without sharpening."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग में कंस्ट्रक्शन लाइन (construction lines) खींचने के लिए किस ग्रेड की पेंसिल की अनुशंसा की जाती है?",
+        "options": [
+          "HB या B",
+          "2H या 3H",
+          "6B या 7B",
+          "4B या 5B"
+        ],
+        "solution_text": "हल्की कंस्ट्रक्शन लाइनों के लिए 2H या 3H ग्रेड की पेंसिल उपयोग की जाती है, जबकि लेटरिंग और ऑब्जेक्ट लाइनों के लिए H ग्रेड की पेंसिल प्रयुक्त होती है।"
+      },
+      "english": {
+        "question_text": "Which pencil grades are recommended for drawing construction lines in engineering drawing?",
+        "options": [
+          "HB or B",
+          "2H or 3H",
+          "6B or 7B",
+          "4B or 5B"
+        ],
+        "solution_text": "For light construction lines, hard grades like 2H or 3H are recommended, while grade H is recommended for lettering and object lines."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग में इंकिंग पेन (लाइनर या रूलिंग पेन) का सही उपयोग क्या है?",
+        "options": [
+          "फ्रीहैंड स्केच बनाने के लिए",
+          "फ्रीहैंड अक्षरांकन (लेटरिंग) लिखने के लिए",
+          "छोटे संकेंद्रित वृत्त खींचने के लिए",
+          "उपकरणों से खींची गई सीधी रेखाओं पर स्याही चढ़ाने के लिए (फ्रीहैंड या लेटरिंग के लिए कभी नहीं)"
+        ],
+        "solution_text": "इंकिंग पेन (लाइनर या रूलिंग पेन) का उपयोग केवल उपकरणों से खींची गई सीधी रेखाओं पर स्याही चढ़ाने के लिए किया जाता है, फ्रीहैंड रेखाओं या लेटरिंग के लिए नहीं।"
+      },
+      "english": {
+        "question_text": "What is the proper use of an inking pen (liner or ruling pen) in engineering drawing?",
+        "options": [
+          "Drawing freehand sketches",
+          "Writing freehand lettering",
+          "Drawing small concentric circles",
+          "Inking straight lines drawn with instruments (never freehand lines or lettering)"
+        ],
+        "solution_text": "An inking pen, liner, or ruling pen is strictly used to ink straight lines drawn with instruments and should never be used for freehand lines or lettering."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "वह कोण जो 180° से अधिक लेकिन 360° से कम होता है, क्या कहलाता है?",
+        "options": [
+          "अधिक कोण (Obtuse angle)",
+          "ऋजु कोण (Straight angle)",
+          "वृहत् कोण / प्रतिवर्ती कोण (Reflex angle)",
+          "न्यून कोण (Acute angle)"
+        ],
+        "solution_text": "180° से अधिक और 360° से कम के कोण को प्रतिवर्ती कोण (Reflex angle) कहते हैं। 90° और 180° के बीच के कोण को अधिक कोण कहते हैं।"
+      },
+      "english": {
+        "question_text": "What is the angle called that is greater than 180° but less than 360°?",
+        "options": [
+          "Obtuse angle",
+          "Straight angle",
+          "Reflex angle",
+          "Acute angle"
+        ],
+        "solution_text": "A reflex angle is defined as an angle that is more than 180° and less than 360°. An obtuse angle lies between 90° and 180°, and a straight angle is 180°."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "जब दो कोणों का योग 90° के बराबर होता है, तो वे दोनों कोण क्या कहलाते हैं?",
+        "options": [
+          "पूरक कोण (Complementary angles)",
+          "संपूरक कोण (Supplementary angles)",
+          "प्रतिवर्ती कोण",
+          "अधिक कोण"
+        ],
+        "solution_text": "जब दो कोणों का योग 90° होता है, तो उन्हें पूरक कोण (Complementary angles) कहते हैं। जब योग 180° होता है, तो वे संपूरक कोण कहलाते हैं।"
+      },
+      "english": {
+        "question_text": "When the sum of two angles equals 90°, what are the two angles called?",
+        "options": [
+          "Complementary angles",
+          "Supplementary angles",
+          "Reflex angles",
+          "Obtuse angles"
+        ],
+        "solution_text": "When the sum of two angles is equal to 90°, they are called complementary angles. When their sum is 180°, they are called supplementary angles."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "जब किसी वृत्त की परिधि को 360 बराबर भागों में बाँटा जाता है, तो दो संलग्न त्रिज्यीय रेखाओं के बीच का झुकाव क्या कहलाता है?",
+        "options": [
+          "एक रेडियन",
+          "एक डिग्री (1°)",
+          "एक मिनट",
+          "एक चतुर्थांश"
+        ],
+        "solution_text": "वृत्त की परिधि को 360 बराबर भागों में विभाजित करने पर दो आसन्न त्रिज्यीय रेखाओं के बीच का कोण एक डिग्री (1°) कहलाता है।"
+      },
+      "english": {
+        "question_text": "When the circumference of a circle is divided into 360 equal parts, the inclination between two adjacent radial lines is defined as:",
+        "options": [
+          "One radian",
+          "One degree",
+          "One minute",
+          "One quadrant"
+        ],
+        "solution_text": "Dividing the circumference of a circle into 360 equal parts defines one degree (1° = 1/360 of the circumference). Thus a full circle contains 360°."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी त्रिभुज को निश्चित रूप से परिभाषित करने के लिए न्यूनतम कितनी मापों की आवश्यकता होती है?",
+        "options": [
+          "दो",
+          "चार",
+          "पाँच",
+          "तीन"
+        ],
+        "solution_text": "किसी त्रिभुज को परिभाषित करने के लिए न्यूनतम तीन माप आवश्यक होते हैं: 3 भुजाएँ, या 2 भुजाएँ व 1 कोण, या 2 कोण व 1 भुजा।"
+      },
+      "english": {
+        "question_text": "What is the minimum number of measurements required to uniquely define a triangle?",
+        "options": [
+          "Two",
+          "Four",
+          "Five",
+          "Three"
+        ],
+        "solution_text": "To define a triangle, a minimum of three measurements is required: 3 sides, or 2 sides and 1 angle, or 2 angles and 1 side."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "समकोण त्रिभुज में 90° के कोण के सामने वाली भुजा को क्या कहते हैं?",
+        "options": [
+          "कर्ण (Hypotenuse)",
+          "शीर्षलंब (Altitude)",
+          "आधार (Base)",
+          "जीवा (Chord)"
+        ],
+        "solution_text": "समकोण त्रिभुज में समकोण (90°) के सामने की सबसे बड़ी भुजा को कर्ण (Hypotenuse) कहा जाता है।"
+      },
+      "english": {
+        "question_text": "In a right-angled triangle, what is the side opposite to the 90° angle called?",
+        "options": [
+          "Hypotenuse",
+          "Altitude",
+          "Base",
+          "Chord"
+        ],
+        "solution_text": "In a right-angled triangle, one angle is 90° and the side opposite to the right angle is called the hypotenuse."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी भी त्रिभुज में उसकी भुजाओं के योग के संबंध में कौन-सा कथन सदैव सत्य होता है?",
+        "options": [
+          "किन्हीं दो भुजाओं का योग तीसरी भुजा के बराबर होता है",
+          "किन्हीं दो भुजाओं का योग तीसरी भुजा से कम होता है",
+          "किन्हीं दो भुजाओं का योग तीसरी भुजा से अधिक होता है",
+          "तीनों भुजाओं का योग सदैव 180 मिमी होता है"
+        ],
+        "solution_text": "त्रिभुज के मूल गुण के अनुसार तीनों कोणों का योग 180° होता है तथा किन्हीं दो भुजाओं का योग सदैव तीसरी भुजा से अधिक होता है।"
+      },
+      "english": {
+        "question_text": "In any triangle, which statement about the sum of its sides is always true?",
+        "options": [
+          "The sum of any two sides is equal to the third side",
+          "The sum of any two sides is less than the third side",
+          "The sum of any two sides is greater than the third side",
+          "The sum of three sides is always 180 mm"
+        ],
+        "solution_text": "A fundamental property of triangles states that the sum of the three interior angles equals 180°, and the sum of any two sides is always more than the third side."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी वृत्त की सबसे लंबी जीवा (chord) को क्या कहा जाता है?",
+        "options": [
+          "त्रिज्या (Radius)",
+          "व्यास (Diameter)",
+          "स्पर्श रेखा (Tangent)",
+          "चाप (Arc)"
+        ],
+        "solution_text": "चाप के सिरों को मिलाने वाली सीधी रेखा जीवा कहलाती है, और वृत्त के केंद्र से गुजरने वाली सबसे लंबी जीवा उसका व्यास (Diameter) होती है।"
+      },
+      "english": {
+        "question_text": "What is the longest chord of a circle called?",
+        "options": [
+          "Radius",
+          "Diameter",
+          "Tangent",
+          "Arc"
+        ],
+        "solution_text": "A chord is a straight line joining the ends of an arc, and the longest chord of a circle passes through its centre—which is the diameter (D = 2r)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी वृत्त का वह भाग जो दो त्रिज्याओं और एक चाप से घिरा होता है, क्या कहलाता है?",
+        "options": [
+          "वृत्तखंड (Segment)",
+          "जीवा (Chord)",
+          "स्पर्श रेखा (Tangent)",
+          "त्रिज्यखंड (Sector)"
+        ],
+        "solution_text": "दो त्रिज्याओं और एक चाप से घिरे वृत्त के भाग को त्रिज्यखंड (Sector) कहते हैं, जबकि चाप और जीवा से घिरे भाग को वृत्तखंड (Segment) कहते हैं।"
+      },
+      "english": {
+        "question_text": "What is the part of a circle bounded by two radii meeting at an angle and an arc called?",
+        "options": [
+          "Segment",
+          "Chord",
+          "Tangent",
+          "Sector"
+        ],
+        "solution_text": "A sector is the part of a circle bounded by two radii and an arc, whereas a segment is the area bounded by an arc and a chord."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "बॉल-बेयरिंग किस प्रकार के वृत्तों का सबसे अच्छा व्यावहारिक उदाहरण है?",
+        "options": [
+          "संकेंद्रित वृत्त (Concentric circles)",
+          "उत्केंद्रित वृत्त (Eccentric circles)",
+          "प्रतिच्छेदी वृत्त",
+          "स्पर्शरेखीय वृत्त"
+        ],
+        "solution_text": "जब दो या अधिक वृत्तों का केंद्र एक ही हो, तो उन्हें संकेंद्रित वृत्त (Concentric circles) कहते हैं। बॉल-बेयरिंग इसका सर्वोत्तम उदाहरण है।"
+      },
+      "english": {
+        "question_text": "A ball-bearing is the best practical example of which type of circles?",
+        "options": [
+          "Concentric circles",
+          "Eccentric circles",
+          "Intersecting circles",
+          "Tangential circles"
+        ],
+        "solution_text": "When two or more circles share a common centre, they are called concentric circles. A ball-bearing is the classic example of concentric circles."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक वृत्त के भीतर बने ऐसे वृत्त जिनके केंद्र अलग-अलग होते हैं, क्या कहलाते हैं?",
+        "options": [
+          "संकेंद्रित वृत्त",
+          "चतुर्थांश",
+          "उत्केंद्रित वृत्त (Eccentric circles)",
+          "अर्धवृत्त"
+        ],
+        "solution_text": "किसी वृत्त के भीतर अलग-अलग केंद्रों वाले वृत्तों को उत्केंद्रित वृत्त (Eccentric circles) कहा जाता है।"
+      },
+      "english": {
+        "question_text": "Circles drawn within another circle but having different centres are called:",
+        "options": [
+          "Concentric circles",
+          "Quadrants",
+          "Eccentric circles",
+          "Semi-circles"
+        ],
+        "solution_text": "Circles located inside a circle with different centres are termed eccentric circles (Fig 3, Exercise 1.3.10)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "वह सीधी रेखा जो वृत्त को केवल एक बिंदु पर स्पर्श करती है और आगे बढ़ाने पर वृत्त को नहीं काटती, क्या कहलाती है?",
+        "options": [
+          "जीवा (Chord)",
+          "स्पर्श रेखा (Tangent)",
+          "छेदक रेखा (Secant)",
+          "व्यास (Diameter)"
+        ],
+        "solution_text": "स्पर्श रेखा (Tangent) वह सीधी रेखा है जो वृत्त को केवल एक बिंदु पर स्पर्श करती है और उस बिंदु पर त्रिज्या के साथ 90° का कोण बनाती है।"
+      },
+      "english": {
+        "question_text": "What is the straight line that just touches a circle at a single point without cutting through it when extended?",
+        "options": [
+          "Chord",
+          "Tangent",
+          "Secant",
+          "Diameter"
+        ],
+        "solution_text": "A tangent of a circle is a straight line that just touches the circle at one point (point of tangency) and makes 90° with the radius at that point."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी भी चतुर्भुज के चारों आंतरिक कोणों का योग कितना होता है और इसकी रचना के लिए न्यूनतम कितनी विमाएँ आवश्यक होती हैं?",
+        "options": [
+          "180°, 3 विमाएँ",
+          "360°, 4 विमाएँ",
+          "270°, 5 विमाएँ",
+          "360°, 5 विमाएँ (कम से कम 2 भुजाएँ)"
+        ],
+        "solution_text": "चतुर्भुज के चारों आंतरिक कोणों का योग 360° होता है। इसकी रचना के लिए न्यूनतम 5 विमाएँ आवश्यक होती हैं जिनमें से कम से कम 2 भुजाएँ होनी चाहिए।"
+      },
+      "english": {
+        "question_text": "What is the sum of the four interior angles of any quadrilateral, and how many minimum dimensions are required to construct it?",
+        "options": [
+          "180°, 3 dimensions",
+          "360°, 4 dimensions",
+          "270°, 5 dimensions",
+          "360°, 5 dimensions (at least 2 sides)"
+        ],
+        "solution_text": "The sum of the four interior angles of a quadrilateral is 360°. To construct a quadrilateral, a minimum of 5 dimensions is required, of which at least 2 must be sides."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किस चतुर्भुज के विकर्ण लंबाई में बराबर होते हैं, एक-दूसरे को समद्विभाजित करते हैं, लेकिन समकोण पर नहीं काटते?",
+        "options": [
+          "आयत (Rectangle)",
+          "वर्ग (Square)",
+          "समचतुर्भुज (Rhombus)",
+          "समानांतर चतुर्भुज (Parallelogram)"
+        ],
+        "solution_text": "आयत (Rectangle) में सम्मुख भुजाएँ बराबर व समानांतर होती हैं तथा विकर्ण बराबर होते हैं, परंतु वे समकोण (90°) पर समद्विभाजित नहीं होते।"
+      },
+      "english": {
+        "question_text": "In which quadrilateral are the diagonals equal in length, bisect each other, but do NOT bisect at right angles?",
+        "options": [
+          "Rectangle",
+          "Square",
+          "Rhombus",
+          "Parallelogram"
+        ],
+        "solution_text": "In a rectangle, opposite sides are equal and parallel, all angles are 90°, and diagonals are equal but are not bisected at right angles (unlike a square)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किस अक्षरांकन (lettering) शैली में सभी मूलभूत स्ट्रोक समान मोटाई (even width) के होते हैं?",
+        "options": [
+          "रोमन (Roman)",
+          "टेक्स्ट (ओल्ड इंग्लिश)",
+          "गॉथिक (Gothic)",
+          "स्क्रिप्ट (Script)"
+        ],
+        "solution_text": "जिन अक्षरों के सभी मूलभूत स्ट्रोक समान मोटाई के होते हैं, उन्हें गॉथिक (Gothic) शैली में वर्गीकृत किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which lettering style has all elementary strokes of even width?",
+        "options": [
+          "Roman",
+          "Text (Old English)",
+          "Gothic",
+          "Script"
+        ],
+        "solution_text": "All letters having elementary strokes of even (uniform) width are classified as Gothic lettering. Roman lettering consists of heavy and light (accented) strokes."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "BIS SP: 46-2003 द्वारा अनुशंसित मानक अक्षरांकन ऊँचाइयाँ (2.5, 3.5, 5, 7, 10, 14, 20 मिमी) किस क्रमिक अनुपात में होती हैं?",
+        "options": [
+          "1.5",
+          "√2",
+          "2",
+          "√3"
+        ],
+        "solution_text": "BIS SP: 46-2003 के अनुसार मानक अक्षरांकन ऊँचाइयाँ √2 के क्रमिक अनुपात (2.5, 3.5, 5, 7, 10, 14, 20 मिमी) में होती हैं।"
+      },
+      "english": {
+        "question_text": "The standard lettering heights recommended by BIS SP: 46-2003 (2.5, 3.5, 5, 7, 10, 14, 20 mm) follow a progressive ratio of:",
+        "options": [
+          "1.5",
+          "√2",
+          "2",
+          "√3"
+        ],
+        "solution_text": "Standard lettering heights recommended by BIS SP: 46-2003 progress in the ratio of √2 (approximately 1.414): 2.5, 3.5, 5, 7, 10, 14, and 20 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "BIS SP: 46-2003 के अनुसार लेटरिंग A और लेटरिंग B के लिए रेखा मोटाई (d) का अनुपात क्रमशः क्या होता है?",
+        "options": [
+          "लेटरिंग A: h/14, लेटरिंग B: h/10",
+          "लेटरिंग A: h/10, लेटरिंग B: h/14",
+          "लेटरिंग A: h/12, लेटरिंग B: h/8",
+          "लेटरिंग A: h/7, लेटरिंग B: h/5"
+        ],
+        "solution_text": "BIS SP: 46-2003 के अनुसार रेखा मोटाई (d) के दो मानक अनुपात हैं: लेटरिंग A में d = h/14 तथा लेटरिंग B में d = h/10।"
+      },
+      "english": {
+        "question_text": "What are the line thickness (d) ratios for Lettering A and Lettering B respectively as per BIS SP: 46-2003?",
+        "options": [
+          "Lettering A: h/14, Lettering B: h/10",
+          "Lettering A: h/10, Lettering B: h/14",
+          "Lettering A: h/12, Lettering B: h/8",
+          "Lettering A: h/7, Lettering B: h/5"
+        ],
+        "solution_text": "As per BIS SP: 46-2003, there are two standard ratios for line thickness 'd': in Lettering A, d = h/14; and in Lettering B, d = h/10."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "BIS के अनुसार सिंगल-स्ट्रोक तिरछे (inclined) अक्षरांकन में अक्षर क्षैतिज के साथ कितने कोण पर झुके होते हैं?",
+        "options": [
+          "45°",
+          "60°",
+          "80°",
+          "75°"
+        ],
+        "solution_text": "अभ्यास 1.3.12 के चित्र 6 के अनुसार सिंगल-स्ट्रोक तिरछे अक्षर और अंक क्षैतिज से 75° के कोण पर झुके होते हैं।"
+      },
+      "english": {
+        "question_text": "In single-stroke inclined (italic) lettering as per BIS, at what angle are the letters inclined to the horizontal?",
+        "options": [
+          "45°",
+          "60°",
+          "80°",
+          "75°"
+        ],
+        "solution_text": "As shown in Fig 6 of Exercise 1.3.12, single-stroke inclined capital letters and numerals are inclined at 75° to the horizontal (15° from the vertical)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "BIS SP: 46-2003 (लेटरिंग B, d = h/10) के अनुसार बड़े अक्षर 'W' की चौड़ाई स्ट्रोक मोटाई 'd' के रूप में कितनी होती है?",
+        "options": [
+          "6d",
+          "7d",
+          "9d",
+          "12d"
+        ],
+        "solution_text": "लेटरिंग B (d = h/10) में बड़े अक्षर 'W' की चौड़ाई 9d होती है (जबकि लेटरिंग A में यह 12d होती है)।"
+      },
+      "english": {
+        "question_text": "According to BIS SP: 46-2003 (Lettering B, d = h/10), what is the width of the capital letter 'W' in terms of stroke thickness 'd'?",
+        "options": [
+          "6d",
+          "7d",
+          "9d",
+          "12d"
+        ],
+        "solution_text": "In BIS SP: 46-2003 (Lettering B, d = h/10), 'I' = 1d, 'J' = 4d, C/E/F/L = 5d, most letters = 6d, A/M/Q/V/X/Y = 7d, and 'W' = 9d (whereas in Lettering A, W = 12d)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "सिंगल-स्ट्रोक ऊर्ध्वाधर/तिरछे अक्षरांकन के 7-इकाई ग्रिड में अक्षर 'M' और 'W' का ऊँचाई-से-चौड़ाई अनुपात क्या होता है?",
+        "options": [
+          "7 : 5",
+          "7 : 6",
+          "7 : 4",
+          "7 : 3"
+        ],
+        "solution_text": "सिंगल-स्ट्रोक अक्षरांकन ग्रिड (चित्र 7 व 8) में अधिकांश अक्षर 7:5 अनुपात में होते हैं, जबकि M और W का अनुपात 7:6 होता है।"
+      },
+      "english": {
+        "question_text": "In the 7-unit height grid for single-stroke vertical/inclined lettering, what is the height-to-width ratio for letters 'M' and 'W'?",
+        "options": [
+          "7 : 5",
+          "7 : 6",
+          "7 : 4",
+          "7 : 3"
+        ],
+        "solution_text": "In the single-stroke lettering grid (Figs 7 & 8), most letters have a 7:5 ratio, I and 1 are 7:1, J is 7:3, L and 0 are 7:4, and M and W are 7:6."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "व्यावसायिक और इंजीनियरिंग ड्रॉइंग के उद्देश्यों के लिए किस अक्षरांकन शैली को अत्यधिक अपठनीय (too illegible) माना जाता है?",
+        "options": [
+          "टेक्स्ट (ओल्ड इंग्लिश / जर्मन टेक्स्ट)",
+          "गॉथिक",
+          "इटैलिक",
+          "सिंगल-स्ट्रोक वर्टिकल"
+        ],
+        "solution_text": "टेक्स्ट शैली (ओल्ड इंग्लिश, जर्मन टेक्स्ट) अत्यधिक सजावटी होने के कारण व्यावसायिक इंजीनियरिंग ड्रॉइंग के लिए अपठनीय मानी जाती है।"
+      },
+      "english": {
+        "question_text": "Which lettering style is considered too illegible for commercial engineering drawing purposes?",
+        "options": [
+          "Text (Old English / German text)",
+          "Gothic",
+          "Italic",
+          "Single-stroke vertical"
+        ],
+        "solution_text": "Text lettering (Old English, German text, etc.) is too ornamental and illegible for commercial and technical drawing purposes."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "विमांकन (dimensioning) में उपयोग होने वाले बंद और भरे हुए तीर के सिरे (arrowhead) की लंबाई और चौड़ाई का मानक अनुपात क्या होता है?",
+        "options": [
+          "1 : 1",
+          "2 : 1",
+          "3 : 1",
+          "5 : 1"
+        ],
+        "solution_text": "अभ्यास 1.4.13 के चित्र 1 के अनुसार मानक एरोहेड की लंबाई उसकी चौड़ाई की 3 गुनी (3W : 1W अर्थात् 3 : 1 अनुपात) होती है।"
+      },
+      "english": {
+        "question_text": "What is the standard length-to-width ratio of a closed and filled arrowhead used in dimensioning?",
+        "options": [
+          "1 : 1",
+          "2 : 1",
+          "3 : 1",
+          "5 : 1"
+        ],
+        "solution_text": "As shown in Fig 1 of Exercise 1.4.13, the length of a standard arrowhead is 3 times its width (3W : 1W, i.e., 3 : 1 ratio)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विमा रेखाओं पर एरोहेड (arrowheads) बनाने के लिए अनुमत अंतर्विष्ट कोण (included angle) की सीमा क्या है?",
+        "options": [
+          "5° से 15°",
+          "15° से 90°",
+          "90° से 120°",
+          "10° से 30°"
+        ],
+        "solution_text": "BIS (IS:11669-1986) के अनुसार एरोहेड 15° से 90° के बीच किसी भी उपयुक्त कोण पर बनाए जा सकते हैं।"
+      },
+      "english": {
+        "question_text": "What is the permissible included angle range for drawing arrowheads on dimension lines?",
+        "options": [
+          "5° to 15°",
+          "15° to 90°",
+          "90° to 120°",
+          "10° to 30°"
+        ],
+        "solution_text": "Arrowheads are drawn as short lines forming barbs at any convenient included angle between 15° and 90° (as per BIS / IS:11669-1986)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "जब विमा रेखा के सिरों पर तिर्यक स्ट्रोक (oblique strokes) का उपयोग किया जाता है, तो वे किस कोण पर खींचे जाते हैं?",
+        "options": [
+          "45°",
+          "30°",
+          "60°",
+          "75°"
+        ],
+        "solution_text": "विमा रेखा के सिरों पर तिर्यक स्ट्रोक (oblique strokes) 45° पर झुकी हुई छोटी रेखाओं के रूप में खींचे जाते हैं।"
+      },
+      "english": {
+        "question_text": "At what angle are oblique strokes drawn when used as dimension line terminations?",
+        "options": [
+          "45°",
+          "30°",
+          "60°",
+          "75°"
+        ],
+        "solution_text": "When space is small or oblique terminations are used, oblique strokes are drawn as short lines inclined at 45° (or a dot of approx. Ø3 mm)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कौन-सी पतली सतत रेखा किसी नोट या विमा को उस विशेष आकृति (feature) से जोड़ती है जिस पर वह लागू होती है?",
+        "options": [
+          "एक्सटेंशन लाइन",
+          "सेंटर लाइन",
+          "कटिंग प्लेन लाइन",
+          "लीडर लाइन (Leader line)"
+        ],
+        "solution_text": "लीडर लाइन एक पतली सतत रेखा है जो किसी नोट या विमा को संबंधित भाग या आकृति से जोड़ती है।"
+      },
+      "english": {
+        "question_text": "Which thin continuous line connects a note or dimensional specification to the feature to which it applies?",
+        "options": [
+          "Extension line",
+          "Centre line",
+          "Cutting plane line",
+          "Leader line"
+        ],
+        "solution_text": "A leader line is a thin continuous line that connects a note or dimension (such as '4 × Ø3 RELIEF HOLES') with the specific feature to which it applies."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किस प्रकार की विमा किसी घटक के कार्य करने के लिए आवश्यक होती है और सामान्यतः सीमाओं (limits) के साथ दर्शाई जाती है?",
+        "options": [
+          "गैर-कार्यात्मक विमा (NF)",
+          "कार्यात्मक विमा (Functional dimension - F)",
+          "सहायक विमा (AUX)",
+          "संदर्भ विमा (REF)"
+        ],
+        "solution_text": "कार्यात्मक विमा (Functional dimension - F) किसी पुर्जे के सुचारु कार्य के लिए अनिवार्य होती है और इसे प्रायः टॉलरेंस सीमाओं के साथ दर्शाया जाता है।"
+      },
+      "english": {
+        "question_text": "Which type of dimension is essential to the function of a component or space and is generally shown with limits?",
+        "options": [
+          "Non-functional dimension (NF)",
+          "Functional dimension (F)",
+          "Auxiliary dimension (AUX)",
+          "Reference dimension (REF)"
+        ],
+        "solution_text": "A Functional dimension (F) is essential to the functioning of the component or space and is generally specified with tolerance limits."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "कौन-सी विमा ड्रॉइंग पर केवल जानकारी के लिए दी जाती है और इसका उपयोग उत्पादन या निरीक्षण में नहीं किया जाता?",
+        "options": [
+          "कार्यात्मक विमा (F)",
+          "गैर-कार्यात्मक विमा (NF)",
+          "सहायक या संदर्भ विमा (AUX/REF)",
+          "कुल विमा"
+        ],
+        "solution_text": "सहायक या संदर्भ विमा (AUX/REF) केवल जानकारी के लिए दी जाती है और इसका उपयोग उत्पादन या निरीक्षण (inspection) में नहीं होता है।"
+      },
+      "english": {
+        "question_text": "Which dimension is given on a drawing for information only and is NOT used for production or inspection?",
+        "options": [
+          "Functional dimension (F)",
+          "Non-functional dimension (NF)",
+          "Auxiliary or Reference dimension (AUX/REF)",
+          "Overall dimension"
+        ],
+        "solution_text": "An Auxiliary or Reference dimension (AUX/REF) is derived from other values on the drawing, provided for information only, and not used in production or inspection."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "विमांकन की किस प्रणाली में विमा के मान बिना टूटी विमा रेखा के समानांतर रखे जाते हैं ताकि उन्हें ड्रॉइंग के नीचे और दाईं ओर से पढ़ा जा सके?",
+        "options": [
+          "संरेखित प्रणाली (Aligned system)",
+          "एकदिशीय प्रणाली (Unidirectional system)",
+          "चेन प्रणाली",
+          "निर्देशांक प्रणाली"
+        ],
+        "solution_text": "संरेखित प्रणाली (Aligned system) में विमा के मान बिना टूटी विमा रेखा के समानांतर व ऊपर लिखे जाते हैं ताकि उन्हें नीचे और दाईं ओर से पढ़ा जा सके।"
+      },
+      "english": {
+        "question_text": "In which system of dimensioning are dimensional values placed parallel to unbroken dimension lines so that they can be read from the bottom and right-hand side of the drawing?",
+        "options": [
+          "Aligned system",
+          "Unidirectional system",
+          "Chain system",
+          "Coordinate system"
+        ],
+        "solution_text": "In the Aligned system of dimensioning, dimensional values are placed parallel to, above, and clear of unbroken dimension lines so they can be read from the bottom and right-hand side."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विमांकन की किस प्रणाली में सभी विमा मान ड्रॉइंग शीट के नीचे से पढ़े जाते हैं और गैर-क्षैतिज विमा रेखाएँ मध्य में टूटी (विभाजित) होती हैं?",
+        "options": [
+          "संरेखित प्रणाली (Aligned system)",
+          "एकदिशीय प्रणाली (Unidirectional system)",
+          "समानांतर प्रणाली",
+          "अध्यारोपित प्रणाली"
+        ],
+        "solution_text": "एकदिशीय प्रणाली (Unidirectional system) में सभी विमा मान शीट के नीचे से पढ़े जाते हैं और गैर-क्षैतिज विमा रेखाएँ मध्य में टूटी होती हैं।"
+      },
+      "english": {
+        "question_text": "In which system of dimensioning are all dimensional values oriented to be read from the bottom of the drawing sheet, with non-horizontal dimension lines broken near the middle?",
+        "options": [
+          "Aligned system",
+          "Unidirectional system",
+          "Parallel system",
+          "Superimposed system"
+        ],
+        "solution_text": "In the Unidirectional system of dimensioning, all dimensional values are read from the bottom of the drawing sheet, and non-horizontal dimension lines are interrupted near the middle to insert the value."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "पाठ्यपुस्तक के अनुसार विमा रेखा के सिरों (dimension line terminations) के लिए कौन-सा भारतीय मानक लागू होता है?",
+        "options": [
+          "IS:1444-1989",
+          "IS:10811-1983",
+          "IS:1360-1989",
+          "IS:11669-1986"
+        ],
+        "solution_text": "अभ्यास 1.4.14 के नोट के अनुसार विमा रेखा के सिरों (terminations) को IS:11669-1986 के अनुसार बनाया जाता है।"
+      },
+      "english": {
+        "question_text": "Which Indian Standard governs dimension line terminations (arrowheads/oblique strokes) as noted in the textbook?",
+        "options": [
+          "IS:1444-1989",
+          "IS:10811-1983",
+          "IS:1360-1989",
+          "IS:11669-1986"
+        ],
+        "solution_text": "As noted in Exercise 1.4.14 (page 45), dimension line terminations are drawn as per IS:11669-1986."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग में मानक अभ्यास के अनुसार किस प्रकार की रेखाओं पर विमांकन करने से बचना चाहिए?",
+        "options": [
+          "छिपी हुई रेखाएँ (Hidden lines)",
+          "दृश्य बाहरी रेखाएँ",
+          "एक्सटेंशन रेखाएँ",
+          "केंद्र रेखाएँ"
+        ],
+        "solution_text": "अभ्यास 1.4.13 (चित्र 2) के अनुसार छिपी हुई रेखाओं (hidden lines) पर सीधे विमांकन करने से बचना चाहिए।"
+      },
+      "english": {
+        "question_text": "As a standard practice in engineering drawing, dimensioning to which type of lines should be avoided?",
+        "options": [
+          "Hidden lines",
+          "Visible outlines",
+          "Extension lines",
+          "Centre lines"
+        ],
+        "solution_text": "As stated in Exercise 1.4.13 (Fig 2), dimensioning directly to hidden lines should be avoided."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "मुद्रित ड्रॉइंग शीटों को मोड़ने (folding) की मानक विधि किस BIS मानक द्वारा अनुशंसित है?",
+        "options": [
+          "IS:1444-1989",
+          "IS:1360-1989",
+          "BIS SP: 46-2003",
+          "BS 308:1972"
+        ],
+        "solution_text": "अभ्यास 1.1.03 के अनुसार मुद्रित ड्रॉइंग शीटों को सुरक्षित रखने हेतु मोड़ने की विधि BIS SP: 46-2003 द्वारा अनुशंसित है।"
+      },
+      "english": {
+        "question_text": "Which BIS standard recommends the standard method of folding printed drawing sheets?",
+        "options": [
+          "IS:1444-1989",
+          "IS:1360-1989",
+          "BIS SP: 46-2003",
+          "BS 308:1972"
+        ],
+        "solution_text": "As per Exercise 1.1.03, the method of folding printed drawing sheets for storage in drawing cabinets is recommended by BIS SP: 46-2003."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ड्रॉइंग या ट्रेसिंग पेपर लगाने से पहले ड्रॉइंग बोर्ड पर बैकिंग पेपर (backing paper) क्यों रखा जाता है (संदर्भ: IS:10711)?",
+        "options": [
+          "एकसमान रेखाएँ (uniform lines) प्राप्त करने के लिए",
+          "शीट का आकार बढ़ाने के लिए",
+          "पेंसिल टूटने से बचाने के लिए",
+          "ड्रॉइंग पिन से बचने के लिए"
+        ],
+        "solution_text": "ड्रॉइंग या ट्रेसिंग पेपर लगाने से पहले ड्रॉइंग बोर्ड पर बैकिंग पेपर रखने से सतह समतल रहती है और एकसमान रेखाएँ प्राप्त होती हैं (संदर्भ: IS:10711)।"
+      },
+      "english": {
+        "question_text": "Why is backing paper placed on the drawing board before fixing drawing or tracing paper (Ref: IS:10711)?",
+        "options": [
+          "To get uniform lines",
+          "To increase sheet size",
+          "To prevent pencil breakage",
+          "To avoid using drawing pins"
+        ],
+        "solution_text": "Placing backing paper on the drawing board before fixing drawing or tracing paper cushions the surface and helps obtain uniform lines (Ref: IS:10711)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ड्राफ्टिंग मशीन के प्रोट्रैक्टर हेड पर समकोण पर लगे बेवेल्ड स्केल किन अनुपातों में अंशांकित (graduated) होते हैं?",
+        "options": [
+          "1:5 और 1:10",
+          "1:1 और 1:2",
+          "2:1 और 5:1",
+          "1:10 और 1:20"
+        ],
+        "solution_text": "ड्राफ्टिंग मशीन के स्केल दोनों तरफ से बेवेल्ड होते हैं तथा 1:1 और 1:2 अनुपात में अंशांकित होते हैं, जिन्हें डवटेल स्लाइड फिटिंग से पलटा जा सकता है।"
+      },
+      "english": {
+        "question_text": "On a drafting machine, the bevelled scales mounted at right angles on the protractor head are graduated to which ratios?",
+        "options": [
+          "1:5 and 1:10",
+          "1:1 and 1:2",
+          "2:1 and 5:1",
+          "1:10 and 1:20"
+        ],
+        "solution_text": "The drafting machine scales are bevelled on both sides, graduated to 1:1 and 1:2, and can be reversed with the help of a dovetail slide fitting."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "बो पेंसिल और बो पेन कम्पास का उपयोग सामान्यतः लगभग कितनी त्रिज्या के वृत्त खींचने के लिए किया जाता है?",
+        "options": [
+          "100 मिमी",
+          "75 मिमी",
+          "50 मिमी",
+          "25 मिमी"
+        ],
+        "solution_text": "बो पेंसिल और बो पेन कम्पास का उपयोग लगभग 25 मिमी त्रिज्या के छोटे वृत्त खींचने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Bow pencil and bow pen compasses are generally used for drawing circles of approximately what radius?",
+        "options": [
+          "100 mm",
+          "75 mm",
+          "50 mm",
+          "25 mm"
+        ],
+        "solution_text": "Bow pencil and bow pen compasses are designed for drawing small circles of approximately 25 mm radius, while a bow divider marks or divides smaller spaces."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "विमाओं को स्थानांतरित करने और रेखाओं को कई बराबर भागों में विभाजित करने के लिए मुख्य रूप से किस उपकरण का उपयोग किया जाता है?",
+        "options": [
+          "बड़ा डिवाइडर (Large divider)",
+          "फ्रेंच कर्व",
+          "प्रोट्रैक्टर",
+          "लेंथनिंग बार"
+        ],
+        "solution_text": "बड़े डिवाइडर (एडजस्टेबल जॉइंट वाले) का उपयोग विमाओं को स्थानांतरित करने तथा रेखाओं को कई बराबर भागों में बाँटने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which drawing instrument is primarily used to transfer dimensions and divide lines into several equal parts?",
+        "options": [
+          "Large divider",
+          "French curve",
+          "Protractor",
+          "Lengthening bar"
+        ],
+        "solution_text": "A large divider (preferably with adjustable joints rather than plain legs) is used to transfer dimensions and divide straight or curved lines into several equal parts."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "BIS SP: 46-2003 द्वारा अनुशंसित छोटे अक्षरों (बिना टेल या स्टेम वाले lowercase letters) की मानक ऊँचाइयाँ (मिमी में) क्या हैं?",
+        "options": [
+          "1, 2, 3, 4, 5, 6 मिमी",
+          "2, 4, 6, 8, 10, 12 मिमी",
+          "2.5, 3.5, 5, 7, 10 और 14 मिमी",
+          "5, 10, 15, 20, 25, 30 मिमी"
+        ],
+        "solution_text": "BIS SP: 46-2003 के अनुसार बिना टेल या स्टेम वाले छोटे अक्षरों की मानक ऊँचाइयाँ 2.5, 3.5, 5, 7, 10 और 14 मिमी होती हैं।"
+      },
+      "english": {
+        "question_text": "What are the standard heights (in mm) of lowercase letters (without tail or stem) recommended by BIS SP: 46-2003?",
+        "options": [
+          "1, 2, 3, 4, 5, 6 mm",
+          "2, 4, 6, 8, 10, 12 mm",
+          "2.5, 3.5, 5, 7, 10, and 14 mm",
+          "5, 10, 15, 20, 25, 30 mm"
+        ],
+        "solution_text": "As per BIS SP: 46-2003, standard uppercase heights are 2.5, 3.5, 5, 7, 10, 14, and 20 mm, while lowercase letter heights (without tail or stem) are 2.5, 3.5, 5, 7, 10, and 14 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "समानांतर चतुर्भुज (Parallelogram / Rhomboid) के विकर्णों के बारे में कौन-सा गुण सत्य है?",
+        "options": [
+          "विकर्ण बराबर और लंबवत होते हैं",
+          "विकर्ण बराबर नहीं होते, लेकिन एक-दूसरे को समद्विभाजित करते हैं",
+          "विकर्ण बराबर होते हैं और समद्विभाजित नहीं करते",
+          "विकर्ण कभी प्रतिच्छेद नहीं करते"
+        ],
+        "solution_text": "समानांतर चतुर्भुज में सम्मुख भुजाएँ बराबर व समानांतर होती हैं, सम्मुख कोण बराबर होते हैं, और विकर्ण लंबाई में बराबर नहीं होते किंतु एक-दूसरे को समद्विभाजित करते हैं।"
+      },
+      "english": {
+        "question_text": "Which property is true regarding the diagonals of a parallelogram (rhomboid)?",
+        "options": [
+          "Diagonals are equal and perpendicular",
+          "Diagonals are not equal, but bisect each other",
+          "Diagonals are equal and do not bisect each other",
+          "Diagonals never intersect"
+        ],
+        "solution_text": "In a parallelogram (rhomboid), opposite sides are equal and parallel, opposite angles are equal, and the diagonals are not equal in length but bisect each other."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी वृत्त का वह भाग या क्षेत्रफल जो एक चाप (arc) और एक जीवा (chord) से घिरा होता है, क्या कहलाता है?",
+        "options": [
+          "त्रिज्यखंड (Sector)",
+          "चतुर्थांश (Quadrant)",
+          "स्पर्श रेखा (Tangent)",
+          "वृत्तखंड (Segment)"
+        ],
+        "solution_text": "एक चाप और जीवा से घिरे वृत्त के क्षेत्रफल को वृत्तखंड (Segment) कहते हैं, जबकि दो त्रिज्याओं और चाप से घिरा भाग त्रिज्यखंड (Sector) कहलाता है।"
+      },
+      "english": {
+        "question_text": "What is the part of a circle or area bounded by an arc and a chord called?",
+        "options": [
+          "Sector",
+          "Quadrant",
+          "Tangent",
+          "Segment"
+        ],
+        "solution_text": "A segment is the part of a circle bounded by an arc and its chord, whereas a sector is bounded by two radii and an arc."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "वृत्त का वह भाग जो एक-दूसरे के साथ 90° का कोण बनाने वाली दो त्रिज्याओं से घिरा होता है, क्या कहलाता है?",
+        "options": [
+          "चतुर्थांश (Quadrant)",
+          "अर्धवृत्त (Semi-circle)",
+          "जीवा (Chord)",
+          "वृत्तखंड (Segment)"
+        ],
+        "solution_text": "दो त्रिज्याओं के बीच 90° के कोण से बना वृत्त का एक-चौथाई भाग चतुर्थांश (Quadrant) कहलाता है।"
+      },
+      "english": {
+        "question_text": "What is the part of a circle enclosed by two radii making an angle of 90° with each other called?",
+        "options": [
+          "Quadrant",
+          "Semi-circle",
+          "Chord",
+          "Segment"
+        ],
+        "solution_text": "A quadrant is one-fourth of a circle formed by two radii meeting at a 90° right angle."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पिरामिड में आधार के केंद्र को शीर्ष (apex) से मिलाने वाली काल्पनिक सीधी रेखा को क्या कहा जाता है?",
+        "options": [
+          "तिरछा किनारा (Slant edge)",
+          "कर्ण (Hypotenuse)",
+          "अक्ष (Axis)",
+          "जीवा (Chord)"
+        ],
+        "solution_text": "पिरामिड के आधार के केंद्र को शीर्ष (apex) से मिलाने वाली काल्पनिक रेखा को अक्ष (Axis) कहा जाता है।"
+      },
+      "english": {
+        "question_text": "In a pyramid, what is the imaginary straight line joining the centre of the base to the apex called?",
+        "options": [
+          "Slant edge",
+          "Hypotenuse",
+          "Axis",
+          "Chord"
+        ],
+        "solution_text": "In a pyramid, the imaginary line joining the centre of the base to the apex (where all slant triangular faces meet) is called the Axis."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "सोलर PV सिस्टम में ओवरलोड होने पर चार्ज कंट्रोलर परिपथ में क्या होता है?",
+        "options": [
+          "बैटरी वोल्टेज दोगुना हो जाता है",
+          "सोलर पैनल बंद हो जाता है",
+          "लोड स्विच OFF हो जाता है जिससे लोड बैटरी सप्लाई से कट जाता है",
+          "इन्वर्टर DC आउटपुट देने लगता है"
+        ],
+        "solution_text": "चार्ज कंट्रोलर बैटरी चार्ज करता है, फुल चार्ज का संकेत देता है तथा ओवरलोड की स्थिति में लोड स्विच को OFF करके लोड को बैटरी सप्लाई से काट देता है।"
+      },
+      "english": {
+        "question_text": "In a solar PV system, what happens when an overload occurs in a charge controller circuit?",
+        "options": [
+          "The battery voltage doubles",
+          "The solar panel disconnects from the sun",
+          "The load switch turns OFF, cutting off the load from the battery supply",
+          "The inverter switches to DC output"
+        ],
+        "solution_text": "A solar charge controller performs major functions: charging the battery, indicating full charge, and turning the load switch OFF during an overload to cut off the load from the battery supply."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "'ग्रिड-टाइड' (Grid-tied) सोलर PV सिस्टम का दूसरा सामान्य नाम क्या है?",
+        "options": [
+          "स्टैंड-अलोन सिस्टम",
+          "ऑन-ग्रिड या यूटिलिटी इंटरएक्टिव सिस्टम",
+          "डायरेक्ट-कपल्ड सिस्टम",
+          "ऑफ-ग्रिड सिस्टम"
+        ],
+        "solution_text": "ग्रिड-टाइड सिस्टम को ऑन-ग्रिड या यूटिलिटी इंटरएक्टिव सिस्टम भी कहा जाता है, जो विद्युत यूटिलिटी ग्रिड के साथ समानांतर रूप से जुड़कर कार्य करता है।"
+      },
+      "english": {
+        "question_text": "What is another common name for a 'Grid-tied' solar PV system?",
+        "options": [
+          "Stand-alone system",
+          "On-grid or utility interactive system",
+          "Direct-coupled system",
+          "Off-grid system"
+        ],
+        "solution_text": "Grid-tied systems are also called on-grid or utility interactive systems, designed to operate in parallel with and interconnected with the electric utility grid."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "LM339 आधारित 5-LED बैटरी लेवल इंडिकेटर परिपथ में प्रत्येक क्रमिक LED चरण बैटरी के लगभग कितने प्रतिशत चार्ज को दर्शाता है?",
+        "options": [
+          "25%",
+          "10%",
+          "20%",
+          "50%"
+        ],
+        "solution_text": "बैटरी लेवल इंडिकेटर में 5 LED (0%, 25%, 50%, 75%, 100%) होती हैं जो वोल्टेज बढ़ने पर क्रमशः जलती हैं; प्रत्येक चरण लगभग 25% चार्ज दर्शाता है।"
+      },
+      "english": {
+        "question_text": "In the 5-LED battery level indicator circuit (using LM339), approximately what percentage of battery charge does each progressive LED step represent?",
+        "options": [
+          "25%",
+          "10%",
+          "20%",
+          "50%"
+        ],
+        "solution_text": "The battery level indicator offers 5 LEDs (0%, 25%, 50%, 75%, 100%) that light up progressively as voltage increases; each LED step represents approximately a 25% charge on the battery."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "माइक्रोकंट्रोलर आधारित प्योर साइन वेव इन्वर्टर परिपथ में वोल्टेज रेगुलेटर और PWM सेक्शन के लिए क्रमशः कौन-सी IC उपयोग की जाती हैं?",
+        "options": [
+          "IC 555 और LM 741",
+          "LM 7805 और CD 4017",
+          "LM 339 और NE 555",
+          "LM 317 और CA 3524"
+        ],
+        "solution_text": "माइक्रोकंट्रोलर आधारित इन्वर्टर आरेख (चित्र 10) में वोल्टेज रेगुलेशन के लिए IC1 LM317 और PWM सेक्शन में U1 CA3524 का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "In a microcontroller-based pure sine wave inverter circuit, which IC is used as the adjustable voltage regulator and which IC is used in the PWM section?",
+        "options": [
+          "IC 555 and LM 741",
+          "LM 7805 and CD 4017",
+          "LM 339 and NE 555",
+          "LM 317 and CA 3524"
+        ],
+        "solution_text": "In the microcontroller-based inverter diagram (Exercise 1.6.16, Fig 10), IC1 LM317 is used as the voltage regulator and U1 CA3524 is used as the PWM IC."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पीसी के स्विचिंग मोड पावर सप्लाई (SMPS) में रेक्टिफाइड DC वोल्टेज को स्टेप-डाउन ट्रांसफॉर्मर में भेजने से पहले लगभग कितनी उच्च आवृत्ति पर स्विच किया जाता है?",
+        "options": [
+          "50 Hz",
+          "1 kHz",
+          "20 kHz",
+          "500 Hz"
+        ],
+        "solution_text": "SMPS (चित्र 11) में AC इनपुट को DC में बदलकर लगभग 20 kHz की उच्च आवृत्ति पर स्विच किया जाता है और फिर हाई-फ्रीक्वेंसी स्टेप-डाउन ट्रांसफॉर्मर को दिया जाता है।"
+      },
+      "english": {
+        "question_text": "In a PC Switching Mode Power Supply (SMPS), at approximately what high frequency is the rectified DC voltage switched before entering the step-down transformer?",
+        "options": [
+          "50 Hz",
+          "1 kHz",
+          "20 kHz",
+          "500 Hz"
+        ],
+        "solution_text": "In an SMPS (Fig 11, Exercise 1.6.16), the AC line input is rectified to DC and switched at a high frequency of nearly 20 kHz before being fed to the high-frequency step-down transformer."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "फोटोवोल्टाइक (PV) या सोलर सेल सूर्य के प्रकाश को सीधे विद्युत में परिवर्तित करने के लिए किस भौतिक प्रभाव का उपयोग करते हैं?",
+        "options": [
+          "थर्मोइलेक्ट्रिक प्रभाव",
+          "प्रकाश-विद्युत प्रभाव (Photoelectric effect)",
+          "पीजोइलेक्ट्रिक प्रभाव",
+          "हॉल प्रभाव"
+        ],
+        "solution_text": "फोटोवोल्टाइक (PV) सेल सूर्य के प्रकाश को सीधे विद्युत ऊर्जा में बदलने के लिए प्रकाश-विद्युत प्रभाव (Photoelectric effect) का उपयोग करते हैं।"
+      },
+      "english": {
+        "question_text": "Which physical phenomenon do photovoltaic (PV) solar cells use to convert sunlight directly into electricity?",
+        "options": [
+          "Thermoelectric effect",
+          "Photoelectric effect",
+          "Piezoelectric effect",
+          "Hall effect"
+        ],
+        "solution_text": "Photovoltaic (PV) cells take advantage of the photoelectric effect to convert sunlight directly into electrical energy."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "PV या सोलर मॉड्यूल सामान्यतः किन तीन मानक सेल आकारों में निर्मित किए जाते हैं?",
+        "options": [
+          "36-सेल, 60-सेल और 72-सेल",
+          "12-सेल, 24-सेल और 48-सेल",
+          "20-सेल, 40-सेल और 80-सेल",
+          "10-सेल, 50-सेल और 100-सेल"
+        ],
+        "solution_text": "अभ्यास 1.7.17 (पृष्ठ 62) के अनुसार सोलर मॉड्यूल मानक आकारों जैसे 36-सेल, 60-सेल और 72-सेल मॉड्यूल में बनाए जाते हैं।"
+      },
+      "english": {
+        "question_text": "What are the three standard cell counts in which PV solar modules are commonly manufactured?",
+        "options": [
+          "36-cell, 60-cell, and 72-cell",
+          "12-cell, 24-cell, and 48-cell",
+          "20-cell, 40-cell, and 80-cell",
+          "10-cell, 50-cell, and 100-cell"
+        ],
+        "solution_text": "As stated in Exercise 1.7.17 (page 62), PV or solar modules are manufactured in standard sizes such as 36-cell, 60-cell, and 72-cell modules."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "सोलर PV प्लांट के सिंगल लाइन डायग्राम (SLD) और वायरिंग लेआउट में AJB का पूर्ण रूप क्या है?",
+        "options": [
+          "ऑटोमैटिक जंक्शन ब्रेकर",
+          "ऑल्टरनेटिंग जॉइंट बॉक्स",
+          "एरे जंक्शन बॉक्स (Array Junction Box)",
+          "ऑक्सिलरी जंक्शन बस"
+        ],
+        "solution_text": "AJB का पूर्ण रूप एरे जंक्शन बॉक्स (Array Junction Box / कॉम्बाइनर बॉक्स) है, जिसमें फ्यूज, DC MCB और सर्ज प्रोटेक्टिंग डिवाइस (SPD) लगे होते हैं।"
+      },
+      "english": {
+        "question_text": "What does AJB stand for in a solar PV plant Single Line Diagram (SLD) and wiring layout?",
+        "options": [
+          "Automatic Junction Breaker",
+          "Alternating Joint Box",
+          "Array Junction Box",
+          "Auxiliary Junction Bus"
+        ],
+        "solution_text": "AJB stands for Array Junction Box (Combiner Box), which combines DC strings from solar panels and houses fuses, DC MCB, and a Surge Protecting Device (SPD)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "मानक सोलर PV (SPV) सिस्टम की शटडाउन प्रक्रिया के अनुसार स्विचों को बंद करने का सही क्रम क्या है?",
+        "options": [
+          "1. DC इनपुट स्विच → 2. AC इनपुट स्विच → 3. सोलर सप्लाई मेन स्विच",
+          "1. सोलर सप्लाई मेन स्विच → 2. AC इनपुट स्विच → 3. DC इनपुट स्विच",
+          "1. AC इनपुट स्विच → 2. DC इनपुट स्विच → 3. सोलर सप्लाई मेन स्विच",
+          "1. DC इनपुट स्विच → 2. सोलर सप्लाई मेन स्विच → 3. AC इनपुट स्विच"
+        ],
+        "solution_text": "अभ्यास 1.7.17 के मानक SPV शटडाउन क्रम के अनुसार स्विचों को (1) सोलर सप्लाई मेन स्विच → (2) AC इनपुट स्विच → (3) DC इनपुट स्विच के क्रम में बंद किया जाता है।"
+      },
+      "english": {
+        "question_text": "In a standard Solar PV (SPV) system shutdown procedure, what is the correct numbered sequence to turn OFF the switches?",
+        "options": [
+          "1. DC Input Switch → 2. AC Input Switch → 3. Solar Supply Main Switch",
+          "1. Solar Supply Main Switch → 2. AC Input Switch → 3. DC Input Switch",
+          "1. AC Input Switch → 2. DC Input Switch → 3. Solar Supply Main Switch",
+          "1. DC Input Switch → 2. Solar Supply Main Switch → 3. AC Input Switch"
+        ],
+        "solution_text": "According to the standard SPV shutdown sequence in Exercise 1.7.17, the switches are turned off in this exact order: (1) Solar Supply Main Switch → (2) AC Input Switch → (3) DC Input Switch."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "औद्योगिक स्वच्छता के मूल तत्वों के ERAM मॉडल में तीन क्रमिक मुख्य चरण कौन-से हैं?",
+        "options": [
+          "नियोजन → निष्पादन → बिलिंग",
+          "डिज़ाइन → ड्राफ्टिंग → निरीक्षण",
+          "उत्पादन → पारेषण → वितरण",
+          "पूर्वानुमान व पहचान (Anticipation & Recognition) → मूल्यांकन (Evaluation) → नियंत्रण व पुष्टि (Control & Confirm)"
+        ],
+        "solution_text": "ERAM मॉडल (चित्र 25, पृष्ठ 71) के अनुसार औद्योगिक स्वच्छता के तीन क्रमिक चरण हैं: पूर्वानुमान व पहचान → मूल्यांकन → नियंत्रण व पुष्टि।"
+      },
+      "english": {
+        "question_text": "In the ERAM model of Fundamental Elements of Industrial Hygiene, what are the three sequential core stages?",
+        "options": [
+          "Planning → Execution → Billing",
+          "Design → Drafting → Inspection",
+          "Generation → Transmission → Distribution",
+          "Anticipation & Recognition → Evaluation → Control & Confirm"
+        ],
+        "solution_text": "In the ERAM model (Fig 25, page 71), the fundamental elements of industrial hygiene follow the sequence: Anticipation + Recognition (Hazard Assessment) → Evaluation (Exposure Risk Assessment) → Control + Confirm (Exposure Management & Re-evaluation)."
+      },
+      "option_images": null
+    }
+  ]
+}
