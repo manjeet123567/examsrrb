@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "RRB ALP Stage-II Basic Science & Engineering — Basic Electricity (Theory, One-Liners, Numericals & PYQs)",
+    "date": "2026-12-07",
+    "shift": "Chapter 03 Practice Set (Text-Only)",
+    "time": "120 Minutes",
+    "subject": "Basic Electricity (RRB ALP Stage-II)",
+    "total_questions": 100,
+    "total_time_minutes": 120,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "वर्ष 1600 में 'वर्सोरियम' (versorium) नामक कीलकित सुई वाला पहला इलेक्ट्रोस्कोप किसने आविष्कृत किया था?",
+        "options": [
+          "चार्ल्स-ऑगस्टिन डी कूलॉम",
+          "विलियम गिल्बर्ट",
+          "माइकल फैराडे",
+          "जॉर्ज साइमन ओम"
+        ],
+        "solution_text": "वर्ष 1600 में ब्रिटिश चिकित्सक विलियम गिल्बर्ट ने विद्युत आवेश की उपस्थिति का पता लगाने के लिए 'वर्सोरियम' नामक पहला इलेक्ट्रोस्कोप बनाया था।"
+      },
+      "english": {
+        "question_text": "Who invented the first electroscope with a pivoted needle called the 'versorium' in the year 1600?",
+        "options": [
+          "Charles-Augustin de Coulomb",
+          "William Gilbert",
+          "Michael Faraday",
+          "Georg Simon Ohm"
+        ],
+        "solution_text": "In 1600, British physician William Gilbert invented the first electroscope with a pivoted needle called the versorium to detect the presence of electric charge."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "प्रेरण द्वारा आवेशन (charging by induction) में, अनावेशित वस्तु को आवेशित करने वाली वस्तु की तुलना में अंततः किस प्रकार का आवेश प्राप्त होता है?",
+        "options": [
+          "समान प्रकार का आवेश",
+          "शून्य नेट आवेश",
+          "विपरीत प्रकार का आवेश",
+          "प्रत्यावर्ती आवेश"
+        ],
+        "solution_text": "प्रेरण द्वारा आवेशन में आवेशित वस्तु बिना स्पर्श किए उदासीन वस्तु को ध्रुवित करती है और अंततः उसे विपरीत प्रकार का आवेश प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "During charging by induction, what type of charge does the uncharged object ultimately acquire compared to the charging body?",
+        "options": [
+          "Same type of charge",
+          "Zero net charge",
+          "Opposite type of charge",
+          "Alternating charge"
+        ],
+        "solution_text": "In charging by induction, the charged object polarizes the neutral object without touching it, and the object being charged ultimately receives a charge opposite to that of the charging body."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "मुक्त आकाश की विद्युतशीलता (ε₀) का SI मात्रक में मान कितना होता है?",
+        "options": [
+          "8.85 × 10⁻¹² C² N⁻¹ m⁻²",
+          "9 × 10⁹ N m² C⁻²",
+          "1.6 × 10⁻¹⁹ C",
+          "6.62 × 10⁻³⁴ J s"
+        ],
+        "solution_text": "मुक्त आकाश की विद्युतशीलता ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻² (या F/m) होती है और इसका विमीय सूत्र [M⁻¹ L⁻³ T⁴ A²] है।"
+      },
+      "english": {
+        "question_text": "What is the value of permittivity of free space (ε₀) in SI units?",
+        "options": [
+          "8.85 × 10⁻¹² C² N⁻¹ m⁻²",
+          "9 × 10⁹ N m² C⁻²",
+          "1.6 × 10⁻¹⁹ C",
+          "6.62 × 10⁻³⁴ J s"
+        ],
+        "solution_text": "The permittivity of free space is ε₀ = 8.85 × 10⁻¹² C² N⁻¹ m⁻² (or F/m), with dimensional formula [M⁻¹ L⁻³ T⁴ A²]."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "पानी और धातु का परावैद्युतांक (सापेक्ष विद्युतशीलता, k) क्रमशः कितना होता है?",
+        "options": [
+          "पानी: 1, धातु: 0",
+          "पानी: 10, धातु: 100",
+          "पानी: 81, धातु: 1",
+          "पानी: 81, धातु: ∞ (अनंत)"
+        ],
+        "solution_text": "मुक्त आकाश के लिए εᵣ = 1, पानी के लिए k = 81 तथा धातु (metal) के लिए k = ∞ (अनंत) होता है।"
+      },
+      "english": {
+        "question_text": "What is the dielectric constant (relative permittivity, k) of pure water and of a metal respectively?",
+        "options": [
+          "Water: 1, Metal: 0",
+          "Water: 10, Metal: 100",
+          "Water: 81, Metal: 1",
+          "Water: 81, Metal: ∞ (Infinity)"
+        ],
+        "solution_text": "For free space εᵣ = 1, for any medium εᵣ > 1, for water k = 81, and for a metal k = ∞ (infinity)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी विद्युत द्विध्रुव के कारण उसकी निरक्षीय रेखा (equatorial line) के किसी भी बिंदु पर विद्युत विभव कितना होता है?",
+        "options": [
+          "KP/r²",
+          "शून्य (Zero)",
+          "Kq/r",
+          "अनंत"
+        ],
+        "solution_text": "विद्युत द्विध्रुव की अक्षीय रेखा पर विभव V = KP/r² होता है, जबकि निरक्षीय रेखा (θ = 90°) पर विद्युत विभव शून्य (0) होता है।"
+      },
+      "english": {
+        "question_text": "What is the electric potential due to an electric dipole at any point on its equatorial line?",
+        "options": [
+          "KP/r²",
+          "Zero",
+          "Kq/r",
+          "Infinite"
+        ],
+        "solution_text": "For an electric dipole, the potential on the axial line is V = KP/r², whereas on the equatorial line (θ = 90°, cos 90° = 0), V = 0."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी समविभव पृष्ठ (equipotential surface) पर एक परीक्षण आवेश को एक बिंदु से दूसरे बिंदु तक ले जाने में किया गया कार्य कितना होता है?",
+        "options": [
+          "शून्य (Zero)",
+          "qV",
+          "½ CV²",
+          "अनंत"
+        ],
+        "solution_text": "समविभव पृष्ठ के प्रत्येक बिंदु पर विभव समान (V_A = V_B) होता है, इसलिए किया गया कार्य W = q(V_A − V_B) = 0 होता है।"
+      },
+      "english": {
+        "question_text": "What is the work done in moving a test charge from one point to another on an equipotential surface?",
+        "options": [
+          "Zero",
+          "qV",
+          "½ CV²",
+          "Infinite"
+        ],
+        "solution_text": "Since every point on an equipotential surface has the same potential (V_A = V_B), the work done W = q(V_A − V_B) = 0, regardless of the path."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक विलगित बिंदु आवेश और एक रेखीय आवेश के कारण समविभव पृष्ठ का आकार क्रमशः कैसा होता है?",
+        "options": [
+          "समतल और गोलाकार",
+          "बेलनाकार और समतल",
+          "गोलाकार और बेलनाकार",
+          "घनाकार और गोलाकार"
+        ],
+        "solution_text": "विलगित बिंदु आवेश का समविभव पृष्ठ गोलाकार, रेखीय आवेश का बेलनाकार तथा एकसमान विद्युत क्षेत्र का समविभव पृष्ठ समतल होता है।"
+      },
+      "english": {
+        "question_text": "What is the shape of the equipotential surface due to an isolated point charge and due to a line charge respectively?",
+        "options": [
+          "Planar and Spherical",
+          "Cylindrical and Planar",
+          "Spherical and Cylindrical",
+          "Cubic and Spherical"
+        ],
+        "solution_text": "An equipotential surface due to an isolated point charge is spherical, due to a line charge is cylindrical, and in a uniform electric field is planar."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "गॉस के नियम के अनुसार, केंद्र में कुल आवेश q को घेरे हुए किसी घन के एक फलक (face) से संबद्ध विद्युत फ्लक्स कितना होगा?",
+        "options": [
+          "q/ε₀",
+          "q/(6ε₀)",
+          "q/(4ε₀)",
+          "6q/ε₀"
+        ],
+        "solution_text": "गॉस के नियम से पूरे घन से गुजरने वाला कुल फ्लक्स q/ε₀ होता है। चूँकि घन में 6 सममित फलक होते हैं, अतः एक फलक से फ्लक्स q/(6ε₀) होगा।"
+      },
+      "english": {
+        "question_text": "According to Gauss's Law, what is the electric flux linked with one face of a cube enclosing a net charge q at its centre?",
+        "options": [
+          "q/ε₀",
+          "q/(6ε₀)",
+          "q/(4ε₀)",
+          "6q/ε₀"
+        ],
+        "solution_text": "By Gauss's law, total electric flux through the whole cube is q/ε₀. Since a cube has 6 symmetrical faces, the flux through one face is q/(6ε₀)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किस प्रसिद्ध प्रयोग ने सिद्ध किया कि विद्युत आवेश क्वांटीकृत होता है और सदैव e = 1.6 × 10⁻¹⁹ C का पूर्णांक गुणज होता है?",
+        "options": [
+          "ऑर्स्टेड का प्रयोग",
+          "फैराडे का कुंडली प्रयोग",
+          "रदरफोर्ड का स्वर्ण पन्नी प्रयोग",
+          "मिलिकन का तेल बूँद प्रयोग (Millikan's Oil Drop experiment)"
+        ],
+        "solution_text": "मिलिकन के तेल बूँद प्रयोग (Q = mg/E) ने सिद्ध किया कि किसी भी कण पर आवेश सदैव e (1.6 × 10⁻¹⁹ C) का पूर्णांक गुणज होता है।"
+      },
+      "english": {
+        "question_text": "Which famous experiment proved that electric charge is quantized and is always an integral multiple of e = 1.6 × 10⁻¹⁹ C?",
+        "options": [
+          "Oersted's experiment",
+          "Faraday's coil experiment",
+          "Rutherford's gold foil experiment",
+          "Millikan's Oil Drop experiment"
+        ],
+        "solution_text": "Millikan's Oil Drop experiment measured the charge on tiny oil droplets in an electric field (Q = mg/E) and proved that electric charge is quantized (Q = ±ne)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "बैटरी हटाने के बाद आवेशित संधारित्र की प्लेटों के बीच परावैद्युत (dielectric, k) डालने पर इसके आवेश (Q), वोल्टेज (V) और ऊर्जा (U) पर क्या प्रभाव पड़ता है?",
+        "options": [
+          "आवेश नियत रहता है, वोल्टेज घटता है, ऊर्जा घटती है",
+          "आवेश बढ़ता है, वोल्टेज नियत रहता है, ऊर्जा बढ़ती है",
+          "आवेश घटता है, वोल्टेज बढ़ता है, ऊर्जा नियत रहती है",
+          "तीनों नियत रहते हैं"
+        ],
+        "solution_text": "बैटरी अलग होने पर आवेश Q नियत रहता है, धारिता k गुना बढ़ती है, जबकि विभवांतर (V = V₀/k), विद्युत क्षेत्र (E₀/k) और संचित ऊर्जा (U₀/k) घट जाते हैं।"
+      },
+      "english": {
+        "question_text": "When a dielectric slab of constant k is inserted between the plates of a charged capacitor after disconnecting the battery, what happens to its Charge (Q), Voltage (V), and Energy (U)?",
+        "options": [
+          "Charge stays constant, Voltage decreases, Energy decreases",
+          "Charge increases, Voltage stays constant, Energy increases",
+          "Charge decreases, Voltage increases, Energy stays constant",
+          "All three remain constant"
+        ],
+        "solution_text": "With the battery disconnected, charge Q remains constant (q = q₀), capacitance increases (C = kC₀), voltage decreases (V = V₀/k), electric field decreases (E = E₀/k), and energy decreases (U = U₀/k)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "कमरे के तापमान पर किसी धातु चालक में मुक्त इलेक्ट्रॉनों के अपवाह वेग (drift velocity) और ऊष्मीय वेग (thermal speed) का क्रमशः परिमाण किस कोटि का होता है?",
+        "options": [
+          "अपवाह वेग ≈ 10⁵ m/s, ऊष्मीय वेग ≈ 10⁻⁴ m/s",
+          "दोनों ≈ 3 × 10⁸ m/s",
+          "अपवाह वेग ≈ 10⁻⁴ m/s, ऊष्मीय वेग ≈ 10⁵ m/s",
+          "दोनों ≈ 1 m/s"
+        ],
+        "solution_text": "धातु में मुक्त इलेक्ट्रॉनों का अपवाह वेग बहुत कम (लगभग 10⁻⁴ m/s) होता है, जबकि उनका ऊष्मीय वेग लगभग 10⁵ m/s की कोटि का होता है।"
+      },
+      "english": {
+        "question_text": "What is the typical order of magnitude of the drift velocity of free electrons in a metallic conductor compared to their thermal speed at room temperature?",
+        "options": [
+          "Drift velocity ≈ 10⁵ m/s, Thermal speed ≈ 10⁻⁴ m/s",
+          "Both are ≈ 3 × 10⁸ m/s",
+          "Drift velocity ≈ 10⁻⁴ m/s, Thermal speed ≈ 10⁵ m/s",
+          "Both are ≈ 1 m/s"
+        ],
+        "solution_text": "The drift velocity of free electrons in a metal is very small (of the order of 10⁻⁴ m/s) compared to their random thermal speed (≈ 10⁵ m/s) at room temperature."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "धारा घनत्व (J), चालकता (σ) और विद्युत क्षेत्र (E) को संबंधित करने वाला ओम के नियम का सूक्ष्म रूप (microscopic form) क्या है?",
+        "options": [
+          "J = E/σ",
+          "J = σE",
+          "E = σJ",
+          "J = σ/E"
+        ],
+        "solution_text": "ओम के नियम का सूक्ष्म रूप J = σE (या J = E/ρ) होता है, जहाँ J धारा घनत्व, σ चालकता और E विद्युत क्षेत्र की तीव्रता है।"
+      },
+      "english": {
+        "question_text": "What is the microscopic (vector) form of Ohm's law relating current density (J), conductivity (σ), and electric field (E)?",
+        "options": [
+          "J = E/σ",
+          "J = σE",
+          "E = σJ",
+          "J = σ/E"
+        ],
+        "solution_text": "The microscopic form of Ohm's law is J = σE (or J = E/ρ), where J is current density (A/m²), σ is conductivity, and E is electric field intensity."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि n समान प्रतिरोधकों को पहले श्रेणीक्रम (R_s) और फिर समानांतर क्रम (R_p) में जोड़ा जाए, तो अनुपात R_s / R_p क्या होगा?",
+        "options": [
+          "n",
+          "1/n",
+          "2n",
+          "n²"
+        ],
+        "solution_text": "n समान प्रतिरोधकों के लिए R_s = nR तथा R_p = R/n होता है। अतः R_s / R_p = nR / (R/n) = n² होगा।"
+      },
+      "english": {
+        "question_text": "If n identical resistors are first connected in series (R_s) and then in parallel (R_p), what is the ratio R_s / R_p?",
+        "options": [
+          "n",
+          "1/n",
+          "2n",
+          "n²"
+        ],
+        "solution_text": "For n identical resistors each of resistance R, R_s = nR and R_p = R/n. Therefore, the ratio of maximum to minimum resistance is R_s / R_p = nR / (R/n) = n²."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कार्बन प्रतिरोधक के कलर कोडिंग में सुनहरा (Gold), चाँदी (Silver) और रंगहीन (No-colour) पट्टी क्रमशः कितनी सहनशीलता (tolerance) दर्शाती हैं?",
+        "options": [
+          "5%, 10%, 20%",
+          "1%, 2%, 5%",
+          "10%, 20%, 30%",
+          "2%, 5%, 10%"
+        ],
+        "solution_text": "कार्बन प्रतिरोधक कलर कोड में सुनहरा ±5%, चाँदी ±10% और रंगहीन ±20% टॉलरेंस दर्शाता है।"
+      },
+      "english": {
+        "question_text": "What is the tolerance value indicated by Gold, Silver, and No-colour bands respectively in carbon resistor colour coding?",
+        "options": [
+          "5%, 10%, 20%",
+          "1%, 2%, 5%",
+          "10%, 20%, 30%",
+          "2%, 5%, 10%"
+        ],
+        "solution_text": "In carbon resistor colour coding, the tolerance band values are: Gold = ±5%, Silver = ±10%, and No-colour = ±20%."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "12 समान प्रतिरोधकों (प्रत्येक का प्रतिरोध R) से बने घन के मुख्य विकर्ण (body diagonal) के आर-पार तुल्य प्रतिरोध कितना होता है?",
+        "options": [
+          "(7/12) R",
+          "(3/4) R",
+          "(5/6) R",
+          "(1/2) R"
+        ],
+        "solution_text": "12 समान प्रतिरोधकों R वाले घन में मुख्य विकर्ण के आर-पार (5/6)R, फलक विकर्ण के आर-पार (3/4)R तथा एक भुजा के आर-पार (7/12)R होता है।"
+      },
+      "english": {
+        "question_text": "In a skeleton cube made of 12 equal resistors each of resistance R, what is the equivalent resistance across the body diagonal of the cube?",
+        "options": [
+          "(7/12) R",
+          "(3/4) R",
+          "(5/6) R",
+          "(1/2) R"
+        ],
+        "solution_text": "For a skeleton cube of 12 equal resistors R: across the body diagonal = (5/6)R, across a face diagonal = (3/4)R, and along one edge/side = (7/12)R."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "व्हीटस्टोन ब्रिज (भुजाएँ P, Q, R, S) किस स्थिति में सर्वाधिक संवेदनशील (most sensitive) होता है?",
+        "options": [
+          "जब P >> Q हो",
+          "जब चारों भुजाओं का प्रतिरोध बराबर हो (P = Q = R = S)",
+          "जब गैल्वेनोमीटर का प्रतिरोध अनंत हो",
+          "जब बैटरी वोल्टेज शून्य हो"
+        ],
+        "solution_text": "व्हीटस्टोन ब्रिज तब सर्वाधिक संवेदनशील होता है जब उसकी चारों भुजाओं के प्रतिरोध समान क्रम या बराबर (P = Q = R = S) हों।"
+      },
+      "english": {
+        "question_text": "Under what condition is a Wheatstone bridge (with arms P, Q, R, S) most sensitive?",
+        "options": [
+          "When P >> Q",
+          "When all four arms have equal resistance (P = Q = R = S)",
+          "When galvanometer resistance is infinite",
+          "When battery voltage is zero"
+        ],
+        "solution_text": "A Wheatstone bridge is balanced when P/Q = R/S (I_G = 0) and is most sensitive when all four arms have equal resistance (P = Q = R = S)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी सेल का विद्युत वाहक बल (EMF) मापने के लिए पोटेंशियोमीटर को वोल्टमीटर से बेहतर क्यों माना जाता है?",
+        "options": [
+          "इसका आंतरिक प्रतिरोध अनंत होता है और यह शून्य विक्षेप (null deflection) विधि पर कार्य करता है",
+          "इसका आंतरिक प्रतिरोध शून्य होता है",
+          "यह केवल AC वोल्टेज मापता है",
+          "यह बिना किसी संदर्भ बैटरी के काम करता है"
+        ],
+        "solution_text": "पोटेंशियोमीटर शून्य विक्षेप विधि पर कार्य करता है और संतुलन की स्थिति में सेल से कोई धारा नहीं लेता (अनंत आंतरिक प्रतिरोध), जिससे सटीक EMF मिलता है।"
+      },
+      "english": {
+        "question_text": "Why is a potentiometer considered superior to a voltmeter for measuring the EMF of a cell?",
+        "options": [
+          "It has infinite internal resistance and uses the null deflection method (draws no current at balance)",
+          "It has zero internal resistance",
+          "It measures only AC voltage",
+          "It works without any reference battery"
+        ],
+        "solution_text": "A potentiometer uses a null deflection method, draws zero current from the cell at balance (effectively infinite internal resistance), and has very high sensitivity."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी लंबी परिनालिका (solenoid) के भीतर चुंबकीय क्षेत्र (B = μ₀nI) और उसके किसी एक सिरे पर चुंबकीय क्षेत्र के बीच क्या संबंध होता है?",
+        "options": [
+          "दोनों स्थानों पर समान (μ₀nI)",
+          "सिरे पर दोगुना (2μ₀nI)",
+          "सिरे पर शून्य",
+          "सिरे पर आधा (μ₀nI / 2)"
+        ],
+        "solution_text": "लंबी परिनालिका के अंदर चुंबकीय क्षेत्र B = μ₀nI होता है, जबकि उसके किसी एक सिरे पर चुंबकीय क्षेत्र इसका ठीक आधा (μ₀nI / 2) होता है।"
+      },
+      "english": {
+        "question_text": "What is the relation between the magnetic field (B) inside a long solenoid (with n turns per unit length carrying current I) and the field at one of its ends?",
+        "options": [
+          "Same at both places (μ₀nI)",
+          "Double at the end (2μ₀nI)",
+          "Zero at the end",
+          "Half at the end (μ₀nI / 2)"
+        ],
+        "solution_text": "Well inside a long solenoid, B = μ₀nI, whereas at one end of the long solenoid the magnetic field is exactly half: B_end = μ₀nI / 2."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "चुंबकीय फ्लक्स के SI मात्रक (वेबर) और CGS मात्रक (मैक्सवेल) के बीच क्या संबंध है?",
+        "options": [
+          "1 Wb = 10⁴ Mx",
+          "1 Wb = 10⁶ Mx",
+          "1 Wb = 10⁸ Mx",
+          "1 Wb = 10⁻⁴ Mx"
+        ],
+        "solution_text": "1 वेबर = 1 T × 1 m² = 10⁴ G × 10⁴ cm² = 10⁸ मैक्सवेल (Mx) होता है।"
+      },
+      "english": {
+        "question_text": "What is the relationship between the SI unit of magnetic flux (Weber) and its CGS unit (Maxwell)?",
+        "options": [
+          "1 Wb = 10⁴ Mx",
+          "1 Wb = 10⁶ Mx",
+          "1 Wb = 10⁸ Mx",
+          "1 Wb = 10⁻⁴ Mx"
+        ],
+        "solution_text": "1 Weber = 1 T × 1 m² = 10⁴ G × 10⁴ cm² = 10⁸ Maxwell (Mx). Also, 1 Gauss = 10⁻⁴ Tesla."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक पूर्ण चक्र और धनात्मक अर्ध-चक्र के लिए ज्यावक्रीय प्रत्यावर्ती धारा (AC) का औसत मान (I_av) क्रमशः कितना होता है?",
+        "options": [
+          "0.637 I₀ और 0",
+          "0 और 0.637 I₀",
+          "0.707 I₀ और 0.637 I₀",
+          "I₀ और 0.707 I₀"
+        ],
+        "solution_text": "पूर्ण चक्र के लिए AC का औसत मान शून्य (0) होता है, जबकि धनात्मक अर्ध-चक्र के लिए I_av = 2I₀/π = 0.637 I₀ होता है।"
+      },
+      "english": {
+        "question_text": "What is the value of the average alternating current (I_av) over a complete cycle and over a positive half cycle respectively?",
+        "options": [
+          "0.637 I₀ and 0",
+          "0 and 0.637 I₀",
+          "0.707 I₀ and 0.637 I₀",
+          "I₀ and 0.707 I₀"
+        ],
+        "solution_text": "Over one complete cycle, the average value of a sinusoidal AC is 0 (positive and negative halves cancel). Over the positive half cycle, I_av = 2I₀/π = 0.637 I₀."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निर्वात में विद्युत चुंबकीय तरंगों की चाल (c) मुक्त आकाश की चुंबकशीलता (μ₀) और विद्युतशीलता (ε₀) के पदों में क्या होती है?",
+        "options": [
+          "c = 1 / √(μ₀ε₀)",
+          "c = √(μ₀ε₀)",
+          "c = √(μ₀ / ε₀)",
+          "c = μ₀ε₀"
+        ],
+        "solution_text": "निर्वात में विद्युत चुंबकीय तरंगों की चाल c = 1 / √(μ₀ε₀) = 3 × 10⁸ m/s होती है।"
+      },
+      "english": {
+        "question_text": "What is the speed of electromagnetic waves (c) in vacuum in terms of permeability (μ₀) and permittivity (ε₀) of free space?",
+        "options": [
+          "c = 1 / √(μ₀ε₀)",
+          "c = √(μ₀ε₀)",
+          "c = √(μ₀ / ε₀)",
+          "c = μ₀ε₀"
+        ],
+        "solution_text": "Electromagnetic waves travel through vacuum with the speed of light c = 1 / √(μ₀ε₀) = 3 × 10⁸ m/s, and E/B = c."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "जर्मेनियम (Ge) और सिलिकॉन (Si) से बने P-N जंक्शन डायोड के लिए प्राचीर विभव (potential barrier, V_B) क्रमशः कितना होता है?",
+        "options": [
+          "Ge: 0.7 V, Si: 0.3 V",
+          "Ge: 1.1 V, Si: 0.5 V",
+          "Ge: 0.1 V, Si: 1.5 V",
+          "Ge: 0.3 V, Si: 0.7 V"
+        ],
+        "solution_text": "P-N जंक्शन डायोड के लिए प्राचीर विभव जर्मेनियम (Ge) हेतु 0.3 V तथा सिलिकॉन (Si) हेतु 0.7 V होता है।"
+      },
+      "english": {
+        "question_text": "What is the typical barrier potential (V_B) across a P-N junction diode made of Germanium (Ge) and Silicon (Si) respectively?",
+        "options": [
+          "Ge: 0.7 V, Si: 0.3 V",
+          "Ge: 1.1 V, Si: 0.5 V",
+          "Ge: 0.1 V, Si: 1.5 V",
+          "Ge: 0.3 V, Si: 0.7 V"
+        ],
+        "solution_text": "The potential barrier created across a P-N junction due to carrier diffusion is approximately 0.3 V for Germanium (Ge) and 0.7 V for Silicon (Si)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "अर्ध-तरंग दिष्टकारी (Half-Wave Rectifier) और पूर्ण-तरंग दिष्टकारी (Full-Wave Rectifier) की अधिकतम दिष्टकरण दक्षता (η) क्रमशः कितनी होती है?",
+        "options": [
+          "81.06% और 40.53%",
+          "50% और 100%",
+          "40.53% और 81.06%",
+          "28.65% और 67.2%"
+        ],
+        "solution_text": "अर्ध-तरंग दिष्टकारी की अधिकतम दक्षता 40.53% (रिपल फैक्टर 1.211) तथा पूर्ण-तरंग दिष्टकारी की दक्षता 81.06% (रिपल फैक्टर 0.482) होती है।"
+      },
+      "english": {
+        "question_text": "What are the maximum rectification efficiencies (η) of a Half-Wave Rectifier and a Full-Wave Rectifier respectively?",
+        "options": [
+          "81.06% and 40.53%",
+          "50% and 100%",
+          "40.53% and 81.06%",
+          "28.65% and 67.2%"
+        ],
+        "solution_text": "A Half-Wave rectifier has a maximum efficiency of 40.53% (ripple factor 1.211), while a Full-Wave (center-tap or bridge) rectifier has an efficiency of 81.06% (ripple factor 0.482)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किन दो लॉजिक गेट्स को 'सार्वत्रिक गेट' (Universal Gates) कहा जाता है क्योंकि उनसे कोई भी अन्य लॉजिक गेट बनाया जा सकता है?",
+        "options": [
+          "AND और OR",
+          "NAND और NOR",
+          "XOR और XNOR",
+          "NOT और AND"
+        ],
+        "solution_text": "NAND और NOR गेट को सार्वत्रिक (Universal) गेट कहा जाता है क्योंकि अकेले इनके उपयोग से सभी मूल लॉजिक गेट बनाए जा सकते हैं।"
+      },
+      "english": {
+        "question_text": "Which two logic gates are known as 'Universal Gates' because any other logic gate can be constructed using them?",
+        "options": [
+          "AND and OR",
+          "NAND and NOR",
+          "XOR and XNOR",
+          "NOT and AND"
+        ],
+        "solution_text": "NAND and NOR gates are called Universal Gates since all basic logic operations (NOT, AND, OR) can be realized using either NAND gates alone or NOR gates alone."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कौन-सा ट्रांजिस्टर एम्पलीफायर विन्यास उच्च शक्ति लाभ (high power gain) के साथ इनपुट और आउटपुट सिग्नल के बीच फेज रिवर्सल (180°) प्रदान करता है?",
+        "options": [
+          "कॉमन एमीटर (CE)",
+          "कॉमन बेस (CB)",
+          "कॉमन कलेक्टर (CC)",
+          "CB और CC दोनों"
+        ],
+        "solution_text": "कॉमन एमीटर (CE) विन्यास उच्च पावर गेन के साथ इनपुट और आउटपुट के बीच फेज रिवर्सल (180°) देता है, जबकि CB और CC में फेज रिवर्सल नहीं होता।"
+      },
+      "english": {
+        "question_text": "Which transistor amplifier configuration provides a 180° phase reversal between input and output signals along with high power gain?",
+        "options": [
+          "Common Emitter (CE)",
+          "Common Base (CB)",
+          "Common Collector (CC)",
+          "Both CB and CC"
+        ],
+        "solution_text": "Among transistor amplifier configurations, Common Emitter (CE) provides high current gain, very high voltage gain, high power gain, and a 180° phase reversal (CB and CC have no phase reversal)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक प्रोटॉन, इलेक्ट्रॉन की तुलना में लगभग कितने गुना भारी होता है?",
+        "options": [
+          "184 गुना",
+          "918 गुना",
+          "1836 गुना",
+          "3672 गुना"
+        ],
+        "solution_text": "एग्जाम पॉइंटर के अनुसार, एक प्रोटॉन इलेक्ट्रॉन से लगभग 1836 गुना भारी होता है।"
+      },
+      "english": {
+        "question_text": "Approximately how many times heavier is a proton than an electron?",
+        "options": [
+          "184 times",
+          "918 times",
+          "1836 times",
+          "3672 times"
+        ],
+        "solution_text": "As noted in the Exam Pointer, a proton is approximately 1836 times heavier than an electron."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "विद्युत हीटर और इस्त्री में तापन तंतु (heating element) के रूप में प्रयुक्त नाइक्रोम तार किन धातुओं की मिश्रधातु है?",
+        "options": [
+          "निकेल और क्रोमियम",
+          "ताँबा और जस्ता",
+          "सीसा और टिन",
+          "लोहा और कार्बन"
+        ],
+        "solution_text": "नाइक्रोम (Nichrome) निकेल और क्रोमियम की मिश्रधातु है; इसका विशिष्ट प्रतिरोध उच्च होता है और लाल तप्त होने पर इसका ऑक्सीकरण नहीं होता।"
+      },
+      "english": {
+        "question_text": "Nichrome wire, widely used as a heating element in electric heaters and irons, is an alloy of which metals?",
+        "options": [
+          "Nickel and Chromium",
+          "Copper and Zinc",
+          "Lead and Tin",
+          "Iron and Carbon"
+        ],
+        "solution_text": "Nichrome is an alloy of Nickel and Chromium; it has high specific resistance and does not oxidize easily when red hot."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "लेड-एसिड स्टोरेज बैटरी में किस इलेक्ट्रोलाइट का उपयोग किया जाता है?",
+        "options": [
+          "अमोनियम क्लोराइड",
+          "पोटैशियम हाइड्रॉक्साइड",
+          "केवल आसुत जल",
+          "तनु सल्फ्यूरिक अम्ल (Dilute sulphuric acid)"
+        ],
+        "solution_text": "लेड-एसिड बैटरी में तनु सल्फ्यूरिक अम्ल (H₂SO₄) का उपयोग इलेक्ट्रोलाइट के रूप में किया जाता है, जबकि शुष्क सेल में अमोनियम क्लोराइड व जिंक क्लोराइड होता है।"
+      },
+      "english": {
+        "question_text": "Which electrolyte is used in a lead-acid storage battery?",
+        "options": [
+          "Ammonium chloride",
+          "Potassium hydroxide",
+          "Distilled water only",
+          "Dilute sulphuric acid"
+        ],
+        "solution_text": "Dilute sulphuric acid (H₂SO₄) is used as the electrolyte in lead-acid storage batteries, whereas ammonium chloride and zinc chloride are used in dry cells."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी बैटरी की क्षमता (capacity) को व्यावसायिक रूप से किस इकाई में व्यक्त किया जाता है?",
+        "options": [
+          "वाट-सेकंड",
+          "एम्पीयर-घंटा (Ah)",
+          "वोल्ट-एम्पीयर",
+          "कूलॉम-वोल्ट"
+        ],
+        "solution_text": "बैटरी की क्षमता को एम्पीयर-घंटा (Ampere-hour, Ah) में व्यक्त किया जाता है।"
+      },
+      "english": {
+        "question_text": "In what unit is the storage capacity of a battery commercially expressed?",
+        "options": [
+          "Watt-second",
+          "Ampere-hour (Ah)",
+          "Volt-ampere",
+          "Coulomb-volt"
+        ],
+        "solution_text": "The capacity of a battery is expressed in Ampere-hour (Ah), representing the current it can deliver over a specified period."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "घरेलू फ्यूज तार और सोल्डर बनाने के लिए सामान्यतः किस मिश्रधातु का उपयोग किया जाता है?",
+        "options": [
+          "सीसा और टिन (Lead and Tin)",
+          "ताँबा और जस्ता",
+          "निकेल और क्रोमियम",
+          "एल्युमीनियम और मैग्नीशियम"
+        ],
+        "solution_text": "सीसा (Lead) और टिन (Tin) की मिश्रधातु का गलनांक कम होता है, इसलिए इसका उपयोग फ्यूज तार और सोल्डर बनाने में किया जाता है।"
+      },
+      "english": {
+        "question_text": "What is the best alloy commonly used for making domestic fuse wire and solder?",
+        "options": [
+          "Lead and Tin",
+          "Copper and Zinc",
+          "Nickel and Chromium",
+          "Aluminium and Magnesium"
+        ],
+        "solution_text": "Lead and Tin alloy (solder) has a low melting point and suitable resistance, making it ideal for fuse wire to break the circuit during excessive current."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "फ्लोरोसेंट ट्यूबलाइट के भीतर सामान्यतः कौन-सी गैसें भरी जाती हैं?",
+        "options": [
+          "ऑक्सीजन और नाइट्रोजन",
+          "कार्बन डाइऑक्साइड और हीलियम",
+          "पारा वाष्प और आर्गन (Mercury vapour and Argon)",
+          "हाइड्रोजन और नियॉन"
+        ],
+        "solution_text": "फ्लोरोसेंट ट्यूब में पारा वाष्प (mercury vapour) और आर्गन गैस भरी जाती है, जो लगभग 60–70% विद्युत ऊर्जा को प्रकाश में बदलती है।"
+      },
+      "english": {
+        "question_text": "Which gas mixture is most commonly filled inside fluorescent tube lights?",
+        "options": [
+          "Oxygen and Nitrogen",
+          "Carbon dioxide and Helium",
+          "Mercury vapour and Argon",
+          "Hydrogen and Neon"
+        ],
+        "solution_text": "Fluorescent tubes are commonly filled with low-pressure mercury vapour and an inert gas like Argon, converting about 60–70% of electrical energy into light."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "जब साबुन के बुलबुले को विद्युत आवेश (धनात्मक या ऋणात्मक) दिया जाता है, तो उस पर क्या प्रभाव पड़ता है?",
+        "options": [
+          "इसका आकार सिकुड़ जाता है",
+          "इसका आकार फैलता (बढ़ता) है",
+          "इसका आकार अपरिवर्तित रहता है",
+          "यह तुरंत जम जाता है"
+        ],
+        "solution_text": "साबुन के बुलबुले को आवेशित करने पर समान आवेश सतह पर फैलकर एक-दूसरे को प्रतिकर्षित करते हैं, जिससे बुलबुला फैलता (बढ़ता) है।"
+      },
+      "english": {
+        "question_text": "What happens to a soap bubble when it is given an electric charge (positive or negative)?",
+        "options": [
+          "It shrinks in size",
+          "It expands in size",
+          "Its size remains unchanged",
+          "It immediately freezes"
+        ],
+        "solution_text": "When a soap bubble is charged, like charges spread uniformly over its surface and repel each other outward, causing the bubble to expand."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "भारतीय विद्युत (IE) नियमों के अनुसार थ्री-फेज 4-वायर सिस्टम में न्यूट्रल तार का रंग कौन-सा होता है?",
+        "options": [
+          "लाल",
+          "हरा",
+          "पीला",
+          "काला (Black)"
+        ],
+        "solution_text": "भारतीय विद्युत (IE) कलर कोड के अनुसार न्यूट्रल तार के लिए काले (Black) रंग का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "What is the colour code of the neutral wire in a three-phase 4-wire system according to Indian Electricity (IE) rules?",
+        "options": [
+          "Red",
+          "Green",
+          "Yellow",
+          "Black"
+        ],
+        "solution_text": "According to Indian Electricity (IE) colour codes, Black is used for the neutral wire (and Green for earth)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "छत के पंखे के रेगुलेटर (fan regulator) में सामान्यतः किस प्रतिरोधक मिश्रधातु का उपयोग किया जाता है?",
+        "options": [
+          "यूरेका (Eureka)",
+          "टंगस्टन",
+          "चाँदी",
+          "नर्म लोहा"
+        ],
+        "solution_text": "पंखे के रेगुलेटर में वोल्टेज कम करने के लिए सामान्यतः यूरेका (Eureka) प्रतिरोधक तार का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which resistive wire alloy is commonly used inside a ceiling fan regulator?",
+        "options": [
+          "Eureka",
+          "Tungsten",
+          "Silver",
+          "Soft iron"
+        ],
+        "solution_text": "Eureka (Constantan, an alloy of copper and nickel) is commonly used as the resistor in fan regulators to drop the voltage applied to the fan."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "विद्युत ऊर्जा की एक B.O.T. (बोर्ड ऑफ ट्रेड) इकाई कितने वाट-घंटा (Watt-hour) के बराबर होती है?",
+        "options": [
+          "100 वाट-घंटा",
+          "500 वाट-घंटा",
+          "1000 वाट-घंटा",
+          "3600 वाट-घंटा"
+        ],
+        "solution_text": "एक B.O.T. यूनिट = 1 kWh = 1000 वाट-घंटा = 3.6 × 10⁶ जूल होती है।"
+      },
+      "english": {
+        "question_text": "One B.O.T. (Board of Trade) unit of electrical energy is equal to how many Watt-hours?",
+        "options": [
+          "100 Watt-hour",
+          "500 Watt-hour",
+          "1000 Watt-hour",
+          "3600 Watt-hour"
+        ],
+        "solution_text": "One BOT (Board of Trade) unit = 1 kWh = 1000 Watt-hours = 3.6 × 10⁶ Joules."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ट्रांसफॉर्मर की कोर को पतली सिलिकॉन स्टील की पत्तियों से लेमिनेट (laminated) क्यों किया जाता है?",
+        "options": [
+          "ताम्र हानि कम करने के लिए",
+          "भँवर धारा हानि (Eddy current loss) कम करने के लिए",
+          "घर्षण हानि बढ़ाने के लिए",
+          "आवृत्ति बढ़ाने के लिए"
+        ],
+        "solution_text": "ट्रांसफॉर्मर कोर को लेमिनेट करने से भँवर धाराओं का पथ सीमित हो जाता है, जिससे भँवर धारा हानि (eddy current loss) कम होती है।"
+      },
+      "english": {
+        "question_text": "Why is the core of a transformer laminated using thin silicon steel sheets?",
+        "options": [
+          "To reduce copper loss",
+          "To reduce eddy current loss",
+          "To increase friction loss",
+          "To increase frequency"
+        ],
+        "solution_text": "Laminating the silicon steel core of a transformer breaks the paths of induced circulating currents, significantly reducing eddy current loss."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ट्रांसफॉर्मर की प्राथमिक और द्वितीयक कुंडलियों के बीच कौन-सी विद्युत राशि पूर्णतः अपरिवर्तित रहती है?",
+        "options": [
+          "आवृत्ति (Frequency)",
+          "वोल्टेज",
+          "धारा (Current)",
+          "फेरों की संख्या"
+        ],
+        "solution_text": "ट्रांसफॉर्मर AC वोल्टेज और धारा का मान बदलता है, लेकिन सप्लाई आवृत्ति (Frequency) को अपरिवर्तित रखता है।"
+      },
+      "english": {
+        "question_text": "Which electrical quantity remains completely unchanged between the primary and secondary windings of a transformer?",
+        "options": [
+          "Frequency",
+          "Voltage",
+          "Current",
+          "Number of turns"
+        ],
+        "solution_text": "A transformer steps up or steps down AC voltage and current while keeping the supply frequency (e.g., 50 Hz) unchanged."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी ट्रांसफॉर्मर की अधिकतम दक्षता (maximum efficiency) के लिए क्या शर्त होती है?",
+        "options": [
+          "लौह हानि = 0",
+          "ताम्र हानि = 2 × लौह हानि",
+          "घर्षण हानि = ताम्र हानि",
+          "ताम्र हानि = लौह हानि (Copper losses = Iron losses)"
+        ],
+        "solution_text": "ट्रांसफॉर्मर की दक्षता तब अधिकतम होती है जब ताम्र हानि (Copper losses) लौह हानि (Iron losses) के बराबर हो।"
+      },
+      "english": {
+        "question_text": "What is the condition for maximum efficiency of a transformer?",
+        "options": [
+          "Iron losses = 0",
+          "Copper losses = 2 × Iron losses",
+          "Friction losses = Copper losses",
+          "Copper losses = Iron losses"
+        ],
+        "solution_text": "The efficiency of a transformer is maximum when its variable losses (Copper losses) equal its constant losses (Iron/core losses)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "बुकहोल्ज़ रिले (Buchholz relay) का उपयोग सुरक्षा उपकरण के रूप में किस प्रकार के ट्रांसफॉर्मर में किया जाता है?",
+        "options": [
+          "शुष्क वायु-शीतित ट्रांसफॉर्मर",
+          "तेल-शीतित ट्रांसफॉर्मर (Oil-cooled transformer)",
+          "बिना टैंक वाला ऑटो-ट्रांसफॉर्मर",
+          "करंट ट्रांसफॉर्मर"
+        ],
+        "solution_text": "बुकहोल्ज़ रिले का उपयोग तेल-शीतित (oil-cooled) ट्रांसफॉर्मर में आंतरिक दोषों से सुरक्षा के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "In which type of transformer is a Buchholz relay used as a protective device?",
+        "options": [
+          "Dry-type air-cooled transformer",
+          "Oil-cooled transformer",
+          "Auto-transformer without tank",
+          "Current transformer"
+        ],
+        "solution_text": "A Buchholz relay is a gas-actuated protective relay installed in oil-cooled power transformers to detect internal faults."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ट्रांसफॉर्मर के संचालन के दौरान उत्पन्न होने वाली गुनगुनाहट (humming noise) का भौतिक कारण क्या है?",
+        "options": [
+          "बेयरिंग घर्षण",
+          "वायु वेंटिलेशन पंखा",
+          "चुंबकीय विरूपण (Magnetostriction)",
+          "कोरोना डिस्चार्ज"
+        ],
+        "solution_text": "ट्रांसफॉर्मर में गुनगुनाहट की आवाज चुंबकीय विरूपण (Magnetostriction) के कारण होती है, जिसमें प्रत्यावर्ती चुंबकीय फ्लक्स से कोर पत्तियाँ कंपन करती हैं।"
+      },
+      "english": {
+        "question_text": "What is the physical cause of the humming noise produced in transformers during operation?",
+        "options": [
+          "Bearing friction",
+          "Air ventilation fan",
+          "Magnetostriction",
+          "Corona discharge"
+        ],
+        "solution_text": "The humming noise in transformers is caused by magnetostriction—the slight periodic expansion and contraction of the ferromagnetic core laminations under alternating magnetic flux."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "पावर ट्रांसफॉर्मर में लगे ब्रीदर (breather) का मुख्य उद्देश्य क्या होता है?",
+        "options": [
+          "हवा की नमी को ट्रांसफॉर्मर तेल में प्रवेश करने से रोकना",
+          "आउटपुट वोल्टेज बढ़ाना",
+          "लोड करंट मापना",
+          "आवृत्ति कम करना"
+        ],
+        "solution_text": "ट्रांसफॉर्मर में लगा ब्रीदर (सिलिका जेल सहित) हवा की नमी को सोखकर ट्रांसफॉर्मर तेल में प्रवेश करने से रोकता है।"
+      },
+      "english": {
+        "question_text": "What is the purpose of a breather (containing silica gel) fitted in a power transformer?",
+        "options": [
+          "To prevent moisture from the air entering the transformer oil",
+          "To increase output voltage",
+          "To measure load current",
+          "To reduce frequency"
+        ],
+        "solution_text": "The breather absorbs moisture from the incoming air as the transformer breathes during temperature cycles, keeping the insulating mineral oil dry."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ट्रांसफॉर्मर की रेटिंग सामान्यतः किस इकाई में व्यक्त की जाती है?",
+        "options": [
+          "kW (किलोवाट)",
+          "kWh (किलोवाट-घंटा)",
+          "HP (अश्वशक्ति)",
+          "kVA (किलोवोल्ट-एम्पीयर)"
+        ],
+        "solution_text": "ट्रांसफॉर्मर की हानियाँ वोल्टेज और धारा पर निर्भर करती हैं (पावर फैक्टर पर नहीं), इसलिए इसकी रेटिंग kVA में व्यक्त की जाती है।"
+      },
+      "english": {
+        "question_text": "In what unit is the rating of a transformer normally expressed?",
+        "options": [
+          "kW (Kilowatt)",
+          "kWh (Kilowatt-hour)",
+          "HP (Horsepower)",
+          "kVA (Kilovolt-ampere)"
+        ],
+        "solution_text": "Because transformer copper loss depends on current (A) and iron loss depends on voltage (V) regardless of load power factor, transformer ratings are expressed in kVA."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत उपकरणों या विद्युत प्रतिष्ठानों में लगी आग बुझाने के लिए किस प्रकार के अग्निशामक यंत्र का उपयोग किया जाता है?",
+        "options": [
+          "जल-युक्त अग्निशामक",
+          "हैलॉन (Halon) प्रकार का अग्निशामक",
+          "फोम अग्निशामक",
+          "सोडा-एसिड अग्निशामक"
+        ],
+        "solution_text": "विद्युत उपकरणों में लगी आग के लिए हैलॉन (Halon) प्रकार के अचालक अग्निशामक का उपयोग किया जाता है; पानी का उपयोग नहीं करना चाहिए।"
+      },
+      "english": {
+        "question_text": "Which type of fire extinguisher should be used on live electrical equipment or electrical installations under fire?",
+        "options": [
+          "Water-filled extinguisher",
+          "Halon (or CO₂/dry powder) type fire extinguisher",
+          "Foam extinguisher",
+          "Soda-acid extinguisher"
+        ],
+        "solution_text": "Halon type (non-conducting) fire extinguishers are used on electrical fires; water or foam must never be sprayed on live electrical equipment."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "DC मशीन के कम्यूटेटर सेगमेंट्स के बीच किस कुचालक पदार्थ (insulating material) का उपयोग किया जाता है?",
+        "options": [
+          "अभ्रक (Mica)",
+          "रबर",
+          "कागज",
+          "ग्लास वूल"
+        ],
+        "solution_text": "उच्च परावैद्युत सामर्थ्य और ऊष्मा प्रतिरोध के कारण कम्यूटेटर सेगमेंट्स के बीच अभ्रक (Mica) का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which insulating material is placed between the copper commutator segments of a DC machine?",
+        "options": [
+          "Mica",
+          "Rubber",
+          "Paper",
+          "Glass wool"
+        ],
+        "solution_text": "Mica is used as the insulating material between commutator segments due to its high dielectric strength and heat resistance."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "उच्च स्टार्टिंग टॉर्क के कारण इलेक्ट्रिक ट्रैक्शन (ट्रेन, क्रेन) के लिए किस प्रकार की DC मोटर का उपयोग किया जाता है?",
+        "options": [
+          "DC शंट मोटर",
+          "डिफरेंशियल कंपाउंड मोटर",
+          "DC सीरीज मोटर",
+          "परमानेंट मैग्नेट मोटर"
+        ],
+        "solution_text": "इलेक्ट्रिक ट्रैक्शन के लिए DC सीरीज मोटर का उपयोग किया जाता है, जबकि नियत गति (constant speed) ड्राइव के लिए DC शंट मोटर प्रयुक्त होती है।"
+      },
+      "english": {
+        "question_text": "Which type of DC motor is preferred for electric traction (trains, cranes) due to its very high starting torque?",
+        "options": [
+          "DC shunt motor",
+          "Differential compound motor",
+          "DC series motor",
+          "Permanent magnet motor"
+        ],
+        "solution_text": "A DC series motor develops very high starting torque, making it ideal for electric traction, whereas a DC shunt motor is used for constant-speed drives."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इलेक्ट्रिक वेल्डिंग मशीन के लिए विशेष रूप से किस प्रकार के DC जनरेटर का उपयोग किया जाता है?",
+        "options": [
+          "DC शंट जनरेटर",
+          "डिफरेंशियल कंपाउंड जनरेटर",
+          "DC सीरीज जनरेटर",
+          "पृथक उत्तेजित जनरेटर"
+        ],
+        "solution_text": "इलेक्ट्रिक वेल्डिंग मशीन के लिए डिफरेंशियल कंपाउंड जनरेटर का उपयोग किया जाता है, जबकि बैटरी चार्जिंग के लिए शंट जनरेटर प्रयुक्त होता है।"
+      },
+      "english": {
+        "question_text": "Which type of DC generator is specifically used for electric arc welding machines?",
+        "options": [
+          "DC shunt generator",
+          "Differential compound generator",
+          "DC series generator",
+          "Separately excited generator"
+        ],
+        "solution_text": "A differential compound DC generator has a drooping voltage characteristic suitable for maintaining a stable arc in electric welding machines."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "भारत में उच्चतम AC पारेषण (transmission) वोल्टेज और अधिकतम DC पारेषण वोल्टेज क्रमशः कितने हैं?",
+        "options": [
+          "220 kV और 400 kV",
+          "400 kV और 500 kV",
+          "132 kV और 220 kV",
+          "765 kV और 800 kV"
+        ],
+        "solution_text": "भारत में उच्चतम AC पारेषण वोल्टेज 765 kV तथा अधिकतम DC पारेषण वोल्टेज 800 kV है।"
+      },
+      "english": {
+        "question_text": "What is the highest AC transmission voltage and maximum HVDC transmission voltage used in India respectively?",
+        "options": [
+          "220 kV and 400 kV",
+          "400 kV and 500 kV",
+          "132 kV and 220 kV",
+          "765 kV and 800 kV"
+        ],
+        "solution_text": "As listed in the Exam Pointers (page 230), the highest AC transmission voltage in India is 765 kV and the maximum DC transmission voltage is 800 kV."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी चालक तार की मोटाई और उसके इंसुलेशन की मोटाई क्रमशः किस पर निर्भर करती है?",
+        "options": [
+          "तार की मोटाई → विद्युत धारा पर; इंसुलेशन की मोटाई → वोल्टेज पर",
+          "तार की मोटाई → वोल्टेज पर; इंसुलेशन की मोटाई → विद्युत धारा पर",
+          "दोनों केवल आवृत्ति पर",
+          "दोनों केवल लंबाई पर"
+        ],
+        "solution_text": "तार की मोटाई प्रवाहित होने वाली विद्युत धारा पर निर्भर करती है, जबकि इंसुलेशन की मोटाई वोल्टेज स्तर पर निर्भर करती है।"
+      },
+      "english": {
+        "question_text": "What does the thickness of a conducting wire depend on, and what does the thickness of its insulation depend on respectively?",
+        "options": [
+          "Wire thickness → Electric current; Insulation thickness → Voltage",
+          "Wire thickness → Voltage; Insulation thickness → Electric current",
+          "Both depend only on frequency",
+          "Both depend only on length"
+        ],
+        "solution_text": "The cross-sectional thickness of a wire is chosen according to the electric current it must carry, while the thickness of its insulation depends on the operating voltage."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "दिष्ट धारा (DC) की आवृत्ति कितनी होती है और 50 Hz की प्रत्यावर्ती धारा (AC) एक सेकंड में कितनी बार शून्य होती है?",
+        "options": [
+          "DC: 50 Hz; AC शून्य: 50 बार",
+          "DC: 1 Hz; AC शून्य: 25 बार",
+          "DC: 0 Hz; AC शून्य: 100 बार",
+          "DC: 100 Hz; AC शून्य: 200 बार"
+        ],
+        "solution_text": "दिष्ट धारा (DC) की आवृत्ति शून्य (0 Hz) होती है। 50 Hz की AC प्रत्येक चक्र में दो बार शून्य होती है, अतः एक सेकंड में 100 बार शून्य होती है।"
+      },
+      "english": {
+        "question_text": "What is the approximate frequency of direct current (DC), and how many times does 50 Hz AC become zero in one second?",
+        "options": [
+          "DC: 50 Hz; AC zero: 50 times",
+          "DC: 1 Hz; AC zero: 25 times",
+          "DC: 0 Hz; AC zero: 100 times",
+          "DC: 100 Hz; AC zero: 200 times"
+        ],
+        "solution_text": "The frequency of direct current (DC) is zero (0 Hz). A 50 Hz AC changes direction and passes through zero twice per cycle, so it becomes zero 2 × 50 = 100 times per second."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इंसुलेशन प्रतिरोध मापने के लिए किस यंत्र का और घूर्णन गति (rotation speed) मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": [
+          "एमीटर और वोल्टमीटर",
+          "मेगर (Megger) और टैकोमीटर (Tachometer)",
+          "ओममीटर और वाटमीटर",
+          "कॉस फाई मीटर और LCR मीटर"
+        ],
+        "solution_text": "इंसुलेशन प्रतिरोध परीक्षण के लिए मेगर (Megger) और घूर्णन गति मापने के लिए टैकोमीटर (Tachometer) का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which instrument is used to measure insulation resistance, and which instrument is used to measure rotational speed?",
+        "options": [
+          "Ammeter and Voltmeter",
+          "Megger and Tachometer",
+          "Ohmmeter and Wattmeter",
+          "Cos phi meter and LCR meter"
+        ],
+        "solution_text": "A Megger is used for insulation resistance testing (in megaohms), while a Tachometer is used to measure rotational speed (RPM)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक 8 Ω का प्रतिरोधक प्रति सेकंड 200 J ऊष्मा उत्पन्न करता है। प्रतिरोधक के सिरों के बीच विभवांतर ज्ञात कीजिए।",
+        "options": [
+          "10 V",
+          "30 V",
+          "40 V",
+          "20 V"
+        ],
+        "solution_text": "दिया है: R = 8 Ω, H/t = 200 J/s। सूत्र P = V² / R से, V² = 200 × 8 = 1600 ⇒ V = √1600 = 40 V। (RRB ALP 02.05.2025 Shift-II)"
+      },
+      "english": {
+        "question_text": "An 8 Ω resistor generates 200 J of heat per second. Find the potential difference across the resistor.",
+        "options": [
+          "10 V",
+          "30 V",
+          "40 V",
+          "20 V"
+        ],
+        "solution_text": "Given: R = 8 Ω, Power H/t = 200 J/s. Using P = V² / R ⇒ V² = P × R = 200 × 8 = 1600 ⇒ V = √1600 = 40 V. (RRB ALP 02.05.2025 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "20 Ω और 30 Ω के दो प्रतिरोधक 250 V सप्लाई के साथ श्रेणीक्रम में जुड़े हैं। परिपथ में प्रवाहित होने वाली धारा कितनी होगी?",
+        "options": [
+          "12 A",
+          "8 A",
+          "20 A",
+          "5 A"
+        ],
+        "solution_text": "श्रेणीक्रम में कुल प्रतिरोध R_eq = 20 + 30 = 50 Ω। धारा I = V / R_eq = 250 / 50 = 5 A। (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "Two resistors of 20 Ω and 30 Ω are connected in series across a 250 V supply. What is the current flowing in the circuit?",
+        "options": [
+          "12 A",
+          "8 A",
+          "20 A",
+          "5 A"
+        ],
+        "solution_text": "In series: R_eq = R₁ + R₂ = 20 + 30 = 50 Ω. Current I = V / R_eq = 250 / 50 = 5 A. (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "0 से 10 A परास वाला एक एमीटर 7.5 A की रीडिंग दिखाता है। यदि वास्तविक धारा 6.2 A है, तो सापेक्ष त्रुटि (relative error) क्या होगी?",
+        "options": [
+          "13%",
+          "4.8%",
+          "20.96%",
+          "17.33%"
+        ],
+        "solution_text": "सापेक्ष त्रुटि = [(पाठ्य मान − वास्तविक मान) / वास्तविक मान] × 100% = [(7.5 − 6.2) / 6.2] × 100% = 20.96%। (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "An ammeter of range 0 to 10 A shows a reading of 7.5 A. If the true current is 6.2 A, what is the relative error?",
+        "options": [
+          "13%",
+          "4.8%",
+          "20.96%",
+          "17.33%"
+        ],
+        "solution_text": "Relative error = [(Reading − True value) / True value] × 100% = [(7.5 − 6.2) / 6.2] × 100% = (1.3 / 6.2) × 100% = 20.96%. (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "4 Ω के चार प्रतिरोधक समानांतर क्रम में जुड़े हैं। ऐसे चार समानांतर संयोजनों को श्रेणीक्रम में जोड़ा जाता है। कुल तुल्य प्रतिरोध क्या होगा?",
+        "options": [
+          "1 Ω",
+          "3 Ω",
+          "2 Ω",
+          "4 Ω"
+        ],
+        "solution_text": "चार 4 Ω प्रतिरोधकों के एक समानांतर समूह का प्रतिरोध R_p = 4/4 = 1 Ω होगा। ऐसे 4 समूहों को श्रेणीक्रम में जोड़ने पर R_eq = 1 + 1 + 1 + 1 = 4 Ω। (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "Four resistors of 4 Ω each are connected in parallel. Four such parallel combinations are then connected in series. What is the equivalent resistance?",
+        "options": [
+          "1 Ω",
+          "3 Ω",
+          "2 Ω",
+          "4 Ω"
+        ],
+        "solution_text": "For one parallel group of four 4 Ω resistors: R_p = 4 / 4 = 1 Ω. Connecting four such groups in series gives R_eq = 1 + 1 + 1 + 1 = 4 Ω. (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "10 Ω, 20 Ω और 60 Ω के तीन प्रतिरोधक समानांतर क्रम में जुड़े हैं। परिपथ का कुल तुल्य प्रतिरोध क्या होगा?",
+        "options": [
+          "90 Ω",
+          "6 Ω",
+          "60 Ω",
+          "20 Ω"
+        ],
+        "solution_text": "1/R = 1/10 + 1/20 + 1/60 = (6 + 3 + 1)/60 = 10/60 = 1/6 ⇒ R = 6 Ω। (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "Three resistors of 10 Ω, 20 Ω, and 60 Ω are connected in parallel. What is the total equivalent resistance?",
+        "options": [
+          "90 Ω",
+          "6 Ω",
+          "60 Ω",
+          "20 Ω"
+        ],
+        "solution_text": "1/R = 1/10 + 1/20 + 1/60 = (6 + 3 + 1)/60 = 10/60 = 1/6 ⇒ R = 6 Ω. (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि एक बल्ब का फिलामेंट 220 V स्रोत से 200 mA धारा खींचता है, तो फिलामेंट का प्रतिरोध ज्ञात कीजिए।",
+        "options": [
+          "0 Ω",
+          "1100 Ω",
+          "44 Ω",
+          "220 Ω"
+        ],
+        "solution_text": "दिया है: I = 200 mA = 0.2 A, V = 220 V। सूत्र R = V / I = 220 / 0.2 = 1100 Ω। (RRB ALP 06.05.2025 Shift-II)"
+      },
+      "english": {
+        "question_text": "Calculate the resistance of a bulb filament if it draws 200 mA current from a 220 V source.",
+        "options": [
+          "0 Ω",
+          "1100 Ω",
+          "44 Ω",
+          "220 Ω"
+        ],
+        "solution_text": "Given: I = 200 mA = 0.2 A, V = 220 V. Using R = V / I = 220 / 0.2 = 1100 Ω. (RRB ALP 06.05.2025 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "50 Ω प्रतिरोध का एक विद्युत हीटर 3 A की धारा उपयोग करता है। 20 सेकंड में उत्पन्न ऊष्मा ज्ञात कीजिए।",
+        "options": [
+          "60 J",
+          "1000 J",
+          "5000 J",
+          "9000 J"
+        ],
+        "solution_text": "जूल के नियम से: H = I²Rt = (3)² × 50 × 20 = 9 × 1000 = 9000 J। (RRB ALP 06.05.2025 Shift-II)"
+      },
+      "english": {
+        "question_text": "An electric heater of resistance 50 Ω draws a current of 3 A. Determine the heat generated in 20 seconds.",
+        "options": [
+          "60 J",
+          "1000 J",
+          "5000 J",
+          "9000 J"
+        ],
+        "solution_text": "By Joule's law: H = I²Rt = (3)² × 50 × 20 = 9 × 1000 = 9000 J. (RRB ALP 06.05.2025 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि कोई विद्युत लोड 1 सेकंड के लिए 2 A की धारा खींचता है, तो लोड से गुजरने वाले इलेक्ट्रॉनों की संख्या (e = 1.6 × 10⁻¹⁹ C) ज्ञात कीजिए।",
+        "options": [
+          "0.25 × 10²⁰",
+          "1.25 × 10¹⁹",
+          "1.25 × 10²⁰",
+          "0.25 × 10¹⁹"
+        ],
+        "solution_text": "आवेश Q = I × t = 2 × 1 = 2 C। इलेक्ट्रॉनों की संख्या n = Q / e = 2 / (1.6 × 10⁻¹⁹) = 1.25 × 10¹⁹। (RRB ALP 06.05.2025 Shift-II)"
+      },
+      "english": {
+        "question_text": "If an electric load draws a current of 2 A for 1 second, calculate the number of electrons (e = 1.6 × 10⁻¹⁹ C) passing through the load.",
+        "options": [
+          "0.25 × 10²⁰",
+          "1.25 × 10¹⁹",
+          "1.25 × 10²⁰",
+          "0.25 × 10¹⁹"
+        ],
+        "solution_text": "Charge Q = I × t = 2 × 1 = 2 C. Number of electrons n = Q / e = 2 / (1.6 × 10⁻¹⁹) = 1.25 × 10¹⁹. (RRB ALP 06.05.2025 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "35 Ω प्रतिरोध वाला एक विद्युत लैंप और 5 Ω प्रतिरोध वाला एक चालक 8 V बैटरी के साथ श्रेणीक्रम में जुड़े हैं। परिपथ में प्रवाहित धारा ज्ञात कीजिए।",
+        "options": [
+          "0.2 A",
+          "40 A",
+          "1.82 A",
+          "2 A"
+        ],
+        "solution_text": "कुल प्रतिरोध R = 35 + 5 = 40 Ω। धारा I = V / R = 8 / 40 = 0.2 A। (RRB ALP 06.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "An electric lamp of resistance 35 Ω and a conductor of resistance 5 Ω are connected in series to an 8 V battery. Calculate the current flowing through the circuit.",
+        "options": [
+          "0.2 A",
+          "40 A",
+          "1.82 A",
+          "2 A"
+        ],
+        "solution_text": "Total resistance R = 35 + 5 = 40 Ω. Current I = V / R = 8 / 40 = 0.2 A. (RRB ALP 06.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "5 Ω के प्रतिरोधक में 2 A की धारा 2 मिनट तक प्रवाहित होने पर उत्पन्न ऊष्मा कितनी होगी?",
+        "options": [
+          "1000 J",
+          "2400 J",
+          "40 J",
+          "500 J"
+        ],
+        "solution_text": "दिया है: R = 5 Ω, I = 2 A, t = 2 मिनट = 120 सेकंड। ऊष्मा H = I²Rt = 4 × 5 × 120 = 2400 J। (RRB ALP 06.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "Find the heat developed in a 5 Ω resistor in 2 minutes when a 2 A current passes through it.",
+        "options": [
+          "1000 J",
+          "2400 J",
+          "40 J",
+          "500 J"
+        ],
+        "solution_text": "Given: R = 5 Ω, I = 2 A, t = 2 min = 120 s. Heat H = I²Rt = (2)² × 5 × 120 = 4 × 600 = 2400 J. (RRB ALP 06.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक विद्युत हीटर के सिरों पर 75 V विभवांतर होने पर वह 5 A धारा खींचता है। यदि विभवांतर बढ़ाकर 150 V कर दिया जाए, तो वह कितनी धारा खींचेगा?",
+        "options": [
+          "15 A",
+          "20 A",
+          "10 A",
+          "30 A"
+        ],
+        "solution_text": "प्रतिरोध R = 75 / 5 = 15 Ω। अब 150 V पर धारा I₁ = 150 / 15 = 10 A होगी। (RRB ALP 06.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "An electric heater draws a current of 5 A when the potential difference across its terminals is 75 V. What current will it draw if the potential difference is increased to 150 V?",
+        "options": [
+          "15 A",
+          "20 A",
+          "10 A",
+          "30 A"
+        ],
+        "solution_text": "Resistance R = V / I = 75 / 5 = 15 Ω. At V₁ = 150 V, current I₁ = 150 / 15 = 10 A. (RRB ALP 06.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक 24 V कार हेडलाइट बल्ब में 5 मिनट तक 2 A की धारा प्रवाहित होती है। इस समय में कितनी ऊर्जा स्थानांतरित होगी?",
+        "options": [
+          "14400 J",
+          "10800 J",
+          "4200 J",
+          "43200 J"
+        ],
+        "solution_text": "दिया है: I = 2 A, V = 24 V, t = 5 × 60 = 300 s। ऊर्जा E = V × I × t = 24 × 2 × 300 = 14400 J। (RRB ALP CBT-II 21.01.2019 Shift-I)"
+      },
+      "english": {
+        "question_text": "A current of 2 A flows through a 24 V car headlight bulb for 5 minutes. How much electrical energy is transferred during this time?",
+        "options": [
+          "14400 J",
+          "10800 J",
+          "4200 J",
+          "43200 J"
+        ],
+        "solution_text": "Given: I = 2 A, V = 24 V, t = 5 × 60 = 300 s. Energy E = V × I × t = 24 × 2 × 300 = 14400 J. (RRB ALP CBT-II 21.01.2019 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक धात्विक तार में 16 मिनट तक 0.40 A की विद्युत धारा प्रवाहित होती है। तार के अनुप्रस्थ काट से गुजरने वाला कुल आवेश कितना होगा?",
+        "options": [
+          "6.4 C",
+          "64 C",
+          "384 C",
+          "16 C"
+        ],
+        "solution_text": "दिया है: I = 0.40 A, t = 16 × 60 = 960 s। आवेश Q = I × t = 0.40 × 960 = 384 C। (RRB ALP CBT-II 21.01.2019 Shift-II)"
+      },
+      "english": {
+        "question_text": "An electric current of 0.40 A flows in a metallic wire for 16 minutes. Calculate the total electric charge passing through its cross-section.",
+        "options": [
+          "6.4 C",
+          "64 C",
+          "384 C",
+          "16 C"
+        ],
+        "solution_text": "Given: I = 0.40 A, t = 16 × 60 = 960 s. Charge Q = I × t = 0.40 × 960 = 384 C. (RRB ALP CBT-II 21.01.2019 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक विद्युत मोटर की शक्ति 3.3 kW है और यह 120 चक्कर/मिनट की गति से घूमती है। मोटर शाफ्ट पर आघूर्ण (torque) लगभग कितना होगा?",
+        "options": [
+          "528 N·m",
+          "396 N·m",
+          "350 N·m",
+          "263 N·m"
+        ],
+        "solution_text": "P = 3300 W, ω = (2π × 120)/60 = 4π rad/s। आघूर्ण τ = P / ω = 3300 / (4 × 22/7) = 262.5 ≈ 263 N·m। (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "english": {
+        "question_text": "An electric motor has a power rating of 3.3 kW and rotates at 120 rev/min. What is the torque on the motor shaft (nearly)?",
+        "options": [
+          "528 N·m",
+          "396 N·m",
+          "350 N·m",
+          "263 N·m"
+        ],
+        "solution_text": "P = 3300 W, ω = (2π × 120)/60 = 4π rad/s. Torque τ = P / ω = 3300 / (4 × 22/7) = 262.5 ≈ 263 N·m. (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "800 pF धारिता वाले एक संधारित्र को 100 V स्रोत से आवेशित किया जाता है। संधारित्र में संचित स्थिरवैद्युत ऊर्जा कितनी होगी?",
+        "options": [
+          "8.0 μJ",
+          "4.0 J",
+          "4.0 μJ",
+          "8.0 J"
+        ],
+        "solution_text": "C = 800 × 10⁻¹² F, V = 100 V। ऊर्जा U = ½ CV² = ½ × 800 × 10⁻¹² × 100² = 4 × 10⁻⁶ J = 4.0 μJ। (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "english": {
+        "question_text": "A capacitor of capacitance 800 pF is charged by a 100 V source. What is the electrostatic energy stored in the capacitor?",
+        "options": [
+          "8.0 μJ",
+          "4.0 J",
+          "4.0 μJ",
+          "8.0 J"
+        ],
+        "solution_text": "C = 800 × 10⁻¹² F, V = 100 V. Energy U = ½ CV² = ½ × 800 × 10⁻¹² × 10⁴ = 4 × 10⁻⁶ J = 4.0 μJ. (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "R Ω और 60 Ω के दो प्रतिरोधकों को समानांतर क्रम में जोड़ने पर प्रभावी प्रतिरोध 24 Ω प्राप्त होता है। R का मान ज्ञात कीजिए।",
+        "options": [
+          "48 Ω",
+          "40 Ω",
+          "56 Ω",
+          "64 Ω"
+        ],
+        "solution_text": "1/24 = 1/R + 1/60 ⇒ 1/R = (5 − 2)/120 = 3/120 = 1/40 ⇒ R = 40 Ω। (RRB ALP 23.01.2019 Shift-I)"
+      },
+      "english": {
+        "question_text": "Two resistors of R Ω and 60 Ω are connected in parallel to obtain an effective resistance of 24 Ω. Find the value of R.",
+        "options": [
+          "48 Ω",
+          "40 Ω",
+          "56 Ω",
+          "64 Ω"
+        ],
+        "solution_text": "1/24 = 1/R + 1/60 ⇒ 1/R = 1/24 − 1/60 = (5 − 2)/120 = 3/120 = 1/40 ⇒ R = 40 Ω. (RRB ALP 23.01.2019 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक तार को खींचकर उसकी मूल लंबाई का 4 गुना कर दिया जाता है (आयतन नियत रखते हुए)। इसका नया प्रतिरोध मूल प्रतिरोध का कितने गुना होगा?",
+        "options": [
+          "1/16 गुना",
+          "आधा",
+          "16 गुना",
+          "दोगुना"
+        ],
+        "solution_text": "नियत आयतन पर खींचने पर R ∝ L² होता है। L' = 4L करने पर नया प्रतिरोध R' = 4² × R = 16 गुना हो जाएगा। (RRB ALP 08.02.2019 Shift-I)"
+      },
+      "english": {
+        "question_text": "A wire is stretched to 4 times its original length (keeping volume constant). Its new resistance will be how many times its original resistance?",
+        "options": [
+          "1/16 times",
+          "Half",
+          "16 times",
+          "Double"
+        ],
+        "solution_text": "When stretched at constant volume, R ∝ L². If L' = 4L, then R' = (4)² R = 16 R. (RRB ALP 08.02.2019 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "l लंबाई और r त्रिज्या वाले एक बेलनाकार तार का प्रतिरोध R है। उसी पदार्थ के तिगुनी लंबाई (3l) और एक-तिहाई त्रिज्या (r/3) वाले दूसरे तार का प्रतिरोध क्या होगा?",
+        "options": [
+          "9R",
+          "3R",
+          "R",
+          "27R"
+        ],
+        "solution_text": "R = ρl / (πr²)। दूसरे तार के लिए R' = ρ(3l) / [π(r/3)²] = 3 × 9 × R = 27R। (RRB ALP 23.01.2019 Shift-III)"
+      },
+      "english": {
+        "question_text": "A cylindrical wire of length l and radius r has resistance R. What is the resistance of another wire of the same material with thrice its length (3l) and one-third its radius (r/3)?",
+        "options": [
+          "9R",
+          "3R",
+          "R",
+          "27R"
+        ],
+        "solution_text": "R = ρl / (πr²). For the second wire, R' = ρ(3l) / [π(r/3)²] = 3 × 9 × (ρl / πr²) = 27R. (RRB ALP 23.01.2019 Shift-III)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "2 Ω और 6 Ω के दो प्रतिरोधक श्रेणीक्रम में 12 V बैटरी से जुड़े हैं। बैटरी द्वारा आपूर्ति की गई शक्ति (power) ज्ञात कीजिए।",
+        "options": [
+          "10 W",
+          "18 W",
+          "16 W",
+          "14 W"
+        ],
+        "solution_text": "कुल प्रतिरोध R_eq = 2 + 6 = 8 Ω। धारा I = 12 / 8 = 1.5 A। शक्ति P = V × I = 12 × 1.5 = 18 W। (RRB ALP 23.01.2019 Shift-III)"
+      },
+      "english": {
+        "question_text": "Two resistors of 2 Ω and 6 Ω are connected in series across a 12 V battery. Find the power supplied by the battery.",
+        "options": [
+          "10 W",
+          "18 W",
+          "16 W",
+          "14 W"
+        ],
+        "solution_text": "R_eq = 2 + 6 = 8 Ω. Current I = 12 / 8 = 1.5 A. Power P = V × I = 12 × 1.5 = 18 W. (RRB ALP 23.01.2019 Shift-III)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "100 Ω के चार प्रतिरोधक 100 V सप्लाई के साथ समानांतर क्रम में जुड़े हैं। प्रत्येक प्रतिरोधक में व्यय होने वाली शक्ति कितनी होगी?",
+        "options": [
+          "400 W",
+          "300 W",
+          "200 W",
+          "100 W"
+        ],
+        "solution_text": "समानांतर क्रम में प्रत्येक प्रतिरोधक पर 100 V मिलता है। प्रत्येक में शक्ति P₁ = V² / R₁ = 100² / 100 = 100 W (कुल शक्ति 400 W)। (RRB ALP 22.01.2019 Shift-II)"
+      },
+      "english": {
+        "question_text": "Four 100 Ω resistors are connected in parallel across a 100 V supply. What is the power dissipated in EACH resistor?",
+        "options": [
+          "400 W",
+          "300 W",
+          "200 W",
+          "100 W"
+        ],
+        "solution_text": "In parallel, each resistor gets the full 100 V supply. Power in each resistor P₁ = V² / R₁ = (100)² / 100 = 100 W (total power = 400 W). (RRB ALP 22.01.2019 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "60 V, 40 W रेटिंग वाले एक लैंप को 230 V सप्लाई से चलाना है। लैंप के साथ श्रेणीक्रम में कितना प्रतिरोध जोड़ना होगा?",
+        "options": [
+          "100 Ω",
+          "255 Ω",
+          "90 Ω",
+          "345 Ω"
+        ],
+        "solution_text": "लैंप का प्रतिरोध R_L = 60²/40 = 90 Ω, धारा I = 40/60 = 2/3 A। कुल आवश्यक प्रतिरोध = 230 / (2/3) = 345 Ω। अतः श्रेणी प्रतिरोध R_s = 345 − 90 = 255 Ω।"
+      },
+      "english": {
+        "question_text": "A lamp rated 60 V, 40 W is to be operated across a 230 V supply. What resistance must be connected in series with the lamp?",
+        "options": [
+          "100 Ω",
+          "255 Ω",
+          "90 Ω",
+          "345 Ω"
+        ],
+        "solution_text": "Lamp resistance R_L = V²/P = 60²/40 = 90 Ω; rated current I = P/V = 40/60 = 2/3 A. Total resistance needed = 230 / (2/3) = 345 Ω. Series resistance R_s = 345 − 90 = 255 Ω. (RRB ALP 15.02.2009)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "220 V, 1000 W का एक प्रतिरोधक विद्युत हीटर 110 V DC स्रोत से जोड़ा जाता है। यह 110 V स्रोत से कितनी शक्ति अवशोषित करेगा?",
+        "options": [
+          "500 W",
+          "110 W",
+          "250 W",
+          "750 W"
+        ],
+        "solution_text": "हीटर का प्रतिरोध R = 220²/1000 = 48.4 Ω। 110 V पर शक्ति P' = 110²/48.4 = 250 W (चूँकि वोल्टेज आधा होने पर शक्ति एक-चौथाई हो जाती है)।"
+      },
+      "english": {
+        "question_text": "A 220 V, 1000 W resistive electric heater is connected to a 110 V DC source. What power does it absorb from the 110 V source?",
+        "options": [
+          "500 W",
+          "110 W",
+          "250 W",
+          "750 W"
+        ],
+        "solution_text": "Heater resistance R = V²/P = 220²/1000 = 48.4 Ω. At 110 V (half voltage), P' = V'²/R = 110²/48.4 = 250 W (since P ∝ V²). (RRB ALP 21.09.2003)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "1000 W, 250 V रेटिंग वाले दो हीटर 250 V, 50 Hz सप्लाई के साथ श्रेणीक्रम में जुड़े हैं। सप्लाई से ली गई कुल शक्ति कितनी होगी?",
+        "options": [
+          "1000 W",
+          "500 W",
+          "250 W",
+          "2000 W"
+        ],
+        "solution_text": "श्रेणीक्रम में कुल शक्ति P_total = (P₁ × P₂)/(P₁ + P₂) = (1000 × 1000)/2000 = 500 W।"
+      },
+      "english": {
+        "question_text": "Two heaters rated 1000 W, 250 V each are connected in series across a 250 V, 50 Hz supply. What is the total power drawn from the supply?",
+        "options": [
+          "1000 W",
+          "500 W",
+          "250 W",
+          "2000 W"
+        ],
+        "solution_text": "In series at rated voltage: P_total = (P₁ × P₂) / (P₁ + P₂) = (1000 × 1000) / (1000 + 1000) = 500 W. (RRB ALP 06.06.2010)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक मिश्रित प्रत्यावर्ती धारा समीकरण i = 14 sin(ωt) + 2 sin(5ωt) द्वारा दी गई है। इस धारा का RMS मान कितना होगा?",
+        "options": [
+          "14 A",
+          "12 A",
+          "10 A",
+          "16 A"
+        ],
+        "solution_text": "I_rms = √[(14/√2)² + (2/√2)²] = √(98 + 2) = √100 = 10 A। (RRB ALP 15.07.2012)"
+      },
+      "english": {
+        "question_text": "A composite alternating current wave is given by i = 14 sin(ωt) + 2 sin(5ωt). What is the RMS value of this current?",
+        "options": [
+          "14 A",
+          "12 A",
+          "10 A",
+          "16 A"
+        ],
+        "solution_text": "I_rms = √[(I₁/√2)² + (I₂/√2)²] = √[(14²/2) + (2²/2)] = √(98 + 2) = √100 = 10 A. (RRB ALP 15.07.2012)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "100 W, 200 V अंकित एक हीटर कॉइल को दो बराबर भागों में काटकर दोनों को समानांतर क्रम में उसी 200 V स्रोत से जोड़ा जाता है। अब प्रति सेकंड मुक्त ऊर्जा कितनी होगी?",
+        "options": [
+          "25 J/s",
+          "400 J/s",
+          "100 J/s",
+          "50 J/s"
+        ],
+        "solution_text": "मूल प्रतिरोध R = 200²/100 = 400 Ω। प्रत्येक आधा भाग = 200 Ω। समानांतर में R_eq = 100 Ω। नई शक्ति = 200²/100 = 400 W = 400 J/s।"
+      },
+      "english": {
+        "question_text": "A heater coil marked 100 W, 200 V is cut into two equal halves and both pieces are connected in parallel across the same 200 V source. What is the energy released per second now?",
+        "options": [
+          "25 J/s",
+          "400 J/s",
+          "100 J/s",
+          "50 J/s"
+        ],
+        "solution_text": "Original R = V²/P = 200²/100 = 400 Ω. Each half has R/2 = 200 Ω. In parallel, R_eq = 200/2 = 100 Ω. New power = V²/R_eq = 200²/100 = 400 W = 400 J/s. (RRB ALP 15.07.2012)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी विद्युत परिपथ में फ्यूज बदलने से पहले क्या अनुशंसित किया जाता है?",
+        "options": [
+          "सुरक्षा बेल्ट पहनना",
+          "धातु के स्टूल पर खड़ा होना",
+          "परिपथ को बंद (Turn off) करना",
+          "लाइव तार को छूकर जाँचना"
+        ],
+        "solution_text": "फ्यूज बदलने से पहले परिपथ की बिजली आपूर्ति बंद (Turn off) करना आवश्यक है ताकि विद्युत झटके या आग से बचा जा सके। (RRB ALP 02.05.2025 Shift-II)"
+      },
+      "english": {
+        "question_text": "What is recommended before replacing a blown fuse in an electrical circuit?",
+        "options": [
+          "Wear a safety belt",
+          "Stand on a metal stool",
+          "Turn off the circuit",
+          "Touch the live wire to check"
+        ],
+        "solution_text": "Before replacing a fuse, always turn off the power to the circuit, verify with a voltage tester, and replace it with an identical fuse of the same ampere rating. (RRB ALP 02.05.2025 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "विद्युत परिपथ में रियोस्टैट (rheostat) का उपयोग किसलिए किया जाता है?",
+        "options": [
+          "परिपथ में प्रतिरोध बदलने के लिए",
+          "केवल धारा मापने के लिए",
+          "केवल वोल्टेज मापने के लिए",
+          "AC को DC में बदलने के लिए"
+        ],
+        "solution_text": "रियोस्टैट एक परिवर्ती प्रतिरोधक है जिसका उपयोग परिपथ का प्रतिरोध बदलकर धारा को नियंत्रित करने में किया जाता है। (RRB ALP 02.05.2025 Shift-II)"
+      },
+      "english": {
+        "question_text": "What is a rheostat used for in an electrical circuit?",
+        "options": [
+          "To change the resistance in the circuit",
+          "For measuring current only",
+          "For measuring voltage only",
+          "To convert AC into DC"
+        ],
+        "solution_text": "A rheostat is a variable resistor used to change the resistance and thereby control the current flowing in an electrical circuit. (RRB ALP 02.05.2025 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा किसी परिपथ में विद्युत शक्ति (P) का वैध निरूपण नहीं है?",
+        "options": [
+          "P = I²R",
+          "P = VI",
+          "P = V²/R",
+          "P = IR²"
+        ],
+        "solution_text": "विद्युत शक्ति के सही सूत्र P = VI = I²R = V²/R हैं, अतः P = IR² सही निरूपण नहीं है। (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "Which of the following is NOT a valid representation of electrical power P in a circuit?",
+        "options": [
+          "P = I²R",
+          "P = VI",
+          "P = V²/R",
+          "P = IR²"
+        ],
+        "solution_text": "Electrical power is validly given by P = VI = I²R = V²/R. Therefore, P = IR² is NOT a valid formula. (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी धात्विक चालक की प्रतिरोधकता (resistivity, ρ) किस कारक पर निर्भर करती है?",
+        "options": [
+          "चालक की लंबाई पर",
+          "चालक के अनुप्रस्थ काट क्षेत्रफल पर",
+          "पदार्थ की प्रकृति और तापमान पर",
+          "चालक के द्रव्यमान पर"
+        ],
+        "solution_text": "प्रतिरोधकता (ρ) चालक के आकार या लंबाई पर निर्भर नहीं करती, बल्कि केवल पदार्थ की प्रकृति और तापमान पर निर्भर करती है। (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "On which factor does the resistivity (ρ) of a metallic conductor depend?",
+        "options": [
+          "Length of the conductor",
+          "Cross-sectional area of the conductor",
+          "Nature of the material and temperature",
+          "Mass of the conductor"
+        ],
+        "solution_text": "Resistivity (ρ = RA/l) is an intrinsic property that is independent of length or area; it depends only on the nature of the material and temperature. (RRB ALP 02.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत तापन उपकरणों (heating devices) में शुद्ध धातुओं की तुलना में मिश्रधातुओं को प्राथमिकता क्यों दी जाती है?",
+        "options": [
+          "क्योंकि मिश्रधातुओं का गलनांक कम होता है",
+          "क्योंकि मिश्रधातुओं की प्रतिरोधकता प्रायः घटक धातुओं से अधिक होती है और वे उच्च ताप पर शीघ्र ऑक्सीकृत नहीं होतीं",
+          "क्योंकि मिश्रधातुओं की प्रतिरोधकता कम होती है",
+          "क्योंकि मिश्रधातुएँ सभी धातुओं से सस्ती होती हैं"
+        ],
+        "solution_text": "मिश्रधातुओं की प्रतिरोधकता और गलनांक अधिक होता है तथा वे उच्च तापमान पर आसानी से ऑक्सीकृत नहीं होतीं। (RRB ALP 06.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "Why are alloys preferred over pure metals in electrical heating devices?",
+        "options": [
+          "Because alloys have lower melting points",
+          "Because the resistivity of an alloy is generally higher than that of its constituent metals and they do not oxidize readily",
+          "Because alloys have lower resistivity",
+          "Because alloys are cheaper than all metals"
+        ],
+        "solution_text": "Alloys (like Nichrome) have higher resistivity and high melting points, and do not burn/oxidize readily at high temperatures. (RRB ALP 06.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा विद्युत धारा की पारंपरिक दिशा का सही वर्णन करता है?",
+        "options": [
+          "इलेक्ट्रॉन प्रवाह की दिशा के विपरीत",
+          "इलेक्ट्रॉन प्रवाह की दिशा के समान",
+          "निम्न विभव से उच्च विभव की ओर",
+          "धनावेश प्रवाह की दिशा के विपरीत"
+        ],
+        "solution_text": "पारंपरिक रूप से विद्युत धारा की दिशा धनावेश के प्रवाह की दिशा अर्थात् इलेक्ट्रॉन प्रवाह की दिशा के विपरीत मानी जाती है। (RRB ALP 06.05.2025 Shift-I)"
+      },
+      "english": {
+        "question_text": "Which of the following correctly describes the conventional direction of electric current?",
+        "options": [
+          "Opposite to the direction of electron flow",
+          "Same as the direction of electron flow",
+          "From low potential to high potential",
+          "Opposite to the direction of positive charge flow"
+        ],
+        "solution_text": "By convention, electric current is directed from positive to negative (direction of positive charge flow), which is opposite to the actual flow of negatively charged electrons. (RRB ALP 06.05.2025 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "टंगस्टन फिलामेंट के ऑक्सीकरण को रोकने के लिए विद्युत बल्बों में सामान्यतः कौन-सी रासायनिक रूप से अक्रिय गैसें भरी जाती हैं?",
+        "options": [
+          "नाइट्रोजन और ऑक्सीजन",
+          "नाइट्रोजन और आर्गन",
+          "नाइट्रोजन और कार्बन मोनोऑक्साइड",
+          "ऑक्सीजन और कार्बन डाइऑक्साइड"
+        ],
+        "solution_text": "बल्ब के गर्म टंगस्टन फिलामेंट को ऑक्सीकरण से बचाने के लिए उसमें नाइट्रोजन और आर्गन जैसी अक्रिय गैसें भरी जाती हैं। (RRB ALP CBT-II 21.01.2019)"
+      },
+      "english": {
+        "question_text": "Electric incandescent bulbs are usually filled with which chemically inactive gases to prevent oxidation of the tungsten filament?",
+        "options": [
+          "Nitrogen and oxygen",
+          "Nitrogen and argon",
+          "Nitrogen and carbon monoxide",
+          "Oxygen and carbon dioxide"
+        ],
+        "solution_text": "Chemically inactive gases like Nitrogen and Argon are filled inside incandescent bulbs to prevent oxidation and evaporation of the hot tungsten filament. (RRB ALP CBT-II 21.01.2019)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यह प्रयोगात्मक रूप से सिद्ध करने वाले पहले वैज्ञानिक कौन थे कि धारावाही चालक चुंबक की तरह व्यवहार करता है?",
+        "options": [
+          "आंद्रे-मैरी एम्पीयर",
+          "हैंस क्रिश्चियन ऑर्स्टेड (Hans Christian Oersted)",
+          "हेनरी कैवेंडिश",
+          "जॉर्ज साइमन ओम"
+        ],
+        "solution_text": "1820 में हैंस क्रिश्चियन ऑर्स्टेड ने सर्वप्रथम प्रयोग द्वारा दर्शाया कि धारावाही तार के पास चुंबकीय सुई विक्षेपित होती है। (RRB ALP CBT-II 21.01.2019 Shift-II)"
+      },
+      "english": {
+        "question_text": "Who was the first scientist to demonstrate experimentally that a current-carrying conductor behaves like a magnet?",
+        "options": [
+          "Andre-Marie Ampere",
+          "Hans Christian Oersted",
+          "Henry Cavendish",
+          "Georg Simon Ohm"
+        ],
+        "solution_text": "In 1820, Hans Christian Oersted first demonstrated experimentally that an electric current in a wire deflects a nearby magnetic compass needle. (RRB ALP CBT-II 21.01.2019 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "2 V विद्युत वाहक बल (EMF) वाले पाँच सेल समानांतर क्रम में जुड़े हैं। इस संयोजन का आउटपुट वोल्टेज कितना होगा?",
+        "options": [
+          "10 V",
+          "2.5 V",
+          "5 V",
+          "2 V"
+        ],
+        "solution_text": "समान सेलों को समानांतर क्रम में जोड़ने पर कुल आउटपुट वोल्टेज एक सेल के EMF (2 V) के बराबर रहता है। (RRB ALP CBT-II 21.01.2019 Shift-II)"
+      },
+      "english": {
+        "question_text": "Five cells of EMF 2 V each are connected in parallel combination. What will be the output voltage of this combination?",
+        "options": [
+          "10 V",
+          "2.5 V",
+          "5 V",
+          "2 V"
+        ],
+        "solution_text": "When identical cells are connected in parallel, the output voltage remains equal to the EMF of a single cell (2 V), while current capacity increases. (RRB ALP CBT-II 21.01.2019 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से किस घरेलू उपकरण में विद्युत मोटर का उपयोग नहीं किया जाता है?",
+        "options": [
+          "इलेक्ट्रिक टोस्टर",
+          "कंप्यूटर",
+          "विद्युत पंखा",
+          "रेफ्रिजरेटर"
+        ],
+        "solution_text": "इलेक्ट्रिक टोस्टर में कोई मोटर नहीं होती; यह विद्युत ऊर्जा को सीधे ऊष्मा ऊर्जा में परिवर्तित करता है। (RRB ALP CBT-II 21.01.2019 Shift-II)"
+      },
+      "english": {
+        "question_text": "In which of the following household appliances is an electric motor NOT used?",
+        "options": [
+          "Electric toaster",
+          "Computer (cooling fan/drives)",
+          "Electric fan",
+          "Refrigerator"
+        ],
+        "solution_text": "An electric toaster converts electrical energy directly into heat using heating coils and does not contain an electric motor. (RRB ALP CBT-II 21.01.2019 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक क्षैतिज बिजली लाइन में धारा पूर्व से पश्चिम दिशा में प्रवाहित हो रही है। इसके ठीक नीचे स्थित बिंदु पर चुंबकीय क्षेत्र की दिशा क्या होगी?",
+        "options": [
+          "दक्षिण से उत्तर",
+          "उत्तर से दक्षिण",
+          "पश्चिम से पूर्व",
+          "पूर्व से पश्चिम"
+        ],
+        "solution_text": "दाएँ हाथ के अंगूठे के नियम से अंगूठा पूर्व से पश्चिम रखने पर तार के ठीक नीचे उँगलियाँ उत्तर से दक्षिण की ओर मुड़ती हैं। (RRB ALP CBT-II 22.01.2019 Shift-I)"
+      },
+      "english": {
+        "question_text": "A current flows through a horizontal power line in the East-to-West direction. What is the direction of the magnetic field at a point directly below it?",
+        "options": [
+          "South to North",
+          "North to South",
+          "West to East",
+          "East to West"
+        ],
+        "solution_text": "By the Right-Hand Thumb Rule, pointing the thumb from East to West makes the fingers curl from North to South directly below the wire. (RRB ALP CBT-II 22.01.2019 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत अपघटन द्वारा इलेक्ट्रोप्लेटिंग (विद्युत लेपन) की प्रक्रिया मुख्यतः विद्युत धारा के किस प्रभाव पर आधारित है?",
+        "options": [
+          "विद्युत चुंबकीय प्रेरण",
+          "विद्युत धारा का रासायनिक प्रभाव",
+          "विद्युत धारा का तापीय प्रभाव",
+          "विद्युत धारा का चुंबकीय प्रभाव"
+        ],
+        "solution_text": "इलेक्ट्रोप्लेटिंग की प्रक्रिया विद्युत धारा के रासायनिक प्रभाव पर आधारित है। (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "english": {
+        "question_text": "The process of electroplating using electrolysis is primarily based on which effect of electric current?",
+        "options": [
+          "Electromagnetic induction",
+          "Chemical effect of electric current",
+          "Heating effect of electric current",
+          "Magnetic effect of electric current"
+        ],
+        "solution_text": "Electroplating deposits a metal layer onto another object via electrolysis, which is based on the chemical effect of electric current. (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "चल कुंडली गैल्वेनोमीटर को एमीटर में कैसे परिवर्तित किया जा सकता है?",
+        "options": [
+          "श्रेणीक्रम में निम्न प्रतिरोध जोड़कर",
+          "समानांतर क्रम में निम्न प्रतिरोध (शंट) जोड़कर",
+          "समानांतर क्रम में उच्च प्रतिरोध जोड़कर",
+          "श्रेणीक्रम में उच्च प्रतिरोध जोड़कर"
+        ],
+        "solution_text": "गैल्वेनोमीटर के समानांतर क्रम में निम्न प्रतिरोध (शंट) जोड़कर एमीटर तथा श्रेणीक्रम में उच्च प्रतिरोध जोड़कर वोल्टमीटर बनाया जाता है। (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "english": {
+        "question_text": "How can a moving coil galvanometer be converted into an ammeter?",
+        "options": [
+          "By connecting a low resistance in series",
+          "By connecting a low resistance (shunt) in parallel",
+          "By connecting a high resistance in parallel",
+          "By connecting a high resistance in series"
+        ],
+        "solution_text": "A galvanometer is converted into an ammeter by connecting a low resistance (shunt) in parallel, and into a voltmeter by connecting a high resistance in series. (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ओम के नियम का पालन करने वाले प्रतिरोधक चालक के सिरों पर विभवांतर दोगुना करने पर ऊष्मा उत्पन्न होने की दर कितनी हो जाएगी?",
+        "options": [
+          "दोगुनी",
+          "एक-चौथाई",
+          "आधी",
+          "चार गुनी"
+        ],
+        "solution_text": "ऊष्मा उत्पन्न होने की दर P = V² / R होती है। V को दोगुना करने पर P_new = (2V)² / R = 4 गुना हो जाती है। (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "english": {
+        "question_text": "When the potential difference across a resistive conductor obeying Ohm's law is doubled, the rate of generation of heat becomes:",
+        "options": [
+          "Two times",
+          "One-fourth",
+          "Half",
+          "Four times"
+        ],
+        "solution_text": "Rate of heat generation (Power) P = V² / R. When V is doubled to 2V, P_new = (2V)² / R = 4(V²/R) = 4 times. (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत परिपथ की किसी संधि (junction) पर किरचॉफ का प्रथम नियम (KCL) किसके संरक्षण के नियम पर आधारित है?",
+        "options": [
+          "द्रव्यमान",
+          "आवेश (Charge)",
+          "रेखीय संवेग",
+          "ऊर्जा"
+        ],
+        "solution_text": "किरचॉफ का प्रथम नियम (KCL) आवेश संरक्षण पर आधारित है, जबकि द्वितीय नियम (KVL) ऊर्जा संरक्षण पर आधारित है। (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "english": {
+        "question_text": "Kirchhoff's first rule (KCL) at any junction of an electric circuit is based on the law of conservation of:",
+        "options": [
+          "Mass",
+          "Charge",
+          "Linear momentum",
+          "Energy"
+        ],
+        "solution_text": "Kirchhoff's Current Law (KCL, ∑I = 0 at a junction) is based on conservation of charge, while Kirchhoff's Voltage Law (KVL, ∑V = 0 in a loop) is based on conservation of energy. (RRB ALP CBT-II 22.01.2019 Shift-III)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी धातु के तार के प्रतिरोध (R), चालकता (σ), लंबाई (L) और अनुप्रस्थ काट क्षेत्रफल (A) के बीच सही संबंध कौन-सा है?",
+        "options": [
+          "RL = Aσ",
+          "RA = Lσ",
+          "RσA = L",
+          "σ = RL / A"
+        ],
+        "solution_text": "चूँकि R = ρL/A और σ = 1/ρ, अतः R = L/(σA) ⇒ RσA = L। (RRB ALP 23.01.2019 Shift-I)"
+      },
+      "english": {
+        "question_text": "Which of the following is the correct relation between resistance (R), conductivity (σ), length (L), and cross-sectional area (A) of a metal wire?",
+        "options": [
+          "RL = Aσ",
+          "RA = Lσ",
+          "RσA = L",
+          "σ = RL / A"
+        ],
+        "solution_text": "Since R = ρL/A and σ = 1/ρ, substituting ρ = 1/σ gives R = L / (σA) ⇒ RσA = L. (RRB ALP 23.01.2019 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "मूर के नियम (Moore's Law) के अनुसार किसी माइक्रोचिप पर ट्रांजिस्टरों की संख्या लगभग प्रत्येक ____ महीनों में दोगुनी हो जाती है।",
+        "options": [
+          "12",
+          "24",
+          "36",
+          "48"
+        ],
+        "solution_text": "इंटेल के सह-संस्थापक गॉर्डन मूर के नियम के अनुसार चिप पर ट्रांजिस्टरों की संख्या लगभग हर 24 महीनों में दोगुनी हो जाती है। (RRB ALP 23.01.2019 Shift-II)"
+      },
+      "english": {
+        "question_text": "According to Moore's Law (stated by Intel co-founder Gordon Moore), the number of transistors on a microchip doubles approximately every ____ months.",
+        "options": [
+          "12",
+          "24",
+          "36",
+          "48"
+        ],
+        "solution_text": "Moore's Law is the rule of thumb stating that the number of transistors on an integrated circuit chip doubles approximately every 24 months (2 years). (RRB ALP 23.01.2019 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "20°C पर निम्नलिखित में से किस चालक की विद्युत प्रतिरोधकता सर्वाधिक होती है?",
+        "options": [
+          "पारा (Mercury)",
+          "एल्युमीनियम",
+          "चाँदी",
+          "ताँबा"
+        ],
+        "solution_text": "20°C पर प्रतिरोधकता: चाँदी (1.59×10⁻⁸) < ताँबा (1.68×10⁻⁸) < एल्युमीनियम (2.65×10⁻⁸) < पारा (9.80×10⁻⁷ Ω·m)। अतः पारा की प्रतिरोधकता सर्वाधिक है। (RRB ALP 22.01.2019 Shift-I)"
+      },
+      "english": {
+        "question_text": "Identify the conductor having the highest electrical resistivity among the following at 20°C.",
+        "options": [
+          "Mercury",
+          "Aluminium",
+          "Silver",
+          "Copper"
+        ],
+        "solution_text": "Resistivity at 20°C: Silver (1.59 × 10⁻⁸ Ω·m) < Copper (1.68 × 10⁻⁸ Ω·m) < Aluminium (2.65 × 10⁻⁸ Ω·m) < Mercury (9.80 × 10⁻⁷ Ω·m). Thus Mercury has the highest resistivity. (RRB ALP 22.01.2019 Shift-I)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "सीमेंस (Siemens) किस विद्युत राशि का SI मात्रक है?",
+        "options": [
+          "चुंबकशीलता",
+          "विद्युतशीलता",
+          "प्रेरकत्व",
+          "विद्युत चालकता / चालकत्व (Electric conductance)"
+        ],
+        "solution_text": "सीमेंस (या म्हो / Ω⁻¹) विद्युत चालकत्व (G = 1/R) का SI मात्रक है। (RRB ALP 21.01.2019 Shift-II)"
+      },
+      "english": {
+        "question_text": "Siemens (S) is the SI unit of which electrical quantity?",
+        "options": [
+          "Permeability",
+          "Permittivity",
+          "Inductance",
+          "Electric conductance"
+        ],
+        "solution_text": "Siemens (or mho / Ω⁻¹) is the SI unit of electric conductance G = 1/R. (RRB ALP 21.01.2019 Shift-II)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "थर्मिस्टर (thermistor) का प्रतिरोध ताप गुणांक कैसा होता है?",
+        "options": [
+          "धनात्मक",
+          "शून्य",
+          "ऋणात्मक (Negative)",
+          "अनंत"
+        ],
+        "solution_text": "थर्मिस्टर अर्धचालक पदार्थों से बने होते हैं जिनका प्रतिरोध ताप गुणांक ऋणात्मक होता है, अर्थात् ताप बढ़ने पर प्रतिरोध घटता है। (RRB ALP 05.06.2005)"
+      },
+      "english": {
+        "question_text": "What is the temperature coefficient of resistance of a thermistor?",
+        "options": [
+          "Positive",
+          "Zero",
+          "Negative",
+          "Infinite"
+        ],
+        "solution_text": "Thermistors are made of semiconductor materials and have a negative temperature coefficient (NTC) of resistance—their resistance decreases as temperature increases. (RRB ALP 05.06.2005)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक आदर्श धारा स्रोत (ideal current source) में क्या शून्य होता है?",
+        "options": [
+          "आंतरिक चालकत्व (Internal conductance)",
+          "आंतरिक प्रतिरोध",
+          "आउटपुट धारा",
+          "लोड वोल्टेज"
+        ],
+        "solution_text": "आदर्श धारा स्रोत का आंतरिक प्रतिरोध अनंत (∞) होता है, इसलिए इसका आंतरिक चालकत्व (G = 1/R) शून्य होता है। (RRB ALP 20.06.2004)"
+      },
+      "english": {
+        "question_text": "An ideal current source has zero:",
+        "options": [
+          "Internal conductance",
+          "Internal resistance",
+          "Output current",
+          "Load voltage"
+        ],
+        "solution_text": "An ideal current source has infinite internal resistance (R = ∞), which is equivalent to zero internal conductance (G = 1/R = 0). (RRB ALP 20.06.2004)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी चुंबक की ध्रुवता (polarity) की जाँच करने का एकमात्र निश्चित प्रमाण क्या है?",
+        "options": [
+          "आकर्षण",
+          "तापन",
+          "प्रतिकर्षण (Repulsion)",
+          "तौलना"
+        ],
+        "solution_text": "प्रतिकर्षण (Repulsion) ही चुंबकीय ध्रुवता का एकमात्र निश्चित परीक्षण है क्योंकि आकर्षण अचुंबकित लोहे के साथ भी हो सकता है। (RRB ALP 05.01.2003)"
+      },
+      "english": {
+        "question_text": "Which is the ONLY sure test for checking the polarity of a magnet?",
+        "options": [
+          "Attraction",
+          "Heating",
+          "Repulsion",
+          "Weighing"
+        ],
+        "solution_text": "Repulsion is the only sure test of magnetism/polarity because a magnet can attract both an opposite pole and an unmagnetized ferromagnetic piece, whereas repulsion occurs only between like magnetic poles. (RRB ALP 05.01.2003)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि किसी लौहचुंबकीय (ferromagnetic) पदार्थ को उसके क्यूरी ताप से ऊपर गर्म किया जाए, तो वह क्या बन जाता है?",
+        "options": [
+          "स्थायी चुंबक",
+          "अतिचालक",
+          "प्रतिचुंबकीय पदार्थ",
+          "अनुचुंबकीय पदार्थ (Paramagnetic material)"
+        ],
+        "solution_text": "क्यूरी ताप से ऊपर गर्म करने पर लौहचुंबकीय पदार्थ अनुचुंबकीय (paramagnetic) पदार्थ में परिवर्तित हो जाता है। (RRB ALP 21.09.2003)"
+      },
+      "english": {
+        "question_text": "If a ferromagnetic material is heated above its Curie temperature, what does it become?",
+        "options": [
+          "Permanent magnet",
+          "Superconductor",
+          "Diamagnetic material",
+          "Paramagnetic material"
+        ],
+        "solution_text": "Above the Curie temperature (T_c), thermal agitation destroys ferromagnetic domain alignment and the material transitions into a paramagnetic substance. (RRB ALP 21.09.2003)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "विद्युत कुचालक पदार्थों का कौन-सा वर्ग उच्चतम तापमान (180°C से अधिक) सहन कर सकता है?",
+        "options": [
+          "वर्ग Y",
+          "वर्ग B",
+          "वर्ग C",
+          "वर्ग E"
+        ],
+        "solution_text": "कुचालक वर्ग ताप सीमा: Y (90°C), A (105°C), E (120°C), B (130°C), F (155°C), H (180°C) और वर्ग C (180°C से अधिक)। (RRB ALP 06.06.2010)"
+      },
+      "english": {
+        "question_text": "Which class of electrical insulating material can tolerate the highest operating temperature (above 180°C)?",
+        "options": [
+          "Class Y",
+          "Class B",
+          "Class C",
+          "Class E"
+        ],
+        "solution_text": "Insulation temperature classes: Y (90°C), A (105°C), E (120°C), B (130°C), F (155°C), H (180°C), and Class C (Above 180°C). (RRB ALP 06.06.2010)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "वास्तविक ट्रांसफॉर्मर में घर्षण हानि (friction loss) कितनी होती है और भारत में घरेलू AC सप्लाई वोल्टेज कितना होता है?",
+        "options": [
+          "घर्षण हानि: 30%; घरेलू सप्लाई: 110–120 V",
+          "घर्षण हानि: 10%; घरेलू सप्लाई: 440 V",
+          "घर्षण हानि: 0%; घरेलू सप्लाई: 220–230 V",
+          "घर्षण हानि: 5%; घरेलू सप्लाई: 250–300 V"
+        ],
+        "solution_text": "ट्रांसफॉर्मर एक स्थैतिक युक्ति है जिसमें कोई घूमने वाला भाग नहीं होता, अतः घर्षण हानि 0% होती है। भारत में घरेलू सप्लाई 220–230 V (50 Hz) होती है। (RRB ALP PYQ)"
+      },
+      "english": {
+        "question_text": "What are the friction losses in a real transformer, and what is the standard domestic AC supply voltage in India?",
+        "options": [
+          "Friction loss: 30%; Domestic supply: 110–120 V",
+          "Friction loss: 10%; Domestic supply: 440 V",
+          "Friction loss: 0%; Domestic supply: 220–230 V",
+          "Friction loss: 5%; Domestic supply: 250–300 V"
+        ],
+        "solution_text": "A transformer is a static device with no moving parts, so its friction loss is 0%. India's standard single-phase domestic supply is 220–230 V at 50 Hz. (RRB ALP 06.06.2010 & 12.10.2003)"
+      },
+      "option_images": null
+    }
+  ]
+}

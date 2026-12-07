@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "RRB Upcoming Exams — Basic Electricity Moderate-to-Hard Expected MCQs (Set 1 of 5)",
+    "date": "2026-12-07",
+    "shift": "Moderate-to-Hard Series — Set 1",
+    "time": "120 Minutes",
+    "subject": "Basic Electricity (RRB ALP / Technician / JE)",
+    "total_questions": 100,
+    "total_time_minutes": 120,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "दो बिंदु आवेश निर्वात में एक-दूसरे पर 81 N का स्थिरवैद्युत बल लगाते हैं। यदि उन्हीं आवेशों को समान दूरी पर शुद्ध जल (परावैद्युतांक k = 81) में पूर्णतः डुबो दिया जाए, तो उनके बीच नया बल कितना होगा?",
+        "options": [
+          "81 N",
+          "9 N",
+          "1 N",
+          "6561 N"
+        ],
+        "solution_text": "सापेक्ष विद्युतशीलता εᵣ = k = F_निर्वात / F_माध्यम। अतः F_माध्यम = F_निर्वात / k = 81 / 81 = 1 N।"
+      },
+      "english": {
+        "question_text": "Two point charges exert an electrostatic force of 81 N on each other in vacuum. If the same charges at the same separation are completely immersed in pure water (dielectric constant k = 81), what will be the new force between them?",
+        "options": [
+          "81 N",
+          "9 N",
+          "1 N",
+          "6561 N"
+        ],
+        "solution_text": "Relative permittivity εᵣ = k = F_vacuum / F_medium. Therefore, F_medium = F_vacuum / k = 81 / 81 = 1 N."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निम्नलिखित में से किस स्थिति में स्थिरवैद्युतिकी का कूलॉम का नियम पूर्णतः लागू नहीं होता है?",
+        "options": [
+          "वायु में 1 सेमी की दूरी पर स्थित दो स्थिर बिंदु आवेश",
+          "नाभिकीय दूरी (10⁻¹⁵ m) से कम दूरी पर स्थित दो आवेश",
+          "निर्वात में 1 मीटर की दूरी पर स्थित दो स्थिर बिंदु आवेश",
+          "तेल में 5 सेमी की दूरी पर स्थित दो बिंदु आवेश"
+        ],
+        "solution_text": "कूलॉम का नियम केवल उन्हीं स्थिर बिंदु आवेशों के लिए मान्य है जिनके बीच की दूरी नाभिकीय दूरी (~10⁻¹⁵ m) से अधिक हो; उससे कम दूरी पर नाभिकीय बल प्रभावी हो जाता है।"
+      },
+      "english": {
+        "question_text": "In which of the following situations is Coulomb's law of electrostatics strictly NOT valid?",
+        "options": [
+          "Two static point charges separated by 1 cm in air",
+          "Two charges separated by a distance less than nuclear distance (10⁻¹⁵ m)",
+          "Two static point charges in vacuum separated by 1 m",
+          "Two point charges in oil separated by 5 cm"
+        ],
+        "solution_text": "Coulomb's law applies only to static point charges whose separation is greater than nuclear distance (~10⁻¹⁵ m), where strong nuclear forces dominate."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "विद्युत क्षेत्र की तीव्रता (E) और विद्युत विभव (V) का विमीय सूत्र क्रमशः क्या होता है?",
+        "options": [
+          "[ML²T⁻³A⁻¹] और [MLT⁻³A⁻¹]",
+          "[MLT⁻²A⁻¹] और [ML²T⁻²A⁻¹]",
+          "[ML⁻¹T⁻³A⁻¹] और [ML²T⁻³A⁻²]",
+          "[MLT⁻³A⁻¹] और [ML²T⁻³A⁻¹]"
+        ],
+        "solution_text": "E = F/q = [MLT⁻²]/[AT] = [MLT⁻³A⁻¹] तथा V = W/q = [ML²T⁻²]/[AT] = [ML²T⁻³A⁻¹]।"
+      },
+      "english": {
+        "question_text": "What is the dimensional formula of Electric Field intensity (E) and Electric Potential (V) respectively?",
+        "options": [
+          "[ML²T⁻³A⁻¹] and [MLT⁻³A⁻¹]",
+          "[MLT⁻²A⁻¹] and [ML²T⁻²A⁻¹]",
+          "[ML⁻¹T⁻³A⁻¹] and [ML²T⁻³A⁻²]",
+          "[MLT⁻³A⁻¹] and [ML²T⁻³A⁻¹]"
+        ],
+        "solution_text": "E = F/q = [MLT⁻²]/[AT] = [MLT⁻³A⁻¹]. V = W/q = [ML²T⁻²]/[AT] = [ML²T⁻³A⁻¹]."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "P द्विध्रुव आघूर्ण वाले एक विद्युत द्विध्रुव को एकसमान विद्युत क्षेत्र E में रखा गया है। इसे स्थायी संतुलन (θ = 0°) से अस्थायी संतुलन (θ = 180°) तक घुमाने में किया गया कार्य कितना होगा?",
+        "options": [
+          "2PE",
+          "PE",
+          "शून्य",
+          "−2PE"
+        ],
+        "solution_text": "किया गया कार्य W = PE(cos θ₁ − cos θ₂) = PE(cos 0° − cos 180°) = PE[1 − (−1)] = 2PE।"
+      },
+      "english": {
+        "question_text": "An electric dipole of dipole moment P is placed in a uniform electric field E. What is the work done in rotating the dipole from its position of stable equilibrium (θ = 0°) to unstable equilibrium (θ = 180°)?",
+        "options": [
+          "2PE",
+          "PE",
+          "Zero",
+          "−2PE"
+        ],
+        "solution_text": "Work done W = PE(cos θ₁ − cos θ₂) = PE(cos 0° − cos 180°) = PE[1 − (−1)] = 2PE."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "m द्रव्यमान और q आवेश का एक कण विरामावस्था से प्रारंभ होकर ΔV विभवांतर से त्वरित होता है। कण द्वारा प्राप्त रेखीय संवेग (P) कितना होगा?",
+        "options": [
+          "√(mqΔV)",
+          "2mqΔV",
+          "√(2mqΔV)",
+          "qΔV / √(2m)"
+        ],
+        "solution_text": "गतिज ऊर्जा K = qΔV = P² / (2m) ⇒ P² = 2mqΔV ⇒ P = √(2mqΔV)।"
+      },
+      "english": {
+        "question_text": "A charged particle of mass m and charge q starts from rest and is accelerated through a potential difference ΔV. What is the linear momentum (P) acquired by the particle?",
+        "options": [
+          "√(mqΔV)",
+          "2mqΔV",
+          "√(2mqΔV)",
+          "qΔV / √(2m)"
+        ],
+        "solution_text": "Kinetic energy K = qΔV = P² / (2m) ⇒ P² = 2mqΔV ⇒ P = √(2mqΔV)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "R त्रिज्या और कुल आवेश q वाले एकसमान आवेशित अचालक (non-conducting) ठोस गोले के आंतरिक बिंदु (r < R) पर विद्युत क्षेत्र की तीव्रता कितनी होती है?",
+        "options": [
+          "अंदर सर्वत्र शून्य",
+          "(1 / 4πε₀) × (qr / R³)",
+          "(1 / 4πε₀) × (q / R²)",
+          "(1 / 4πε₀) × (q / r²)"
+        ],
+        "solution_text": "चालक गोले के विपरीत (जहाँ अंदर E = 0 होता है), एकसमान आवेशित अचालक ठोस गोले के भीतर r < R पर E = (1/4πε₀)(qr/R³) होता है, अर्थात् E ∝ r।"
+      },
+      "english": {
+        "question_text": "What is the electric field intensity at an interior point (r < R) of a uniformly charged NON-CONDUCTING solid sphere of radius R and total charge q?",
+        "options": [
+          "Zero everywhere inside",
+          "(1 / 4πε₀) × (qr / R³)",
+          "(1 / 4πε₀) × (q / R²)",
+          "(1 / 4πε₀) × (q / r²)"
+        ],
+        "solution_text": "Unlike a conducting sphere (where E = 0 inside), a uniformly charged non-conducting solid sphere has E = (1/4πε₀)(qr/R³) for r < R, so E ∝ r inside."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "R त्रिज्या के एकसमान आवेशित अचालक ठोस गोले के केंद्र पर विद्युत विभव (V_centre) उसकी सतह के विभव (V_s) की तुलना में कितना होता है?",
+        "options": [
+          "V_centre = 1.5 V_s",
+          "V_centre = V_s",
+          "V_centre = 0",
+          "V_centre = 2 V_s"
+        ],
+        "solution_text": "अचालक ठोस गोले के अंदर V = [1/(4πε₀)] × [q(3R² − r²)/(2R³)] होता है। केंद्र (r = 0) पर V_centre = (3/2) V_s = 1.5 V_s होता है।"
+      },
+      "english": {
+        "question_text": "For a uniformly charged non-conducting solid sphere of radius R, how does the electric potential at its centre (V_centre) compare to the potential at its surface (V_s)?",
+        "options": [
+          "V_centre = 1.5 V_s",
+          "V_centre = V_s",
+          "V_centre = 0",
+          "V_centre = 2 V_s"
+        ],
+        "solution_text": "For r < R, V = [1/(4πε₀)] × [q(3R² − r²) / (2R³)]. At the centre (r = 0), V_centre = (3/2) × [q/(4πε₀R)] = (3/2)V_s = 1.5 V_s."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "समान पृष्ठ आवेश घनत्व σ वाली एक अनंत अचालक समतल चादर के निकट तथा एक आवेशित चालक की सतह के ठीक बाहर विद्युत क्षेत्र की तीव्रता क्रमशः कितनी होती है?",
+        "options": [
+          "क्रमशः σ/ε₀ और σ/(2ε₀)",
+          "दोनों σ/(2ε₀)",
+          "दोनों σ/ε₀",
+          "क्रमशः σ/(2ε₀) और σ/ε₀"
+        ],
+        "solution_text": "अनंत अचालक समतल चादर के निकट E = σ/(2ε₀) होता है, जबकि आवेशित चालक की सतह के ठीक बाहर E = σ/ε₀ होता है।"
+      },
+      "english": {
+        "question_text": "What is the electric field intensity near an infinite NON-CONDUCTING plane sheet of surface charge density σ, compared to just outside a CHARGED CONDUCTOR of the same surface charge density σ?",
+        "options": [
+          "σ/ε₀ and σ/(2ε₀) respectively",
+          "Both are σ/(2ε₀)",
+          "Both are σ/ε₀",
+          "σ/(2ε₀) and σ/ε₀ respectively"
+        ],
+        "solution_text": "For an infinite non-conducting plane sheet, E = σ/(2ε₀). Just outside a charged conducting surface (where E_inside = 0), E = σ/ε₀."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "A क्षेत्रफल का एक समतल पृष्ठ एकसमान विद्युत क्षेत्र E के समानांतर रखा गया है (अर्थात् पृष्ठ का अभिलंब E के साथ 90° बनाता है)। इस पृष्ठ से संबद्ध विद्युत फ्लक्स कितना होगा?",
+        "options": [
+          "EA",
+          "शून्य (Zero)",
+          "EA / 2",
+          "EA / √2"
+        ],
+        "solution_text": "विद्युत फ्लक्स φ_E = EA cos θ होता है। जब पृष्ठ क्षेत्र के समानांतर हो, तो अभिलंब के साथ कोण θ = 90° होता है, अतः φ_E = EA cos 90° = 0।"
+      },
+      "english": {
+        "question_text": "Consider a flat surface of area A placed parallel to a uniform electric field E (i.e., the area normal vector makes 90° with E). What is the electric flux linked with this surface?",
+        "options": [
+          "EA",
+          "Zero",
+          "EA / 2",
+          "EA / √2"
+        ],
+        "solution_text": "Electric flux φ_E = EA cos θ, where θ is the angle between E and the area normal. When the surface is parallel to E, θ = 90°, so cos 90° = 0 and φ_E = 0."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "गॉस के नियम के अनुप्रयोग में प्रयुक्त गॉसीय पृष्ठ (Gaussian surface) के बारे में कौन-सा कथन गलत (INCORRECT) है?",
+        "options": [
+          "यह एक काल्पनिक सममित बंद पृष्ठ होता है",
+          "यह एक सतत आवेश वितरण (continuous charge distribution) से गुजर सकता है",
+          "यह सीधे किसी असतत (discrete) बिंदु आवेश से होकर गुजर सकता है",
+          "पृष्ठ के बाहर स्थित आवेशों का कुल नेट फ्लक्स में योगदान शून्य होता है"
+        ],
+        "solution_text": "गॉसीय पृष्ठ किसी असतत (discrete) बिंदु आवेश से होकर नहीं गुजर सकता क्योंकि ठीक आवेश के स्थान पर विद्युत क्षेत्र परिभाषित नहीं होता।"
+      },
+      "english": {
+        "question_text": "Which statement about a Gaussian surface used in applying Gauss's Law is INCORRECT?",
+        "options": [
+          "It is an imaginary symmetrical closed surface",
+          "It can pass through a continuous charge distribution",
+          "It can pass directly through a discrete point charge",
+          "Charges outside the surface contribute zero net flux through it"
+        ],
+        "solution_text": "A Gaussian surface must NOT pass through any discrete point charge because the electric field due to a discrete charge is not well defined at the exact location of the charge."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "जब एक इलेक्ट्रॉन (e⁻) और एक पॉज़िट्रॉन (e⁺) टकराकर विनाश (annihilation) करते हैं, तो आवेश संरक्षण का पालन करते हुए क्या उत्पन्न होता है?",
+        "options": [
+          "दो गामा-किरण फोटॉन (γ + γ)",
+          "एक प्रोटॉन और एक न्यूट्रॉन",
+          "एक अल्फा कण",
+          "एक स्थिर इलेक्ट्रॉन"
+        ],
+        "solution_text": "युग्म विनाश (e⁻ + e⁺ → γ + γ) में प्रारंभिक कुल आवेश शून्य और अंतिम कुल आवेश शून्य रहता है तथा द्रव्यमान गामा विकिरण में परिवर्तित हो जाता है।"
+      },
+      "english": {
+        "question_text": "If an electron (e⁻) and a positron (e⁺) collide and undergo annihilation, what is produced while strictly conserving electric charge?",
+        "options": [
+          "Two gamma-ray photons (γ + γ)",
+          "One proton and one neutron",
+          "One alpha particle",
+          "A single stationary electron"
+        ],
+        "solution_text": "In pair annihilation (e⁻ + e⁺ → γ + γ), total charge before (+e − e = 0) equals total charge after (0), converting mass into gamma radiation."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "विद्युत क्षेत्र की तीव्रता (E) और विभव प्रवणता (dV/dr) के बीच सही संबंध क्या है?",
+        "options": [
+          "E = + dV/dr",
+          "E = V × r",
+          "E = d²V/dr²",
+          "E = −(dV/dr)"
+        ],
+        "solution_text": "विद्युत क्षेत्र की तीव्रता ऋणात्मक विभव प्रवणता के बराबर होती है: E = −(dV/dr), अर्थात् विद्युत क्षेत्र सदैव घटते विभव की दिशा में होता है।"
+      },
+      "english": {
+        "question_text": "What is the relation between Electric Field Intensity (E) and Potential Gradient (dV/dr)?",
+        "options": [
+          "E = + dV/dr",
+          "E = V × r",
+          "E = d²V/dr²",
+          "E = −(dV/dr)"
+        ],
+        "solution_text": "Electric field intensity is the negative gradient of electric potential: E = −(dV/dr), meaning electric field always points in the direction of decreasing potential."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "a त्रिज्या वाले एकसमान आवेशित वलय (ring) के केंद्र से अक्षीय दूरी x के किस मान पर विद्युत क्षेत्र की तीव्रता अधिकतम होती है?",
+        "options": [
+          "x = 0",
+          "x = ± a / √2",
+          "x = ± a",
+          "x = ± a / 2"
+        ],
+        "solution_text": "आवेशित वलय की अक्ष पर E = [1/(4πε₀)] × [qx / (x² + a²)^(3/2)] होता है। dE/dx = 0 करने पर x = ± a/√2 पर E अधिकतम होता है।"
+      },
+      "english": {
+        "question_text": "At what axial distance x from the centre of a uniformly charged ring of radius a is the electric field intensity maximum?",
+        "options": [
+          "x = 0",
+          "x = ± a / √2",
+          "x = ± a",
+          "x = ± a / 2"
+        ],
+        "solution_text": "On the axis of a charged ring, E = [1/(4πε₀)] × [qx / (x² + a²)^(3/2)]. Differentiating dE/dx = 0 yields x = ± a/√2, giving E_max = [1/(4πε₀)] × [2q / (3√3 a²)]."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "मुक्त आकाश में एकांक धनावेश (1 C) से संबद्ध मानी जाने वाली विद्युत क्षेत्र रेखाओं की कुल संख्या कितनी होती है?",
+        "options": [
+          "8.85 × 10⁻¹²",
+          "9 × 10⁹",
+          "1 / (8.85 × 10⁻¹²)",
+          "4π × 8.85 × 10⁻¹²"
+        ],
+        "solution_text": "गॉस के नियम के अनुसार एकांक आवेश (1 C) से संबद्ध फ्लक्स 1/ε₀ = 1 / (8.85 × 10⁻¹²) होता है।"
+      },
+      "english": {
+        "question_text": "What is the total number of electric field lines assumed to be linked with a unit positive charge (1 C) in free space?",
+        "options": [
+          "8.85 × 10⁻¹²",
+          "9 × 10⁹",
+          "1 / (8.85 × 10⁻¹²)",
+          "4π × 8.85 × 10⁻¹²"
+        ],
+        "solution_text": "By Gauss's law, the flux (number of field lines) linked with a unit charge (q = 1 C) is q/ε₀ = 1/ε₀ = 1 / (8.85 × 10⁻¹²) ≈ 1.13 × 10¹¹ lines."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी आवेशित चालक के भीतर बनी खोखली गुहा (cavity) के अंदर बाह्य विद्युत क्षेत्र होने पर भी स्थिरवैद्युत क्षेत्र सदैव शून्य क्यों होता है?",
+        "options": [
+          "स्थिरवैद्युत परिरक्षण (electrostatic shielding) के कारण, क्योंकि मुक्त आवेश केवल चालक की बाहरी सतह पर रहते हैं",
+          "क्योंकि चालकों का परावैद्युतांक शून्य होता है",
+          "क्योंकि गुहा के भीतर विभव सदैव शून्य होता है",
+          "क्योंकि गुरुत्वाकर्षण विद्युत क्षेत्र को निरस्त कर देता है"
+        ],
+        "solution_text": "स्थिरवैद्युत संतुलन में समस्त अतिरिक्त आवेश चालक की बाहरी सतह पर रहता है जिससे गुहा के अंदर E = 0 रहता है; इसे स्थिरवैद्युत परिरक्षण कहते हैं।"
+      },
+      "english": {
+        "question_text": "Why is the electrostatic field inside a cavity carved within a charged conductor always zero regardless of the external electric field?",
+        "options": [
+          "Due to electrostatic shielding, since free charges reside only on the outer surface of the conductor",
+          "Because conductors have infinite dielectric constant",
+          "Because potential inside a cavity is always zero",
+          "Because gravity cancels the electric field"
+        ],
+        "solution_text": "In electrostatic equilibrium, excess charge resides entirely on the outer surface of a conductor, keeping E = 0 inside any cavity—a phenomenon called electrostatic shielding."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "जब V वोल्ट की बैटरी C धारिता वाले अनावेशित संधारित्र को आवेशित करती है, तो बैटरी द्वारा किया गया कार्य W = CV² होता है जबकि संधारित्र में केवल ½ CV² ऊर्जा संचित होती है। शेष ½ CV² ऊर्जा कहाँ जाती है?",
+        "options": [
+          "यह बैटरी में पुनः संचित हो जाती है",
+          "यह प्लेटों की धारिता बढ़ा देती है",
+          "यह परिपथ के प्रतिरोध में ऊष्मा और विकिरण के रूप में व्यय हो जाती है",
+          "यह ऊर्जा संरक्षण का उल्लंघन करती है"
+        ],
+        "solution_text": "बैटरी द्वारा किया गया कार्य CV² होता है और संचित ऊर्जा ½ CV² होती है; शेष ठीक 50% ऊर्जा आवेशन के दौरान परिपथ में ऊष्मा के रूप में क्षय हो जाती है।"
+      },
+      "english": {
+        "question_text": "When a battery of voltage V charges an uncharged capacitor of capacitance C, the battery does work W = CV², yet the energy stored in the capacitor is only ½ CV². What happens to the remaining ½ CV² of energy?",
+        "options": [
+          "It is stored in the connecting battery",
+          "It increases the capacitance of the plates",
+          "It is dissipated as heat in the circuit resistance and electromagnetic radiation",
+          "It violates conservation of energy"
+        ],
+        "solution_text": "Work done by the battery W = qV = CV², while electrostatic energy stored is U = ½ CV². Exactly 50% (½ CV²) is lost as heat in the connecting wires/resistance during charging."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "d दूरी वाले वायु समानांतर-प्लेट संधारित्र की प्लेटों के बीच t मोटाई और k परावैद्युतांक की पट्टी डालने पर प्लेटों के बीच की प्रभावी दूरी कितनी कम हो जाती है?",
+        "options": [
+          "t / k",
+          "t (1 − 1/k)",
+          "d − t",
+          "t (k − 1)"
+        ],
+        "solution_text": "आंशिक परावैद्युत पट्टी के लिए C = ε₀A / [d − t(1 − 1/k)] होता है। अतः प्लेटों के बीच की प्रभावी दूरी t(1 − 1/k) कम हो जाती है।"
+      },
+      "english": {
+        "question_text": "A dielectric slab of thickness t and dielectric constant k is inserted between the plates of an air parallel-plate capacitor of separation d. By what effective amount is the plate separation reduced?",
+        "options": [
+          "t / k",
+          "t (1 − 1/k)",
+          "d − t",
+          "t (k − 1)"
+        ],
+        "solution_text": "With a partial dielectric slab of thickness t, C = ε₀A / [d − t(1 − 1/k)]. Thus the effective air distance between plates is reduced by t(1 − 1/k), irrespective of the slab's position."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक समानांतर-प्लेट संधारित्र को नियत-वोल्टेज बैटरी से जुड़ा रखते हुए उसकी प्लेटों के बीच परावैद्युत (k > 1) भरा जाता है। इनमें से कौन-सी राशियाँ अपरिवर्तित (unchanged) रहती हैं?",
+        "options": [
+          "आवेश (Q) और ऊर्जा (U)",
+          "धारिता (C) और आवेश (Q)",
+          "वोल्टेज (V) और ऊर्जा (U)",
+          "वोल्टेज (V) और विद्युत क्षेत्र (E)"
+        ],
+        "solution_text": "बैटरी जुड़े रहने पर विभवांतर V नियत रहता है, अतः विद्युत क्षेत्र E = V/d भी नियत रहता है, जबकि C, Q और U तीनों k गुना बढ़ जाते हैं।"
+      },
+      "english": {
+        "question_text": "A parallel-plate capacitor remains CONNECTED to a constant-voltage battery while a dielectric slab (k > 1) is inserted to fill the gap. Which of the following quantities remain UNCHANGED?",
+        "options": [
+          "Charge (Q) and Energy (U)",
+          "Capacitance (C) and Charge (Q)",
+          "Voltage (V) and Energy (U)",
+          "Voltage (V) and Electric Field (E)"
+        ],
+        "solution_text": "With the battery connected, V remains constant (V = V₀), hence E = V/d also remains constant. Meanwhile, C increases to kC₀, Q increases to kQ₀, and U increases to kU₀."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निर्वात समानांतर-प्लेट संधारित्र के विद्युत क्षेत्र E में संचित स्थिरवैद्युत ऊर्जा घनत्व का सूत्र और SI मात्रक क्या है?",
+        "options": [
+          "½ ε₀ E², J/m³",
+          "½ ε₀ E, J/m²",
+          "ε₀ E², J/m³",
+          "½ E² / ε₀, J/m³"
+        ],
+        "solution_text": "स्थिरवैद्युत ऊर्जा घनत्व u = ऊर्जा / आयतन = ½ ε₀ E² होता है और इसका SI मात्रक J/m³ है।"
+      },
+      "english": {
+        "question_text": "What is the formula and SI unit of electrostatic energy density stored in the electric field E of a vacuum parallel-plate capacitor?",
+        "options": [
+          "½ ε₀ E², J/m³",
+          "½ ε₀ E, J/m²",
+          "ε₀ E², J/m³",
+          "½ E² / ε₀, J/m³"
+        ],
+        "solution_text": "Electrostatic energy density u = Energy / Volume = (½ CV²) / (Ad) = ½ ε₀ (V/d)² = ½ ε₀ E², with SI unit J/m³."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "समानांतर-प्लेट संधारित्र की प्लेटों के बीच की दूरी 'd' को प्लेट के आकार की तुलना में बहुत कम क्यों रखा जाता है?",
+        "options": [
+          "विद्युत क्षेत्र को त्रिज्यीय बनाने के लिए",
+          "धारिता को न्यूनतम करने के लिए",
+          "फ्रिंजिंग (किनारा प्रभाव) से बचने और एकसमान विद्युत क्षेत्र बनाए रखने के लिए",
+          "इलेक्ट्रॉनों को प्लेट पर रुकने से बचाने के लिए"
+        ],
+        "solution_text": "प्लेटों के बीच की दूरी कम रखने से किनारों पर विद्युत क्षेत्र की असमानता (fringing / edge effect) से बचा जा सकता है।"
+      },
+      "english": {
+        "question_text": "Why is the separation 'd' between the plates of a parallel-plate capacitor kept very small compared to the plate dimensions?",
+        "options": [
+          "To make the electric field radial",
+          "To reduce the capacitance to a minimum",
+          "To avoid fringing (edge effect) and maintain a uniform electric field",
+          "To prevent electrons from staying on the plates"
+        ],
+        "solution_text": "Keeping plate separation d small minimizes the fringing or edge effect (non-uniformity of the electric field near the plate boundaries)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "2 F और 3 F के दो संधारित्र श्रेणीक्रम में जुड़े हैं और उनके समानांतर क्रम में 1 F का तीसरा संधारित्र जोड़ा गया है। परिणामी धारिता कितनी होगी?",
+        "options": [
+          "5/6 F",
+          "11/5 F",
+          "6 F",
+          "5/11 F"
+        ],
+        "solution_text": "2 F और 3 F का श्रेणी संयोजन = (2×3)/(2+3) = 6/5 F। इसके साथ 1 F समानांतर में जोड़ने पर C_eq = 6/5 + 1 = 11/5 F।"
+      },
+      "english": {
+        "question_text": "Two capacitors of 2 F and 3 F are connected in series, and a third capacitor of 1 F is connected in parallel across this series combination. What is the resultant capacitance?",
+        "options": [
+          "5/6 F",
+          "11/5 F",
+          "6 F",
+          "5/11 F"
+        ],
+        "solution_text": "Series of 2 F and 3 F: C_s = (2×3)/(2+3) = 6/5 F. In parallel with 1 F: C_eq = 6/5 + 1 = 11/5 F = 2.2 F."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "1 μF, 2 μF और 4 μF के तीन संधारित्र 230 V सप्लाई के साथ श्रेणीक्रम में जुड़े हैं। प्रत्येक संधारित्र पर संचित आवेश कितना होगा?",
+        "options": [
+          "131.4 μC",
+          "1610 μC",
+          "57.5 μC",
+          "230 μC"
+        ],
+        "solution_text": "श्रेणीक्रम में 1/C_eq = 1 + 1/2 + 1/4 = 7/4 ⇒ C_eq = 4/7 μF। प्रत्येक संधारित्र पर समान आवेश Q = (4/7) × 230 ≈ 131.4 μC होगा।"
+      },
+      "english": {
+        "question_text": "Three capacitors of 1 μF, 2 μF, and 4 μF are connected in series across a 230 V supply. What is the charge stored on EACH capacitor?",
+        "options": [
+          "131.4 μC",
+          "1610 μC",
+          "57.5 μC",
+          "230 μC"
+        ],
+        "solution_text": "In series, 1/C_eq = 1/1 + 1/2 + 1/4 = 7/4 ⇒ C_eq = 4/7 μF. Charge on each series capacitor is identical: Q = C_eq × V = (4/7) × 230 ≈ 131.4 μC."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "1 सेमी त्रिज्या का एक विलगित चालक गोला वायु में रखा है। इसकी धारिता कितनी होगी?",
+        "options": [
+          "11.1 pF",
+          "9.0 pF",
+          "0.11 pF",
+          "1.11 pF"
+        ],
+        "solution_text": "वायु में विलगित गोले की धारिता C = 4πε₀R = (1 / 9×10⁹) × 10⁻² = 1.11 × 10⁻¹² F = 1.11 pF।"
+      },
+      "english": {
+        "question_text": "An isolated conducting sphere of radius 1 cm is kept in air. What is its capacitance?",
+        "options": [
+          "11.1 pF",
+          "9.0 pF",
+          "0.11 pF",
+          "1.11 pF"
+        ],
+        "solution_text": "For an isolated sphere in air, C = 4πε₀R = (1 / 9×10⁹) × (1 × 10⁻² m) = 1.11 × 10⁻¹² F = 1.11 pF."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निर्वात में a आंतरिक त्रिज्या और b बाहरी त्रिज्या वाले दो संकेंद्रित खोखले गोलों (बाहरी गोला भू-संपर्कित) से बने गोलीय संधारित्र की धारिता क्या होती है?",
+        "options": [
+          "4πε₀(b − a) / (ab)",
+          "4πε₀(a + b)",
+          "4πε₀ab / (b − a)",
+          "4πε₀a² / b"
+        ],
+        "solution_text": "a और b त्रिज्या के संकेंद्रित गोलीय संधारित्र की धारिता C = 4πε₀ab / (b − a) होती है।"
+      },
+      "english": {
+        "question_text": "What is the capacitance of a spherical capacitor consisting of two concentric hollow spheres of inner radius a and outer radius b (with the outer sphere earthed) in vacuum?",
+        "options": [
+          "4πε₀(b − a) / (ab)",
+          "4πε₀(a + b)",
+          "4πε₀ab / (b − a)",
+          "4πε₀a² / b"
+        ],
+        "solution_text": "For concentric spherical conductors of radii a and b with the outer sphere earthed, C = 4πε₀ab / (b − a). If b → ∞, it reduces to 4πε₀a."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "a आंतरिक त्रिज्या, b बाहरी त्रिज्या और k परावैद्युतांक वाले बेलनाकार संधारित्र में प्रति इकाई लंबाई धारिता का सूत्र क्या होता है?",
+        "options": [
+          "2πε₀k / (b − a)",
+          "2πε₀k / ln(b / a)",
+          "4πε₀k / ln(b / a)",
+          "2πε₀k × ln(b / a)"
+        ],
+        "solution_text": "बेलनाकार संधारित्र की प्रति इकाई लंबाई धारिता C/L = 2πε₀k / ln(b/a) होती है।"
+      },
+      "english": {
+        "question_text": "In a cylindrical capacitor of inner radius a, outer radius b, and dielectric constant k, how does the capacitance per unit length depend on a and b?",
+        "options": [
+          "2πε₀k / (b − a)",
+          "2πε₀k / ln(b / a)",
+          "4πε₀k / ln(b / a)",
+          "2πε₀k × ln(b / a)"
+        ],
+        "solution_text": "For two co-axial cylinders of radii a and b with dielectric k, capacitance per unit length is C/L = 2πε₀k / ln(b/a)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "समानांतर-प्लेट संधारित्र की धारिता के बारे में कौन-सा कथन सत्य (TRUE) है?",
+        "options": [
+          "यह चालक धातु (ताँबा, चाँदी, सोना) और प्लेट की मोटाई से स्वतंत्र होती है",
+          "प्लेटों पर आवेश दोगुना करने से यह दोगुनी हो जाती है",
+          "प्लेटों के बीच की दूरी बढ़ाने पर यह बढ़ती है",
+          "यदि दोनों प्लेटों का क्षेत्रफल असमान हो तो यह शून्य हो जाती है"
+        ],
+        "solution_text": "संधारित्र की धारिता केवल प्लेटों के उभयनिष्ठ क्षेत्रफल, दूरी और परावैद्युत माध्यम पर निर्भर करती है, धातु या प्लेट की मोटाई पर नहीं।"
+      },
+      "english": {
+        "question_text": "Which statement about the capacitance of a parallel-plate capacitor is TRUE?",
+        "options": [
+          "It is independent of the conductor metal (copper, silver, gold) and plate thickness",
+          "It doubles if the charge given to the plates is doubled",
+          "It increases when the distance between plates is increased",
+          "It becomes zero if the two plates have unequal areas"
+        ],
+        "solution_text": "Capacitance depends only on plate overlapping area, plate separation, and the dielectric medium—not on the charge given, voltage, plate thickness, or conductor metal."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "पूर्णतः आवेशित होने के बाद एक संधारित्र स्थिर दिष्ट धारा (DC) और प्रत्यावर्ती धारा (AC) के प्रति कैसा व्यवहार करता है?",
+        "options": [
+          "DC को जाने देता है और AC को रोकता है",
+          "DC और AC दोनों को रोकता है",
+          "DC और AC दोनों को समान रूप से जाने देता है",
+          "DC को रोकता है और AC को प्रवाहित होने देता है"
+        ],
+        "solution_text": "पूर्ण आवेशन के बाद संधारित्र DC को रोक देता है (f = 0 पर X_c = ∞), जबकि AC को परिपथ में प्रवाहित होने देता है।"
+      },
+      "english": {
+        "question_text": "How does an ideal capacitor behave with respect to steady Direct Current (DC) and Alternating Current (AC) after getting fully charged?",
+        "options": [
+          "Allows DC and blocks AC",
+          "Blocks both DC and AC",
+          "Allows both DC and AC equally",
+          "Blocks DC and allows AC to pass"
+        ],
+        "solution_text": "Capacitors block steady DC current once fully charged (X_c = 1/(2πfC) → ∞ for f = 0), while allowing AC current to pass through the circuit."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पोर्सिलेन, काँच, मुलायम रबर और पॉलीस्टायरीन में से किस कुचालक पदार्थ का परावैद्युत सामर्थ्य (dielectric strength, लगभग 24 × 10⁶ V/m) सर्वाधिक होता है?",
+        "options": [
+          "काँच (Glass)",
+          "पोर्सिलेन (Porcelain)",
+          "पॉलीस्टायरीन (Polystyrene)",
+          "मुलायम रबर (Soft rubber)"
+        ],
+        "solution_text": "पॉलीस्टायरीन का परावैद्युत सामर्थ्य (24 × 10⁶ V/m) काँच (14 × 10⁶), रबर (12 × 10⁶) व पोर्सिलेन (12 × 10⁶) से अधिक होता है।"
+      },
+      "english": {
+        "question_text": "Among Porcelain, Glass, Soft Rubber, and Polystyrene, which insulating material has the maximum dielectric strength (approx. 24 × 10⁶ V/m)?",
+        "options": [
+          "Glass",
+          "Porcelain",
+          "Polystyrene",
+          "Soft rubber"
+        ],
+        "solution_text": "Dielectric strengths: Polystyrene = 24 × 10⁶ V/m, Glass = 14 × 10⁶ V/m, Soft rubber = 12 × 10⁶ V/m, Porcelain = 12 × 10⁶ V/m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी परावैद्युत पदार्थ में ध्रुवण (Polarization, P), विद्युत प्रवृत्ति (χ_e) और विद्युत क्षेत्र (E) के बीच क्या संबंध होता है?",
+        "options": [
+          "P = E / χ_e",
+          "P = χ_e E",
+          "P = χ_e E²",
+          "P = χ_e / E"
+        ],
+        "solution_text": "किसी परावैद्युत में प्रति एकांक आयतन द्विध्रुव आघूर्ण (ध्रुवण) P = χ_e E द्वारा दिया जाता है।"
+      },
+      "english": {
+        "question_text": "What is the relation between Polarization (P), electric susceptibility (χ_e), and applied electric field (E) in a dielectric?",
+        "options": [
+          "P = E / χ_e",
+          "P = χ_e E",
+          "P = χ_e E²",
+          "P = χ_e / E"
+        ],
+        "solution_text": "Polarization (dipole moment per unit volume) of a dielectric is proportional to the electric field: P = χ_e E, where χ_e is the electric susceptibility."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "भू-संपर्कित (grounded) चालक का विद्युत विभव पारंपरिक रूप से शून्य क्यों माना जाता है?",
+        "options": [
+          "क्योंकि पृथ्वी की धारिता अत्यधिक बड़ी होती है (V = Q/C ≈ 0)",
+          "क्योंकि पृथ्वी में मुक्त इलेक्ट्रॉन शून्य होते हैं",
+          "क्योंकि पृथ्वी एक आदर्श कुचालक है",
+          "क्योंकि पृथ्वी की त्रिज्या शून्य है"
+        ],
+        "solution_text": "पृथ्वी की धारिता अत्यंत विशाल होने के कारण उसे आवेश देने या लेने पर उसके विभव में नगण्य परिवर्तन होता है (V = Q/C ≈ 0)।"
+      },
+      "english": {
+        "question_text": "Why is the electric potential of an Earth-grounded conductor conventionally taken to be zero?",
+        "options": [
+          "Because the capacitance of the Earth is enormously large (V = Q/C ≈ 0)",
+          "Because the Earth contains zero free electrons",
+          "Because Earth is a perfect insulator",
+          "Because Earth has zero radius"
+        ],
+        "solution_text": "Since the Earth has an extremely large radius and capacitance C, adding or removing finite charge causes negligible change in potential (V = Q/C → 0)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा व्यंजक इलेक्ट्रॉन के अपवाह वेग (V_d) को विश्रांति काल (τ), आवेश (e), द्रव्यमान (m) और विद्युत क्षेत्र (E) से सही प्रकार जोड़ता है?",
+        "options": [
+          "V_d = eE / (mτ)",
+          "V_d = mE / (eτ)",
+          "V_d = eτE / m",
+          "V_d = e²τE / m"
+        ],
+        "solution_text": "विद्युत क्षेत्र E में त्वरण a = eE/m होता है, अतः विश्रांति काल τ में प्राप्त अपवाह वेग V_d = eτE / m होता है।"
+      },
+      "english": {
+        "question_text": "Which expression correctly relates electron drift velocity (V_d) to relaxation time (τ), electron charge (e), electron mass (m), and applied electric field (E)?",
+        "options": [
+          "V_d = eE / (mτ)",
+          "V_d = mE / (eτ)",
+          "V_d = eτE / m",
+          "V_d = e²τE / m"
+        ],
+        "solution_text": "Under an electric field E, acceleration a = eE/m, so average drift velocity gained during relaxation time τ is V_d = eτE / m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी चालक में आवेश वाहकों की गतिशीलता (mobility, μ = V_d / E) का SI मात्रक क्या होता है?",
+        "options": [
+          "m V⁻¹ s⁻¹",
+          "m² V⁻¹ s⁻¹",
+          "m² V s⁻¹",
+          "m⁻² V s"
+        ],
+        "solution_text": "गतिशीलता μ = V_d / E का मात्रक (m/s)/(V/m) = m² V⁻¹ s⁻¹ होता है और यह विद्युत क्षेत्र तथा चालक के आकार से स्वतंत्र होती है।"
+      },
+      "english": {
+        "question_text": "What is the SI unit of mobility (μ = V_d / E) of charge carriers in a conductor?",
+        "options": [
+          "m V⁻¹ s⁻¹",
+          "m² V⁻¹ s⁻¹",
+          "m² V s⁻¹",
+          "m⁻² V s"
+        ],
+        "solution_text": "Mobility μ = V_d / E has units (m/s) / (V/m) = m² V⁻¹ s⁻¹ (dimensional formula [M⁻¹ L⁰ T² A¹])."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "मुक्त इलेक्ट्रॉन घनत्व (n), द्रव्यमान (m), आवेश (e) और विश्रांति काल (τ) के पदों में धात्विक चालक की प्रतिरोधकता (ρ) का सूत्र क्या है?",
+        "options": [
+          "ne²τ / m",
+          "mτ / (ne²)",
+          "ne² / (mτ)",
+          "m / (ne²τ)"
+        ],
+        "solution_text": "R = ml/(ne²τA) की तुलना R = ρl/A से करने पर प्रतिरोधकता ρ = m/(ne²τ) तथा चालकता σ = ne²τ/m प्राप्त होती है।"
+      },
+      "english": {
+        "question_text": "In terms of free electron density (n), mass (m), charge (e), and relaxation time (τ), the electrical resistivity (ρ) of a metallic conductor is given by:",
+        "options": [
+          "ne²τ / m",
+          "mτ / (ne²)",
+          "ne² / (mτ)",
+          "m / (ne²τ)"
+        ],
+        "solution_text": "Since R = ml / (ne²τA) and R = ρl / A, comparing gives resistivity ρ = m / (ne²τ) and conductivity σ = ne²τ / m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "परिमाण और निश्चित दिशा दोनों होने के बावजूद विद्युत धारा एक अदिश (scalar) राशि क्यों है?",
+        "options": [
+          "क्योंकि यह सदिश योग के बजाय साधारण बीजगणितीय (अदिश) योग के नियमों का पालन करती है",
+          "क्योंकि इलेक्ट्रॉन यादृच्छिक गति करते हैं",
+          "क्योंकि इसका कोई SI मात्रक नहीं है",
+          "क्योंकि इसकी दिशा कभी नहीं बदलती"
+        ],
+        "solution_text": "विद्युत धारा संधियों पर सदिश योग के बजाय साधारण बीजगणितीय योग का पालन करती है, इसलिए यह अदिश राशि है (जबकि धारा घनत्व J सदिश है)।"
+      },
+      "english": {
+        "question_text": "Why does electric current remain a SCALAR quantity despite having both magnitude and a definite direction of flow?",
+        "options": [
+          "Because it obeys the laws of scalar (algebraic) addition rather than vector addition",
+          "Because electrons move randomly",
+          "Because it has no SI unit",
+          "Because its direction never changes"
+        ],
+        "solution_text": "Current follows ordinary algebraic addition at junctions (Kirchhoff's Current Law) rather than triangle/parallelogram laws of vector addition; hence it is a scalar, whereas current density J is a vector."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक कार्बन प्रतिरोधक पर रंगों की पट्टियाँ क्रमशः लाल, बैंगनी, नारंगी और चाँदी (Red, Violet, Orange, Silver) हैं। इसका प्रतिरोध मान क्या होगा?",
+        "options": [
+          "27 × 10² Ω ± 5%",
+          "27 × 10⁴ Ω ± 10%",
+          "27 × 10³ Ω ± 10%",
+          "37 × 10³ Ω ± 20%"
+        ],
+        "solution_text": "कलर कोड के अनुसार: लाल = 2, बैंगनी = 7, नारंगी गुणक = 10³, चाँदी टॉलरेंस = ±10%। अतः प्रतिरोध = 27 × 10³ Ω ± 10% (27 kΩ ± 10%)।"
+      },
+      "english": {
+        "question_text": "A carbon resistor has colour bands in the sequence: Red, Violet, Orange, and Silver. What is its resistance value?",
+        "options": [
+          "27 × 10² Ω ± 5%",
+          "27 × 10⁴ Ω ± 10%",
+          "27 × 10³ Ω ± 10%",
+          "37 × 10³ Ω ± 20%"
+        ],
+        "solution_text": "Using BB ROY Great Boy Very Good Wife: Red = 2, Violet = 7, Orange multiplier = 10³, Silver tolerance = ±10%. Resistance = 27 × 10³ Ω ± 10% (27 kΩ ± 10%)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "12 Ω के 12 एकसमान प्रतिरोधकों से बने घन के दो आसन्न कोनों (एक भुजा के अनुदिश) के बीच तुल्य प्रतिरोध कितना होगा?",
+        "options": [
+          "10 Ω",
+          "7 Ω",
+          "9 Ω",
+          "6 Ω"
+        ],
+        "solution_text": "12 समान प्रतिरोधकों R वाले घन में एक भुजा के अनुदिश तुल्य प्रतिरोध = (7/12)R = (7/12) × 12 = 7 Ω होता है।"
+      },
+      "english": {
+        "question_text": "In a skeleton cube made of 12 identical resistors of 12 Ω each, what is the equivalent resistance between two adjacent corners (along one edge of the cube)?",
+        "options": [
+          "10 Ω",
+          "7 Ω",
+          "9 Ω",
+          "6 Ω"
+        ],
+        "solution_text": "Along one edge/side of a 12-resistor skeleton cube, R_edge = (7/12)R = (7/12) × 12 = 7 Ω. (Across face diagonal = 9 Ω, across body diagonal = 10 Ω)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि समान प्रतिरोध वाले n चालक दिए हों तथा पूर्णतः भिन्न प्रतिरोध वाले n चालक दिए हों, तो संभव संयोजनों की संख्या क्रमशः कितनी होती है?",
+        "options": [
+          "2^(n−1) और 2ⁿ",
+          "2ⁿ और 2^(n−1)",
+          "n² और 2ⁿ",
+          "n! और 2ⁿ"
+        ],
+        "solution_text": "समान प्रतिरोध के n चालकों से 2^(n−1) संभव संयोजन बनते हैं, जबकि पूर्णतः भिन्न प्रतिरोध के n चालकों से 2ⁿ संयोजन बनते हैं।"
+      },
+      "english": {
+        "question_text": "If n conductors of EQUAL resistance are given, and separately n conductors of TOTALLY DIFFERENT resistances are given, what are the numbers of possible distinct equivalent combinations respectively?",
+        "options": [
+          "2^(n−1) and 2ⁿ",
+          "2ⁿ and 2^(n−1)",
+          "n² and 2ⁿ",
+          "n! and 2ⁿ"
+        ],
+        "solution_text": "As noted in Key Points (page 203), using n conductors of equal resistance yields 2^(n−1) possible combinations, while n conductors of totally different resistances yield 2ⁿ combinations."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "विकिरण हानि की अनुपस्थिति में किसी फ्यूज तार के पिघलने का समय (t) उसकी लंबाई (l) और त्रिज्या (r) पर किस प्रकार निर्भर करता है?",
+        "options": [
+          "t ∝ l और t ∝ r²",
+          "t ∝ l² और t ∝ r",
+          "t त्रिज्या से स्वतंत्र और t ∝ l",
+          "t लंबाई l से स्वतंत्र होता है तथा t ∝ r⁴ के अनुसार बदलता है"
+        ],
+        "solution_text": "विकिरण हानि न होने पर फ्यूज तार के पिघलने का समय उसकी लंबाई पर निर्भर नहीं करता, बल्कि त्रिज्या की चौथी घात के समानुपाती (t ∝ r⁴) होता है।"
+      },
+      "english": {
+        "question_text": "In the absence of radiation loss, how does the melting time (t) of a fuse wire depend on its length (l) and radius (r)?",
+        "options": [
+          "t ∝ l and t ∝ r²",
+          "t ∝ l² and t ∝ r",
+          "t is independent of r and t ∝ l",
+          "t is independent of length l and varies as t ∝ r⁴"
+        ],
+        "solution_text": "In the absence of radiation loss, the time in which a fuse melts does not depend on its length, and varies with the fourth power of its radius (t ∝ r⁴)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि निश्चित घनत्व वाले किसी चालक तार की लंबाई (l) और द्रव्यमान (m) दिए हों, तो उसका प्रतिरोध R किसके समानुपाती होता है?",
+        "options": [
+          "l / m",
+          "l² / m",
+          "m / l²",
+          "l / m²"
+        ],
+        "solution_text": "चूँकि A = आयतन/l = m/(dl), अतः R = ρl/A = (ρd)(l²/m), अर्थात् R ∝ l²/m।"
+      },
+      "english": {
+        "question_text": "If the length (l) and mass (m) of a conducting wire of fixed material density are specified, its resistance R is proportional to:",
+        "options": [
+          "l / m",
+          "l² / m",
+          "m / l²",
+          "l / m²"
+        ],
+        "solution_text": "Since volume V = A × l = m / d ⇒ A = m / (dl). Substituting into R = ρl / A gives R = (ρd) × (l² / m), so R ∝ l² / m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी धात्विक तार में ओम का नियम कम धारा के लिए सटीक रूप से लागू होता है, लेकिन अत्यधिक उच्च धारा के लिए क्यों विफल हो जाता है?",
+        "options": [
+          "क्योंकि उच्च धारा पर धातु की प्रतिरोधकता शून्य हो जाती है",
+          "क्योंकि उच्च धारा पर इलेक्ट्रॉनों की टक्कर बंद हो जाती है",
+          "क्योंकि कम धारा से ताप में नगण्य वृद्धि होती है जिससे प्रतिरोध लगभग नियत रहता है",
+          "क्योंकि ओम का नियम केवल AC पर लागू होता है"
+        ],
+        "solution_text": "उच्च धारा पर जूल तापन (I²Rt) के कारण तार का तापमान बढ़ जाता है जिससे प्रतिरोध बदल जाता है, जबकि ओम का नियम नियत ताप पर ही मान्य है।"
+      },
+      "english": {
+        "question_text": "Why does Ohm's law hold accurately for small currents in a metallic wire, but fail for very high currents?",
+        "options": [
+          "Because resistivity of metals becomes zero at high currents",
+          "Because electrons stop colliding at high currents",
+          "Because small currents produce negligible temperature rise, keeping resistance nearly constant",
+          "Because Ohm's law applies only to alternating current"
+        ],
+        "solution_text": "High currents cause significant Joule heating (I²Rt), raising the wire's temperature and thereby increasing its resistance, which violates the constant-temperature condition of Ohm's law."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक प्रतिरोध थर्मामीटर का प्रतिरोध ताप गुणांक α = 10⁻³ /°C है और 0°C पर इसका प्रतिरोध 1.0 Ω है। किस तापमान पर इसका प्रतिरोध 1.1 Ω हो जाएगा?",
+        "options": [
+          "100°C",
+          "10°C",
+          "120°C",
+          "50°C"
+        ],
+        "solution_text": "सूत्र R_t = R₀(1 + αT) से: 1.1 = 1(1 + 10⁻³ T) ⇒ 0.1 = 10⁻³ T ⇒ T = 100°C।"
+      },
+      "english": {
+        "question_text": "A resistance thermometer has a temperature coefficient of resistance α = 10⁻³ /°C and its resistance at 0°C is 1.0 Ω. At what temperature will its resistance become 1.1 Ω?",
+        "options": [
+          "100°C",
+          "10°C",
+          "120°C",
+          "50°C"
+        ],
+        "solution_text": "Using R_t = R₀(1 + αT): 1.1 = 1.0(1 + 10⁻³ T) ⇒ 0.1 = 10⁻³ T ⇒ T = 100°C."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "2 mho, 3 mho और 6 mho चालकत्व (conductance) वाले तीन तार समानांतर क्रम में जुड़े हैं। परिपथ का तुल्य प्रतिरोध कितना होगा?",
+        "options": [
+          "11 Ω",
+          "1 Ω",
+          "1/6 Ω",
+          "1/11 Ω"
+        ],
+        "solution_text": "समानांतर क्रम में कुल चालकत्व G_eq = 2 + 3 + 6 = 11 mho। अतः तुल्य प्रतिरोध R_eq = 1 / G_eq = 1/11 Ω।"
+      },
+      "english": {
+        "question_text": "Three wires having conductances of 2 mho, 3 mho, and 6 mho respectively are connected in parallel. What is the equivalent resistance of the circuit?",
+        "options": [
+          "11 Ω",
+          "1 Ω",
+          "1/6 Ω",
+          "1/11 Ω"
+        ],
+        "solution_text": "In parallel, conductances add directly: G_eq = G₁ + G₂ + G₃ = 2 + 3 + 6 = 11 mho. Therefore, R_eq = 1 / G_eq = 1/11 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "5 kΩ, 1/2 W के प्रतिरोधक की अधिकतम सुरक्षित धारा रेटिंग कितनी होगी?",
+        "options": [
+          "0.1 A",
+          "0.01 A",
+          "0.001 A",
+          "1 A"
+        ],
+        "solution_text": "P = I²R से I = √(P/R) = √(0.5 / 5000) = √(1 / 10000) = 0.01 A (10 mA)।"
+      },
+      "english": {
+        "question_text": "What is the maximum safe current rating of a 5 kΩ, 1/2 W carbon resistor?",
+        "options": [
+          "0.1 A",
+          "0.01 A",
+          "0.001 A",
+          "1 A"
+        ],
+        "solution_text": "Using P = I²R ⇒ I = √(P/R) = √[(0.5) / 5000] = √(1 / 10000) = 1/100 = 0.01 A (10 mA)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "धातु के तार के लिए विभवांतर V, प्रतिरोधकता ρ, लंबाई L, अनुप्रस्थ काट क्षेत्रफल A, आवेश Q और समय t के बीच सही संबंध कौन-सा है?",
+        "options": [
+          "VQt = AρL",
+          "VLt = AQρ",
+          "VAt = QρL",
+          "VρQ = AtL"
+        ],
+        "solution_text": "R = ρL/A और R = V/I = Vt/Q की तुलना करने पर Vt/Q = ρL/A ⇒ VAt = QρL प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "Which of the following is the correct relation between potential difference V, resistivity ρ, length L, cross-sectional area A, charge Q, and time t for a metallic wire?",
+        "options": [
+          "VQt = AρL",
+          "VLt = AQρ",
+          "VAt = QρL",
+          "VρQ = AtL"
+        ],
+        "solution_text": "From R = ρL/A and R = V/I = Vt/Q, equating both gives Vt/Q = ρL/A ⇒ VAt = QρL."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "R प्रतिरोध के एक तार को पिघलाकर उसकी मूल लंबाई के आधे (l/2) में पुनः ढाला जाता है (आयतन नियत रखते हुए)। नया प्रतिरोध क्या होगा?",
+        "options": [
+          "R / 4",
+          "R / 2",
+          "2R",
+          "4R"
+        ],
+        "solution_text": "नियत आयतन पर R ∝ l² होता है। लंबाई आधी करने पर R' = (1/2)² R = R/4 हो जाएगा।"
+      },
+      "english": {
+        "question_text": "A wire of resistance R is melted and recast into half of its original length (keeping volume constant). What will be the new resistance?",
+        "options": [
+          "R / 4",
+          "R / 2",
+          "2R",
+          "4R"
+        ],
+        "solution_text": "At constant volume, R ∝ l². If new length l' = l/2, then new resistance R' = (1/2)² R = R/4."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "जब m समान सेलों (प्रत्येक का EMF E और आंतरिक प्रतिरोध r) को बाह्य प्रतिरोध R के साथ समानांतर क्रम में जोड़ा जाता है, तो समानांतर संयोजन किस स्थिति में लाभदायक होता है?",
+        "options": [
+          "जब R >> r हो",
+          "जब R << r हो",
+          "जब R = r हो",
+          "जब r = 0 हो"
+        ],
+        "solution_text": "समानांतर संयोजन में I = mE/(mR + r) होता है। जब R << r हो, तो I ≈ mE/r प्राप्त होता है जो लाभदायक है; R >> r होने पर कोई लाभ नहीं होता।"
+      },
+      "english": {
+        "question_text": "When m identical cells (each of EMF E and internal resistance r) are connected in parallel across an external resistance R, under which condition is parallel grouping advantageous?",
+        "options": [
+          "When R >> r",
+          "When R << r",
+          "When R = r",
+          "When r = 0"
+        ],
+        "solution_text": "For m cells in parallel, I = mE / (mR + r). When R << r, I ≈ mE/r (m times single-cell current), making parallel grouping beneficial; when R >> r, I ≈ E/R (no advantage)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "मीटर ब्रिज प्रयोग में यदि दाएँ अंतराल (right gap) में रखे धात्विक चालक का तापमान बढ़ा दिया जाए, तो बाएँ सिरे से मापी गई संतुलन लंबाई पर क्या प्रभाव पड़ेगा?",
+        "options": [
+          "संतुलन लंबाई बढ़ेगी और जॉकी दाईं ओर खिसकेगी",
+          "संतुलन लंबाई अपरिवर्तित रहेगी",
+          "गैल्वेनोमीटर अनंत विक्षेप दिखाएगा",
+          "संतुलन लंबाई घटेगी और जॉकी बाईं ओर खिसकेगी"
+        ],
+        "solution_text": "संतुलन पर l/(100−l) = R_बायाँ / R_दायाँ। दाएँ चालक को गर्म करने पर R_दायाँ बढ़ेगा, जिससे संतुलन लंबाई l घटेगी और जॉकी बाईं ओर खिसकेगी।"
+      },
+      "english": {
+        "question_text": "In a meter bridge experiment, if the temperature of the metallic conductor placed in the right gap is increased, how does the balancing length (measured from the left end) change?",
+        "options": [
+          "Balancing length increases and jockey moves right",
+          "Balancing length remains unchanged",
+          "Galvanometer shows infinite deflection",
+          "Balancing length decreases and jockey moves left"
+        ],
+        "solution_text": "At balance, l / (100 − l) = R_left / R_right. Heating the right-gap conductor increases R_right, so l / (100 − l) decreases, meaning l decreases and the jockey shifts left."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "व्हीटस्टोन ब्रिज का उपयोग करते समय बैटरी कुंजी पहले और गैल्वेनोमीटर कुंजी बाद में क्यों दबाई जाती है?",
+        "options": [
+          "ब्रिज की भुजाओं में स्व-प्रेरण (inductive) प्रभावों से बचने के लिए",
+          "बैटरी को डिस्चार्ज होने से बचाने के लिए",
+          "ब्रिज की संवेदनशीलता दोगुनी करने के लिए",
+          "सेल का आंतरिक प्रतिरोध मापने के लिए"
+        ],
+        "solution_text": "बैटरी कुंजी पहले दबाने से भुजाओं में स्थायी धारा स्थापित हो जाती है, जिससे स्व-प्रेरण (inductive effects) के कारण गैल्वेनोमीटर में गलत विक्षेप नहीं आता।"
+      },
+      "english": {
+        "question_text": "While operating a Wheatstone bridge, why is the battery key pressed first and the galvanometer key pressed afterwards?",
+        "options": [
+          "To avoid self-inductive (transient) effects in the bridge arms",
+          "To prevent battery discharge",
+          "To double the sensitivity of the bridge",
+          "To measure the internal resistance of the cell"
+        ],
+        "solution_text": "Pressing the battery key first allows steady current to establish in the arms before connecting the galvanometer, avoiding false deflections due to self-inductive transients."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "प्राथमिक सेल का आंतरिक प्रतिरोध r ज्ञात करने के पोटेंशियोमीटर प्रयोग में खुले परिपथ में शून्य विक्षेप l₁ = 60 सेमी पर तथा R = 4 Ω शंट लगाने पर l₂ = 40 सेमी पर मिलता है। सेल का आंतरिक प्रतिरोध r कितना होगा?",
+        "options": [
+          "1 Ω",
+          "1.5 Ω",
+          "2 Ω",
+          "4 Ω"
+        ],
+        "solution_text": "सूत्र r = R [(l₁ / l₂) − 1] = 4 × [(60/40) − 1] = 4 × 0.5 = 2 Ω।"
+      },
+      "english": {
+        "question_text": "In a potentiometer experiment to find the internal resistance r of a primary cell, the null point is obtained at l₁ = 60 cm in open circuit and l₂ = 40 cm when shunted by R = 4 Ω. What is the internal resistance r?",
+        "options": [
+          "1 Ω",
+          "1.5 Ω",
+          "2 Ω",
+          "4 Ω"
+        ],
+        "solution_text": "Using r = R [(l₁ / l₂) − 1] = 4 × [(60 / 40) − 1] = 4 × (1.5 − 1) = 4 × 0.5 = 2 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "चल-कुंडली गैल्वेनोमीटर में निलंबन तार (suspension wire) के लिए फॉस्फर-ब्रॉन्ज या क्वार्ट्ज को प्राथमिकता क्यों दी जाती है?",
+        "options": [
+          "क्योंकि इसका प्रति एकांक ऐंठन प्रत्यानयन बलाघूर्ण (C) बहुत अधिक होता है",
+          "क्योंकि इसका प्रत्यानयन बलाघूर्ण नियतांक (C) बहुत कम होता है, जिससे संवेदनशीलता अधिक होती है",
+          "क्योंकि यह लौहचुंबकीय होता है",
+          "क्योंकि इसकी चालकता शून्य होती है"
+        ],
+        "solution_text": "धारा संवेदनशीलता I_s = NBA/C होती है। फॉस्फर-ब्रॉन्ज और क्वार्ट्ज के लिए C बहुत कम होता है, जिससे गैल्वेनोमीटर अत्यधिक संवेदनशील बनता है।"
+      },
+      "english": {
+        "question_text": "Why is phosphor-bronze or quartz wire preferred as the suspension fibre in a moving-coil galvanometer?",
+        "options": [
+          "Because it has a very large restoring torque per unit twist (C)",
+          "Because it has a very small restoring torque per unit twist (C), maximizing sensitivity",
+          "Because it is ferromagnetic",
+          "Because it has zero electrical conductivity"
+        ],
+        "solution_text": "Current sensitivity I_s = NBA / C. Since phosphor-bronze and quartz have a very small restoring torque constant C, they yield high galvanometer sensitivity."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "G = 99 Ω प्रतिरोध वाला एक गैल्वेनोमीटर I_g = 1 mA धारा पर पूर्ण-स्केल विक्षेप देता है। इसे I = 100 mA परास के एमीटर में बदलने के लिए समानांतर में कितना शंट प्रतिरोध S जोड़ना होगा?",
+        "options": [
+          "9.9 Ω",
+          "0.99 Ω",
+          "1 Ω",
+          "10 Ω"
+        ],
+        "solution_text": "शंट प्रतिरोध S = (I_g × G) / (I − I_g) = (1 × 99) / (100 − 1) = 99 / 99 = 1 Ω।"
+      },
+      "english": {
+        "question_text": "A galvanometer of resistance G = 99 Ω gives full-scale deflection for a current I_g = 1 mA. What shunt resistance S must be connected in parallel to convert it into an ammeter of range I = 100 mA?",
+        "options": [
+          "9.9 Ω",
+          "0.99 Ω",
+          "1 Ω",
+          "10 Ω"
+        ],
+        "solution_text": "Shunt resistance S = (I_g × G) / (I − I_g) = (1 × 99) / (100 − 1) = 99 / 99 = 1 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "G = 50 Ω प्रतिरोध का एक गैल्वेनोमीटर I_g = 2 mA पर पूर्ण-स्केल विक्षेप देता है। इसे 10 V परास के वोल्टमीटर में बदलने के लिए श्रेणीक्रम में कितना प्रतिरोध R जोड़ना होगा?",
+        "options": [
+          "4950 Ω",
+          "5000 Ω",
+          "5050 Ω",
+          "2450 Ω"
+        ],
+        "solution_text": "आवश्यक श्रेणी प्रतिरोध R = (V / I_g) − G = (10 / 0.002) − 50 = 5000 − 50 = 4950 Ω।"
+      },
+      "english": {
+        "question_text": "A galvanometer of resistance G = 50 Ω shows full-scale deflection at I_g = 2 mA. What series resistance R is required to convert it into a voltmeter of range 10 V?",
+        "options": [
+          "4950 Ω",
+          "5000 Ω",
+          "5050 Ω",
+          "2450 Ω"
+        ],
+        "solution_text": "Required series resistance R = (V / I_g) − G = (10 / 0.002) − 50 = 5000 − 50 = 4950 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "12 Ω और 24 Ω के दो प्रतिरोधक समानांतर क्रम में जुड़े हैं। यह संयोजन 22 Ω प्रतिरोधक और 12 V बैटरी के साथ श्रेणीक्रम में जुड़ा है। 24 Ω प्रतिरोधक में प्रवाहित धारा कितनी होगी?",
+        "options": [
+          "6/15 A",
+          "4/15 A",
+          "8/15 A",
+          "2/15 A"
+        ],
+        "solution_text": "12 Ω और 24 Ω का समानांतर तुल्य = 8 Ω। कुल R = 8 + 22 = 30 Ω। कुल धारा I = 12/30 = 2/5 A। धारा विभाजन नियम से I_24 = (2/5) × (12/36) = 2/15 A।"
+      },
+      "english": {
+        "question_text": "Two resistors of 12 Ω and 24 Ω are connected in parallel, and this combination is connected in series with a 22 Ω resistor across a 12 V battery. What is the current through the 24 Ω resistor?",
+        "options": [
+          "6/15 A",
+          "4/15 A",
+          "8/15 A",
+          "2/15 A"
+        ],
+        "solution_text": "Parallel of 12 Ω and 24 Ω = (12×24)/(12+24) = 8 Ω. Total R = 8 + 22 = 30 Ω. Total I = 12/30 = 2/5 A. By current division, I_24 = (2/5) × [12/(12+24)] = (2/5) × (1/3) = 2/15 A."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "8 Ω और 24 Ω के दो प्रतिरोधक समानांतर क्रम में जुड़े हैं। इस संयोजन को 14 Ω प्रतिरोधक और 12 V बैटरी के साथ श्रेणीक्रम में जोड़ा गया है। 8 Ω प्रतिरोधक में कितनी धारा बहेगी?",
+        "options": [
+          "0.15 A",
+          "0.45 A",
+          "0.30 A",
+          "0.60 A"
+        ],
+        "solution_text": "8 Ω व 24 Ω का समानांतर तुल्य = 6 Ω। कुल R = 6 + 14 = 20 Ω। कुल धारा I = 12/20 = 0.6 A। 8 Ω में धारा = 0.6 × (24/32) = 0.45 A।"
+      },
+      "english": {
+        "question_text": "Two resistors of 8 Ω and 24 Ω are connected in parallel, and this combination is connected in series with a 14 Ω resistor and a 12 V battery. Find the current in the 8 Ω resistor.",
+        "options": [
+          "0.15 A",
+          "0.45 A",
+          "0.30 A",
+          "0.60 A"
+        ],
+        "solution_text": "Parallel of 8 Ω and 24 Ω = (8×24)/32 = 6 Ω. Total R = 6 + 14 = 20 Ω. Total I = 12/20 = 0.6 A. Current in 8 Ω = 0.6 × [24/(8+24)] = 0.6 × (3/4) = 0.45 A."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी परिपथ में 1 Ω के n प्रतिरोधक समानांतर क्रम में जुड़े हैं। यदि उनमें से एक प्रतिरोधक हटा दिया जाए, तो परिपथ का नया कुल प्रतिरोध कितना होगा?",
+        "options": [
+          "1 / n Ω",
+          "(n − 1) Ω",
+          "1 / (n − 1) Ω",
+          "1 / n² Ω"
+        ],
+        "solution_text": "एक प्रतिरोधक हटाने पर समानांतर क्रम में (n − 1) प्रतिरोधक शेष बचते हैं, अतः नया तुल्य प्रतिरोध R_new = 1 / (n − 1) Ω होगा।"
+      },
+      "english": {
+        "question_text": "In an electrical circuit, n resistors of 1 Ω each are connected in parallel. If one resistor is removed from the parallel combination, what becomes the new equivalent resistance?",
+        "options": [
+          "1 / n Ω",
+          "(n − 1) Ω",
+          "1 / (n − 1) Ω",
+          "1 / n² Ω"
+        ],
+        "solution_text": "Originally R_eq = 1/n Ω. Removing one resistor leaves (n − 1) identical 1 Ω resistors in parallel, giving R_new = 1 / (n − 1) Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "L लंबाई और r त्रिज्या वाले बेलनाकार तार का प्रतिरोध R है। उसी पदार्थ के दोगुनी लंबाई (2L) और एक-चौथाई त्रिज्या (r/4) वाले दूसरे तार का प्रतिरोध क्या होगा?",
+        "options": [
+          "32R",
+          "16R",
+          "8R",
+          "64R"
+        ],
+        "solution_text": "R' = ρ(2L) / [π(r/4)²] = 2 × 16 × (ρL/πr²) = 32R।"
+      },
+      "english": {
+        "question_text": "A cylindrical wire of length L and radius r has resistance R. What is the resistance of another wire of the same material having twice its length (2L) and one-fourth its radius (r/4)?",
+        "options": [
+          "32R",
+          "16R",
+          "8R",
+          "64R"
+        ],
+        "solution_text": "R = ρL/(πr²). For the second wire, R' = ρ(2L) / [π(r/4)²] = 2 × 16 × R = 32R."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "दो प्रतिरोधक A और B समानांतर क्रम में 3 Ω तथा श्रेणीक्रम में 12 Ω का तुल्य प्रतिरोध देते हैं। A और B के अलग-अलग प्रतिरोध कितने होंगे?",
+        "options": [
+          "8 Ω और 4 Ω",
+          "10 Ω और 2 Ω",
+          "9 Ω और 3 Ω",
+          "6 Ω और 6 Ω"
+        ],
+        "solution_text": "R₁ + R₂ = 12 और R₁R₂/(R₁ + R₂) = 3 ⇒ R₁R₂ = 36। इसे हल करने पर R₁ = 6 Ω और R₂ = 6 Ω प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "Two resistors A and B give an equivalent resistance of 3 Ω in parallel and 12 Ω in series. What are the individual resistances of A and B?",
+        "options": [
+          "8 Ω and 4 Ω",
+          "10 Ω and 2 Ω",
+          "9 Ω and 3 Ω",
+          "6 Ω and 6 Ω"
+        ],
+        "solution_text": "In series: R₁ + R₂ = 12. In parallel: (R₁R₂)/(R₁ + R₂) = 3 ⇒ R₁R₂ = 3 × 12 = 36. Solving yields R₁ = 6 Ω and R₂ = 6 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "20 Ω और 30 Ω के दो प्रतिरोधक 50 V DC सप्लाई के साथ श्रेणीक्रम में जुड़े हैं। 30 Ω प्रतिरोधक के सिरों पर वोल्टेज ड्रॉप कितना होगा?",
+        "options": [
+          "20 V",
+          "30 V",
+          "25 V",
+          "15 V"
+        ],
+        "solution_text": "वोल्टेज विभाजन नियम से: V_30 = 50 × [30 / (20 + 30)] = 30 V।"
+      },
+      "english": {
+        "question_text": "Two resistors of 20 Ω and 30 Ω are connected in series across a 50 V DC supply. What is the voltage drop across the 30 Ω resistor?",
+        "options": [
+          "20 V",
+          "30 V",
+          "25 V",
+          "15 V"
+        ],
+        "solution_text": "By voltage division rule: V_30 = 50 × [30 / (20 + 30)] = 50 × (30/50) = 30 V."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "9 Ω, 9 Ω और x Ω के तीन प्रतिरोधक समानांतर क्रम में जुड़कर 3 Ω का कुल प्रतिरोध बनाते हैं। अज्ञात प्रतिरोध x का मान ज्ञात कीजिए।",
+        "options": [
+          "3 Ω",
+          "6 Ω",
+          "9 Ω",
+          "12 Ω"
+        ],
+        "solution_text": "1/3 = 1/9 + 1/9 + 1/x ⇒ 1/x = 1/3 − 2/9 = 1/9 ⇒ x = 9 Ω।"
+      },
+      "english": {
+        "question_text": "Three resistors of 9 Ω, 9 Ω, and x Ω are connected in parallel to yield a total resistance of 3 Ω. Find the unknown resistance x.",
+        "options": [
+          "3 Ω",
+          "6 Ω",
+          "9 Ω",
+          "12 Ω"
+        ],
+        "solution_text": "1/3 = 1/9 + 1/9 + 1/x ⇒ 1/x = 1/3 − 2/9 = (3 − 2)/9 = 1/9 ⇒ x = 9 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि समान रेटेड वोल्टेज V वाले दो विद्युत बल्ब (शक्ति P₁ और P₂) श्रेणीक्रम में वोल्टेज V से जोड़े जाएँ, तो कुल व्यय शक्ति (P_total) कितनी होगी?",
+        "options": [
+          "(P₁ × P₂) / (P₁ + P₂)",
+          "P₁ + P₂",
+          "(P₁ + P₂) / 2",
+          "√(P₁ × P₂)"
+        ],
+        "solution_text": "श्रेणीक्रम में 1/P_total = 1/P₁ + 1/P₂ ⇒ P_total = (P₁P₂)/(P₁ + P₂), जबकि समानांतर क्रम में P_total = P₁ + P₂ होता है।"
+      },
+      "english": {
+        "question_text": "If two electric bulbs rated P₁ and P₂ (at the same rated voltage V) are connected in series across voltage V, what is the total power consumed (P_total)?",
+        "options": [
+          "(P₁ × P₂) / (P₁ + P₂)",
+          "P₁ + P₂",
+          "(P₁ + P₂) / 2",
+          "√(P₁ × P₂)"
+        ],
+        "solution_text": "In series combination of bulbs at rated voltage, 1/P_total = 1/P₁ + 1/P₂ ⇒ P_total = (P₁P₂)/(P₁ + P₂). In parallel, P_total = P₁ + P₂."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एकसमान चुंबकीय क्षेत्र B में स्वतंत्र रूप से लटके हुए छड़ चुंबक (जड़त्व आघूर्ण I, चुंबकीय आघूर्ण M) के सरल आवर्त दोलन का आवर्तकाल (T) क्या होता है?",
+        "options": [
+          "T = 2π √(MB / I)",
+          "T = 2π √(I / MB)",
+          "T = (1 / 2π) √(I / MB)",
+          "T = 2π √(IB / M)"
+        ],
+        "solution_text": "एकसमान चुंबकीय क्षेत्र B में स्वतंत्र रूप से लटके चुंबक का दोलन आवर्तकाल T = 2π √(I / MB) होता है।"
+      },
+      "english": {
+        "question_text": "What is the time period (T) of small-amplitude simple harmonic oscillations of a freely suspended bar magnet (moment of inertia I, magnetic moment M) in a uniform magnetic field B?",
+        "options": [
+          "T = 2π √(MB / I)",
+          "T = 2π √(I / MB)",
+          "T = (1 / 2π) √(I / MB)",
+          "T = 2π √(IB / M)"
+        ],
+        "solution_text": "A freely suspended magnetic dipole executes SHM in a uniform magnetic field B with time period T = 2π √(I / MB)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "m द्रव्यमान और q आवेश वाले एक अचालक वलय को अपनी अक्ष के परितः ω कोणीय वेग से घुमाने पर उसके चुंबकीय आघूर्ण (M) और कोणीय संवेग (L) का अनुपात क्या होता है?",
+        "options": [
+          "q / m",
+          "2q / m",
+          "q / (2m)",
+          "q / (4m)"
+        ],
+        "solution_text": "एकसमान आवेशित घूर्णनशील वलय के लिए चुंबकीय आघूर्ण और कोणीय संवेग का अनुपात सदैव M / L = q / (2m) होता है।"
+      },
+      "english": {
+        "question_text": "For a non-conducting ring of mass m and total charge q rotating with angular velocity ω about its axis, what is the ratio of its magnetic dipole moment (M) to its angular momentum (L)?",
+        "options": [
+          "q / m",
+          "2q / m",
+          "q / (2m)",
+          "q / (4m)"
+        ],
+        "solution_text": "For any uniformly charged rotating rigid body (like a ring), the gyromagnetic ratio M / L = q / (2m), independent of its radius and angular speed."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "चुंबकत्व के गॉस के नियम (∮ B · dS = 0) से कौन-सा भौतिक तथ्य सीधे सिद्ध होता है?",
+        "options": [
+          "विलगित चुंबकीय एकल ध्रुव (magnetic monopoles) का अस्तित्व नहीं होता",
+          "चुंबकीय क्षेत्र रेखाएँ उत्तरी ध्रुव से निकलकर अनंत पर समाप्त होती हैं",
+          "खुले पृष्ठ से चुंबकीय फ्लक्स सदैव शून्य होता है",
+          "पृथ्वी का कोई चुंबकीय क्षेत्र नहीं होता"
+        ],
+        "solution_text": "किसी भी बंद पृष्ठ से गुजरने वाला कुल चुंबकीय फ्लक्स शून्य होने का अर्थ है कि चुंबकीय बल रेखाएँ बंद लूप बनाती हैं और एकल चुंबकीय ध्रुव का अस्तित्व नहीं है।"
+      },
+      "english": {
+        "question_text": "What physical fact is directly reflected by Gauss's Law of Magnetism (∮ B · dS = 0)?",
+        "options": [
+          "Isolated magnetic monopoles do not exist",
+          "Magnetic field lines start on north poles and terminate at infinity",
+          "Magnetic flux through an open surface is always zero",
+          "Earth has no magnetic field"
+        ],
+        "solution_text": "Because the net magnetic flux through any closed surface is always zero, every magnetic field line forms a closed loop—proving isolated magnetic monopoles do not exist."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "पृथ्वी पर किसी स्थान पर पृथ्वी के चुंबकीय क्षेत्र का क्षैतिज घटक (H) और ऊर्ध्वाधर घटक (V) बराबर हैं। उस स्थान पर नमन कोण (angle of dip, δ) कितना होगा?",
+        "options": [
+          "0°",
+          "30°",
+          "60°",
+          "45°"
+        ],
+        "solution_text": "चूँकि tan δ = V / H होता है, अतः V = H होने पर tan δ = 1 ⇒ δ = 45°।"
+      },
+      "english": {
+        "question_text": "At a certain place on Earth, the horizontal component (H) and vertical component (V) of Earth's magnetic field are equal. What is the angle of dip (δ) at that place?",
+        "options": [
+          "0°",
+          "30°",
+          "60°",
+          "45°"
+        ],
+        "solution_text": "Since tan δ = V / H, when V = H we get tan δ = 1 ⇒ δ = 45°."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "जब किसी छड़ चुंबक का उत्तरी ध्रुव पृथ्वी के भौगोलिक उत्तरी ध्रुव की ओर रखा जाता है, तो उदासीन बिंदु (neutral points) कहाँ प्राप्त होते हैं?",
+        "options": [
+          "चुंबक की अक्षीय रेखा पर",
+          "चुंबक की निरक्षीय रेखा (equatorial line) पर",
+          "चुंबक के केंद्र पर",
+          "कोई उदासीन बिंदु नहीं मिलता"
+        ],
+        "solution_text": "चुंबक का उत्तरी ध्रुव भौगोलिक उत्तर की ओर रखने पर उदासीन बिंदु निरक्षीय रेखा पर तथा दक्षिण की ओर रखने पर अक्षीय रेखा पर प्राप्त होते हैं।"
+      },
+      "english": {
+        "question_text": "When a bar magnet is placed with its North pole pointing toward the Earth's geographical North pole, where are the neutral points obtained?",
+        "options": [
+          "On the axial line of the magnet",
+          "On the equatorial line of the magnet",
+          "At the centre of the magnet",
+          "No neutral points exist"
+        ],
+        "solution_text": "When the magnet's North pole points toward Earth's geographical North (magnetic South), the magnet's field opposes H on the equatorial line, giving neutral points on the equatorial line. (Pointing N toward geographical South gives axial neutral points.)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "चुंबकशीलता (μ), मुक्त आकाश की चुंबकशीलता (μ₀) और चुंबकीय प्रवृत्ति (χ_m) के बीच सही संबंध कौन-सा है?",
+        "options": [
+          "μ = μ₀ (1 − χ_m)",
+          "μ = μ₀ χ_m",
+          "μ = μ₀ (1 + χ_m)",
+          "μ = μ₀ / (1 + χ_m)"
+        ],
+        "solution_text": "चुंबकशीलता और चुंबकीय प्रवृत्ति के बीच संबंध μ = μ₀ (1 + χ_m) होता है (अर्थात् μᵣ = 1 + χ_m)।"
+      },
+      "english": {
+        "question_text": "Which relation correctly connects magnetic permeability (μ), permeability of free space (μ₀), and magnetic susceptibility (χ_m)?",
+        "options": [
+          "μ = μ₀ (1 − χ_m)",
+          "μ = μ₀ χ_m",
+          "μ = μ₀ (1 + χ_m)",
+          "μ = μ₀ / (1 + χ_m)"
+        ],
+        "solution_text": "Magnetic permeability and susceptibility are related by μ = μ₀(1 + χ_m), or relative permeability μᵣ = 1 + χ_m (where χ_m = I / H is dimensionless)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा गुण प्रतिचुंबकीय (diamagnetic) पदार्थ (जैसे Bi, Cu, Pb, H₂O) की विशेषता है?",
+        "options": [
+          "छोटी ऋणात्मक प्रवृत्ति (−1 < χ_m < 0), 0 < μᵣ < 1, और ताप से स्वतंत्र",
+          "छोटी धनात्मक प्रवृत्ति, μᵣ > 1, और χ_m ∝ 1/T",
+          "अत्यधिक बड़ी धनात्मक प्रवृत्ति और हिस्टैरिसीस",
+          "दुर्बल से प्रबल चुंबकीय क्षेत्र की ओर तेजी से गति करना"
+        ],
+        "solution_text": "प्रतिचुंबकीय पदार्थों की प्रवृत्ति छोटी व ऋणात्मक (−1 < χ_m < 0) होती है, 0 < μᵣ < 1 होता है और वे ताप से स्वतंत्र होते हैं।"
+      },
+      "english": {
+        "question_text": "Which magnetic material property is characteristic of a DIAMAGNETIC substance (such as Bi, Cu, Pb, H₂O)?",
+        "options": [
+          "Small negative susceptibility (−1 < χ_m < 0), 0 < μᵣ < 1, and independent of temperature",
+          "Small positive susceptibility, μᵣ > 1, and χ_m ∝ 1/T",
+          "Very large positive susceptibility and non-linear hysteresis",
+          "Strongly moves from weaker to stronger magnetic field"
+        ],
+        "solution_text": "Diamagnetic substances have small negative susceptibility (−1 < χ_m < 0), relative permeability 0 < μᵣ < 1, are independent of temperature, and move from stronger to weaker magnetic fields."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "नर्म लोहे (soft iron) और स्टील के चुंबकीय गुणों की तुलना के संबंध में कौन-सा कथन सही (CORRECT) है?",
+        "options": [
+          "नर्म लोहे की धारणशीलता कम और निग्राहिता (coercivity) स्टील से अधिक होती है",
+          "नर्म लोहे में हिस्टैरिसीस हानि स्टील से अधिक होती है",
+          "स्टील की चुंबकशीलता नर्म लोहे से अधिक होती है",
+          "नर्म लोहे की धारणशीलता व चुंबकशीलता अधिक तथा निग्राहिता व हिस्टैरिसीस हानि स्टील से कम होती है"
+        ],
+        "solution_text": "स्टील की तुलना में नर्म लोहे की धारणशीलता और चुंबकशीलता अधिक होती है, जबकि निग्राहिता (coercivity) और हिस्टैरिसीस हानि कम होती है।"
+      },
+      "english": {
+        "question_text": "Compare the magnetic properties of soft iron and steel used in electromagnets vs permanent magnets. Which statement is CORRECT?",
+        "options": [
+          "Soft iron has lower retentivity and higher coercivity than steel",
+          "Soft iron has higher hysteresis loss than steel",
+          "Steel has higher permeability than soft iron",
+          "Soft iron has greater retentivity, lower coercivity, smaller hysteresis loss, and greater permeability than steel"
+        ],
+        "solution_text": "Compared to steel, soft iron has higher retentivity, lower coercivity (easily demagnetized), smaller hysteresis loss, and higher permeability—making it ideal for transformer cores and electromagnets."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी लौहचुंबकीय पदार्थ के पूर्ण B–H हिस्टैरिसीस लूप द्वारा घेरा गया क्षेत्रफल क्या दर्शाता है?",
+        "options": [
+          "संचित कुल चुंबकीय फ्लक्स",
+          "चुंबकन के एक पूर्ण चक्र में प्रति एकांक आयतन ऊष्मा के रूप में व्यय ऊर्जा",
+          "पदार्थ का क्यूरी ताप",
+          "संतृप्ति पर सापेक्ष चुंबकशीलता"
+        ],
+        "solution_text": "हिस्टैरिसीस लूप का क्षेत्रफल चुंबकन के एक पूर्ण चक्र में प्रति एकांक आयतन होने वाली हिस्टैरिसीस ऊर्जा हानि के बराबर होता है।"
+      },
+      "english": {
+        "question_text": "What does the area enclosed by a complete B–H hysteresis loop of a ferromagnetic specimen represent?",
+        "options": [
+          "Total magnetic flux stored",
+          "Energy lost as heat per unit volume per complete cycle of magnetization",
+          "Curie temperature of the specimen",
+          "Relative permeability at saturation"
+        ],
+        "solution_text": "The area of the hysteresis loop directly equals the hysteresis energy loss per unit volume of the material in one complete cycle of magnetization."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक नियत चुंबकीय क्षेत्र गतिमान आवेशित कण पर सदैव शून्य (ZERO) कार्य क्यों करता है?",
+        "options": [
+          "क्योंकि चुंबकीय लॉरेंत्ज़ बल q(v × B) सदैव वेग सदिश v के लंबवत होता है",
+          "क्योंकि गतिमान आवेश पर चुंबकीय बल सदैव शून्य होता है",
+          "क्योंकि चुंबकीय क्षेत्र केवल कण का द्रव्यमान बदलता है",
+          "क्योंकि चुंबकीय बल वेग के समानांतर कार्य करता है"
+        ],
+        "solution_text": "चुंबकीय बल F = q(v × B) सदैव वेग v के लंबवत होता है, अतः किया गया कार्य शून्य होता है (यह केवल दिशा बदल सकता है, चाल नहीं)।"
+      },
+      "english": {
+        "question_text": "Why does a constant magnetic field perform ZERO work on a moving charged particle?",
+        "options": [
+          "Because the magnetic Lorentz force q(v × B) is always perpendicular to the velocity vector v",
+          "Because magnetic force is always zero on moving charges",
+          "Because magnetic field only changes the mass of the particle",
+          "Because magnetic force acts parallel to velocity"
+        ],
+        "solution_text": "Since F_mag = q(v × B) is always perpendicular to v, power P = F · v = 0. Thus a magnetic field can change the direction of motion but cannot change the particle's speed or kinetic energy."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "q आवेश का एक कण धारावाही परिनालिका (solenoid) के अक्ष के अनुदिश v वेग से गति कर रहा है। कण पर लगने वाला चुंबकीय बल कितना होगा?",
+        "options": [
+          "qvB",
+          "qvB / 2",
+          "शून्य (Zero)",
+          "qv²B"
+        ],
+        "solution_text": "परिनालिका के भीतर चुंबकीय क्षेत्र अक्ष के अनुदिश होता है। वेग अक्ष के समानांतर (θ = 0°) होने से F = qvB sin 0° = 0।"
+      },
+      "english": {
+        "question_text": "A charged particle q moves with velocity v strictly along the central axis of a current-carrying solenoid. What is the magnetic force acting on the particle?",
+        "options": [
+          "qvB",
+          "qvB / 2",
+          "Zero",
+          "qv²B"
+        ],
+        "solution_text": "Inside a solenoid, B is along the axis. Since v is parallel to B (θ = 0°), F = qvB sin 0° = 0."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "दो अनंत लंबे समानांतर तारों में समान दिशा में बराबर धारा I प्रवाहित हो रही है। उनके बीच बल की प्रकृति और ठीक मध्य बिंदु पर कुल चुंबकीय क्षेत्र क्या होगा?",
+        "options": [
+          "प्रतिकर्षण बल; चुंबकीय क्षेत्र दोगुना",
+          "आकर्षण बल; चुंबकीय क्षेत्र शून्य",
+          "आकर्षण बल; चुंबकीय क्षेत्र दोगुना",
+          "प्रतिकर्षण बल; चुंबकीय क्षेत्र शून्य"
+        ],
+        "solution_text": "समान दिशा में धारा वाले समानांतर तार एक-दूसरे को आकर्षित करते हैं और ठीक मध्य बिंदु पर विपरीत क्षेत्रों के कारण नेट चुंबकीय क्षेत्र शून्य होता है।"
+      },
+      "english": {
+        "question_text": "Two infinitely long parallel wires carry equal currents I in the SAME direction. What is the nature of force between them, and what is the net magnetic field at a point exactly halfway between them?",
+        "options": [
+          "Repulsive force; field is doubled",
+          "Attractive force; field is zero",
+          "Attractive force; field is doubled",
+          "Repulsive force; field is zero"
+        ],
+        "solution_text": "Parallel conductors with currents in the same direction attract each other, and their opposing magnetic fields cancel exactly halfway between them (B_net = 0)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "हॉल प्रभाव (Hall Effect) में, चुंबकीय क्षेत्र B के लंबवत I धारा ले जाने वाले t मोटाई के क्रिस्टल में V_H वोल्टेज उत्पन्न होता है। हॉल गुणांक (K_H) का सूत्र क्या है?",
+        "options": [
+          "K_H = (V_H × I) / (B × t)",
+          "K_H = (I × B) / (V_H × t)",
+          "K_H = (V_H × B) / (I × t)",
+          "K_H = (V_H × t) / (I × B)"
+        ],
+        "solution_text": "हॉल गुणांक का सूत्र K_H = (V_H × t) / (I × B) होता है।"
+      },
+      "english": {
+        "question_text": "In the Hall Effect, a voltage V_H is developed across a crystal of thickness t carrying current I perpendicular to a magnetic field B. How is the Hall coefficient (K_H) expressed?",
+        "options": [
+          "K_H = (V_H × I) / (B × t)",
+          "K_H = (I × B) / (V_H × t)",
+          "K_H = (V_H × B) / (I × t)",
+          "K_H = (V_H × t) / (I × B)"
+        ],
+        "solution_text": "As given in page 211, Hall coefficient K_H = (V_H / (I × B)) × t = (V_H × t) / (I × B)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी टोरॉइड (toroid) से घिरे केंद्रीय रिक्त स्थान और टोरॉइड के बाहर स्थित किसी बिंदु पर चुंबकीय क्षेत्र कितना होता है?",
+        "options": [
+          "दोनों स्थानों पर शून्य",
+          "केंद्रीय रिक्त स्थान में μ₀nI, बाहर शून्य",
+          "केंद्रीय रिक्त स्थान में शून्य, बाहर μ₀nI",
+          "दोनों स्थानों पर μ₀nI / 2"
+        ],
+        "solution_text": "एम्पीयर के परिपथीय नियम के अनुसार केंद्रीय रिक्त स्थान और टोरॉइड के बाहर परिबद्ध कुल धारा शून्य होती है, अतः दोनों जगह B = 0 होता है।"
+      },
+      "english": {
+        "question_text": "What is the magnetic field inside the empty central space surrounded by a toroid and in the region outside the toroid?",
+        "options": [
+          "Zero at both places",
+          "μ₀nI inside empty space, zero outside",
+          "Zero inside empty space, μ₀nI outside",
+          "μ₀nI / 2 at both places"
+        ],
+        "solution_text": "By Ampere's circuital law, the net current enclosed by any Amperian loop in the central empty space or outside the toroid is zero, so B = 0 in both regions (B = μ₀nI only inside the turns)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "चुंबकत्व के स्पर्शज्या नियम (Tangent Law) के अनुसार, पृथ्वी के क्षैतिज चुंबकीय क्षेत्र (H) के लंबवत लगाए गए चुंबकीय क्षेत्र (B) और विक्षेप कोण θ में क्या संबंध है?",
+        "options": [
+          "B = H cos θ",
+          "B = H sin θ",
+          "B = H tan θ",
+          "B = H cot θ"
+        ],
+        "solution_text": "स्पर्शज्या नियम के अनुसार दो परस्पर लंबवत चुंबकीय क्षेत्रों B और H के अंतर्गत संतुलन में B = H tan θ होता है।"
+      },
+      "english": {
+        "question_text": "What is the relation between the magnetic field (B) applied perpendicular to Earth's horizontal magnetic field (H) and the equilibrium deflection angle θ according to the Tangent Law?",
+        "options": [
+          "B = H cos θ",
+          "B = H sin θ",
+          "B = H tan θ",
+          "B = H cot θ"
+        ],
+        "solution_text": "According to the Tangent Law of magnetism, when a magnet is in equilibrium under two mutually perpendicular fields B and H, B = H tan θ (or tan θ = B/H)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "भारत में मानक 50 Hz AC मुख्य सप्लाई के लिए कोणीय आवृत्ति (ω) और आवर्तकाल (T) क्रमशः कितने होते हैं?",
+        "options": [
+          "50π rad/s और 10 ms",
+          "100π rad/s और 20 ms",
+          "200π rad/s और 5 ms",
+          "50 rad/s और 20 ms"
+        ],
+        "solution_text": "f = 50 Hz के लिए ω = 2πf = 100π rad/s तथा आवर्तकाल T = 1/50 = 0.02 s = 20 ms होता है।"
+      },
+      "english": {
+        "question_text": "For the standard 50 Hz AC mains supply in India, what is the angular frequency (ω) and time period (T) respectively?",
+        "options": [
+          "50π rad/s and 10 ms",
+          "100π rad/s and 20 ms",
+          "200π rad/s and 5 ms",
+          "50 rad/s and 20 ms"
+        ],
+        "solution_text": "For f = 50 Hz: ω = 2πf = 100π rad/s, and time period T = 1/f = 1/50 = 0.02 s = 20 ms."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "शुद्ध ज्यावक्रीय प्रत्यावर्ती धारा (sinusoidal AC) के लिए फॉर्म फैक्टर (Form Factor = I_rms / I_av) का मान कितना होता है?",
+        "options": [
+          "1.11",
+          "0.707",
+          "0.637",
+          "1.414"
+        ],
+        "solution_text": "फॉर्म फैक्टर = I_rms / I_av = (0.707 I₀) / (0.637 I₀) = π / (2√2) ≈ 1.11 होता है।"
+      },
+      "english": {
+        "question_text": "What is the exact value of the Form Factor (I_rms / I_av over a half cycle) for a pure sinusoidal alternating current?",
+        "options": [
+          "1.11",
+          "0.707",
+          "0.637",
+          "1.414"
+        ],
+        "solution_text": "Form factor = I_rms / I_av = (I₀/√2) / (2I₀/π) = π / (2√2) = 0.707 / 0.637 ≈ 1.11."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "AC परिपथ (जैसे फ्लोरोसेंट ट्यूब) में धारा सीमित करने के लिए प्रतिरोधक की तुलना में चोक कॉइल (choke coil) को प्राथमिकता क्यों दी जाती है?",
+        "options": [
+          "क्योंकि चोक कॉइल सप्लाई आवृत्ति बढ़ाती है",
+          "क्योंकि चोक कॉइल AC को DC में बदलती है",
+          "क्योंकि इसका प्रतिरोध R बहुत अधिक और प्रेरकत्व L शून्य होता है",
+          "क्योंकि इसका प्रेरकत्व L अधिक और प्रतिरोध R बहुत कम होने से cos θ ≈ 0 होता है जिससे शक्ति हानि नगण्य होती है"
+        ],
+        "solution_text": "चोक कॉइल में L बहुत बड़ा और R बहुत छोटा होता है, जिससे पावर फैक्टर cos θ ≈ 0 हो जाता है और औसत शक्ति व्यय अत्यंत कम रहता है।"
+      },
+      "english": {
+        "question_text": "Why is a choke coil preferred over an ohmic resistor for limiting current in an AC circuit (such as a fluorescent tube)?",
+        "options": [
+          "Because a choke coil increases the supply frequency",
+          "Because a choke coil converts AC to DC",
+          "Because its resistance R is very large and inductance L is zero",
+          "Because its inductance L is large and resistance R is very small, making power factor cos θ ≈ 0 and power loss negligible"
+        ],
+        "solution_text": "In a choke coil, cos θ = R / √(R² + ω²L²) ≈ 0 since L is large and R is very small; hence average power dissipated P = ½ E₀I₀ cos θ is extremely small compared to I²R loss in a resistor."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "स्टेप-अप (उच्चायी) ट्रांसफॉर्मर में फेरों (N_s, N_p), वोल्टेज (E_s, E_p), धारा (I_s, I_p) और रूपांतरण अनुपात (k) के लिए कौन-सा समूह सही है?",
+        "options": [
+          "N_s < N_p, E_s > E_p, I_s > I_p, k < 1",
+          "N_s > N_p, E_s > E_p, I_s > I_p, k > 1",
+          "N_s > N_p, E_s > E_p, I_p > I_s, k > 1",
+          "N_s > N_p, E_s < E_p, I_p < I_s, k < 1"
+        ],
+        "solution_text": "स्टेप-अप ट्रांसफॉर्मर में k = N_s/N_p = E_s/E_p = I_p/I_s > 1 होता है, अर्थात् N_s > N_p, E_s > E_p तथा I_p > I_s।"
+      },
+      "english": {
+        "question_text": "In a step-up transformer, which set of inequalities correctly relates secondary and primary turns (N_s, N_p), voltages (E_s, E_p), currents (I_s, I_p), and transformation ratio (k)?",
+        "options": [
+          "N_s < N_p, E_s > E_p, I_s > I_p, k < 1",
+          "N_s > N_p, E_s > E_p, I_s > I_p, k > 1",
+          "N_s > N_p, E_s > E_p, I_p > I_s, k > 1",
+          "N_s > N_p, E_s < E_p, I_p < I_s, k < 1"
+        ],
+        "solution_text": "In a step-up transformer, k = N_s/N_p = E_s/E_p = I_p/I_s > 1, so N_s > N_p, E_s > E_p, and I_p > I_s (higher voltage at lower current)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक शुद्ध संधारित्र पर AC लगाने से उसका धारितीय प्रतिघात (capacitive reactance) 10 Ω है। यदि AC सप्लाई की आवृत्ति दोगुनी कर दी जाए, तो नया प्रतिघात कितना होगा?",
+        "options": [
+          "20 Ω",
+          "5 Ω",
+          "10 Ω",
+          "2.5 Ω"
+        ],
+        "solution_text": "धारितीय प्रतिघात X_c = 1/(2πfC) आवृत्ति के व्युत्क्रमानुपाती होता है। आवृत्ति दोगुनी करने पर प्रतिघात आधा अर्थात् 5 Ω हो जाएगा।"
+      },
+      "english": {
+        "question_text": "An alternating EMF is applied to a pure capacitor such that its capacitive reactance is 10 Ω. If the frequency of the AC supply is doubled, what will the new capacitive reactance be?",
+        "options": [
+          "20 Ω",
+          "5 Ω",
+          "10 Ω",
+          "2.5 Ω"
+        ],
+        "solution_text": "Capacitive reactance X_c = 1 / (2πfC) is inversely proportional to frequency f. Doubling f halves X_c: 10 / 2 = 5 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी परिनालिका कुंडली की लंबाई और क्षेत्रफल बदले बिना उसके फेरों की संख्या तिगुनी कर दी जाए, तो उसका स्व-प्रेरकत्व (L) कितने गुना हो जाएगा?",
+        "options": [
+          "9 गुना",
+          "3 गुना",
+          "6 गुना",
+          "27 गुना"
+        ],
+        "solution_text": "परिनालिका का स्व-प्रेरकत्व L = μ₀N²A / l (अर्थात् L ∝ N²) होता है। फेरे तिगुने करने पर L = 3² = 9 गुना हो जाएगा।"
+      },
+      "english": {
+        "question_text": "When the number of turns in a solenoid coil is tripled without changing its length or cross-sectional area, by what factor does its self-inductance (L) increase?",
+        "options": [
+          "9 times",
+          "3 times",
+          "6 times",
+          "27 times"
+        ],
+        "solution_text": "Self-inductance of a solenoid is L = μ₀N²A / l, so L ∝ N². Tripling N increases L by 3² = 9 times."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "दो कुंडलियों के स्व-प्रेरकत्व L₁ = 4 H और L₂ = 9 H हैं तथा उनका अन्योन्य प्रेरकत्व M = 3 H है। उनका युग्मन गुणांक (coefficient of coupling, K) क्या होगा?",
+        "options": [
+          "0.75",
+          "1.0",
+          "0.25",
+          "0.5"
+        ],
+        "solution_text": "युग्मन गुणांक K = M / √(L₁L₂) = 3 / √(4 × 9) = 3 / 6 = 0.5।"
+      },
+      "english": {
+        "question_text": "Two coils have self-inductances L₁ = 4 H and L₂ = 9 H, and their mutual inductance is M = 3 H. What is their coefficient of coupling (K)?",
+        "options": [
+          "0.75",
+          "1.0",
+          "0.25",
+          "0.5"
+        ],
+        "solution_text": "Coefficient of coupling K = M / √(L₁L₂) = 3 / √(4 × 9) = 3 / 6 = 0.5 (K always lies between 0 and 1)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी परिनालिका के भीतर चुंबकीय प्रेरण B होने पर प्रति एकांक आयतन संचित चुंबकीय ऊर्जा घनत्व का सूत्र क्या है?",
+        "options": [
+          "½ μ₀ B²",
+          "B² / μ₀",
+          "B² / (2μ₀)",
+          "2B² / μ₀"
+        ],
+        "solution_text": "चुंबकीय क्षेत्र में प्रति एकांक आयतन संचित ऊर्जा घनत्व u_B = B² / (2μ₀) J/m³ होता है।"
+      },
+      "english": {
+        "question_text": "What is the magnetic energy density stored per unit volume inside a solenoid where the magnetic induction is B?",
+        "options": [
+          "½ μ₀ B²",
+          "B² / μ₀",
+          "B² / (2μ₀)",
+          "2B² / μ₀"
+        ],
+        "solution_text": "Magnetic energy stored per unit volume is u_B = U_B / (Al) = B² / (2μ₀) J/m³."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "प्रत्यावर्ती धारा (AC) का उपयोग विद्युत अपघटन (electrolysis) या इलेक्ट्रोप्लेटिंग के लिए क्यों नहीं किया जा सकता?",
+        "options": [
+          "क्योंकि AC का RMS मान शून्य होता है",
+          "क्योंकि आयन अपने जड़त्व के कारण तेजी से बदलते विद्युत क्षेत्र का अनुसरण नहीं कर पाते",
+          "क्योंकि AC ऊष्मा उत्पन्न नहीं करती",
+          "क्योंकि AC द्रवों से प्रवाहित नहीं हो सकती"
+        ],
+        "solution_text": "AC में विद्युत क्षेत्र की दिशा तेजी से बदलती है और आयन अपने जड़त्व (inertia) के कारण इसका अनुसरण नहीं कर पाते, जिससे इलेक्ट्रोड पर शुद्ध निक्षेपण नहीं होता।"
+      },
+      "english": {
+        "question_text": "Why can Alternating Current (AC) NOT be used for electrolysis or electroplating?",
+        "options": [
+          "Because AC has zero RMS value",
+          "Because the ions, due to their inertia, cannot follow the rapidly reversing electric field",
+          "Because AC does not produce heat",
+          "Because AC cannot pass through liquids"
+        ],
+        "solution_text": "In AC, the direction of electric field reverses 100 times per second (at 50 Hz); ions in the electrolyte cannot follow these rapid reversals due to inertia, so no net deposition occurs."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "संधारित्र के आवेशन के दौरान एम्पीयर के परिपथीय नियम को संगत बनाने हेतु मैक्सवेल द्वारा प्रतिपादित विस्थापन धारा (Displacement Current, I_D) का सूत्र क्या है?",
+        "options": [
+          "I_D = ε₀ (dφ_E / dt)",
+          "I_D = μ₀ (dφ_B / dt)",
+          "I_D = (1/ε₀) (dφ_E / dt)",
+          "I_D = ε₀ (dB / dt)"
+        ],
+        "solution_text": "मैक्सवेल की विस्थापन धारा I_D = ε₀ (dφ_E / dt) होती है, जो दर्शाती है कि परिवर्ती विद्युत फ्लक्स चुंबकीय क्षेत्र उत्पन्न करता है।"
+      },
+      "english": {
+        "question_text": "Which expression represents Maxwell's Displacement Current (I_D) introduced to make Ampere's circuital law consistent during capacitor charging?",
+        "options": [
+          "I_D = ε₀ (dφ_E / dt)",
+          "I_D = μ₀ (dφ_B / dt)",
+          "I_D = (1/ε₀) (dφ_E / dt)",
+          "I_D = ε₀ (dB / dt)"
+        ],
+        "solution_text": "Maxwell modified Ampere's law by adding displacement current I_D = ε₀ (dφ_E / dt), showing that a time-varying electric flux produces a magnetic field."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निर्वात में संचरित विद्युत चुंबकीय तरंग के संचरण की दिशा किस सदिश गुणनफल से दी जाती है और कुल ऊर्जा U द्वारा सतह को प्रदत्त रेखीय संवेग P कितना होता है?",
+        "options": [
+          "B × E तथा P = U × c",
+          "E · B तथा P = U / c²",
+          "E × B तथा P = U × c",
+          "E × B तथा P = U / c"
+        ],
+        "solution_text": "विद्युत चुंबकीय तरंग के संचरण की दिशा E × B होती है और सतह को प्रदत्त रेखीय संवेग P = U / c होता है।"
+      },
+      "english": {
+        "question_text": "In an electromagnetic wave propagating in vacuum, which cross product gives the direction of wave propagation, and what is the linear momentum P delivered to an absorbing surface by total transmitted energy U?",
+        "options": [
+          "B × E and P = U × c",
+          "E · B and P = U / c²",
+          "E × B and P = U × c",
+          "E × B and P = U / c"
+        ],
+        "solution_text": "EM waves are transverse waves propagating along E × B, and the linear momentum delivered to a surface by total energy U is P = U / c."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "विद्युत चुंबकीय स्पेक्ट्रम में सूक्ष्म तरंगों (Microwaves, तरंगदैर्घ्य 0.1 m से 1 mm) के उत्पादन के लिए विशेष रूप से किन युक्तियों का उपयोग किया जाता है?",
+        "options": [
+          "एक्स-रे ट्यूब",
+          "रेडियोधर्मी नाभिक",
+          "क्लाइस्ट्रॉन वाल्व या मैग्नेट्रॉन वाल्व",
+          "कार्बन आर्क लैंप"
+        ],
+        "solution_text": "विद्युत चुंबकीय स्पेक्ट्रम तालिका के अनुसार सूक्ष्म तरंगों का उत्पादन क्लाइस्ट्रॉन वाल्व या मैग्नेट्रॉन वाल्व द्वारा किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which devices are specifically used for producing Microwaves (wavelength 0.1 m to 1 mm) in the electromagnetic spectrum?",
+        "options": [
+          "X-ray tubes",
+          "Radioactive nuclei",
+          "Klystron valve or Magnetron valve",
+          "Carbon arc lamps"
+        ],
+        "solution_text": "As per the Electromagnetic Spectrum table (page 217), microwaves (0.1 m to 1 mm) are produced by Klystron valves or Magnetron valves and detected by point-contact diodes."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "फोटॉन (photon) के बारे में निम्नलिखित में से कौन-सा कथन गलत (INCORRECT) है?",
+        "options": [
+          "इसका विराम द्रव्यमान शून्य होता है",
+          "यह प्रबल विद्युत और चुंबकीय क्षेत्रों द्वारा विक्षेपित होता है",
+          "इसकी ऊर्जा E = hf = hc/λ होती है",
+          "प्रकाश की तीव्रता बढ़ाने से फोटॉनों की संख्या बढ़ती है, प्रत्येक फोटॉन की ऊर्जा नहीं"
+        ],
+        "solution_text": "फोटॉन विद्युत रूप से उदासीन (electrically neutral) होते हैं, इसलिए वे विद्युत या चुंबकीय क्षेत्रों द्वारा कभी विक्षेपित नहीं होते।"
+      },
+      "english": {
+        "question_text": "Which of the following statements about a photon is INCORRECT?",
+        "options": [
+          "Its rest mass is zero",
+          "It is deflected by strong electric and magnetic fields",
+          "Its energy is given by E = hf = hc/λ",
+          "Increasing light intensity increases the number of photons, not the energy of each photon"
+        ],
+        "solution_text": "Photons are electrically neutral particles, so they are NEVER deflected by electric or magnetic fields."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सभी त्रि-आयामी क्रिस्टल संरचनाओं को कितने क्रिस्टल तंत्रों (crystal systems) और ब्रेवेस जालकों (Bravais lattices) में वर्गीकृत किया गया है?",
+        "options": [
+          "7 क्रिस्टल तंत्र और 14 ब्रेवेस जालक",
+          "14 क्रिस्टल तंत्र और 7 ब्रेवेस जालक",
+          "5 क्रिस्टल तंत्र और 12 ब्रेवेस जालक",
+          "6 क्रिस्टल तंत्र और 14 ब्रेवेस जालक"
+        ],
+        "solution_text": "सभी क्रिस्टलों को उनकी एकक कोष्ठिका के आधार पर 7 क्रिस्टल तंत्रों और 14 ब्रेवेस जालकों में विभाजित किया गया है।"
+      },
+      "english": {
+        "question_text": "Into how many crystal systems and Bravais lattices are all three-dimensional crystal structures classified?",
+        "options": [
+          "7 crystal systems and 14 Bravais lattices",
+          "14 crystal systems and 7 Bravais lattices",
+          "5 crystal systems and 12 Bravais lattices",
+          "6 crystal systems and 14 Bravais lattices"
+        ],
+        "solution_text": "All 3D crystals are divided into 7 crystal systems (Cubic, Tetragonal, Orthorhombic, Monoclinic, Triclinic, Rhombohedral, Hexagonal) arranged into 14 Bravais lattices."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "फलक-केंद्रित घनीय (FCC) क्रिस्टल संरचना की समन्वय संख्या (coordination number) और परमाणु संकुलन गुणांक (APF) क्रमशः कितने होते हैं?",
+        "options": [
+          "8 और 0.68",
+          "6 और 0.52",
+          "12 और 0.74",
+          "4 और 0.34"
+        ],
+        "solution_text": "FCC क्रिस्टल (जैसे Al, Cu, Ag, Pb) की समन्वय संख्या 12 तथा परमाणु संकुलन गुणांक (APF) 0.74 होता है (जबकि BCC के लिए 8 और 0.68 है)।"
+      },
+      "english": {
+        "question_text": "What are the coordination number (nearest neighbours) and atomic packing factor (APF) of a Face-Centered Cubic (FCC) crystal structure respectively?",
+        "options": [
+          "8 and 0.68",
+          "6 and 0.52",
+          "12 and 0.74",
+          "4 and 0.34"
+        ],
+        "solution_text": "For FCC (e.g., Al, Cu, Ag, Pb): atoms per unit cell = 4, coordination number = 12, atomic radius = a√2/4, and APF = 0.74. (For BCC: CN = 8, APF = 0.68)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ठोसों का ऊर्जा बैंड सिद्धांत (Energy Band Theory) क्वांटम भौतिकी के किस मूल सिद्धांत पर आधारित है?",
+        "options": [
+          "हाइजेनबर्ग का अनिश्चितता सिद्धांत",
+          "पाउली का अपवर्जन सिद्धांत (Pauli Exclusion Principle)",
+          "आर्किमिडीज का सिद्धांत",
+          "अध्यारोपण का सिद्धांत"
+        ],
+        "solution_text": "ठोसों का ऊर्जा बैंड सिद्धांत पाउली के अपवर्जन सिद्धांत (Pauli Exclusion Principle) पर आधारित है।"
+      },
+      "english": {
+        "question_text": "On which fundamental principle of quantum physics is the Energy Band Theory of solids based?",
+        "options": [
+          "Heisenberg's Uncertainty Principle",
+          "Pauli Exclusion Principle",
+          "Archimedes' Principle",
+          "Superposition Principle"
+        ],
+        "solution_text": "The theory of energy bands in solids is based on the Pauli Exclusion Principle, which causes discrete atomic energy levels to split into bands when atoms come close together."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक N-प्रकार के अर्धचालक और एक P-प्रकार के अर्धचालक पर कुल विद्युत आवेश क्रमशः कैसा होता है?",
+        "options": [
+          "N-प्रकार ऋणावेशित और P-प्रकार धनावेशित होता है",
+          "N-प्रकार धनावेशित और P-प्रकार ऋणावेशित होता है",
+          "दोनों धनावेशित होते हैं",
+          "दोनों विद्युत रूप से उदासीन (electrically neutral) होते हैं"
+        ],
+        "solution_text": "N-प्रकार और P-प्रकार दोनों अर्धचालक उदासीन परमाणुओं की डोपिंग से बनते हैं, इसलिए दोनों समग्र रूप से विद्युत रूप से उदासीन होते हैं।"
+      },
+      "english": {
+        "question_text": "What is the net electrical charge of an N-type semiconductor and a P-type semiconductor respectively?",
+        "options": [
+          "N-type is negatively charged, P-type is positively charged",
+          "N-type is positively charged, P-type is negatively charged",
+          "Both are positively charged",
+          "Both are electrically neutral"
+        ],
+        "solution_text": "Both N-type (doped with neutral pentavalent atoms like P, As, Sb) and P-type (doped with neutral trivalent atoms like B, Al, Ga) semiconductors are electrically neutral as a whole."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "P-N जंक्शन डायोड में अवक्षय परत (depletion layer) की चौड़ाई डोपिंग सांद्रता और पश्च अभिनति (reverse bias) वोल्टेज के साथ क्रमशः कैसे बदलती है?",
+        "options": [
+          "डोपिंग के व्युत्क्रमानुपाती; पश्च अभिनति बढ़ाने पर बढ़ती है",
+          "डोपिंग के समानुपाती; पश्च अभिनति बढ़ाने पर घटती है",
+          "डोपिंग के व्युत्क्रमानुपाती; पश्च अभिनति बढ़ाने पर घटती है",
+          "डोपिंग और अभिनति दोनों से स्वतंत्र"
+        ],
+        "solution_text": "अवक्षय परत की चौड़ाई डोपिंग के व्युत्क्रमानुपाती (∝ 1/Doping) होती है; अग्र अभिनति में यह घटती है और पश्च अभिनति में बढ़ती है।"
+      },
+      "english": {
+        "question_text": "How does the width of the depletion layer in a P-N junction diode vary with doping concentration and with reverse bias voltage respectively?",
+        "options": [
+          "Inversely proportional to doping; increases with reverse bias",
+          "Directly proportional to doping; decreases with reverse bias",
+          "Inversely proportional to doping; decreases with reverse bias",
+          "Independent of both doping and biasing"
+        ],
+        "solution_text": "Depletion layer width ∝ 1 / Doping. In forward bias, the depletion layer width decreases (R ≈ 10–25 Ω), whereas in reverse bias it increases (R ≈ 10⁵ Ω)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "सेंटर-टैप पूर्ण-तरंग दिष्टकारी और ब्रिज पूर्ण-तरंग दिष्टकारी में पीक इनवर्स वोल्टेज (PIV) और डायोड की संख्या क्रमशः कितनी होती है?",
+        "options": [
+          "सेंटर-टैप: V_m, 4 डायोड; ब्रिज: 2V_m, 2 डायोड",
+          "सेंटर-टैप: V_m, 2 डायोड; ब्रिज: V_m, 4 डायोड",
+          "सेंटर-टैप: 2V_m, 2 डायोड; ब्रिज: V_m, 4 डायोड",
+          "सेंटर-टैप: 2V_m, 4 डायोड; ब्रिज: 2V_m, 2 डायोड"
+        ],
+        "solution_text": "सेंटर-टैप पूर्ण-तरंग दिष्टकारी में 2 डायोड व PIV = 2V_m होता है, जबकि ब्रिज दिष्टकारी में 4 डायोड व PIV = V_m होता है।"
+      },
+      "english": {
+        "question_text": "Compare the Peak Inverse Voltage (PIV) and number of diodes required in a Center-Tap Full-Wave Rectifier versus a Bridge Full-Wave Rectifier (for peak input voltage V_m).",
+        "options": [
+          "Center-tap: V_m, 4 diodes; Bridge: 2V_m, 2 diodes",
+          "Center-tap: V_m, 2 diodes; Bridge: V_m, 4 diodes",
+          "Center-tap: 2V_m, 2 diodes; Bridge: V_m, 4 diodes",
+          "Center-tap: 2V_m, 4 diodes; Bridge: 2V_m, 2 diodes"
+        ],
+        "solution_text": "Center-tap full-wave rectifier uses 2 diodes with PIV = 2V_m (TUF = 0.672), whereas a Bridge rectifier uses 4 diodes with PIV = V_m (TUF = 0.812). Both have ripple frequency 2f."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "बाइपोलर जंक्शन ट्रांजिस्टर (BJT) के तीन क्षेत्रों—एमीटर, बेस और कलेक्टर—की डोपिंग और भौतिक आकार की तुलना के बारे में क्या सत्य है?",
+        "options": [
+          "बेस भारी डोप्ड और सबसे बड़ा होता है; एमीटर हल्का डोप्ड होता है",
+          "एमीटर भारी डोप्ड; बेस पतला व हल्का डोप्ड; और कलेक्टर भौतिक आकार में सबसे बड़ा होता है",
+          "कलेक्टर सबसे पतला और सर्वाधिक भारी डोप्ड होता है",
+          "तीनों क्षेत्रों की डोपिंग और आकार समान होते हैं"
+        ],
+        "solution_text": "BJT में एमीटर भारी डोप्ड, बेस अत्यंत पतला व हल्का डोप्ड तथा कलेक्टर ऊष्मा क्षय के लिए भौतिक आकार में सबसे बड़ा होता है।"
+      },
+      "english": {
+        "question_text": "In a bipolar junction transistor (BJT), how do the three regions—Emitter, Base, and Collector—compare in doping concentration and physical size?",
+        "options": [
+          "Base is heavily doped and largest; Emitter is lightly doped",
+          "Emitter is heavily doped; Base is thin and lightly doped; Collector is largest in physical size",
+          "Collector is thinnest and most heavily doped",
+          "All three regions have identical doping and size"
+        ],
+        "solution_text": "In a BJT, the Emitter is heavily doped to inject majority carriers, the Base is very thin and lightly doped to minimize recombination, and the Collector has the largest physical area to dissipate heat."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ट्रांजिस्टर (BJT) को सक्रिय (Active / रैखिक प्रवर्धक) क्षेत्र में कार्य करने के लिए उसके एमीटर-बेस (EB) और कलेक्टर-बेस (CB) जंक्शनों की अभिनति कैसी होनी चाहिए?",
+        "options": [
+          "EB जंक्शन अग्र अभिनत (forward biased) और CB जंक्शन पश्च अभिनत (reverse biased)",
+          "EB और CB दोनों जंक्शन अग्र अभिनत",
+          "EB और CB दोनों जंक्शन पश्च अभिनत",
+          "EB जंक्शन पश्च अभिनत और CB जंक्शन अग्र अभिनत"
+        ],
+        "solution_text": "सक्रिय मोड में EB जंक्शन अग्र अभिनत और CB जंक्शन पश्च अभिनत होता है। (सैचुरेशन में दोनों अग्र, कट-ऑफ में दोनों पश्च अभिनत होते हैं।)"
+      },
+      "english": {
+        "question_text": "For a BJT to operate in the ACTIVE (linear amplifier) region, how must its Emitter-Base (EB) and Collector-Base (CB) junctions be biased?",
+        "options": [
+          "EB junction forward biased and CB junction reverse biased",
+          "Both EB and CB junctions forward biased",
+          "Both EB and CB junctions reverse biased",
+          "EB junction reverse biased and CB junction forward biased"
+        ],
+        "solution_text": "Active mode (amplifier): EB forward biased, CB reverse biased. Saturation (closed switch): both forward biased. Cut-off (open switch): both reverse biased."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किस ट्रांजिस्टर एम्पलीफायर विन्यास की इनपुट प्रतिबाधा बहुत अधिक, आउटपुट प्रतिबाधा कम और वोल्टेज लाभ लगभग इकाई (unity) होता है?",
+        "options": [
+          "कॉमन बेस (CB)",
+          "कॉमन एमीटर (CE)",
+          "डिफरेंशियल पेयर",
+          "कॉमन कलेक्टर (CC)"
+        ],
+        "solution_text": "कॉमन कलेक्टर (CC) विन्यास की इनपुट प्रतिबाधा बहुत अधिक, आउटपुट प्रतिबाधा कम तथा वोल्टेज लाभ लगभग 1 होता है।"
+      },
+      "english": {
+        "question_text": "Which transistor amplifier configuration has VERY HIGH input impedance, LOW output impedance, and a voltage gain of nearly unity (used for impedance matching)?",
+        "options": [
+          "Common Base (CB)",
+          "Common Emitter (CE)",
+          "Differential pair",
+          "Common Collector (CC)"
+        ],
+        "solution_text": "Common Collector (emitter follower) has very high input impedance, low output impedance, very high current gain, and voltage gain ≈ 1, making it ideal for impedance matching."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "2-इनपुट XOR गेट और 2-इनपुट XNOR गेट में जब दोनों इनपुट A = 1 और B = 1 हों, तो उनके आउटपुट क्रमशः क्या होंगे?",
+        "options": [
+          "XOR = 1, XNOR = 0",
+          "XOR = 1, XNOR = 1",
+          "XOR = 0, XNOR = 1",
+          "XOR = 0, XNOR = 0"
+        ],
+        "solution_text": "XOR गेट समान इनपुट (1, 1) पर 0 आउटपुट देता है, जबकि XNOR गेट समान इनपुट (1, 1) पर 1 आउटपुट देता है।"
+      },
+      "english": {
+        "question_text": "For a 2-input XOR gate (Y = A ⊕ B) and a 2-input XNOR gate (Y = ¬(A ⊕ B)), what are their outputs when both inputs are A = 1 and B = 1?",
+        "options": [
+          "XOR = 1, XNOR = 0",
+          "XOR = 1, XNOR = 1",
+          "XOR = 0, XNOR = 1",
+          "XOR = 0, XNOR = 0"
+        ],
+        "solution_text": "An XOR gate outputs 1 only when inputs differ (so for 1, 1 → Y = 0). An XNOR gate outputs 1 when inputs are identical (so for 1, 1 → Y = 1)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "अर्धचालक में होल (hole / कोटर) के बारे में कौन-सा कथन सही (CORRECT) है?",
+        "options": [
+          "होल का प्रभावी द्रव्यमान इलेक्ट्रॉन से कम और गतिशीलता अधिक होती है",
+          "होल का प्रभावी द्रव्यमान इलेक्ट्रॉन से अधिक होता है और इसकी गतिशीलता इलेक्ट्रॉन से कम होती है",
+          "होल पर भौतिक रूप से प्रोटॉन उपस्थित होता है",
+          "होल केवल धातुओं में पाए जाते हैं"
+        ],
+        "solution_text": "अर्धचालकों में होल का प्रभावी द्रव्यमान इलेक्ट्रॉन से अधिक होता है, जिसके कारण होल की गतिशीलता (mobility) इलेक्ट्रॉन से कम होती है।"
+      },
+      "english": {
+        "question_text": "Which statement about holes in a semiconductor is CORRECT?",
+        "options": [
+          "Effective mass of a hole is less than that of an electron, and hole mobility is greater",
+          "Effective mass of a hole is greater than that of an electron, and hole mobility is less than electron mobility",
+          "A hole carries a physical positive proton",
+          "Holes exist only in metals"
+        ],
+        "solution_text": "In semiconductors, a hole acts as a virtual positive charge seat whose effective mass is greater than an electron's, resulting in lower drift velocity and lower mobility than electrons."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "जेनर डायोड (Zener diode) वोल्टेज रेगुलेटर के रूप में प्रभावी ढंग से क्यों कार्य करता है?",
+        "options": [
+          "क्योंकि यह भारी डोप्ड होता है और पश्च भंजन (reverse breakdown) क्षेत्र में सुरक्षित कार्य करता है जहाँ धारा बदलने पर भी वोल्टेज लगभग नियत रहता है",
+          "क्योंकि इसका अग्र प्रतिरोध अनंत होता है",
+          "क्योंकि यह DC को AC में बदलता है",
+          "क्योंकि यह केवल शून्य बायस पर काम करता है"
+        ],
+        "solution_text": "जेनर डायोड भारी डोप्ड P-N जंक्शन है जो पश्च भंजन क्षेत्र में बिना क्षति के कार्य करता है और धारा परिवर्तन के बावजूद वोल्टेज को लगभग स्थिर रखता है।"
+      },
+      "english": {
+        "question_text": "Why does a Zener diode work effectively as a voltage regulator?",
+        "options": [
+          "Because it is heavily doped and operates safely in the reverse breakdown region where voltage stays nearly constant despite large current changes",
+          "Because it has infinite forward resistance",
+          "Because it converts DC into AC",
+          "Because it operates only at zero bias"
+        ],
+        "solution_text": "A Zener diode is a heavily doped P-N junction designed to operate continuously in the reverse breakdown region without damage, maintaining an almost constant voltage across the load."
+      },
+      "option_images": null
+    }
+  ]
+}
