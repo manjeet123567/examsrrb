@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "RRB IT Literacy (ICT Skills, Networks, Data Communication & Cyber Security) Easy-to-Moderate MCQs — Set 5",
+    "date": "2026-12-08",
+    "shift": "RRB PYQ Pattern Practice Set 5 (Easy-to-Moderate, Clean Standalone)",
+    "time": "90 Minutes",
+    "subject": "IT Literacy (ICT Skills, Networks, Data Communication & Cyber Security)",
+    "total_questions": 100,
+    "total_time_minutes": 90,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कंप्यूटर मेमोरी में '80 बिट्स' का डेटा कुल कितने बाइट्स के बराबर होता है?",
+        "options": [
+          "10 बाइट्स",
+          "8 बाइट्स",
+          "16 बाइट्स",
+          "20 बाइट्स"
+        ],
+        "solution_text": "चूँकि 8 बिट्स = 1 बाइट होता है, इसलिए 80 बिट्स = 80 / 8 = 10 बाइट्स के बराबर होते हैं।"
+      },
+      "english": {
+        "question_text": "In computer storage units, 80 bits of data are equal to how many bytes?",
+        "options": [
+          "10 bytes",
+          "8 bytes",
+          "16 bytes",
+          "20 bytes"
+        ],
+        "solution_text": "Because 1 byte equals 8 bits, 80 bits divided by 8 equals 10 bytes."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा युग्म कीबोर्ड शॉर्टकट और उसके कार्य के संदर्भ में सही सुमेलित है?",
+        "options": [
+          "Ctrl + C — फाइल प्रिंट करना",
+          "Ctrl + V — पिछली क्रिया रद्द करना",
+          "Ctrl + P — दस्तावेज प्रिंट करना",
+          "Ctrl + S — पूरा पाठ चुनना"
+        ],
+        "solution_text": "Ctrl + P का उपयोग प्रिंट करने के लिए होता है; Ctrl + C कॉपी, Ctrl + V पेस्ट और Ctrl + S फाइल सहेजने (Save) के लिए प्रयुक्त होता है।"
+      },
+      "english": {
+        "question_text": "Which pair of keyboard shortcut and its corresponding action is correctly matched?",
+        "options": [
+          "Ctrl + C — Print document",
+          "Ctrl + V — Undo last edit",
+          "Ctrl + P — Print document",
+          "Ctrl + S — Select all text"
+        ],
+        "solution_text": "Ctrl + P opens the print option; Ctrl + C copies, Ctrl + V pastes, and Ctrl + S saves."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "कंप्यूटर के संबंध में नीचे दिए गए दो कथनों पर विचार करें:\n(i) RAM एक अस्थायी और वाष्पशील मेमोरी है।\n(ii) ROM में संग्रहीत डेटा बिजली बंद होने पर भी सुरक्षित रहता है।",
+        "options": [
+          "केवल पहला कथन (i) सही है",
+          "कथन (i) व (ii) दोनों सही हैं",
+          "केवल दूसरा कथन (ii) सही है",
+          "न तो कथन (i) और न (ii) सही है"
+        ],
+        "solution_text": "RAM अस्थायी व वाष्पशील होती है जबकि ROM स्थायी व गैर-वाष्पशील होती है; अतः दोनों कथन पूर्णतः सत्य हैं।"
+      },
+      "english": {
+        "question_text": "Consider the following two statements about computer memory:\n(i) RAM is temporary and volatile.\n(ii) Data in ROM stays intact even when power is off.",
+        "options": [
+          "Only statement (i) is correct",
+          "Both (i) and (ii) are correct",
+          "Only statement (ii) is correct",
+          "Neither (i) nor (ii) is correct"
+        ],
+        "solution_text": "RAM loses its contents when power turns off (volatile), whereas ROM retains startup instructions permanently (non-volatile)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "डिजिटल नेटवर्क गति के दशमलव मात्रकों के अनुसार '1 Gbps' कितने 'Mbps' के बराबर होता है?",
+        "options": [
+          "10 Mbps",
+          "100 Mbps",
+          "500 Mbps",
+          "1000 Mbps"
+        ],
+        "solution_text": "दशमलव डिजिटल बैंडविड्थ इकाइयों में 1 Kbps = 1000 bps, 1 Mbps = 1000 Kbps और 1 Gbps = 1000 Mbps होता है।"
+      },
+      "english": {
+        "question_text": "In decimal digital bandwidth units, 1 Gbps is equal to how many Mbps?",
+        "options": [
+          "10 Mbps",
+          "100 Mbps",
+          "500 Mbps",
+          "1000 Mbps"
+        ],
+        "solution_text": "In decimal bandwidth units, 1 Kbps = 1000 bps, 1 Mbps = 1000 Kbps, and 1 Gbps = 1000 Mbps."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा उपकरण केवल 'इनपुट डिवाइस' के समूह को दर्शाता है?",
+        "options": [
+          "कीबोर्ड, स्कैनर और माइक्रोफोन",
+          "प्रिंटर, मॉनिटर और प्रोजेक्टर",
+          "माउस, स्पीकर और हेडफोन",
+          "स्कैनर, प्रिंटर और मॉनिटर"
+        ],
+        "solution_text": "कीबोर्ड, स्कैनर और माइक्रोफोन तीनों कंप्यूटर में डेटा दर्ज करने वाले इनपुट डिवाइस हैं, जबकि प्रिंटर, मॉनिटर, स्पीकर व प्रोजेक्टर आउटपुट डिवाइस हैं।"
+      },
+      "english": {
+        "question_text": "Which group below consists exclusively of computer input devices?",
+        "options": [
+          "Keyboard, scanner, microphone",
+          "Printer, monitor, projector",
+          "Mouse, speaker, headphones",
+          "Scanner, printer, monitor"
+        ],
+        "solution_text": "Keyboard, scanner, and microphone are all input devices, whereas printers, monitors, speakers, and projectors are output devices."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "स्मार्टफोन की होम स्क्रीन के तीन प्रमुख भागों में 'स्टेटस बार' और 'डॉक' के बीच वाला मध्य भाग क्या प्रदर्शित करता है?",
+        "options": [
+          "केवल बैटरी प्रतिशत",
+          "केवल नेटवर्क टावर",
+          "मुख्य ऐप आइकन क्षेत्र",
+          "केवल सिस्टम घड़ी"
+        ],
+        "solution_text": "मोबाइल होम स्क्रीन में सबसे ऊपर स्टेटस बार, बीच में मुख्य ऐप आइकन क्षेत्र और सबसे नीचे डॉक (Dock) स्थित होता है।"
+      },
+      "english": {
+        "question_text": "Between the Status Bar at the top and the Dock at the bottom, what does the middle area of a smartphone home screen display?",
+        "options": [
+          "Only battery percentage",
+          "Only signal strength",
+          "Main application icons",
+          "Only the system clock"
+        ],
+        "solution_text": "A smartphone home screen has three sections: Status Bar (top), Main icon area (middle), and Dock (bottom)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा कथन कंप्यूटर के 'ऑपरेटिंग सिस्टम' (OS) के संदर्भ में गलत है?",
+        "options": [
+          "यह उपयोगकर्ता व हार्डवेयर के बीच सेतु है",
+          "कंप्यूटर बिना OS के सभी ऐप चला सकता है",
+          "विंडोज, उबंटू और मैक ओएस इसके उदाहरण हैं",
+          "यह सिस्टम संसाधनों का प्रबंधन करता है"
+        ],
+        "solution_text": "ऑपरेटिंग सिस्टम के बिना कोई भी सामान्य कंप्यूटर या उसके एप्लिकेशन सॉफ्टवेयर कार्य नहीं कर सकते; अतः दूसरा कथन गलत है।"
+      },
+      "english": {
+        "question_text": "Which statement regarding a computer Operating System (OS) is INCORRECT?",
+        "options": [
+          "It bridges the user and hardware",
+          "A PC runs all apps without an OS",
+          "Windows and Ubuntu are OS examples",
+          "It manages computer system tasks"
+        ],
+        "solution_text": "A computer requires an operating system to start up, manage hardware, and run application software."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ईमेल खाते के फोल्डरों के संदर्भ में निम्नलिखित में से कौन-सा युग्म गलत सुमेलित है?",
+        "options": [
+          "इनबॉक्स — प्राप्त ईमेल संदेश",
+          "सेंट — भेजे जा चुके ईमेल",
+          "ड्राफ्ट्स — अधूरे सहेजे गए ईमेल",
+          "ट्रैश — केवल नए अपठित ईमेल"
+        ],
+        "solution_text": "ट्रैश (Trash) फोल्डर में हटाए गए (deleted) ईमेल जाते हैं, जबकि नए और अपठित ईमेल इनबॉक्स में दिखाई देते हैं।"
+      },
+      "english": {
+        "question_text": "Which pairing of an email folder and its stored contents is INCORRECTLY matched?",
+        "options": [
+          "Inbox — Received email messages",
+          "Sent — Already dispatched emails",
+          "Drafts — Unfinished saved emails",
+          "Trash — Newly arrived unread mails"
+        ],
+        "solution_text": "The Trash folder holds deleted emails, whereas newly received unread messages appear in the Inbox."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कंप्यूटर पर उच्च गति वाले तारयुक्त इंटरनेट कनेक्शन के लिए नेटवर्क केबल को किस पोर्ट में जोड़ा जाता है?",
+        "options": [
+          "ईथरनेट पोर्ट",
+          "ऑडियो पोर्ट",
+          "वीजीए पोर्ट",
+          "पावर पोर्ट"
+        ],
+        "solution_text": "ईथरनेट (Ethernet) पोर्ट का उपयोग उच्च गति वाले तारयुक्त इंटरनेट या LAN केबल को कंप्यूटर से जोड़ने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Into which computer port is a wired network cable plugged for a high-speed Internet connection?",
+        "options": [
+          "Ethernet port",
+          "Audio port",
+          "VGA port",
+          "Power port"
+        ],
+        "solution_text": "The Ethernet port accepts wired LAN/Internet cables for high-speed network connectivity."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "वेब ब्राउज़र में पिछले पेज से वापस अगले देखे गए पेज पर आगे बढ़ने (Forward) के लिए कौन-सा शॉर्टकट उपयोग होता है?",
+        "options": [
+          "Alt + Left",
+          "Ctrl + Z",
+          "Alt + Right",
+          "Ctrl + X"
+        ],
+        "solution_text": "ब्राउज़र में Alt + Left पिछले पेज पर जाने (Back) और Alt + Right अगले पेज पर जाने (Forward) का शॉर्टकट है।"
+      },
+      "english": {
+        "question_text": "Pressing which key combination advances to the next page in browser history?",
+        "options": [
+          "Alt + Left",
+          "Ctrl + Z",
+          "Alt + Right",
+          "Ctrl + X"
+        ],
+        "solution_text": "Alt + Right Arrow moves forward in browser history, while Alt + Left Arrow moves backward."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "कंप्यूटर माउस की सहायता से किसी फाइल को चुनकर एक फोल्डर से दूसरे फोल्डर में खींचकर छोड़ने की क्रिया क्या कहलाती है?",
+        "options": [
+          "रोल ओवर क्रिया",
+          "ड्रैग एंड ड्रॉप",
+          "राइट क्लिक क्रिया",
+          "डबल टैप क्रिया"
+        ],
+        "solution_text": "माउस के बाएँ बटन को दबाए रखकर फाइल को दूसरे फोल्डर तक खींचकर छोड़ना 'ड्रैग एंड ड्रॉप' (Drag and drop) कहलाता है।"
+      },
+      "english": {
+        "question_text": "Using a mouse to select a file, pull it to another folder, and release the button is called what?",
+        "options": [
+          "Roll over",
+          "Drag and drop",
+          "Right click",
+          "Double tap"
+        ],
+        "solution_text": "Holding the left mouse button to move an item to a new location and releasing it is called drag and drop."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "फाइल एक्सटेंशन '.doc' सामान्यतः किस प्रकार की कंप्यूटर फाइल को दर्शाता है?",
+        "options": [
+          "ऑडियो संगीत फाइल",
+          "कंप्रेस्ड इमेज फाइल",
+          "साधारण नोटपैड फाइल",
+          "वर्ड दस्तावेज फाइल"
+        ],
+        "solution_text": "'.doc' वर्ड प्रोसेसर दस्तावेज फाइल को दर्शाता है, जबकि '.txt' नोटपैड, '.jpg' इमेज और '.mp3' ऑडियो फाइल को दर्शाता है।"
+      },
+      "english": {
+        "question_text": "Which type of computer file is commonly indicated by the '.doc' file extension?",
+        "options": [
+          "Audio music file",
+          "Raster image file",
+          "Plain Notepad file",
+          "Word document file"
+        ],
+        "solution_text": "'.doc' is the extension for a word-processing document file."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "स्मार्टफोन में कम दूरी (लगभग 30 फीट) पर दो उपकरणों के बीच बिना तार फाइलें या ऑडियो साझा करने की सुविधा कौन-सी है?",
+        "options": [
+          "ब्लूटूथ",
+          "ईथरनेट",
+          "जीपीएस",
+          "वीजीए"
+        ],
+        "solution_text": "ब्लूटूथ एक कम दूरी (लगभग 30 फीट या 10 मीटर) की वायरलेस तकनीक है जो पास के उपकरणों के बीच फाइल व ऑडियो साझा करती है।"
+      },
+      "english": {
+        "question_text": "Which built-in smartphone wireless feature exchanges files or audio across a short range of about 30 feet?",
+        "options": [
+          "Bluetooth",
+          "Ethernet",
+          "GPS link",
+          "VGA port"
+        ],
+        "solution_text": "Bluetooth is a short-range (~30 feet / 10 m) wireless feature used to connect nearby devices and share files."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "मानक कीबोर्ड पर CTRL, SHIFT, ALT और TAB कुंजियाँ किस श्रेणी में वर्गीकृत की जाती हैं?",
+        "options": [
+          "फंक्शन कुंजियाँ",
+          "नेविगेशन कुंजियाँ",
+          "कंट्रोल कुंजियाँ",
+          "विराम चिह्न कुंजियाँ"
+        ],
+        "solution_text": "CTRL, SHIFT, SPACEBAR, ALT, CAPS LOCK और TAB मानक कीबोर्ड की कंट्रोल कुंजियाँ (Control keys) कहलाती हैं।"
+      },
+      "english": {
+        "question_text": "On a standard computer keyboard, CTRL, SHIFT, ALT, and TAB belong to which category of keys?",
+        "options": [
+          "Function keys",
+          "Navigation keys",
+          "Control keys",
+          "Punctuation keys"
+        ],
+        "solution_text": "CTRL, SHIFT, ALT, SPACEBAR, CAPS LOCK, and TAB are grouped as control keys on a keyboard."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "कंप्यूटर में 'हार्डवेयर' और 'सॉफ्टवेयर' के बीच संबंध के बारे में कौन-सा कथन सत्य है?",
+        "options": [
+          "हार्डवेयर बिना सॉफ्टवेयर के स्वयं सभी कार्य करता है",
+          "हार्डवेयर व सॉफ्टवेयर दोनों अनिवार्य हैं",
+          "सॉफ्टवेयर को हाथों से छुआ और तोला जा सकता है",
+          "हार्डवेयर केवल इंटरनेट के माध्यम से डाउनलोड होता है"
+        ],
+        "solution_text": "हार्डवेयर भौतिक मशीन है और सॉफ्टवेयर उसे निर्देश देने वाले प्रोग्राम हैं; कंप्यूटर को उपयोगी रूप से चलाने के लिए दोनों अनिवार्य हैं।"
+      },
+      "english": {
+        "question_text": "Which statement accurately describes the relationship between computer hardware and software?",
+        "options": [
+          "Hardware performs all tasks without software",
+          "Both hardware and software are needed to work",
+          "Software can be physically touched and weighed",
+          "Hardware is downloaded directly via a browser"
+        ],
+        "solution_text": "Hardware provides the physical components and software provides the instructions; both must work together for a computer to function."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "बाइनरी भंडारण इकाइयों को छोटे से बड़े के सही आरोही क्रम (ascending order) में चुनें:",
+        "options": [
+          "बाइट → बिट → KB → MB",
+          "KB → बाइट → MB → GB",
+          "MB → KB → GB → TB",
+          "बिट → बाइट → KB → MB"
+        ],
+        "solution_text": "सही आरोही क्रम है: बिट < बाइट (8 बिट) < KB (1024 बाइट) < MB (1024 KB) < GB (1024 MB) < TB (1024 GB)।"
+      },
+      "english": {
+        "question_text": "Choose the correct ascending order (smallest to largest) of computer storage units:",
+        "options": [
+          "Byte → Bit → KB → MB",
+          "KB → Byte → MB → GB",
+          "MB → KB → GB → TB",
+          "Bit → Byte → KB → MB"
+        ],
+        "solution_text": "Storage units increase in the order: Bit < Byte < KB < MB < GB < TB."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कंप्यूटर चालू होने के तुरंत बाद BIOS द्वारा किए जाने वाले कार्य का सही क्रम क्या है?",
+        "options": [
+          "पहले POST जाँच फिर OS लोड करना",
+          "ईमेल खोलना फिर मॉनिटर बंद करना",
+          "डिस्क फॉर्मेट करना फिर फाइल हटाना",
+          "ब्राउज़र चलाना फिर कीबोर्ड बंद करना"
+        ],
+        "solution_text": "कंप्यूटर स्टार्ट होते ही BIOS पहले पावर-ऑन सेल्फ-टेस्ट (POST) चलाकर हार्डवेयर जाँचता है और फिर ऑपरेटिंग सिस्टम लोड करता है।"
+      },
+      "english": {
+        "question_text": "What is the correct sequence of actions performed by BIOS immediately after a computer is powered on?",
+        "options": [
+          "Run POST check then load the OS",
+          "Open email then turn off display",
+          "Format disk then erase all files",
+          "Open browser then lock keyboard"
+        ],
+        "solution_text": "At startup, BIOS first runs a Power-On Self-Test (POST) to verify hardware and then loads the operating system."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी ईमेल पते में एक ही समय पर दो मुख्य भागों को अलग करने के लिए किस अनिवार्य चिह्न का उपयोग होता है?",
+        "options": [
+          "# चिह्न",
+          "& चिह्न",
+          "@ चिह्न",
+          "% चिह्न"
+        ],
+        "solution_text": "प्रत्येक वैध ईमेल पते में लोकल पार्ट (यूज़रनेम) और डोमेन नाम को अलग करने के लिए '@' प्रतीक अनिवार्य होता है।"
+      },
+      "english": {
+        "question_text": "Which mandatory symbol separates the two main parts of every valid email address?",
+        "options": [
+          "# symbol",
+          "& symbol",
+          "@ symbol",
+          "% symbol"
+        ],
+        "solution_text": "The '@' symbol separates the local part (user name) from the domain name in every email address."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "कंप्यूटर रखरखाव के संबंध में नीचे दिए गए कथनों पर विचार करें:\n(i) इनबॉक्स साफ करना दैनिक रखरखाव है।\n(ii) बाहरी ड्राइव पर बैकअप लेना साप्ताहिक रखरखाव है।",
+        "options": [
+          "केवल पहला कथन (i) सही है",
+          "कथन (i) व (ii) दोनों सही हैं",
+          "केवल दूसरा कथन (ii) सही है",
+          "न तो कथन (i) और न (ii) सही है"
+        ],
+        "solution_text": "मानक रखरखाव अनुसूची के अनुसार इनबॉक्स सफाई दैनिक कार्य है और बाहरी ड्राइव पर डेटा बैकअप लेना साप्ताहिक कार्य है; अतः दोनों सही हैं।"
+      },
+      "english": {
+        "question_text": "Consider the following statements on computer maintenance:\n(i) Cleaning the inbox is a daily task.\n(ii) Backing up to an external drive is a weekly task.",
+        "options": [
+          "Only statement (i) is correct",
+          "Both (i) and (ii) are correct",
+          "Only statement (ii) is correct",
+          "Neither (i) nor (ii) is correct"
+        ],
+        "solution_text": "Both statements are correct according to the standard daily and weekly computer maintenance schedule."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कंप्यूटर सुरक्षा के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित नहीं है?",
+        "options": [
+          "बिटलॉकर — हार्ड डिस्क एन्क्रिप्शन",
+          "डिस्क क्लीनर — अस्थायी फाइल हटाना",
+          "स्पैम फिल्टर — अवांछित मेल रोकना",
+          "सॉफ्टवेयर पाइरेसी — वैध बैकअप लेना"
+        ],
+        "solution_text": "सॉफ्टवेयर पाइरेसी वैध बैकअप नहीं है, बल्कि बिना लाइसेंस के सॉफ्टवेयर की अवैध नकल व वितरण का अपराध है।"
+      },
+      "english": {
+        "question_text": "Which pairing in computer security and maintenance is INCORRECTLY matched?",
+        "options": [
+          "BitLocker — Hard disk encryption",
+          "Disk Cleaner — Removing temp files",
+          "SPAM Filter — Blocking bulk mails",
+          "Software Piracy — Legal data backup"
+        ],
+        "solution_text": "Software piracy is the illegal copying and distribution of unlicensed software, not a legal backup."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा कदम ऑनलाइन सुरक्षा को कमजोर करता है?",
+        "options": [
+          "सभी खातों में एक ही सरल पासवर्ड रखना",
+          "एंटीवायरस को नियमित रूप से अपडेट करना",
+          "केवल https:// साइट पर भुगतान करना",
+          "सार्वजनिक कंप्यूटर से लॉगआउट करना"
+        ],
+        "solution_text": "सभी खातों के लिए एक ही आसान पासवर्ड रखने से एक खाता लीक होते ही अन्य सभी खाते भी असुरक्षित हो जाते हैं।"
+      },
+      "english": {
+        "question_text": "Which practice weakens your online personal computer security?",
+        "options": [
+          "Using one simple password everywhere",
+          "Updating antivirus software regularly",
+          "Paying only on https:// websites",
+          "Logging out on public computers"
+        ],
+        "solution_text": "Reusing a single simple password across accounts puts every account at risk if one password is compromised."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि किसी उपयोगकर्ता की हार्ड डिस्क में अनावश्यक अस्थायी फाइलें भर जाने से कंप्यूटर धीमा हो गया है, तो उसे कौन-सा मासिक कार्य करना चाहिए?",
+        "options": [
+          "लैपटॉप को धूप में रखना",
+          "मॉनिटर की केबल बदलना",
+          "डिस्क क्लीनर सॉफ्टवेयर चलाना",
+          "फायरवॉल को बंद कर देना"
+        ],
+        "solution_text": "डिस्क क्लीनर सॉफ्टवेयर अस्थायी और अनावश्यक फाइलों को हटाकर स्टोरेज खाली करता है और सिस्टम की गति बहाल करता है।"
+      },
+      "english": {
+        "question_text": "If accumulated temporary files are slowing down a computer, which monthly maintenance utility should the user run?",
+        "options": [
+          "Leave the laptop in sunlight",
+          "Replace the monitor cable",
+          "Run disk cleaner software",
+          "Disable the system firewall"
+        ],
+        "solution_text": "Running a disk cleaner clears temporary clutter, frees up storage space, and restores smooth computer performance."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा कार्य कंप्यूटर की 'साप्ताहिक' रखरखाव अनुसूची में शामिल है?",
+        "options": [
+          "ऑपरेटिंग सिस्टम का वार्षिक अपडेट",
+          "कीबोर्ड और मॉनिटर की सफाई",
+          "एंटीवायरस लाइसेंस का नवीनीकरण",
+          "संपर्क सूची की वार्षिक छँटाई"
+        ],
+        "solution_text": "कीबोर्ड व मॉनिटर साफ करना, CPU व प्रिंटर की धूल हटाना और बाहरी ड्राइव पर बैकअप लेना साप्ताहिक रखरखाव कार्य हैं।"
+      },
+      "english": {
+        "question_text": "Identify the routine activity performed once every week in computer care.",
+        "options": [
+          "Yearly operating system update",
+          "Cleaning keyboard and monitor",
+          "Renewing antivirus subscription",
+          "Annual cleanup of contact lists"
+        ],
+        "solution_text": "Cleaning the keyboard and monitor, dusting the CPU/printer, and taking external backups are weekly maintenance tasks."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कंप्यूटर सुरक्षा में 'बैकअप' (Backup) और 'एन्क्रिप्शन' (Encryption) के उद्देश्यों के बीच मुख्य अंतर क्या है?",
+        "options": [
+          "बैकअप केवल प्रिंटर और एन्क्रिप्शन केवल माउस हेतु है",
+          "दोनों का एक ही अर्थ फाइलें स्थायी रूप से मिटाना है",
+          "बैकअप इंटरनेट तेज करता है और एन्क्रिप्शन बैटरी बढ़ाता है",
+          "बैकअप रिकवरी व एन्क्रिप्शन गोपनीयता हेतु है"
+        ],
+        "solution_text": "डेटा बैकअप क्रैश या नुकसान के बाद फाइलें पुनर्प्राप्त करने हेतु अतिरिक्त प्रति सहेजता है, जबकि एन्क्रिप्शन डेटा को कूट रूप में बदलकर गोपनीय रखता है।"
+      },
+      "english": {
+        "question_text": "What is the primary difference in purpose between data backup and data encryption?",
+        "options": [
+          "Backup is for printers; encryption is for mice",
+          "Both mean permanently deleting system folders",
+          "Backup boosts Wi-Fi; encryption boosts battery",
+          "Backup aids recovery; encryption ensures privacy"
+        ],
+        "solution_text": "Data backup preserves extra copies for recovery after loss or crashes, while data encryption encodes data to keep it confidential."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कंप्यूटर के भीतर CPU के अत्यधिक गर्म होने को रोकने वाला प्रमुख हार्डवेयर घटक कौन-सा है?",
+        "options": [
+          "आंतरिक कूलिंग फैन",
+          "ऑडियो स्पीकर जैक",
+          "पेपरक्लिप आइकन",
+          "डिस्क क्लीनर ऐप"
+        ],
+        "solution_text": "कंप्यूटर में CPU के अंदर एक आंतरिक कूलिंग पंखा (internal fan) लगा होता है जो गर्म हवा बाहर निकालकर प्रोसेसर को ठंडा रखता है।"
+      },
+      "english": {
+        "question_text": "Which internal hardware component keeps the computer CPU cool and prevents overheating during operation?",
+        "options": [
+          "Internal cooling fan",
+          "Audio speaker jack",
+          "Paperclip icon tool",
+          "Disk cleaner utility"
+        ],
+        "solution_text": "The internal CPU fan circulates air to dissipate heat and keep the processor at safe operating temperatures."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा खतरा विशेष रूप से इंटरनेट पर बच्चों या उपयोगकर्ताओं को बहकाकर अनुचित संबंध या निजी जानकारी निकलवाने से जुड़ा है?",
+        "options": [
+          "डिस्क क्लीनर",
+          "सॉफ्टवेयर अपडेट",
+          "ऑनलाइन प्रीडेटर",
+          "सिस्टम बैकअप"
+        ],
+        "solution_text": "ऑनलाइन प्रीडेटर (Online Predator) इंटरनेट के जरिए उपयोगकर्ताओं का विश्वास जीतकर उनका शोषण करने या निजी जानकारी हासिल करने का प्रयास करते हैं।"
+      },
+      "english": {
+        "question_text": "Which online threat specifically involves luring children or users into unsafe relationships or revealing private information?",
+        "options": [
+          "Disk cleaner",
+          "Software update",
+          "Online predator",
+          "System backup"
+        ],
+        "solution_text": "Online predators deceive and trap users online into inappropriate interactions or disclosing sensitive personal details."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी वेबसाइट पर पासवर्ड या कार्ड विवरण भरते समय 'https://' के साथ कौन-सा दृश्य प्रतीक सुरक्षित एन्क्रिप्टेड कनेक्शन की पुष्टि करता है?",
+        "options": [
+          "कचरापेटी का चिह्न",
+          "बंद ताले का चिह्न",
+          "कैंची का चिह्न",
+          "स्पीकर का चिह्न"
+        ],
+        "solution_text": "ब्राउज़र के एड्रेस बार में 'https://' के साथ बंद ताले (padlock) का चिह्न सुरक्षित और एन्क्रिप्टेड वेबसाइट की पहचान है।"
+      },
+      "english": {
+        "question_text": "Along with 'https://', which visual icon in the browser address bar confirms a secure encrypted connection?",
+        "options": [
+          "Trash bin icon",
+          "Padlock symbol",
+          "Scissors icon",
+          "Speaker symbol"
+        ],
+        "solution_text": "A padlock symbol next to 'https://' indicates that the connection between your browser and the site is encrypted."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक मजबूत पासवर्ड की न्यूनतम अनुशंसित लंबाई और संरचना के संदर्भ में कौन-सा विकल्प सबसे सुरक्षित है?",
+        "options": [
+          "ravi123",
+          "12345678",
+          "password",
+          "K9#mP2@x"
+        ],
+        "solution_text": "'K9#mP2@x' में 8 वर्ण हैं और इसमें बड़े अक्षर, छोटे अक्षर, अंक व विशेष चिह्न सभी का मिश्रण है, जो एक मजबूत पासवर्ड के मानक को पूरा करता है।"
+      },
+      "english": {
+        "question_text": "Based on standard strong password guidelines, which of the following passwords is the most secure?",
+        "options": [
+          "ravi123",
+          "12345678",
+          "password",
+          "K9#mP2@x"
+        ],
+        "solution_text": "'K9#mP2@x' meets the 8+ character minimum and mixes uppercase letters, lowercase letters, digits, and special symbols."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कंप्यूटर से जुड़ी USB ड्राइव या केबल को पोर्ट में लगाते समय कौन-सी सावधानी बरतनी चाहिए?",
+        "options": [
+          "सही दिशा देखकर बिना बल लगाए जोड़ना",
+          "उल्टा होने पर भी जोर से अंदर दबाना",
+          "गीले हाथों से सीधे पोर्ट में लगाना",
+          "हमेशा तार पकड़कर झटके से खींचना"
+        ],
+        "solution_text": "USB कनेक्टर को कभी भी बलपूर्वक पोर्ट में नहीं दबाना चाहिए क्योंकि इससे पोर्ट के पिन मुड़ या टूट सकते हैं।"
+      },
+      "english": {
+        "question_text": "Which precaution should be taken when plugging a USB drive or cable into a computer port?",
+        "options": [
+          "Align gently without forcing it in",
+          "Push firmly even if upside down",
+          "Insert with wet hands for grip",
+          "Yank the wire sharply to unplug"
+        ],
+        "solution_text": "USB connectors should be aligned properly and inserted gently without forcing, to avoid bending or breaking the port."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "कंप्यूटर सुरक्षा में 'सिक्योरिटी ब्रेक' (Security Break) से बचाव के लिए निम्नलिखित में से कौन-सा उपाय सबसे प्रभावी है?",
+        "options": [
+          "पासवर्ड को मॉनिटर पर चिपकाकर रखना",
+          "अज्ञात लिंक पर तुरंत क्लिक करना",
+          "एंटीवायरस, फायरवॉल और एन्क्रिप्शन रखना",
+          "सभी फाइलों को सार्वजनिक साझा करना"
+        ],
+        "solution_text": "मजबूत पासवर्ड, अपडेटेड एंटीवायरस, फायरवॉल और डेटा एन्क्रिप्शन का उपयोग करने से सिक्योरिटी ब्रेक (निजी डेटा लीक) का जोखिम न्यूनतम हो जाता है।"
+      },
+      "english": {
+        "question_text": "Which set of measures is most effective for preventing a computer 'security break' (leakage of personal data)?",
+        "options": [
+          "Sticking passwords onto the screen",
+          "Clicking unknown links immediately",
+          "Using antivirus, firewall, encryption",
+          "Making every folder publicly shared"
+        ],
+        "solution_text": "Combining strong passwords, antivirus, a firewall, and data encryption protects private data from security breaks."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "बौद्धिक संपदा अधिकार (IPR) के तीन मुख्य प्रकारों और उनके विषय-क्षेत्र का कौन-सा युग्म सही सुमेलित है?",
+        "options": [
+          "ट्रेडमार्क — नए वैज्ञानिक आविष्कार",
+          "कॉपीराइट — साहित्य व सॉफ्टवेयर कोड",
+          "पेटेंट — कंपनी का लोगो और स्लोगन",
+          "कॉपीराइट — केवल 20 वर्ष का आविष्कार हक"
+        ],
+        "solution_text": "कॉपीराइट मूल रचनात्मक कृतियों व सॉफ्टवेयर कोड की रक्षा करता है, पेटेंट आविष्कारों की (20 वर्ष) और ट्रेडमार्क ब्रांड नाम व लोगो की रक्षा करता है।"
+      },
+      "english": {
+        "question_text": "Which pairing of an Intellectual Property Right (IPR) and what it protects is correctly matched?",
+        "options": [
+          "Trademark — Scientific inventions",
+          "Copyright — Original works and code",
+          "Patent — Brand logo and slogan",
+          "Copyright — Only 20-year patents"
+        ],
+        "solution_text": "Copyright protects original creative works and software code, patents protect inventions (20 years), and trademarks protect brand names and logos."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "डिजिटल फुटप्रिंट के संबंध में निम्नलिखित दो कथनों पर विचार करें:\n(i) ईमेल भेजना सक्रिय डिजिटल फुटप्रिंट बनाता है।\n(ii) कुकीज़ और IP लॉग निष्क्रिय डिजिटल फुटप्रिंट बनाते हैं।",
+        "options": [
+          "केवल पहला कथन (i) सही है",
+          "केवल दूसरा कथन (ii) सही है",
+          "न तो कथन (i) और न (ii) सही है",
+          "कथन (i) व (ii) दोनों सही हैं"
+        ],
+        "solution_text": "जानबूझकर किया गया ईमेल सक्रिय डिजिटल फुटप्रिंट और अनजाने में एकत्रित कुकीज़ व IP लॉग निष्क्रिय डिजिटल फुटप्रिंट होते हैं; अतः दोनों सही हैं।"
+      },
+      "english": {
+        "question_text": "Consider the following statements about digital footprints:\n(i) Sending an email creates an active digital footprint.\n(ii) Cookies and IP logs create a passive digital footprint.",
+        "options": [
+          "Only statement (i) is correct",
+          "Only statement (ii) is correct",
+          "Neither (i) nor (ii) is correct",
+          "Both (i) and (ii) are correct"
+        ],
+        "solution_text": "Intentional submissions like emails form active footprints, while automatic tracking via cookies and IP logs forms passive footprints."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा सॉफ्टवेयर लाइसेंस प्रकार और उसका उदाहरण सही सुमेलित है?",
+        "options": [
+          "FOSS — उबंटू और लिब्रेऑफिस",
+          "फ्रीवेयर — लिनक्स और फेडोरा",
+          "प्रोप्राइटरी — मोजिला फायरफॉक्स",
+          "FOSS — माइक्रोसॉफ्ट विंडोज"
+        ],
+        "solution_text": "उबंटू, लिनक्स, फेडोरा, लिब्रेऑफिस और फायरफॉक्स FOSS हैं; स्काइप व एडोब रीडर फ्रीवेयर और विंडोज प्रोप्राइटरी सॉफ्टवेयर हैं।"
+      },
+      "english": {
+        "question_text": "Which pairing of software category and its example is correctly matched?",
+        "options": [
+          "FOSS — Ubuntu and LibreOffice",
+          "Freeware — Linux and Fedora",
+          "Proprietary — Mozilla Firefox",
+          "FOSS — Microsoft Windows OS"
+        ],
+        "solution_text": "Ubuntu and LibreOffice are Free and Open Source Software (FOSS), whereas Windows is proprietary."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "भारतीय सूचना प्रौद्योगिकी अधिनियम (Indian IT Act) के संदर्भ में नीचे दिए गए दो कथनों पर विचार करें:\n(i) यह मूल रूप से वर्ष 2000 में लागू हुआ था।\n(ii) इसमें वर्ष 2008 में संशोधन किया गया था।",
+        "options": [
+          "केवल पहला कथन (i) सही है",
+          "केवल दूसरा कथन (ii) सही है",
+          "कथन (i) व (ii) दोनों सही हैं",
+          "न तो कथन (i) और न (ii) सही है"
+        ],
+        "solution_text": "भारतीय आईटी अधिनियम वर्ष 2000 में पारित हुआ और 2008 में संशोधित किया गया; अतः दोनों कथन सत्य हैं।"
+      },
+      "english": {
+        "question_text": "Consider these two statements about the Indian Information Technology (IT) Act:\n(i) It was originally enacted in 2000.\n(ii) It was amended in 2008.",
+        "options": [
+          "Only statement (i) is correct",
+          "Only statement (ii) is correct",
+          "Both (i) and (ii) are correct",
+          "Neither (i) nor (ii) is correct"
+        ],
+        "solution_text": "The Indian IT Act was enacted in 2000 and amended in 2008 to strengthen cyber-crime and electronic governance laws."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "संचार शिष्टाचार में 'सिंक्रोनस' (Synchronous) और 'एसिंक्रोनस' (Asynchronous) माध्यमों का सही युग्म कौन-सा है?",
+        "options": [
+          "सिंक्रोनस: ईमेल; एसिंक्रोनस: लाइव कॉल",
+          "सिंक्रोनस: लाइव चैट; एसिंक्रोनस: ईमेल",
+          "सिंक्रोनस: फोरम; एसिंक्रोनस: वीडियो कॉल",
+          "सिंक्रोनस: डाक पत्र; एसिंक्रोनस: फोन कॉल"
+        ],
+        "solution_text": "लाइव चैट और वॉयस/वीडियो कॉल रीयल-टाइम (सिंक्रोनस) हैं, जबकि ईमेल और ऑनलाइन फोरम एसिंक्रोनस संचार के उदाहरण हैं।"
+      },
+      "english": {
+        "question_text": "Which pairing correctly identifies a synchronous and an asynchronous digital communication medium?",
+        "options": [
+          "Synchronous: Email; Asynchronous: Call",
+          "Synchronous: Live chat; Asynchronous: Email",
+          "Synchronous: Forum; Asynchronous: Video",
+          "Synchronous: Letter; Asynchronous: Phone"
+        ],
+        "solution_text": "Live chat and voice/video calls are synchronous (real-time), whereas email and online forums are asynchronous."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कंप्यूटर एर्गोनॉमिक्स के मानक मापों में निम्नलिखित में से कौन-सा युग्म गलत सुमेलित है?",
+        "options": [
+          "देखने की दूरी — 19 से 24 इंच",
+          "देखने का कोण — लगभग 30°",
+          "कोहनी व घुटने का कोण — 90°",
+          "समायोज्य सीट ऊँचाई — 5 से 10 इंच"
+        ],
+        "solution_text": "एर्गोनॉमिक्स के अनुसार समायोज्य सीट की अनुशंसित ऊँचाई 23 से 28 इंच होती है, न कि 5 से 10 इंच।"
+      },
+      "english": {
+        "question_text": "Which pairing of a computer ergonomics guideline and its recommended value is INCORRECT?",
+        "options": [
+          "Viewing distance — 19 to 24 inches",
+          "Viewing angle — Approximately 30°",
+          "Elbow and knee angle — About 90°",
+          "Adjustable seat height — 5 to 10 in"
+        ],
+        "solution_text": "The recommended adjustable chair seat height in computer ergonomics is 23 to 28 inches, not 5 to 10 inches."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "पहचान की चोरी (Identity Theft) के तीन प्रमुख प्रकारों में वित्तीय और चिकित्सा पहचान चोरी के साथ तीसरा प्रकार कौन-सा है?",
+        "options": [
+          "आपराधिक पहचान चोरी",
+          "भौतिक पहचान चोरी",
+          "ब्राउज़र पहचान चोरी",
+          "नेटवर्क पहचान चोरी"
+        ],
+        "solution_text": "पहचान की चोरी मुख्यतः तीन श्रेणियों में बाँटी जाती है—वित्तीय (Financial), आपराधिक (Criminal) और चिकित्सा (Medical) पहचान चोरी।"
+      },
+      "english": {
+        "question_text": "Along with financial and medical identity theft, what is the third major category of identity theft?",
+        "options": [
+          "Criminal identity theft",
+          "Physical identity theft",
+          "Browser identity theft",
+          "Network identity theft"
+        ],
+        "solution_text": "The three primary categories of identity theft are Financial, Criminal, and Medical identity theft."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि कोई सॉफ्टवेयर डेवलपर अपना ओपन सोर्स प्रोग्राम इस शर्त पर जारी करे कि उपयोगकर्ता उसे चला, पढ़, बदल और साझा कर सकें, तो कौन-सा लाइसेंस उपयुक्त है?",
+        "options": [
+          "प्रोप्राइटरी लाइसेंस",
+          "ट्रेडमार्क पंजीकरण",
+          "जीएनयू जीपीएल",
+          "पेटेंट प्रमाणपत्र"
+        ],
+        "solution_text": "GNU GPL (General Public License) विशेष रूप से सॉफ्टवेयर के लिए बनाया गया है जो चलाने, अध्ययन करने, बदलने और साझा करने की स्वतंत्रता देता है।"
+      },
+      "english": {
+        "question_text": "Which license should a developer choose to grant users the freedom to run, study, modify, and share open-source software?",
+        "options": [
+          "Proprietary license",
+          "Trademark registry",
+          "GNU GPL license",
+          "Patent certificate"
+        ],
+        "solution_text": "The GNU General Public License (GNU GPL) grants and preserves the freedom to run, study, modify, and share software."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निम्नलिखित में से किसे 'संवेदनशील व्यक्तिगत डेटा' (Sensitive Data) की श्रेणी में नहीं रखा जाता है?",
+        "options": [
+          "बायोमेट्रिक फिंगरप्रिंट",
+          "पुस्तकालय का समय",
+          "बैंक खाता विवरण",
+          "चिकित्सा स्वास्थ्य रिकॉर्ड"
+        ],
+        "solution_text": "बायोमेट्रिक, वित्तीय और स्वास्थ्य रिकॉर्ड संवेदनशील व्यक्तिगत डेटा हैं, जबकि किसी पुस्तकालय का खुलने का समय सार्वजनिक जानकारी है।"
+      },
+      "english": {
+        "question_text": "Which of the following is NOT classified as 'sensitive personal data'?",
+        "options": [
+          "Biometric fingerprint",
+          "Public library hours",
+          "Bank account details",
+          "Medical health record"
+        ],
+        "solution_text": "Biometric, financial, and health records are sensitive personal data, whereas public library hours are general public information."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी ऑनलाइन समुदाय में जिम्मेदार 'नेटिजन' (Netizen) के रूप में निम्नलिखित में से कौन-सा व्यवहार अनुचित है?",
+        "options": [
+          "दूसरों की गोपनीयता का सम्मान करना",
+          "बड़ी फाइलों हेतु क्लाउड लिंक भेजना",
+          "सत्यापित जानकारी ही साझा करना",
+          "बिना श्रेय दिए लेख कॉपी करना"
+        ],
+        "solution_text": "बिना संदर्भ या श्रेय दिए दूसरों का कार्य कॉपी करना (प्लेजियरिज्म) अनैतिक है और नेट एटिकेट के विरुद्ध है।"
+      },
+      "english": {
+        "question_text": "Which online behaviour is inappropriate for a responsible netizen (digital citizen)?",
+        "options": [
+          "Respecting others' personal privacy",
+          "Sharing cloud links for large files",
+          "Verifying facts before forwarding",
+          "Copying articles without giving credit"
+        ],
+        "solution_text": "Copying others' articles without credit (plagiarism) violates ethical net etiquettes."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ऑनलाइन फिशिंग और ईमेल स्पूफिंग के बीच सामान्य संबंध क्या है?",
+        "options": [
+          "स्पूफिंग से नकली प्रेषक दिखाकर फिशिंग होती है",
+          "स्पूफिंग केवल हार्डवेयर और फिशिंग केवल प्रिंटर पर होती है",
+          "दोनों कानूनी रूप से एंटीवायरस अपडेट की विधियाँ हैं",
+          "दोनों का उपयोग फाइलों का बैकअप लेने में होता है"
+        ],
+        "solution_text": "हमलावर प्रायः ईमेल स्पूफिंग (नकली विश्वसनीय प्रेषक पता दिखाकर) का उपयोग फिशिंग ईमेल भेजने और उपयोगकर्ता के पासवर्ड चुराने के लिए करते हैं।"
+      },
+      "english": {
+        "question_text": "How are email spoofing and phishing commonly related in cyber attacks?",
+        "options": [
+          "Spoofing fakes senders to run phishing",
+          "Spoofing targets hardware; phishing printers",
+          "Both are legal antivirus update methods",
+          "Both are used for external file backups"
+        ],
+        "solution_text": "Attackers frequently use email spoofing (forging trusted sender addresses) to make phishing emails look genuine and steal credentials."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "कंप्यूटर एर्गोनॉमिक्स के अनुसार, सही कार्यस्थल डिजाइन करने से मुख्य रूप से किस समस्या से बचाव होता है?",
+        "options": [
+          "सॉफ्टवेयर पाइरेसी से",
+          "इंटरनेट स्पैम ईमेल से",
+          "आँखों, गर्दन और पीठ के तनाव से",
+          "नेटवर्क पैकेट टकराव से"
+        ],
+        "solution_text": "सही एर्गोनॉमिक्स (उचित कुर्सी ऊँचाई, लंबर सपोर्ट, 90° कोण और 19–24 इंच स्क्रीन दूरी) आँखों, गर्दन, कलाई और पीठ के दर्द व तनाव को रोकता है।"
+      },
+      "english": {
+        "question_text": "According to computer ergonomics, what health issue does a properly designed workstation primarily prevent?",
+        "options": [
+          "Software piracy losses",
+          "Incoming SPAM emails",
+          "Eye, neck, and back strain",
+          "Network packet collisions"
+        ],
+        "solution_text": "Ergonomic workstation setup prevents eye strain, neck tension, wrist fatigue, and lower-back pain."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "कॉपीराइट के संबंध में नीचे दिए गए दो कथनों पर विचार करें:\n(i) कॉपीराइट रचना बनते ही स्वतः प्राप्त हो जाता है।\n(ii) पेटेंट प्राप्त करने के लिए औपचारिक आवेदन दाखिल करना पड़ता है।",
+        "options": [
+          "केवल पहला कथन (i) सही है",
+          "कथन (i) व (ii) दोनों सही हैं",
+          "केवल दूसरा कथन (ii) सही है",
+          "न तो कथन (i) और न (ii) सही है"
+        ],
+        "solution_text": "कॉपीराइट रचनाकार को सृजन के साथ ही स्वतः मिल जाता है, जबकि पेटेंट के लिए आविष्कार का विधिवत आवेदन दाखिल करना अनिवार्य है; अतः दोनों सही हैं।"
+      },
+      "english": {
+        "question_text": "Consider these two statements about Intellectual Property Rights:\n(i) Copyright is granted automatically upon creation.\n(ii) A patent requires filing a formal application.",
+        "options": [
+          "Only statement (i) is correct",
+          "Both (i) and (ii) are correct",
+          "Only statement (ii) is correct",
+          "Neither (i) nor (ii) is correct"
+        ],
+        "solution_text": "Copyright arises automatically when an original work is created, whereas a patent must be formally applied for and granted."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि कोई कंपनी अपने पंजीकृत लोगो की नकल करने वाले प्रतियोगी के विरुद्ध कानूनी कार्यवाही करती है, तो यह किस अधिकार के तहत आएगा?",
+        "options": [
+          "पेटेंट अधिकार",
+          "ओपन सोर्स अधिकार",
+          "क्रिएटिव कॉमन्स",
+          "ट्रेडमार्क अधिकार"
+        ],
+        "solution_text": "ब्रांड नाम, लोगो, चिह्न और स्लोगन को नकल से बचाने का कानूनी अधिकार ट्रेडमार्क (Trademark) के अंतर्गत आता है।"
+      },
+      "english": {
+        "question_text": "If a company takes legal action against a competitor imitating its registered brand logo, which right is it enforcing?",
+        "options": [
+          "Patent right",
+          "Open source right",
+          "Creative Commons",
+          "Trademark right"
+        ],
+        "solution_text": "Trademark law protects a company's registered name, logo, symbol, and slogan from imitation."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "संचार शिष्टाचार में 'विनम्र रहें' (Be Polite) नियम के अनुसार यदि कोई संदेश तुरंत उत्तर देने योग्य न हो, तो क्या करना चाहिए?",
+        "options": [
+          "धैर्य रखकर शिष्ट भाषा में संवाद करें",
+          "सामने वाले को लगातार सौ बार कॉल करें",
+          "अपमानजनक भाषा में तुरंत टिप्पणी लिखें",
+          "संदेश को स्पैम के रूप में सबको फॉरवर्ड करें"
+        ],
+        "solution_text": "ईमेल या फोरम जैसे एसिंक्रोनस माध्यमों में विनम्रता का अर्थ है शिष्ट भाषा का प्रयोग करना और तुरंत उत्तर न मिलने पर धैर्य रखना।"
+      },
+      "english": {
+        "question_text": "Under the 'Be Polite' communication etiquette rule, how should you behave when using asynchronous channels like email?",
+        "options": [
+          "Use courteous tone and wait patiently",
+          "Call the recipient fifty times nonstop",
+          "Reply immediately in rude capital text",
+          "Forward the mail to random strangers"
+        ],
+        "solution_text": "Polite digital communication respects others' schedules on asynchronous channels like email and maintains a courteous tone."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा उपकरण स्मार्टफोन के डिफॉल्ट ऐप्स में समय देखने, अलार्म लगाने और स्टॉपवॉच हेतु उपयोग होता है?",
+        "options": [
+          "मैप्स ऐप",
+          "कैमरा ऐप",
+          "क्लॉक ऐप",
+          "म्यूजिक ऐप"
+        ],
+        "solution_text": "स्मार्टफोन में डिफॉल्ट रूप से उपलब्ध क्लॉक (Clock) ऐप समय, अलार्म, टाइमर और स्टॉपवॉच की सुविधा प्रदान करता है।"
+      },
+      "english": {
+        "question_text": "Which default smartphone app is used for checking time, setting alarms, and running a stopwatch?",
+        "options": [
+          "Maps app",
+          "Camera app",
+          "Clock app",
+          "Music app"
+        ],
+        "solution_text": "The default Clock app on smartphones provides time, alarms, timers, and stopwatch functions."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एप्पल के आईफोन और आईपैड उपकरणों पर नए ऐप डाउनलोड करने के लिए किस आधिकारिक स्टोर का उपयोग किया जाता है?",
+        "options": [
+          "गूगल प्ले स्टोर",
+          "एप्पल ऐप स्टोर",
+          "विंडोज नोटपैड",
+          "लिब्रेऑफिस स्टोर"
+        ],
+        "solution_text": "Apple iOS उपकरणों पर ऐप्स डाउनलोड करने के लिए Apple App Store और Android उपकरणों पर Google Play Store का उपयोग होता है।"
+      },
+      "english": {
+        "question_text": "Which official app store is used to download applications on Apple iOS devices?",
+        "options": [
+          "Google Play Store",
+          "Apple App Store",
+          "Windows Notepad",
+          "LibreOffice Store"
+        ],
+        "solution_text": "Apple iOS devices download apps from the Apple App Store, while Android devices use the Google Play Store."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कंप्यूटर सिस्टम में 'मदरबोर्ड' (Motherboard) को किस अन्य नाम से भी जाना जाता है?",
+        "options": [
+          "कीबोर्ड",
+          "क्लिपबोर्ड",
+          "डैशबोर्ड",
+          "सिस्टम बोर्ड"
+        ],
+        "solution_text": "मदरबोर्ड को सिस्टम बोर्ड (System Board) भी कहा जाता है; यह कंप्यूटर का मुख्य सर्किट बोर्ड है जिस पर CPU, मेमोरी और पोर्ट जुड़े होते हैं।"
+      },
+      "english": {
+        "question_text": "By what other name is a computer's 'Motherboard' also known?",
+        "options": [
+          "Keyboard",
+          "Clipboard",
+          "Dashboard",
+          "System board"
+        ],
+        "solution_text": "The motherboard is also called the system board, housing and interconnecting the CPU, memory, and expansion slots."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कंप्यूटर में 'ENTER' (या RETURN) कुंजी का मुख्य उपयोग टाइपिंग के दौरान क्या करने के लिए होता है?",
+        "options": [
+          "कर्सर को अगली नई पंक्ति में ले जाने हेतु",
+          "कर्सर के बाईं ओर का अक्षर मिटाने हेतु",
+          "पूरे दस्तावेज को एक साथ चुनने हेतु",
+          "सहायता विंडो तुरंत खोलने हेतु"
+        ],
+        "solution_text": "ENTER या RETURN कुंजी का उपयोग टाइप करते समय नई पंक्ति शुरू करने या किसी चयनित आदेश को निष्पादित करने के लिए होता है।"
+      },
+      "english": {
+        "question_text": "What is the primary use of the 'ENTER' (or RETURN) key while typing in a document?",
+        "options": [
+          "Moving the cursor to a new line",
+          "Erasing the letter to the left",
+          "Selecting the entire document",
+          "Opening the program help window"
+        ],
+        "solution_text": "The ENTER/RETURN key moves the cursor to the beginning of a new line or executes a selected command."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "कंप्यूटर कीबोर्ड पर 'F1' से 'F12' तक कुल कितनी फंक्शन कुंजियाँ (Function Keys) होती हैं?",
+        "options": [
+          "8 कुंजियाँ",
+          "10 कुंजियाँ",
+          "12 कुंजियाँ",
+          "16 कुंजियाँ"
+        ],
+        "solution_text": "एक मानक कंप्यूटर कीबोर्ड की सबसे ऊपरी पंक्ति में F1 से F12 तक कुल 12 फंक्शन कुंजियाँ होती हैं।"
+      },
+      "english": {
+        "question_text": "How many function keys (from F1 to F12) are present on a standard computer keyboard?",
+        "options": [
+          "8 keys",
+          "10 keys",
+          "12 keys",
+          "16 keys"
+        ],
+        "solution_text": "A standard PC keyboard contains 12 function keys labeled F1 through F12."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी मेश टोपोलॉजी (Mesh Topology) में कुल 7 नोड्स को एक-दूसरे से सीधे जोड़ा जाए, तो कुल कितने केबल लिंक लगेंगे?",
+        "options": [
+          "14 केबल लिंक",
+          "21 केबल लिंक",
+          "28 केबल लिंक",
+          "42 केबल लिंक"
+        ],
+        "solution_text": "मेश टोपोलॉजी के सूत्र n(n–1)/2 में n = 7 रखने पर 7 × 6 / 2 = 21 केबल लिंक प्राप्त होते हैं।"
+      },
+      "english": {
+        "question_text": "How many direct cable links are needed to fully connect 7 nodes in a Mesh topology?",
+        "options": [
+          "14 cable links",
+          "21 cable links",
+          "28 cable links",
+          "42 cable links"
+        ],
+        "solution_text": "Using n(n–1)/2 for n = 7 nodes gives 7 × 6 / 2 = 21 cable links."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कंप्यूटर नेटवर्क के प्रकारों को उनके भौगोलिक विस्तार के आरोही क्रम (छोटे से बड़े) में चुनें:",
+        "options": [
+          "LAN → PAN → MAN → WAN",
+          "WAN → MAN → LAN → PAN",
+          "PAN → MAN → LAN → WAN",
+          "PAN → LAN → MAN → WAN"
+        ],
+        "solution_text": "भौगोलिक विस्तार का सही आरोही क्रम है: PAN (~10 मी) < LAN (~1 किमी) < MAN (~30–40 किमी) < WAN (देश/महाद्वीप)।"
+      },
+      "english": {
+        "question_text": "Select the correct ascending order (smallest to largest) of computer networks by geographic coverage:",
+        "options": [
+          "LAN → PAN → MAN → WAN",
+          "WAN → MAN → LAN → PAN",
+          "PAN → MAN → LAN → WAN",
+          "PAN → LAN → MAN → WAN"
+        ],
+        "solution_text": "By geographic range, networks increase as PAN (~10 m) < LAN (~1 km) < MAN (30–40 km) < WAN (countries/continents)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "नेटवर्क उपकरण और उसके मुख्य कार्य के संदर्भ में निम्नलिखित में से कौन-सा युग्म गलत सुमेलित है?",
+        "options": [
+          "हब — गंतव्य पता देखकर चुनिंदा पोर्ट पर भेजना",
+          "मॉडेम — डिजिटल व एनालॉग सिग्नल रूपांतरण",
+          "रिपीटर — कमजोर सिग्नल को पुनः प्रबल बनाना",
+          "गेटवे — संगठन नेटवर्क व इंटरनेट का प्रवेश द्वार"
+        ],
+        "solution_text": "गंतव्य पता देखकर केवल लक्षित पोर्ट पर डेटा भेजना 'स्विच' का कार्य है, जबकि 'हब' सभी पोर्ट्स पर डेटा ब्रॉडकास्ट करता है।"
+      },
+      "english": {
+        "question_text": "Which pairing of a network device and its primary function is INCORRECTLY matched?",
+        "options": [
+          "Hub — Forwarding only to target port",
+          "Modem — Digital and analog conversion",
+          "Repeater — Regenerating weak signals",
+          "Gateway — Org network entry and exit"
+        ],
+        "solution_text": "Forwarding data selectively to the intended destination port is done by a Switch, whereas a Hub broadcasts to all ports."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा IPv4 पता पूरी तरह से वैध (Valid) है?",
+        "options": [
+          "256.10.1.5",
+          "192.168.1.299",
+          "172.16.254.1",
+          "10.300.0.1"
+        ],
+        "solution_text": "वैध IPv4 पते के चारों ऑक्टेट 0 से 255 के बीच होने चाहिए; केवल '172.16.254.1' के सभी चार अंक इस सीमा के भीतर हैं।"
+      },
+      "english": {
+        "question_text": "Select the IPv4 address below whose four octets all fall within the permitted range.",
+        "options": [
+          "256.10.1.5",
+          "192.168.1.299",
+          "172.16.254.1",
+          "10.300.0.1"
+        ],
+        "solution_text": "Each octet of an IPv4 address must be between 0 and 255; only '172.16.254.1' satisfies this rule."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "नेटवर्क पतों के संबंध में नीचे दिए गए दो कथनों पर विचार करें:\n(i) MAC एड्रेस 48 बिट का स्थायी हार्डवेयर पता है।\n(ii) IPv6 एड्रेस 128 बिट का होता है।",
+        "options": [
+          "केवल पहला कथन (i) सही है",
+          "कथन (i) व (ii) दोनों सही हैं",
+          "केवल दूसरा कथन (ii) सही है",
+          "न तो कथन (i) और न (ii) सही है"
+        ],
+        "solution_text": "MAC एड्रेस 48 बिट (12 हेक्स अंक) का स्थायी पता होता है और IPv6 एड्रेस 128 बिट का होता है; अतः दोनों कथन सही हैं।"
+      },
+      "english": {
+        "question_text": "Consider these two statements about network addressing:\n(i) A MAC address is a permanent 48-bit hardware address.\n(ii) An IPv6 address is 128 bits long.",
+        "options": [
+          "Only statement (i) is correct",
+          "Both (i) and (ii) are correct",
+          "Only statement (ii) is correct",
+          "Neither (i) nor (ii) is correct"
+        ],
+        "solution_text": "Both statements are accurate: MAC addresses are 48-bit physical hardware addresses and IPv6 addresses are 128 bits long."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा ऐतिहासिक नेटवर्किंग वर्ष और घटना का युग्म सही सुमेलित है?",
+        "options": [
+          "1969 — Wi-Fi मानक की शुरुआत",
+          "1971 — DNS प्रणाली की शुरुआत",
+          "1982 — WWW का आविष्कार",
+          "1983 — DNS प्रणाली की शुरुआत"
+        ],
+        "solution_text": "1969 में ARPANET कार्यात्मक हुआ, 1971 में ईमेल आया, 1982 में TCP/IP मानक बना, 1983 में DNS शुरू हुआ, 1990 में WWW और 1997 में Wi-Fi आया।"
+      },
+      "english": {
+        "question_text": "Which pairing of a networking milestone year and event is correctly matched?",
+        "options": [
+          "1969 — Wi-Fi standard introduced",
+          "1971 — DNS system introduced",
+          "1982 — World Wide Web invented",
+          "1983 — DNS system introduced"
+        ],
+        "solution_text": "DNS was introduced in 1983; ARPANET launched in 1969, Email in 1971, TCP/IP in 1982, WWW in 1990, and Wi-Fi in 1997."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "नेटवर्क टोपोलॉजी और उसकी विशेषता का कौन-सा युग्म सही सुमेलित है?",
+        "options": [
+          "रिंग — प्रत्येक नोड दो पड़ोसियों से जुड़ा",
+          "बस — प्रत्येक नोड के लिए अलग केंद्रीय स्विच",
+          "स्टार — कोई केंद्रीय उपकरण नहीं होता",
+          "मेश — सबसे कम केबल और सबसे कम लागत"
+        ],
+        "solution_text": "रिंग टोपोलॉजी में प्रत्येक नोड ठीक दो निकटतम पड़ोसियों से जुड़ा होता है और डेटा एक ही दिशा में प्रवाहित होता है।"
+      },
+      "english": {
+        "question_text": "Which pairing of a network topology and its characteristic is correctly matched?",
+        "options": [
+          "Ring — Each node links to two neighbours",
+          "Bus — Uses a central hub for each node",
+          "Star — Operates with no central device",
+          "Mesh — Lowest cabling and lowest cost"
+        ],
+        "solution_text": "In a ring topology, every node connects directly to its two adjacent neighbours."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि 4 कंप्यूटरों को पूर्ण मेश टोपोलॉजी (Mesh Topology) में जोड़ा जाए, तो कुल कितने केबल लिंक की आवश्यकता होगी?",
+        "options": [
+          "4 केबल लिंक",
+          "8 केबल लिंक",
+          "6 केबल लिंक",
+          "12 केबल लिंक"
+        ],
+        "solution_text": "मेश टोपोलॉजी के सूत्र n(n–1)/2 में n = 4 रखने पर 4 × 3 / 2 = 6 केबल लिंक प्राप्त होते हैं।"
+      },
+      "english": {
+        "question_text": "Calculate the number of point-to-point cables needed for 4 computers arranged in a Mesh network.",
+        "options": [
+          "4 cable links",
+          "8 cable links",
+          "6 cable links",
+          "12 cable links"
+        ],
+        "solution_text": "For n = 4 nodes, n(n–1)/2 equals 4 × 3 / 2 = 6 cable links."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी बड़े संगठन की अलग-अलग शाखाओं के स्टार और बस नेटवर्कों को मिलाकर एक पदानुक्रमित (hierarchical) WAN बनाया जाए, तो वह कौन-सी टोपोलॉजी होगी?",
+        "options": [
+          "केवल रिंग टोपोलॉजी",
+          "ट्री हाइब्रिड टोपोलॉजी",
+          "केवल सिंगल बस टोपोलॉजी",
+          "केवल पिकोनेट टोपोलॉजी"
+        ],
+        "solution_text": "ट्री या हाइब्रिड टोपोलॉजी में स्टार, बस और रिंग जैसे आधारभूत नेटवर्कों को पदानुक्रमित रूप से जोड़कर बड़े WAN बनाए जाते हैं।"
+      },
+      "english": {
+        "question_text": "When star and bus networks across branches of a large organization are combined into a hierarchical WAN, which topology is formed?",
+        "options": [
+          "Pure Ring topology",
+          "Tree or Hybrid topology",
+          "Single Bus topology",
+          "Simple Piconet topology"
+        ],
+        "solution_text": "Combining star, bus, or ring sub-networks into a hierarchy forms a tree (or hybrid) topology commonly used in WANs."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "विश्व के 13 DNS रूट सर्वरों को अंग्रेजी वर्णमाला के किन अक्षरों से नामित किया गया है?",
+        "options": [
+          "A से Z तक",
+          "N से Z तक",
+          "A से J तक",
+          "A से M तक"
+        ],
+        "solution_text": "IANA द्वारा संचालित विश्व के 13 DNS रूट सर्वरों को A से M तक के 13 अक्षरों से नामित किया गया है।"
+      },
+      "english": {
+        "question_text": "The 13 global DNS root servers maintained by IANA are named using which range of English letters?",
+        "options": [
+          "A through Z",
+          "N through Z",
+          "A through J",
+          "A through M"
+        ],
+        "solution_text": "The 13 DNS root servers are labeled sequentially from A through M."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "संक्षिप्त रूप 'NIC' का पूर्ण रूप क्या है, जिसे ईथरनेट कार्ड भी कहा जाता है?",
+        "options": [
+          "नेटवर्क इंटरफेस कार्ड",
+          "नेशनल इंटरनेट कंट्रोलर",
+          "नेटवर्क इंटरनल कनेक्टर",
+          "नोड इंफॉर्मेशन चिप"
+        ],
+        "solution_text": "NIC का पूर्ण रूप नेटवर्क इंटरफेस कार्ड (Network Interface Card) है, जो कंप्यूटर को तारयुक्त नेटवर्क से जोड़ता है।"
+      },
+      "english": {
+        "question_text": "What does the networking abbreviation 'NIC', also called an Ethernet card, stand for?",
+        "options": [
+          "Network Interface Card",
+          "National Internet Chip",
+          "Network Internal Cable",
+          "Node Information Core"
+        ],
+        "solution_text": "NIC stands for Network Interface Card, the hardware adapter linking a computer to a wired network."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "MAC एड्रेस में संक्षिप्त रूप 'MAC' का पूर्ण रूप क्या होता है?",
+        "options": [
+          "मेमोरी एक्सेस कोड",
+          "मेन एरिया कंट्रोलर",
+          "मीडिया एक्सेस कंट्रोल",
+          "मशीन एड्रेस कार्ड"
+        ],
+        "solution_text": "MAC का पूर्ण रूप मीडिया एक्सेस कंट्रोल (Media Access Control) है, जो प्रत्येक नेटवर्क कार्ड को दिया जाने वाला 48-बिट भौतिक पता है।"
+      },
+      "english": {
+        "question_text": "In a device's physical MAC address, what does 'MAC' stand for?",
+        "options": [
+          "Memory Access Code",
+          "Main Area Controller",
+          "Media Access Control",
+          "Machine Address Card"
+        ],
+        "solution_text": "MAC stands for Media Access Control, a permanent 48-bit physical address assigned to a network interface."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "IPv6 एड्रेस को किस चिह्न द्वारा अलग किए गए आठ हेक्साडेसिमल समूहों में लिखा जाता है?",
+        "options": [
+          "डॉट (.)",
+          "कोलन (:)",
+          "सेमीकोलन (;)",
+          "स्लैश (/)"
+        ],
+        "solution_text": "IPv4 के चार दशमलव ऑक्टेट डॉट (.) से अलग होते हैं, जबकि IPv6 के आठ हेक्साडेसिमल समूह कोलन (:) से अलग किए जाते हैं।"
+      },
+      "english": {
+        "question_text": "Which punctuation mark separates the eight hexadecimal groups in an IPv6 address?",
+        "options": [
+          "Dot (.)",
+          "Colon (:)",
+          "Semicolon (;)",
+          "Slash (/)"
+        ],
+        "solution_text": "IPv6 addresses separate their eight hexadecimal groups using colons (:), unlike IPv4 which uses dots (.)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कंप्यूटर नेटवर्क में 'स्विच' (Switch) के संबंध में निम्नलिखित में से कौन-सा कथन गलत है?",
+        "options": [
+          "यह एक बुद्धिमान LAN उपकरण है",
+          "यह गंतव्य पते की तालिका उपयोग करता है",
+          "यह शोरयुक्त या खराब फ्रेम हटा देता है",
+          "यह सभी पोर्ट्स पर ब्रॉडकास्ट करता है"
+        ],
+        "solution_text": "सभी पोर्ट्स पर डेटा ब्रॉडकास्ट करना 'हब' की विशेषता है, स्विच की नहीं; स्विच डेटा केवल लक्षित गंतव्य पोर्ट पर भेजता है।"
+      },
+      "english": {
+        "question_text": "Which statement about a network Switch is INCORRECT?",
+        "options": [
+          "It is an intelligent LAN device",
+          "It uses a destination address table",
+          "It drops noisy or corrupted frames",
+          "It broadcasts data to every port"
+        ],
+        "solution_text": "Broadcasting traffic to every connected port is a behaviour of a Hub, not a Switch."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "1990 में CERN में वर्ल्ड वाइड वेब (WWW) के आविष्कार के समय निम्नलिखित में से कौन-सी तकनीक नहीं बनाई गई थी?",
+        "options": [
+          "ब्लूटूथ पिकोनेट",
+          "एचटीएमएल भाषा",
+          "यूआरएल प्रणाली",
+          "एचटीटीपी प्रोटोकॉल"
+        ],
+        "solution_text": "टिम बर्नर्स-ली ने CERN में HTML, URL और HTTP/WWW का विकास किया था, जबकि ब्लूटूथ एक कम दूरी की वायरलेस PAN तकनीक है।"
+      },
+      "english": {
+        "question_text": "Which of the following was NOT one of the core web technologies created at CERN around 1990 for the World Wide Web?",
+        "options": [
+          "Bluetooth piconet",
+          "HTML markup code",
+          "URL web addressing",
+          "HTTP web protocol"
+        ],
+        "solution_text": "HTML, URL, and HTTP were developed at CERN for the World Wide Web, whereas Bluetooth is a wireless PAN standard."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ईथरनेट लोकल एरिया नेटवर्क में 'गीगाबिट ईथरनेट' की अधिकतम डेटा स्थानांतरण गति कितनी होती है?",
+        "options": [
+          "10 Mbps",
+          "100 Mbps",
+          "1000 Mbps",
+          "100 Kbps"
+        ],
+        "solution_text": "LAN की गति मानक ईथरनेट में 10 Mbps से लेकर गीगाबिट ईथरनेट में 1000 Mbps (1 Gbps) तक होती है।"
+      },
+      "english": {
+        "question_text": "How fast does Gigabit Ethernet transfer data inside a wired LAN?",
+        "options": [
+          "10 Mbps",
+          "100 Mbps",
+          "1000 Mbps",
+          "100 Kbps"
+        ],
+        "solution_text": "Gigabit Ethernet operates at 1000 Mbps (1 Gbps), at the top end of standard 10–1000 Mbps LAN speeds."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी इंटरनेट लिंक की गति '24 Mbps' (मेगाबिट प्रति सेकंड) है, तो यह कितने 'MBps' (मेगाबाइट प्रति सेकंड) के बराबर होगी?",
+        "options": [
+          "2 MBps",
+          "3 MBps",
+          "6 MBps",
+          "8 MBps"
+        ],
+        "solution_text": "चूँकि 8 बिट्स = 1 बाइट होता है, इसलिए 24 Mbps = 24 / 8 = 3 MBps (मेगाबाइट प्रति सेकंड) के बराबर होगा।"
+      },
+      "english": {
+        "question_text": "Convert a 24 Mbps network speed into Megabytes per second (MBps).",
+        "options": [
+          "2 MBps",
+          "3 MBps",
+          "6 MBps",
+          "8 MBps"
+        ],
+        "solution_text": "Dividing 24 Megabits per second by 8 bits per byte gives 3 MBps (Megabytes per second)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "बाइनरी डेटा स्थानांतरण दर के मात्रकों में '1 Tbps' (टेराबिट प्रति सेकंड) कितने बिट्स प्रति सेकंड (bps) के बराबर होता है?",
+        "options": [
+          "2¹⁰ bps",
+          "2²⁰ bps",
+          "2³⁰ bps",
+          "2⁴⁰ bps"
+        ],
+        "solution_text": "बाइनरी बिट रेट इकाइयों में 1 Kbps = 2¹⁰, 1 Mbps = 2²⁰, 1 Gbps = 2³⁰ और 1 Tbps = 2⁴⁰ bps होता है।"
+      },
+      "english": {
+        "question_text": "Express 1 Terabit per second (1 Tbps) as a power of 2 in bits per second (bps).",
+        "options": [
+          "2¹⁰ bps",
+          "2²⁰ bps",
+          "2³⁰ bps",
+          "2⁴⁰ bps"
+        ],
+        "solution_text": "In binary powers, 1 Kbps = 2¹⁰, 1 Mbps = 2²⁰, 1 Gbps = 2³⁰, and 1 Tbps = 2⁴⁰ bps."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "बेतार संचार तरंगों को उनकी आवृत्ति के आरोही क्रम (कम से अधिक) में चुनें:",
+        "options": [
+          "रेडियो → माइक्रोवेव → इन्फ्रारेड",
+          "इन्फ्रारेड → माइक्रोवेव → रेडियो",
+          "माइक्रोवेव → रेडियो → इन्फ्रारेड",
+          "रेडियो → इन्फ्रारेड → माइक्रोवेव"
+        ],
+        "solution_text": "आवृत्ति का सही आरोही क्रम है: रेडियो (3 KHz–1 GHz) < माइक्रोवेव (1–300 GHz) < इन्फ्रारेड (300 GHz–400 THz)।"
+      },
+      "english": {
+        "question_text": "Choose the correct ascending order (lowest to highest frequency) of wireless communication waves:",
+        "options": [
+          "Radio → Microwave → Infrared",
+          "Infrared → Microwave → Radio",
+          "Microwave → Radio → Infrared",
+          "Radio → Infrared → Microwave"
+        ],
+        "solution_text": "Frequency increases from Radio waves (3 KHz–1 GHz) to Microwaves (1–300 GHz) to Infrared (300 GHz–400 THz)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "डेटा संचार प्रोटोकॉल और उसके उपयोग का निम्नलिखित में से कौन-सा युग्म गलत सुमेलित है?",
+        "options": [
+          "HTTP — वेबपेज का आदान-प्रदान",
+          "FTP — मशीनों के बीच फाइल ट्रांसफर",
+          "SMTP — वेब ब्राउज़र में वीडियो चलाना",
+          "PPP — सीधे जुड़े दो उपकरणों का लिंक"
+        ],
+        "solution_text": "SMTP (Simple Mail Transfer Protocol) का उपयोग आउटगोइंग ईमेल भेजने के लिए होता है, न कि ब्राउज़र में वीडियो चलाने के लिए।"
+      },
+      "english": {
+        "question_text": "Which pairing of a data communication protocol and its purpose is INCORRECTLY matched?",
+        "options": [
+          "HTTP — Exchanging web pages",
+          "FTP — Transferring files",
+          "SMTP — Playing online videos",
+          "PPP — Direct duplex link"
+        ],
+        "solution_text": "SMTP (Simple Mail Transfer Protocol) is used for sending outgoing emails, not for playing videos."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ऑप्टिकल फाइबर केबल के संबंध में नीचे दिए गए दो कथनों पर विचार करें:\n(i) यह विद्युत-चुंबकीय शोर से अप्रभावित रहता है।\n(ii) यह प्रकाश संकेतों के अपवर्तन पर कार्य करता है।",
+        "options": [
+          "केवल पहला कथन (i) सही है",
+          "कथन (i) व (ii) दोनों सही हैं",
+          "केवल दूसरा कथन (ii) सही है",
+          "न तो कथन (i) और न (ii) सही है"
+        ],
+        "solution_text": "ऑप्टिकल फाइबर काँच के कोर व क्लैडिंग में अपवर्तन द्वारा प्रकाश संकेत भेजता है और विद्युत-चुंबकीय हस्तक्षेप से पूर्णतः अप्रभावित रहता है; अतः दोनों सही हैं।"
+      },
+      "english": {
+        "question_text": "Consider these two statements about Optical Fibre cables:\n(i) They are immune to electromagnetic noise.\n(ii) They guide light signals through refraction.",
+        "options": [
+          "Only statement (i) is correct",
+          "Both (i) and (ii) are correct",
+          "Only statement (ii) is correct",
+          "Neither (i) nor (ii) is correct"
+        ],
+        "solution_text": "Optical fibre uses refraction of light inside a glass core and cladding, making it immune to electromagnetic interference."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ब्लूटूथ पिकोनेट में एक ही समय में सक्रिय रहने वाले कुल अधिकतम उपकरणों (मास्टर + स्लेव) की संख्या कितनी होती है?",
+        "options": [
+          "4 सक्रिय उपकरण",
+          "6 सक्रिय उपकरण",
+          "16 सक्रिय उपकरण",
+          "8 सक्रिय उपकरण"
+        ],
+        "solution_text": "ब्लूटूथ पिकोनेट में एक समय में अधिकतम 8 उपकरण सक्रिय रह सकते हैं—1 मास्टर डिवाइस और अधिकतम 7 सक्रिय स्लेव डिवाइस।"
+      },
+      "english": {
+        "question_text": "What is the maximum total number of active devices (master plus slaves combined) in a Bluetooth piconet at one time?",
+        "options": [
+          "4 active devices",
+          "6 active devices",
+          "16 active devices",
+          "8 active devices"
+        ],
+        "solution_text": "A Bluetooth piconet supports up to 8 active devices simultaneously: 1 master plus up to 7 active slaves."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा संचार मोड और उसके उदाहरण का युग्म सही सुमेलित है?",
+        "options": [
+          "हाफ-डुप्लेक्स — वॉकी-टॉकी",
+          "सिंप्लेक्स — मोबाइल फोन कॉल",
+          "फुल-डुप्लेक्स — केवल कीबोर्ड",
+          "सिंप्लेक्स — लैंडलाइन बातचीत"
+        ],
+        "solution_text": "वॉकी-टॉकी हाफ-डुप्लेक्स है; कीबोर्ड सिंप्लेक्स है तथा मोबाइल व लैंडलाइन फोन कॉल फुल-डुप्लेक्स के उदाहरण हैं।"
+      },
+      "english": {
+        "question_text": "Which pairing of a data transmission mode and its real-world example is correctly matched?",
+        "options": [
+          "Half-duplex — Walkie-talkie",
+          "Simplex — Mobile phone call",
+          "Full-duplex — Keyboard only",
+          "Simplex — Landline phone call"
+        ],
+        "solution_text": "A walkie-talkie is half-duplex, a keyboard is simplex, and mobile/landline phone calls are full-duplex."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "आवृत्ति (बैंडविड्थ) के दशमलव मात्रक के अनुसार '5 KHz' कितने हर्ट्ज़ (Hz) के बराबर होता है?",
+        "options": [
+          "500 Hz",
+          "5120 Hz",
+          "5000 Hz",
+          "50000 Hz"
+        ],
+        "solution_text": "चूँकि 1 KHz = 1000 Hz होता है, इसलिए 5 KHz = 5 × 1000 = 5000 Hz के बराबर होता है।"
+      },
+      "english": {
+        "question_text": "Convert a channel bandwidth of 5 Kilohertz (5 KHz) into Hertz (Hz).",
+        "options": [
+          "500 Hz",
+          "5120 Hz",
+          "5000 Hz",
+          "50000 Hz"
+        ],
+        "solution_text": "Because 1 KHz equals 1000 Hz, 5 KHz equals 5 × 1000 = 5000 Hz."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निम्नलिखित में से किस संचरण माध्यम में डेटा को विद्युत धारा के बजाय प्रकाश स्पंदनों (light pulses) के रूप में भेजा जाता है?",
+        "options": [
+          "कोएक्सियल केबल",
+          "ऑप्टिकल फाइबर",
+          "ट्विस्टेड पेयर",
+          "रेडियो तरंगें"
+        ],
+        "solution_text": "ऑप्टिकल फाइबर केबल पतले काँच के तंतु से प्रकाश संकेतों के रूप में उच्च गति डेटा संचरित करता है।"
+      },
+      "english": {
+        "question_text": "Which transmission medium carries data as pulses of light rather than electrical signals or radio waves?",
+        "options": [
+          "Coaxial cable",
+          "Optical fibre",
+          "Twisted pair",
+          "Radio waves"
+        ],
+        "solution_text": "Optical fibre transmits data as light signals guided through a thin glass core."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "5G मोबाइल नेटवर्क तकनीक में प्रयुक्त संक्षिप्त रूप 'M2M' का पूर्ण रूप क्या है?",
+        "options": [
+          "मोबाइल-टू-मॉडेम",
+          "मेमोरी-टू-मॉनिटर",
+          "मैसेज-टू-मेल",
+          "मशीन-टू-मशीन"
+        ],
+        "solution_text": "5G नेटवर्क गीगाबिट गति के साथ IoT और M2M अर्थात् मशीन-टू-मशीन (Machine-to-Machine) संचार का समर्थन करता है।"
+      },
+      "english": {
+        "question_text": "What is the full form of 'M2M', a key 5G mobile communication capability?",
+        "options": [
+          "Mobile-to-Modem",
+          "Memory-to-Monitor",
+          "Message-to-Mail",
+          "Machine-to-Machine"
+        ],
+        "solution_text": "M2M stands for Machine-to-Machine communication, a key capability supported alongside IoT by 5G networks."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "प्रोटोकॉल के दो प्रमुख कार्यों—'फ्लो कंट्रोल' और 'एक्सेस कंट्रोल'—का सही मिलान क्या है?",
+        "options": [
+          "फ्लो: गति अंतर; एक्सेस: टकराव रोकना",
+          "फ्लो: रंग बदलना; एक्सेस: प्रिंट करना",
+          "फ्लो: वायरस हटाना; एक्सेस: बैकअप लेना",
+          "फ्लो: टकराव बढ़ाना; एक्सेस: गति घटाना"
+        ],
+        "solution_text": "फ्लो कंट्रोल प्रेषक व प्रापक के बीच गति के अंतर को सँभालता है, जबकि एक्सेस कंट्रोल साझा चैनल पर डेटा टकराव (collision) रोकता है।"
+      },
+      "english": {
+        "question_text": "Which summary correctly distinguishes 'flow control' from 'access control' in network protocols?",
+        "options": [
+          "Flow: speed match; Access: avoid collisions",
+          "Flow: page colour; Access: print settings",
+          "Flow: scan viruses; Access: backup files",
+          "Flow: add noise; Access: lower bit rate"
+        ],
+        "solution_text": "Flow control handles speed mismatches between sender and receiver, whereas access control prevents collisions on a shared channel."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "रेडियो तरंगों (3 KHz से 1 GHz) के संबंध में निम्नलिखित में से कौन-सा कथन गलत है?",
+        "options": [
+          "ये सभी दिशाओं में फैलती हैं",
+          "3–300 KHz की तरंगें दीवारें भेद सकती हैं",
+          "इन्हें सख्त लाइन-ऑफ-साइट की जरूरत होती है",
+          "इनका उपयोग AM/FM रेडियो व टीवी में होता है"
+        ],
+        "solution_text": "सख्त लाइन-ऑफ-साइट (दृष्टि-रेखा) की आवश्यकता माइक्रोवेव तरंगों को होती है; रेडियो तरंगें सर्वदिशीय होती हैं और निम्न आवृत्ति पर दीवारें पार कर सकती हैं।"
+      },
+      "english": {
+        "question_text": "Which statement about radio waves (3 KHz to 1 GHz) is INCORRECT?",
+        "options": [
+          "They propagate omnidirectionally",
+          "3–300 KHz waves can penetrate walls",
+          "They require strict line-of-sight",
+          "They are used in AM/FM radio and TV"
+        ],
+        "solution_text": "Strict line-of-sight propagation is required for microwaves, not radio waves."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "सर्किट स्विचिंग और पैकेट स्विचिंग के संबंध में नीचे दिए गए दो कथनों पर विचार करें:\n(i) सर्किट स्विचिंग में पहले एक समर्पित भौतिक पथ बनाया जाता है।\n(ii) पैकेट स्विचिंग में प्रत्येक पैकेट अलग मार्ग से गंतव्य तक पहुँच सकता है।",
+        "options": [
+          "केवल पहला कथन (i) सही है",
+          "कथन (i) व (ii) दोनों सही हैं",
+          "केवल दूसरा कथन (ii) सही है",
+          "न तो कथन (i) और न (ii) सही है"
+        ],
+        "solution_text": "सर्किट स्विचिंग में समर्पित भौतिक मार्ग बनता है जबकि पैकेट स्विचिंग में पैकेट स्वतंत्र मार्गों से जाकर गंतव्य पर पुनः जुड़ते हैं; अतः दोनों सही हैं।"
+      },
+      "english": {
+        "question_text": "Consider these two statements about switching techniques:\n(i) Circuit switching sets up a dedicated physical path first.\n(ii) In packet switching, packets can travel independent routes.",
+        "options": [
+          "Only statement (i) is correct",
+          "Both (i) and (ii) are correct",
+          "Only statement (ii) is correct",
+          "Neither (i) nor (ii) is correct"
+        ],
+        "solution_text": "Both statements are true: circuit switching reserves a dedicated path, while packet switching routes packets independently."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "मानक टेलीफोन लाइनों और साधारण LAN केबलिंग में प्रयुक्त सबसे किफायती तारयुक्त माध्यम कौन-सा है जिसमें दो तांबे के तार आपस में लिपटे होते हैं?",
+        "options": [
+          "ऑप्टिकल फाइबर",
+          "माइक्रोवेव लिंक",
+          "कोएक्सियल केबल",
+          "ट्विस्टेड पेयर"
+        ],
+        "solution_text": "ट्विस्टेड पेयर केबल (UTP/STP) में दो विद्युतरोधी तांबे के तार सर्पिलाकार लिपटे होते हैं और यह टेलीफोन व LAN में सबसे किफायती माध्यम है।"
+      },
+      "english": {
+        "question_text": "Which economical wired medium, consisting of two insulated copper wires twisted helically, is widely used in telephone lines and LANs?",
+        "options": [
+          "Optical fibre",
+          "Microwave link",
+          "Coaxial cable",
+          "Twisted pair"
+        ],
+        "solution_text": "Twisted pair cabling (UTP/STP) uses helically twisted copper pairs and is widely used for telephone lines and Ethernet LANs."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "बेतार संचार के तीन मुख्य माध्यमों में से किन दो माध्यमों की तरंगें ठोस दीवारों को पार नहीं कर सकतीं?",
+        "options": [
+          "माइक्रोवेव और इन्फ्रारेड",
+          "रेडियो और 3–300 KHz तरंगें",
+          "एएम रेडियो और एफएम रेडियो",
+          "कॉर्डलेस और टीवी रेडियो"
+        ],
+        "solution_text": "माइक्रोवेव (1–300 GHz) और इन्फ्रारेड (300 GHz–400 THz) दोनों ठोस दीवारों को पार नहीं कर सकतीं, जबकि 3–300 KHz रेडियो तरंगें दीवारें भेद सकती हैं।"
+      },
+      "english": {
+        "question_text": "Which two unguided wireless transmission media are unable to penetrate solid walls?",
+        "options": [
+          "Microwaves and infrared",
+          "Radio and 3–300 KHz waves",
+          "AM radio and FM radio",
+          "Cordless and TV radio"
+        ],
+        "solution_text": "Both microwaves and infrared waves are blocked by solid walls, whereas low-frequency radio waves (3–300 KHz) can penetrate walls."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा मोबाइल संचार पीढ़ी का कालानुक्रमिक प्रारंभ वर्ष सही सुमेलित है?",
+        "options": [
+          "1G — लगभग 2001",
+          "2G — लगभग 1982",
+          "3G — लगभग 2001",
+          "1G — लगभग 1991"
+        ],
+        "solution_text": "1G लगभग 1982 में, 2G लगभग 1991 में और 3G लगभग 2001 में प्रारंभ हुई थी।"
+      },
+      "english": {
+        "question_text": "Which mobile network generation is correctly paired with its approximate introduction year?",
+        "options": [
+          "1G — Around 2001",
+          "2G — Around 1982",
+          "3G — Around 2001",
+          "1G — Around 1991"
+        ],
+        "solution_text": "1G appeared around 1982, 2G around 1991, and 3G around 2001."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा प्रोटोकॉल वेब सर्वर से क्लाइंट ब्राउज़र तक हाइपरटेक्स्ट दस्तावेज पहुँचाने के लिए TCP के ऊपर कार्य करता है?",
+        "options": [
+          "SMTP",
+          "HTTP",
+          "PPP",
+          "DNS"
+        ],
+        "solution_text": "HTTP (HyperText Transfer Protocol) क्लाइंट-सर्वर मॉडल पर TCP के ऊपर कार्य करते हुए ब्राउज़र और वेब सर्वर के बीच वेबपेज स्थानांतरित करता है।"
+      },
+      "english": {
+        "question_text": "Which client-server protocol operates over TCP to deliver hypertext documents from a web server to a browser?",
+        "options": [
+          "SMTP",
+          "HTTP",
+          "PPP",
+          "DNS"
+        ],
+        "solution_text": "HTTP runs over TCP using a client-server architecture to transfer web pages between servers and browsers."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा वायरलेस नेटवर्क मानक और उसके कवरेज क्षेत्र का सही युग्म है?",
+        "options": [
+          "ब्लूटूथ — पूरे देश के WAN हेतु",
+          "WiMax — केवल 1 मीटर दूरी हेतु",
+          "इन्फ्रारेड — पूरे शहर के MAN हेतु",
+          "ब्लूटूथ — लगभग 10 मीटर PAN हेतु"
+        ],
+        "solution_text": "ब्लूटूथ ~10 मीटर (PAN) हेतु, Wi-Fi (IEEE 802.11) स्थानीय नेटवर्क (LAN) हेतु और WiMax बड़े महानगरीय क्षेत्र (MAN) हेतु उपयोग होता है।"
+      },
+      "english": {
+        "question_text": "Which pairing of a wireless technology and its intended coverage scale is correctly matched?",
+        "options": [
+          "Bluetooth — Nationwide WAN link",
+          "WiMax — Only one metre range",
+          "Infrared — City-wide MAN link",
+          "Bluetooth — Roughly 10 m PAN"
+        ],
+        "solution_text": "Bluetooth covers ~10 m (PAN), Wi-Fi covers local areas (LAN), and WiMax covers metropolitan areas (MAN)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "मालवेयर और उसके प्रसिद्ध उदाहरण के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+        "options": [
+          "रैंसमवेयर — वानाक्राई",
+          "कंप्यूटर वर्म — स्टक्सनेट",
+          "कंप्यूटर वायरस — मॉरिस वर्म",
+          "एडवेयर — बिटलॉकर"
+        ],
+        "solution_text": "WannaCry रैंसमवेयर है; स्टक्सनेट एक वायरस है, मॉरिस वर्म एक वर्म है और बिटलॉकर विंडोज का एन्क्रिप्शन टूल है।"
+      },
+      "english": {
+        "question_text": "Match the malware category with a real historical example from the options below.",
+        "options": [
+          "Ransomware — WannaCry",
+          "Computer Worm — Stuxnet",
+          "Computer Virus — Morris Worm",
+          "Adware — BitLocker"
+        ],
+        "solution_text": "WannaCry is a famous ransomware; Stuxnet is a virus, Morris Worm is a worm, and BitLocker is a Windows encryption tool."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा समूह पूरी तरह से कंप्यूटर 'वर्म' (Worms) के उदाहरणों को दर्शाता है?",
+        "options": [
+          "स्टक्सनेट, मायडूम और सैसर",
+          "आईलवयू, नेट्स्की और स्लैमर",
+          "कोड रेड, निम्डा और स्टॉर्म वर्म",
+          "क्रिप्टोलॉकर, स्टक्सनेट और वानाक्राई"
+        ],
+        "solution_text": "कोड रेड (Code Red), निम्डा (Nimda), स्टॉर्म वर्म, सोबिग, एमएसब्लास्ट और मॉरिस वर्म कंप्यूटर वर्म के उदाहरण हैं।"
+      },
+      "english": {
+        "question_text": "Which group consists entirely of examples of computer Worms?",
+        "options": [
+          "Stuxnet, MyDoom, and Sasser",
+          "ILOVEYOU, Netsky, and Slammer",
+          "Code Red, Nimda, and Storm Worm",
+          "CryptoLocker, Stuxnet, WannaCry"
+        ],
+        "solution_text": "Code Red, Nimda, Storm Worm, Sobig, MSBlast, and Morris Worm are classic examples of computer worms."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "वेब कुकी और उसके कार्य का निम्नलिखित में से कौन-सा युग्म गलत सुमेलित है?",
+        "options": [
+          "सेशन कुकी — बैंकिंग सत्र टाइमआउट",
+          "ज़ॉम्बी कुकी — स्वतः एक सेकंड में नष्ट होना",
+          "ऑथेंटिकेशन कुकी — लॉग-इन स्थिति बनाए रखना",
+          "थर्ड-पार्टी कुकी — क्रॉस-साइट विज्ञापन ट्रैकिंग"
+        ],
+        "solution_text": "ज़ॉम्बी कुकी एक सेकंड में नष्ट नहीं होती, बल्कि उपयोगकर्ता द्वारा हटाए जाने के बाद भी स्वतः पुनः निर्मित हो जाती है।"
+      },
+      "english": {
+        "question_text": "Which pairing of a browser cookie type and its behaviour is INCORRECTLY matched?",
+        "options": [
+          "Session cookie — Banking timeout",
+          "Zombie cookie — Self-deletes fast",
+          "Authentication — Keeps user logged in",
+          "Third-party — Cross-site ad tracking"
+        ],
+        "solution_text": "A zombie cookie does the opposite of self-deleting—it automatically recreates itself even after the user deletes it."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "हैकर के प्रकार और उसके उद्देश्य का निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+        "options": [
+          "ब्लैक हैट — अधिकृत सुरक्षा परीक्षण",
+          "व्हाइट हैट — अवैध बैंक डेटा चोरी",
+          "ग्रे हैट — केवल राजनीतिक विरोध प्रदर्शन",
+          "हैक्टिविस्ट — सामाजिक या राजनीतिक लक्ष्य"
+        ],
+        "solution_text": "व्हाइट हैट अधिकृत सुरक्षा जाँच करते हैं, ब्लैक हैट (क्रैकर) अवैध नुकसान पहुँचाते हैं, ग्रे हैट चुनौती/मनोरंजन हेतु और हैक्टिविस्ट राजनीतिक या सामाजिक उद्देश्य हेतु हैकिंग करते हैं।"
+      },
+      "english": {
+        "question_text": "Which pairing of a hacker category and its primary motivation is correctly matched?",
+        "options": [
+          "Black Hat — Authorized testing",
+          "White Hat — Illegal bank theft",
+          "Grey Hat — Political protests",
+          "Hacktivist — Political or social cause"
+        ],
+        "solution_text": "Hacktivists hack for political or social causes; White Hats test with authorization, Black Hats act maliciously, and Grey Hats probe for fun/challenge."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एंटीवायरस पहचान विधियों के संबंध में नीचे दिए गए दो कथनों पर विचार करें:\n(i) सिग्नेचर पहचान वायरस डेफिनिशन फाइल (VDF) का उपयोग करती है।\n(ii) रीयल-टाइम प्रोटेक्शन पृष्ठभूमि में सक्रिय मुख्य मेमोरी की निगरानी करता है।",
+        "options": [
+          "कथन (i) व (ii) दोनों सही हैं",
+          "केवल पहला कथन (i) सही है",
+          "केवल दूसरा कथन (ii) सही है",
+          "न तो कथन (i) और न (ii) सही है"
+        ],
+        "solution_text": "सिग्नेचर-आधारित पहचान VDF पर निर्भर है और रीयल-टाइम प्रोटेक्शन सक्रिय मुख्य मेमोरी की लगातार निगरानी करता है; अतः दोनों कथन सत्य हैं।"
+      },
+      "english": {
+        "question_text": "Consider these two statements about antivirus detection:\n(i) Signature-based detection relies on a Virus Definition File (VDF).\n(ii) Real-time protection monitors active main memory in the background.",
+        "options": [
+          "Both (i) and (ii) are correct",
+          "Only statement (i) is correct",
+          "Only statement (ii) is correct",
+          "Neither (i) nor (ii) is correct"
+        ],
+        "solution_text": "Both statements are correct descriptions of signature-based detection and real-time antivirus protection."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा एक नेटवर्क घुसपैठ (Network Intrusion) का प्रकार नहीं है?",
+        "options": [
+          "असिमेट्रिक राउटिंग",
+          "बफर ओवरफ्लो",
+          "डिस्क क्लीनिंग",
+          "ट्रैफिक फ्लडिंग"
+        ],
+        "solution_text": "असिमेट्रिक राउटिंग, बफर ओवरफ्लो और ट्रैफिक फ्लडिंग नेटवर्क घुसपैठ के प्रकार हैं, जबकि डिस्क क्लीनिंग एक सामान्य रखरखाव प्रक्रिया है।"
+      },
+      "english": {
+        "question_text": "Which of the following is NOT one of the three main types of network intrusion?",
+        "options": [
+          "Asymmetric routing",
+          "Buffer overflow",
+          "Disk cleaning",
+          "Traffic flooding"
+        ],
+        "solution_text": "Asymmetric routing, buffer overflow, and traffic flooding are network intrusion techniques, whereas disk cleaning is a maintenance task."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "नेटवर्क सुरक्षा में 'स्निफिंग' (Sniffing) किस खतरे का दूसरा प्रचलित नाम है?",
+        "options": [
+          "रैंसमवेयर",
+          "स्नूपिंग",
+          "फिशिंग",
+          "एडवेयर"
+        ],
+        "solution_text": "स्नूपिंग (Snooping) को स्निफिंग (Sniffing) भी कहा जाता है, जिसमें नेटवर्क पैकेटों को गुप्त रूप से कैप्चर कर बाद में विश्लेषण किया जाता है।"
+      },
+      "english": {
+        "question_text": "In network security, 'sniffing' is an alternate name for which security threat?",
+        "options": [
+          "Ransomware",
+          "Snooping",
+          "Phishing",
+          "Adware"
+        ],
+        "solution_text": "Snooping is also known as sniffing—secretly capturing network traffic for later inspection."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ऑन-स्क्रीन कीबोर्ड और ऑनलाइन वर्चुअल कीबोर्ड के बीच मुख्य सुरक्षा अंतर क्या है?",
+        "options": [
+          "वर्चुअल कीबोर्ड में केवल अंक होते हैं",
+          "ऑन-स्क्रीन कीबोर्ड हर बार क्रम बदलता है",
+          "दोनों का लेआउट हमेशा एक जैसा रहता है",
+          "वर्चुअल कीबोर्ड कुंजी क्रम बदलता है"
+        ],
+        "solution_text": "ऑन-स्क्रीन कीबोर्ड का QWERTY लेआउट स्थिर रहता है, जबकि ऑनलाइन वर्चुअल कीबोर्ड हर बार कुंजियों का स्थान बदल (randomise) देता है।"
+      },
+      "english": {
+        "question_text": "What is the key security difference between a standard on-screen keyboard and an online virtual keyboard?",
+        "options": [
+          "Virtual keyboard has only numbers",
+          "On-screen keyboard shuffles keys",
+          "Both always keep the same layout",
+          "Virtual keyboard randomises keys"
+        ],
+        "solution_text": "An online virtual keyboard randomises the key layout on every load, whereas an on-screen keyboard keeps a fixed QWERTY layout."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "मई 2017 में फैले 'वानाक्राई' (WannaCry) रैंसमवेयर हमले ने लगभग कितने देशों के कंप्यूटरों को प्रभावित किया था?",
+        "options": [
+          "लगभग 150 देश",
+          "लगभग 15 देश",
+          "लगभग 5 देश",
+          "लगभग 35 देश"
+        ],
+        "solution_text": "मई 2017 में WannaCry रैंसमवेयर ने लगभग 150 देशों के करीब 2,00,000 कंप्यूटरों को संक्रमित कर बिटकॉइन में फिरौती माँगी थी।"
+      },
+      "english": {
+        "question_text": "Approximately how many countries were affected by the May 2017 'WannaCry' ransomware outbreak?",
+        "options": [
+          "About 150 countries",
+          "About 15 countries",
+          "About 5 countries",
+          "About 35 countries"
+        ],
+        "solution_text": "In May 2017, WannaCry infected roughly 200,000 computers across about 150 countries."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "फायरवॉल के दो मुख्य प्रकारों—'नेटवर्क फायरवॉल' और 'होस्ट-आधारित फायरवॉल'—के स्थान में क्या अंतर है?",
+        "options": [
+          "दोनों केवल मोबाइल सिम कार्ड में लगे होते हैं",
+          "नेटवर्क एक पीसी पर और होस्ट दो नेटवर्कों के बीच",
+          "नेटवर्क दो नेटवर्कों के बीच और होस्ट एक पीसी पर",
+          "दोनों केवल ऑफलाइन प्रिंटर के भीतर लगे होते हैं"
+        ],
+        "solution_text": "नेटवर्क फायरवॉल दो नेटवर्कों के बीच सीमा पर लगाया जाता है, जबकि होस्ट-आधारित फायरवॉल किसी एकल कंप्यूटर पर सीधे स्थापित होता है।"
+      },
+      "english": {
+        "question_text": "How do 'network firewalls' and 'host-based firewalls' differ in where they are deployed?",
+        "options": [
+          "Both sit strictly inside mobile SIMs",
+          "Network on one PC; host between nets",
+          "Network between nets; host on one PC",
+          "Both sit inside offline printers only"
+        ],
+        "solution_text": "A network firewall sits between two networks (e.g., LAN and Internet), whereas a host-based firewall runs on a single computer."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "DDoS हमले में हमलावर द्वारा संक्रमित ज़ॉम्बी कंप्यूटरों को दूर से नियंत्रित करने के लिए उन पर कौन-सा दुर्भावनापूर्ण सॉफ्टवेयर डाला जाता है?",
+        "options": [
+          "डिस्क क्लीनर",
+          "बॉट सॉफ्टवेयर",
+          "बिटलॉकर",
+          "नोटपैड ऐप"
+        ],
+        "solution_text": "DDoS हमले में संक्रमित कंप्यूटरों (Zombies) पर 'बॉट' (Bot) सॉफ्टवेयर स्थापित करके उन्हें एक बॉट-नेट (Bot-Net) के रूप में नियंत्रित किया जाता है।"
+      },
+      "english": {
+        "question_text": "In a DDoS attack, what malicious software is installed on compromised Zombie computers so the attacker can control them remotely?",
+        "options": [
+          "Disk Cleaner",
+          "Bot software",
+          "BitLocker app",
+          "Notepad tool"
+        ],
+        "solution_text": "Attackers install Bot software on compromised computers (Zombies) to link them into a controllable Bot-Net for DDoS attacks."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा सॉफ्टवेयर किसी संदिग्ध फाइल के सोर्स कोड पैटर्न की तुलना ज्ञात वायरस कोड पैटर्न से करके मालवेयर पहचानता है?",
+        "options": [
+          "सिग्नेचर पहचान",
+          "सैंडबॉक्स पहचान",
+          "कुकी पहचान",
+          "ह्यूरिस्टिक पहचान"
+        ],
+        "solution_text": "ह्यूरिस्टिक पहचान (Heuristics) विधि संदिग्ध फाइल के सोर्स कोड पैटर्न का विश्लेषण कर ज्ञात मालवेयर संरचनाओं से तुलना करती है।"
+      },
+      "english": {
+        "question_text": "Which antivirus method detects malware by inspecting a suspicious file's source code and comparing its patterns to known viruses?",
+        "options": [
+          "Signature detection",
+          "Sandbox detection",
+          "Cookie detection",
+          "Heuristic detection"
+        ],
+        "solution_text": "Heuristic detection analyses source code patterns in suspicious files to detect new or modified malware."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा समूह पूरी तरह से प्रसिद्ध कंप्यूटर 'वायरस' के उदाहरणों को दर्शाता है?",
+        "options": [
+          "मायडूम, सैसर और नेट्स्की",
+          "कोड रेड, निम्डा और सोबिग",
+          "स्टॉर्म वर्म, मॉरिस और सोबिग",
+          "उबंटू, फेडोरा और लिब्रेऑफिस"
+        ],
+        "solution_text": "मायडूम (MyDoom), सैसर (Sasser), नेट्स्की (Netsky), स्टक्सनेट, स्लैमर, आईलवयू और क्रिप्टोलॉकर कंप्यूटर वायरस के उदाहरण हैं।"
+      },
+      "english": {
+        "question_text": "Identify the option listing three genuine computer viruses rather than worms or software.",
+        "options": [
+          "MyDoom, Sasser, and Netsky",
+          "Code Red, Nimda, and Sobig",
+          "Storm Worm, Morris, Sobig",
+          "Ubuntu, Fedora, LibreOffice"
+        ],
+        "solution_text": "MyDoom, Sasser, Netsky (along with Stuxnet, ILOVEYOU, Slammer, and CryptoLocker) are examples of computer viruses."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा मालवेयर बिना स्वयं की प्रतियाँ बनाए सिस्टम में 'बैकडोर' (गुप्त प्रवेश द्वार) तैयार करता है ताकि हैकर दूर से प्रवेश कर सके?",
+        "options": [
+          "एडवेयर",
+          "वर्म",
+          "ट्रोजन",
+          "स्पाइवेयर"
+        ],
+        "solution_text": "ट्रोजन (Trojan) स्वयं की प्रतिकृति नहीं बनाता, बल्कि वैध सॉफ्टवेयर के रूप में इंस्टॉल होकर हैकर के लिए बैकडोर खोल देता है।"
+      },
+      "english": {
+        "question_text": "Which malware does not self-replicate, yet creates secret 'backdoors' allowing attackers unauthorized remote access?",
+        "options": [
+          "Adware",
+          "Worm",
+          "Trojan",
+          "Spyware"
+        ],
+        "solution_text": "A Trojan disguises itself as legitimate software, does not self-replicate, and creates backdoors for unauthorized access."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी वेबसाइट को ब्राउज़र के साथ एन्क्रिप्टेड HTTPS संचार स्थापित करने के लिए किस डिजिटल दस्तावेज की आवश्यकता होती है?",
+        "options": [
+          "वॉइस कॉल लाइसेंस",
+          "SSL डिजिटल सर्टिफिकेट",
+          "MAC हार्डवेयर पता",
+          "BIOS सेटअप फाइल"
+        ],
+        "solution_text": "HTTPS पर डेटा एन्क्रिप्शन और वेबसाइट की प्रामाणिकता सुनिश्चित करने के लिए SSL डिजिटल सर्टिफिकेट अनिवार्य होता है।"
+      },
+      "english": {
+        "question_text": "Which digital credential must a website possess to enable encrypted HTTPS communication with web browsers?",
+        "options": [
+          "Voice call license",
+          "SSL Digital Certificate",
+          "MAC hardware ID",
+          "BIOS setup record"
+        ],
+        "solution_text": "Websites require an SSL Digital Certificate to encrypt traffic and operate over HTTPS."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ईव्सड्रॉपिंग (Eavesdropping) के संबंध में नीचे दिए गए दो कथनों पर विचार करें:\n(i) यह लाइव कॉल या चैट की वास्तविक समय में अनधिकृत निगरानी है।\n(ii) इसे पारंपरिक रूप से वायरटैपिंग कहा जाता था।",
+        "options": [
+          "केवल पहला कथन (i) सही है",
+          "केवल दूसरा कथन (ii) सही है",
+          "न तो कथन (i) और न (ii) सही है",
+          "कथन (i) व (ii) दोनों सही हैं"
+        ],
+        "solution_text": "ईव्सड्रॉपिंग लाइव संचार को उसी क्षण रीयल-टाइम में सुनने की अनधिकृत क्रिया है और इसे ऐतिहासिक रूप से वायरटैपिंग कहा जाता था; अतः दोनों सही हैं।"
+      },
+      "english": {
+        "question_text": "Consider these two statements about Eavesdropping:\n(i) It is the unauthorized real-time interception of live calls or chats.\n(ii) It was historically known as wiretapping.",
+        "options": [
+          "Only statement (i) is correct",
+          "Only statement (ii) is correct",
+          "Neither (i) nor (ii) is correct",
+          "Both (i) and (ii) are correct"
+        ],
+        "solution_text": "Both statements are correct: eavesdropping intercepts private communications live in real time and was traditionally called wiretapping."
+      },
+      "option_images": null
+    }
+  ]
+}
