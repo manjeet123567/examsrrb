@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "ITI Engineering Drawing (NSQF 1st Year - Group 2) Easy-to-Moderate MCQs — Set 4",
+    "date": "2026-12-08",
+    "shift": "Full Syllabus Practice Set 4 (Easy-to-Moderate, Clean Standalone)",
+    "time": "90 Minutes",
+    "subject": "Engineering Drawing (Group 2 - 1st Year, Revised Syllabus 2022)",
+    "total_questions": 100,
+    "total_time_minutes": 90,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "मानक A0 ड्रॉइंग शीट (841 मिमी × 1189 मिमी) का क्षेत्रफल लगभग कितना होता है?",
+        "options": [
+          "0.5 m²",
+          "1 m²",
+          "2 m²",
+          "0.25 m²"
+        ],
+        "solution_text": "A0 ड्रॉइंग शीट की माप 0.841 m × 1.189 m ≈ 1 m² होती है, जो मानक A-श्रृंखला का आधार क्षेत्रफल है।"
+      },
+      "english": {
+        "question_text": "What is the approximate surface area of a standard A0 drawing sheet (841 mm × 1189 mm)?",
+        "options": [
+          "0.5 m²",
+          "1 m²",
+          "2 m²",
+          "0.25 m²"
+        ],
+        "solution_text": "An A0 drawing sheet measures 0.841 m × 1.189 m ≈ 1.00 m², which is the base reference area of the ISO/BIS A-series."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक अकेली A0 ड्रॉइंग शीट से बिना किसी अपव्यय के कितने मानक A4 ड्रॉइंग शीट काटे जा सकते हैं?",
+        "options": [
+          "4 शीट",
+          "8 शीट",
+          "16 शीट",
+          "32 शीट"
+        ],
+        "solution_text": "प्रत्येक चरण में क्षेत्रफल आधा होता जाता है: A0 = 2 A1 = 4 A2 = 8 A3 = 16 A4 शीट।"
+      },
+      "english": {
+        "question_text": "How many standard A4 drawing sheets can be cut from a single A0 drawing sheet without waste?",
+        "options": [
+          "4 sheets",
+          "8 sheets",
+          "16 sheets",
+          "32 sheets"
+        ],
+        "solution_text": "Each step halves the area: A0 = 2 × A1 = 4 × A2 = 8 × A3 = 16 × A4 sheets."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "A1 ड्रॉइंग शीट और A3 ड्रॉइंग शीट के क्षेत्रफल का अनुपात क्या होता है?",
+        "options": [
+          "4 : 1",
+          "2 : 1",
+          "8 : 1",
+          "16 : 1"
+        ],
+        "solution_text": "एक A1 शीट में 2 A2 और 4 A3 शीट होती हैं, इसलिए A1 और A3 के क्षेत्रफल का अनुपात 4 : 1 होता है।"
+      },
+      "english": {
+        "question_text": "What is the ratio of the area of an A1 drawing sheet to the area of an A3 drawing sheet?",
+        "options": [
+          "4 : 1",
+          "2 : 1",
+          "8 : 1",
+          "16 : 1"
+        ],
+        "solution_text": "An A1 sheet equals 2 A2 sheets, and each A2 sheet equals 2 A3 sheets; hence Area(A1) : Area(A3) = 4 : 1."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "भारतीय इंजीनियरिंग ड्रॉइंग मानकों में 'BIS' का पूर्ण रूप क्या है?",
+        "options": [
+          "बोर्ड ऑफ इंडस्ट्रियल सेफ्टी",
+          "ब्रिटिश इंडस्ट्रियल स्टैंडर्ड्स",
+          "ब्यूरो ऑफ इंस्ट्रूमेंटेशन सिस्टम्स",
+          "ब्यूरो ऑफ इंडियन स्टैंडर्ड्स (Bureau of Indian Standards)"
+        ],
+        "solution_text": "BIS का पूर्ण रूप ब्यूरो ऑफ इंडियन स्टैंडर्ड्स (भारतीय मानक ब्यूरो) है, जो इंजीनियरिंग ड्रॉइंग के मानक निर्धारित करता है।"
+      },
+      "english": {
+        "question_text": "What does 'BIS' stand for in Indian engineering drawing standards?",
+        "options": [
+          "Board of Industrial Safety",
+          "British Industrial Standards",
+          "Bureau of Instrumentation Systems",
+          "Bureau of Indian Standards"
+        ],
+        "solution_text": "BIS stands for Bureau of Indian Standards, the national standards body of India responsible for engineering drawing codes such as SP 46."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "बड़ी इंजीनियरिंग ड्रॉइंग शीटों के बॉर्डर फ्रेम पर अक्षर (A, B, C...) और संख्याएँ (1, 2, 3...) क्यों अंकित की जाती हैं?",
+        "options": [
+          "शीट को सजाने के लिए",
+          "ड्रॉइंग पर किसी विशेष विवरण, संशोधन या पुर्जे का स्थान आसानी से खोजने के लिए",
+          "कागज का वजन निकालने के लिए",
+          "पेंसिल की कठोरता दर्शाने के लिए"
+        ],
+        "solution_text": "बॉर्डर पर बने ग्रिड संदर्भ (अक्षर व संख्याएँ) जटिल ड्रॉइंग में किसी भी भाग या संशोधन को तुरंत खोजने में मदद करते हैं।"
+      },
+      "english": {
+        "question_text": "Why are grid reference letters (A, B, C...) and numbers (1, 2, 3...) marked along the border frame of large engineering drawing sheets?",
+        "options": [
+          "To decorate the drawing sheet",
+          "To easily locate specific details, revisions, or components on the drawing",
+          "To calculate the paper weight",
+          "To show the pencil hardness"
+        ],
+        "solution_text": "Border zone grid references (letters vertically, numbers horizontally) allow engineers and craftsmen to quickly locate any feature or revision on a complex drawing."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग पर लिखे मानक नोट 'DO NOT SCALE' का क्या अर्थ होता है?",
+        "options": [
+          "प्रिंट पर स्केल से मापने के बजाय हमेशा लिखे हुए संख्यात्मक विमा मानों का ही उपयोग करें",
+          "ड्रॉइंग बनाते समय स्केल का उपयोग न करें",
+          "ड्रॉइंग में कोई विमा नहीं दी गई है",
+          "ड्रॉइंग 100:1 स्केल पर बनी है"
+        ],
+        "solution_text": "प्रिंटेड कागज फैल या सिकुड़ सकता है, इसलिए 'DO NOT SCALE' का अर्थ है कि स्केल से मापने के बजाय हमेशा लिखी हुई विमाओं का पालन करें।"
+      },
+      "english": {
+        "question_text": "What does the standard note 'DO NOT SCALE' printed on an engineering drawing mean?",
+        "options": [
+          "Always use the written numerical dimensions rather than measuring lines directly on the print with a ruler",
+          "Do not use a scale while drawing",
+          "The drawing has no dimensions",
+          "The drawing is drawn to 100:1 scale"
+        ],
+        "solution_text": "Printed sheets can stretch or shrink slightly, so 'DO NOT SCALE' instructs craftsmen to always follow the written dimensions instead of measuring the printed lines."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "औद्योगिक इंजीनियरिंग ड्रॉइंग शीट पर संशोधनों का रिकॉर्ड रखने के लिए रिविज़न ब्लॉक (Revision Block) सामान्यतः कहाँ बनाया जाता है?",
+        "options": [
+          "निचले बाएँ कोने में",
+          "ड्रॉइंग क्षेत्र के बीच में",
+          "बॉर्डर के भीतर ऊपरी दाएँ कोने में",
+          "शीट के पीछे की तरफ"
+        ],
+        "solution_text": "संशोधन विवरण, दिनांक और अनुमोदन दर्ज करने हेतु रिविज़न ब्लॉक सामान्यतः शीट के ऊपरी दाएँ कोने में बनाया जाता है।"
+      },
+      "english": {
+        "question_text": "Where is the Revision Block typically placed on an industrial engineering drawing sheet to record modifications?",
+        "options": [
+          "Bottom left corner",
+          "Center of the drawing space",
+          "Top right corner inside the border",
+          "On the back of the sheet"
+        ],
+        "solution_text": "The Revision Block (recording revision letter, description, date, and approval) is generally placed at the top right corner of the drawing sheet."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ड्रॉइंग बोर्ड बनाने के लिए प्रयुक्त लकड़ी गाँठ-रहित और पर्याप्त मुलायम क्यों होनी चाहिए?",
+        "options": [
+          "ताकि बोर्ड पानी में तैर सके",
+          "ताकि ड्रॉइंग पिन आसानी से लगाई और निकाली जा सकें तथा सतह खराब न हो",
+          "ताकि भार पड़ने पर बोर्ड मुड़ सके",
+          "ताकि वह विद्युत का चालन करे"
+        ],
+        "solution_text": "गाँठ-रहित मुलायम लकड़ी होने से ड्रॉइंग पिन को आसानी से लगाने व निकालने में सुविधा होती है और सतह समतल बनी रहती है।"
+      },
+      "english": {
+        "question_text": "Why must the wood used for making a drawing board be soft enough and free from knots?",
+        "options": [
+          "To make the board float in water",
+          "To allow easy insertion and removal of drawing pins without splitting or damaging the surface",
+          "To bend easily under load",
+          "To conduct electricity"
+        ],
+        "solution_text": "Drawing boards are made of well-seasoned, knot-free soft wood strips so drawing pins can be inserted and removed smoothly without damaging the board."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "टी-स्क्वायर के साथ मानक 30°–60° और 45° सेट स्क्वायर मिलाकर कितने डिग्री के गुणजों में कोण सीधे खींचे जा सकते हैं?",
+        "options": [
+          "15° (15°, 30°, 45°, 60°, 75°, 90°, 105°, 120°, 135°, 150°)",
+          "10°",
+          "7°",
+          "20°"
+        ],
+        "solution_text": "टी-स्क्वायर और दोनों सेट स्क्वायर के संयोजन से 15° के सभी गुणज कोण (15°, 30°, 45°, 60°, 75°, 105° आदि) सीधे खींचे जा सकते हैं।"
+      },
+      "english": {
+        "question_text": "Using a T-square together with standard 30°–60° and 45° set squares, angles in multiples of how many degrees can be drawn directly?",
+        "options": [
+          "15° (15°, 30°, 45°, 60°, 75°, 90°, 105°, 120°, 135°, 150°)",
+          "10°",
+          "7°",
+          "20°"
+        ],
+        "solution_text": "By combining a T-square with 45° and 30°–60° set squares, any angle that is a multiple of 15° (such as 15° = 45°−30°, 75° = 45°+30°, 105° = 60°+45°) can be drawn directly."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "मानक ड्रॉइंग पेंसिल की लेड मुख्य रूप से किसके मिश्रण से बनी होती है?",
+        "options": [
+          "शुद्ध सीसा धातु",
+          "चारकोल और मोम",
+          "स्टील पाउडर और तेल",
+          "ग्रेफाइट और चिकनी मिट्टी (Graphite and clay)"
+        ],
+        "solution_text": "पेंसिल की लेड ग्रेफाइट और मिट्टी (clay) के मिश्रण से बनती है; अधिक मिट्टी होने पर लेड कठोर (H ग्रेड) और अधिक ग्रेफाइट होने पर मुलायम (B ग्रेड) होती है।"
+      },
+      "english": {
+        "question_text": "What is the primary composition of the lead inside a standard drawing pencil?",
+        "options": [
+          "Pure metallic lead",
+          "Charcoal and wax",
+          "Steel powder and oil",
+          "Graphite and clay"
+        ],
+        "solution_text": "Drawing pencil leads are made of graphite mixed with clay; a higher proportion of clay makes the lead harder (H grades), while more graphite makes it softer and darker (B grades)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पेंसिल ग्रेडिंग में निम्नलिखित में से कौन-सी पेंसिल 2H से अधिक कठोर (harder) होती है?",
+        "options": [
+          "HB",
+          "H",
+          "4H",
+          "2B"
+        ],
+        "solution_text": "पेंसिल की कठोरता 7B (सबसे मुलायम) से बढ़ते हुए HB → H → 2H → 4H → 9H (सबसे कठोर) तक जाती है, अतः 4H, 2H से अधिक कठोर है।"
+      },
+      "english": {
+        "question_text": "In pencil grading, which of the following pencils is HARDER than 2H?",
+        "options": [
+          "HB",
+          "H",
+          "4H",
+          "2B"
+        ],
+        "solution_text": "Hardness increases from 7B (softest) → HB → H → 2H → 3H → 4H → ... → 9H (hardest). Thus 4H is harder than 2H."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "लकड़ी की ड्रॉइंग पेंसिल के किस सिरे को कभी नहीं छीलना चाहिए?",
+        "options": [
+          "सादे बिना निशान वाले सिरे को",
+          "उस सिरे को जिस पर पेंसिल का ग्रेड (जैसे 2H, HB) छपा होता है",
+          "दोनों सिरों को छीलना चाहिए",
+          "किसी भी सिरे को नहीं छीलना चाहिए"
+        ],
+        "solution_text": "पेंसिल के ग्रेड की पहचान बनी रहे, इसलिए ग्रेड लिखे हुए सिरे को कभी नहीं छीलना चाहिए।"
+      },
+      "english": {
+        "question_text": "Which end of a wooden drawing pencil should NEVER be sharpened?",
+        "options": [
+          "The plain unmarked end",
+          "The end printed with the pencil grade mark (e.g., 2H, HB)",
+          "Both ends should be sharpened",
+          "Neither end should be sharpened"
+        ],
+        "solution_text": "Always sharpen the unmarked end so that the grade mark (such as 2H or HB) remains intact for easy identification."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ड्रॉइंग इंस्ट्रूमेंट बॉक्स में कम्पास (Compass) और डिवाइडर (Divider) के बीच मुख्य कार्यात्मक अंतर क्या है?",
+        "options": [
+          "कम्पास वृत्त व चाप खींचता है, जबकि डिवाइडर विमाओं को स्थानांतरित करता और रेखाओं को बराबर भागों में बाँटता है",
+          "कम्पास कोण मापता है, जबकि डिवाइडर सीधी रेखा खींचता है",
+          "कम्पास मिटाने के लिए और डिवाइडर स्याही के लिए है",
+          "दोनों में पेंसिल लगी होती है"
+        ],
+        "solution_text": "कम्पास से वृत्त व चाप खींचे जाते हैं, जबकि डिवाइडर (दोनों सिरों पर सुई) से दूरी स्थानांतरित की जाती है और रेखा को बराबर भागों में बाँटा जाता है।"
+      },
+      "english": {
+        "question_text": "What is the primary functional difference between a Compass and a Divider in a drawing instrument box?",
+        "options": [
+          "A compass draws circles and arcs, while a divider transfers dimensions and divides lines into equal parts",
+          "A compass measures angles, while a divider draws straight lines",
+          "A compass is used for erasing, while a divider is used for inking",
+          "Both have identical pencil attachments"
+        ],
+        "solution_text": "A compass has one needle leg and one pencil/pen leg for drawing circles and arcs, whereas a divider has two sharp needle points for transferring and dividing distances."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इंकिंग रूलिंग पेन (लाइनर) का उपयोग करते समय रेखा की मोटाई को कैसे नियंत्रित किया जाता है?",
+        "options": [
+          "कागज पर अधिक दबाव डालकर",
+          "कागज का रंग बदलकर",
+          "ड्रॉइंग बोर्ड को झुकाकर",
+          "दोनों निब ब्लेडों के बीच लगे छोटे समायोजन पेंच (adjusting screw) को घुमाकर"
+        ],
+        "solution_text": "रूलिंग पेन के दोनों ब्लेडों के बीच लगे समायोजन पेंच को घुमाकर उनके बीच का अंतर और रेखा की मोटाई नियंत्रित की जाती है।"
+      },
+      "english": {
+        "question_text": "How is the line width controlled when using an inking ruling pen (liner)?",
+        "options": [
+          "By pressing harder on the paper",
+          "By changing the paper colour",
+          "By tilting the drawing board",
+          "By turning the small adjusting screw between the two nib blades"
+        ],
+        "solution_text": "A ruling pen has two steel nib blades whose gap (and therefore ink line thickness) is precisely adjusted by a small thumb screw."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "मिनी ड्राफ्टर के प्रोट्रैक्टर हेड पर लगे 'लॉकिंग नॉब' (Locking knob) का क्या कार्य है?",
+        "options": [
+          "ड्राफ्टर को मेज पर कसने के लिए",
+          "पेंसिल छीलने के लिए",
+          "स्केल को किसी भी वांछित कोण पर मजबूती से लॉक करने के लिए",
+          "अनचाही रेखाएँ मिटाने के लिए"
+        ],
+        "solution_text": "लॉकिंग नॉब को कसकर मिनी ड्राफ्टर के स्केल को किसी भी आवश्यक कोण पर स्थिर रखा जाता है।"
+      },
+      "english": {
+        "question_text": "What is the purpose of the 'Locking Knob' on a Mini Drafter's protractor head?",
+        "options": [
+          "To clamp the drafter to the table",
+          "To sharpen the pencil",
+          "To lock the scales firmly at any desired angle",
+          "To erase unwanted lines"
+        ],
+        "solution_text": "Once the scales of a mini drafter are rotated to the required angle on the protractor head, the locking knob is tightened to hold that angle steady."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "मिनी ड्राफ्टर में 'पेंच सहित फिक्सिंग क्लैंप' (Fixing clamp with screw) का क्या कार्य होता है?",
+        "options": [
+          "रबड़ पकड़ने के लिए",
+          "मिनी ड्राफ्टर को ड्रॉइंग बोर्ड के ऊपरी बाएँ किनारे पर मजबूती से कसने के लिए",
+          "वृत्त का व्यास मापने के लिए",
+          "ड्रॉइंग पिन रखने के लिए"
+        ],
+        "solution_text": "फिक्सिंग क्लैंप की सहायता से मिनी ड्राफ्टर को ड्रॉइंग बोर्ड के ऊपरी बाएँ किनारे पर मजबूती से स्थिर किया जाता है।"
+      },
+      "english": {
+        "question_text": "What is the function of the 'Fixing Clamp with Screw' on a Mini Drafter?",
+        "options": [
+          "To hold the eraser",
+          "To fasten the mini drafter firmly onto the top-left edge of the drawing board",
+          "To measure circle diameters",
+          "To hold drawing pins"
+        ],
+        "solution_text": "The fixing clamp with screw secures the base of the mini drafter rigidly to the upper-left corner/edge of the drawing board."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "फोटोग्राफिक पुनरुत्पादन, मानचित्रों और तैयार प्रस्तुति ड्रॉइंग के लिए किस प्रकार के ड्रॉइंग पेपर को प्राथमिकता दी जाती है?",
+        "options": [
+          "उच्च गुणवत्ता वाला सफेद ड्रॉइंग पेपर जो हवा में पीला न पड़े",
+          "खुरदरा भूरा रैपिंग पेपर",
+          "पतला अखबारी कागज",
+          "कार्बन ट्रेसिंग शीट"
+        ],
+        "solution_text": "तैयार ड्रॉइंग, मानचित्र व फोटोग्राफिक पुनरुत्पादन के लिए उच्च गुणवत्ता वाला सफेद ड्रॉइंग पेपर उपयोग किया जाता है जो पीला नहीं पड़ता।"
+      },
+      "english": {
+        "question_text": "Which type of drawing paper is preferred for photographic reproductions, maps, and finished presentation drawings?",
+        "options": [
+          "High-quality white drawing paper that does not turn yellow in air",
+          "Rough brown wrapping paper",
+          "Thin newspaper sheet",
+          "Carbon tracing sheet"
+        ],
+        "solution_text": "Finished drawings, maps, charts, and photographic reproductions require good-quality white drawing paper that resists yellowing upon exposure to air."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ड्राफ्टिंग मशीन की कौन-सी विशेषता उसके बेवेल्ड 1:1 और 1:2 स्केलों को आसानी से पलटने (reverse) की सुविधा देती है?",
+        "options": [
+          "चुंबकीय पट्टी",
+          "लकड़ी की खूँटी",
+          "डवटेल स्लाइड फिटिंग (Dovetail slide fitting)",
+          "रबर बैंड"
+        ],
+        "solution_text": "ड्राफ्टिंग मशीन के स्केल डवटेल स्लाइड फिटिंग से जुड़े होते हैं जिससे उन्हें आसानी से पलटा जा सकता है।"
+      },
+      "english": {
+        "question_text": "Which feature of a drafting machine allows its bevelled 1:1 and 1:2 scales to be easily reversed?",
+        "options": [
+          "Magnetic strip",
+          "Wooden peg",
+          "Dovetail slide fitting",
+          "Rubber band"
+        ],
+        "solution_text": "Drafting machine scales are bevelled on both sides and mounted with a dovetail slide fitting so they can be easily reversed between 1:1 and 1:2 graduations."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी कोरी ड्रॉइंग शीट पर वास्तविक तकनीकी ड्रॉइंग शुरू करने से पहले सबसे पहले क्या बनाया जाना चाहिए?",
+        "options": [
+          "केवल आइसोमेट्रिक दृश्य",
+          "केवल विमाएँ",
+          "केवल हैचिंग रेखाएँ",
+          "बॉर्डर (मार्जिन फ्रेम) और टाइटल ब्लॉक"
+        ],
+        "solution_text": "किसी भी ड्रॉइंग को शुरू करने से पहले शीट का लेआउट अर्थात् बॉर्डर और निचले दाएँ कोने में टाइटल ब्लॉक बनाया जाता है।"
+      },
+      "english": {
+        "question_text": "What should be drawn FIRST on a blank drawing sheet before beginning the actual technical drawing?",
+        "options": [
+          "Only the isometric view",
+          "Only the dimensions",
+          "Only the hatching lines",
+          "The border (margin frame) and the title block"
+        ],
+        "solution_text": "Before starting any drawing on a sheet, the layout—consisting of standard margins/borders and the title block at the bottom right—must be drawn first."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कौन-सी मैकेनिकल इंजीनियरिंग ड्रॉइंग दर्शाती है कि कई अलग-अलग पुर्जे आपस में जुड़कर एक पूर्ण मशीन या इकाई कैसे बनाते हैं?",
+        "options": [
+          "असेंबली ड्रॉइंग (Assembly drawing)",
+          "परिपथ आरेख",
+          "फ्लोर प्लान",
+          "वायरिंग लेआउट"
+        ],
+        "solution_text": "असेंबली ड्रॉइंग में विभिन्न पुर्जों को एक साथ जोड़कर पूर्ण मशीन या उप-इकाई के रूप में दर्शाया जाता है।"
+      },
+      "english": {
+        "question_text": "Which mechanical engineering drawing shows how multiple individual parts fit together to form a complete machine or sub-unit?",
+        "options": [
+          "Assembly drawing",
+          "Circuit diagram",
+          "Floor plan",
+          "Wiring layout"
+        ],
+        "solution_text": "An assembly drawing illustrates the relative positions and mating relationships of multiple individual components assembled into a functional unit."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग में कटी हुई धात्विक सतहों पर सेक्शन (हैचिंग) रेखाएँ कैसे खींची जाती हैं?",
+        "options": [
+          "मोटी ऊर्ध्वाधर रेखाएँ",
+          "45° पर झुकी हुई समान दूरी वाली सतत पतली सीधी रेखाएँ",
+          "फ्रीहैंड लहरदार रेखाएँ",
+          "चेन मोटी रेखाएँ"
+        ],
+        "solution_text": "कटी हुई धात्विक सतहों की हैचिंग के लिए 45° पर झुकी समान दूरी वाली सतत पतली सीधी रेखाओं का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "In engineering drawing, how are section (hatching) lines drawn on cut metallic surfaces?",
+        "options": [
+          "Thick vertical lines",
+          "Uniformly spaced continuous thin straight lines inclined at 45°",
+          "Freehand wavy lines",
+          "Chain thick lines"
+        ],
+        "solution_text": "Standard section hatching for common metals uses uniformly spaced continuous thin straight lines inclined at 45° to the main outline or axis."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी बेलनाकार शाफ्ट या वृत्ताकार छेद के सममिति अक्ष (axis of symmetry) को दर्शाने के लिए किस रेखा का उपयोग किया जाता है?",
+        "options": [
+          "सतत मोटी रेखा",
+          "डैश मोटी रेखा",
+          "चेन पतली रेखा (लंबा-छोटा-लंबा डैश)",
+          "सतत पतली ज़िग-ज़ैग रेखा"
+        ],
+        "solution_text": "केंद्र रेखाओं और सममिति रेखाओं को चेन पतली (Chain thin) रेखा द्वारा दर्शाया जाता है।"
+      },
+      "english": {
+        "question_text": "Which type of line is used to represent the axis of symmetry of a cylindrical shaft or circular hole?",
+        "options": [
+          "Continuous thick line",
+          "Dashed thick line",
+          "Chain thin line (long-short-long dashes)",
+          "Continuous thin zig-zag line"
+        ],
+        "solution_text": "Centre lines and lines of symmetry are drawn using a Chain thin line consisting of alternating long and short dashes."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग में 'शॉर्ट-ब्रेक लाइन' और 'लॉन्ग-ब्रेक लाइन' के बीच क्या अंतर होता है?",
+        "options": [
+          "शॉर्ट-ब्रेक में सतत पतली फ्रीहैंड रेखा और लॉन्ग-ब्रेक में ज़िग-ज़ैग वाली सतत पतली सीधी रेखा होती है",
+          "शॉर्ट-ब्रेक में मोटी डैश और लॉन्ग-ब्रेक में चेन मोटी रेखा होती है",
+          "दोनों मोटी ठोस रेखाओं से बनती हैं",
+          "शॉर्ट-ब्रेक केवल वृत्तों के लिए है"
+        ],
+        "solution_text": "शॉर्ट-ब्रेक (आंशिक दृश्य सीमा) के लिए सतत पतली फ्रीहैंड रेखा तथा लॉन्ग-ब्रेक के लिए ज़िग-ज़ैग वाली सतत पतली सीधी रेखा उपयोग होती है।"
+      },
+      "english": {
+        "question_text": "What is the difference between a 'short-break line' and a 'long-break line' in engineering drawings?",
+        "options": [
+          "Short-break uses a continuous thin freehand wavy line; long-break uses a continuous thin straight line with zig-zags",
+          "Short-break uses thick dashed lines; long-break uses chain thick lines",
+          "Both are drawn with thick solid lines",
+          "Short-break is only for circles"
+        ],
+        "solution_text": "Partial or interrupted views use continuous thin freehand lines for short breaks and continuous thin straight lines with zig-zags for long breaks."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि छिपे हुए किनारों के लिए दो विकल्प (डैश मोटी या डैश पतली रेखा) उपलब्ध हों, तो एक ही ड्रॉइंग के लिए मानक BIS अनुशंसा क्या है?",
+        "options": [
+          "प्रत्येक दृश्य में दोनों को बदल-बदल कर उपयोग करें",
+          "क्षैतिज के लिए मोटी और ऊर्ध्वाधर के लिए पतली उपयोग करें",
+          "एक ही किनारे पर दोनों एक साथ उपयोग करें",
+          "किसी एक ड्रॉइंग में केवल एक ही प्रकार का लगातार उपयोग करें"
+        ],
+        "solution_text": "BIS मानक के अनुसार किसी एक ड्रॉइंग पर एकरूपता के लिए केवल एक ही प्रकार की डैश रेखा का उपयोग किया जाना चाहिए।"
+      },
+      "english": {
+        "question_text": "If two alternative line thicknesses are available for hidden edges (dashed thick vs dashed thin), what is the standard BIS recommendation for a single drawing?",
+        "options": [
+          "Alternate between both on every view",
+          "Use thick for horizontal and thin for vertical",
+          "Use both together on the same edge",
+          "Use only ONE type consistently throughout any one drawing"
+        ],
+        "solution_text": "Although both dashed thick and dashed thin lines are permitted for hidden edges, BIS recommends using only one style consistently on any single drawing."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ऑर्थोग्राफिक प्रक्षेप (Orthographic projection) में किसी त्रि-आयामी यांत्रिक पुर्जे को पूर्णतः दर्शाने के लिए सामान्यतः कितने मुख्य लंबवत दृश्य बनाए जाते हैं?",
+        "options": [
+          "सदैव केवल 1 दृश्य",
+          "तीन दृश्य (फ्रंट व्यू, टॉप व्यू और साइड व्यू)",
+          "सदैव छह दृश्य",
+          "दस दृश्य"
+        ],
+        "solution_text": "ऑर्थोग्राफिक प्रक्षेप में सामान्यतः तीन परस्पर लंबवत 2D दृश्य—फ्रंट व्यू, टॉप व्यू और साइड व्यू—बनाए जाते हैं।"
+      },
+      "english": {
+        "question_text": "In orthographic projection, how many principal mutually perpendicular views are typically drawn to completely describe a 3D mechanical part?",
+        "options": [
+          "Only 1 view always",
+          "Three views (Front view, Top view, and Side view)",
+          "Six views always",
+          "Ten views"
+        ],
+        "solution_text": "Orthographic (multi-view) projection usually represents a 3D object using three mutually perpendicular 2D views: Front view (elevation), Top view (plan), and Side view (end view)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "प्रथम कोण प्रक्षेप (First Angle Projection) में टॉप व्यू (Plan), फ्रंट व्यू (Elevation) के सापेक्ष कहाँ बनाया जाता है?",
+        "options": [
+          "फ्रंट व्यू के नीचे (Below)",
+          "फ्रंट व्यू के ऊपर (Above)",
+          "फ्रंट व्यू के दाईं ओर",
+          "फ्रंट व्यू के बाईं ओर"
+        ],
+        "solution_text": "प्रथम कोण प्रक्षेप में टॉप व्यू सदैव फ्रंट व्यू के नीचे तथा बायाँ साइड व्यू फ्रंट व्यू के दाईं ओर बनाया जाता है।"
+      },
+      "english": {
+        "question_text": "In First Angle Projection, where is the Top View (Plan) positioned relative to the Front View (Elevation)?",
+        "options": [
+          "Below the Front View",
+          "Above the Front View",
+          "To the right of the Front View",
+          "To the left of the Front View"
+        ],
+        "solution_text": "In First Angle Projection (standard in India/BIS), the object lies between the observer and the projection plane, placing the Top View below the Front View (and Left Side View on the right)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "तृतीय कोण प्रक्षेप (Third Angle Projection) में टॉप व्यू, फ्रंट व्यू के सापेक्ष कहाँ बनाया जाता है?",
+        "options": [
+          "फ्रंट व्यू के नीचे",
+          "फ्रंट व्यू के दाईं ओर",
+          "फ्रंट व्यू के ऊपर (Above)",
+          "फ्रंट व्यू के बाईं ओर"
+        ],
+        "solution_text": "तृतीय कोण प्रक्षेप में टॉप व्यू फ्रंट व्यू के ऊपर तथा दायाँ साइड व्यू फ्रंट व्यू के दाईं ओर बनाया जाता है।"
+      },
+      "english": {
+        "question_text": "In Third Angle Projection, where is the Top View positioned relative to the Front View?",
+        "options": [
+          "Below the Front View",
+          "To the right of the Front View",
+          "Above the Front View",
+          "To the left of the Front View"
+        ],
+        "solution_text": "In Third Angle Projection, the transparent projection plane lies between the observer and the object, so the Top View is placed above the Front View (and Right Side View on the right)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "आइसोमेट्रिक प्रक्षेप (Isometric projection) में किन्हीं दो संलग्न आइसोमेट्रिक अक्षों के बीच का कोण कितना होता है?",
+        "options": [
+          "90°",
+          "120°",
+          "60°",
+          "45°"
+        ],
+        "solution_text": "आइसोमेट्रिक प्रक्षेप में तीनों मुख्य अक्ष आपस में 120° के समान कोण पर झुके दिखाई देते हैं।"
+      },
+      "english": {
+        "question_text": "What is the angle between any two adjacent isometric axes in an isometric projection?",
+        "options": [
+          "90°",
+          "120°",
+          "60°",
+          "45°"
+        ],
+        "solution_text": "In isometric projection, the three mutually perpendicular principal axes (X, Y, Z) appear equally inclined at 120° to each other on the drawing plane."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "जब एक आयत को उसकी किसी एक भुजा के परितः 360° घुमाया जाता है, तो कौन-सा ठोस बनता है?",
+        "options": [
+          "शंकु",
+          "गोला",
+          "पिरामिड",
+          "लंब वृत्तीय बेलन (Right circular cylinder)"
+        ],
+        "solution_text": "आयत को एक भुजा के परितः घुमाने से बेलन, समकोण त्रिभुज घुमाने से शंकु तथा अर्धवृत्त घुमाने से गोला बनता है।"
+      },
+      "english": {
+        "question_text": "Which solid is generated when a rectangle is revolved through 360° about one of its sides?",
+        "options": [
+          "Cone",
+          "Sphere",
+          "Pyramid",
+          "Right circular cylinder"
+        ],
+        "solution_text": "Revolving a rectangle about one of its sides generates a right circular cylinder; revolving a right triangle generates a cone; revolving a semi-circle generates a sphere."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक षट्भुजीय प्रिज्म (Hexagonal Prism) में आधार और पार्श्व फलकों सहित कुल कितने फलक होते हैं?",
+        "options": [
+          "8 फलक (2 षट्भुजीय सिरे + 6 आयताकार पार्श्व फलक)",
+          "6 फलक",
+          "7 फलक",
+          "12 फलक"
+        ],
+        "solution_text": "षट्भुजीय प्रिज्म में 2 समानांतर षट्भुजीय सिरे और 6 आयताकार पार्श्व फलक मिलाकर कुल 8 फलक होते हैं।"
+      },
+      "english": {
+        "question_text": "How many total faces (including the base and lateral faces) does a Hexagonal Prism have?",
+        "options": [
+          "8 faces (2 hexagonal ends + 6 rectangular lateral faces)",
+          "6 faces",
+          "7 faces",
+          "12 faces"
+        ],
+        "solution_text": "A hexagonal prism has 2 identical parallel hexagonal end faces and 6 rectangular lateral faces, making 8 faces in total."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक त्रिभुजाकार पिरामिड (चतुष्फलक) में उसके आधार सहित कुल कितने त्रिभुजाकार फलक होते हैं?",
+        "options": [
+          "3",
+          "5",
+          "4",
+          "6"
+        ],
+        "solution_text": "त्रिभुजाकार पिरामिड में 1 त्रिभुजाकार आधार और 3 तिरछे त्रिभुजाकार फलक मिलाकर कुल 4 त्रिभुजाकार फलक होते हैं।"
+      },
+      "english": {
+        "question_text": "How many total triangular faces does a Triangular Pyramid (regular tetrahedron) have, including its base?",
+        "options": [
+          "3",
+          "5",
+          "4",
+          "6"
+        ],
+        "solution_text": "A triangular pyramid has 1 triangular base and 3 slant triangular faces meeting at the apex, giving 4 triangular faces in total."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी धातु के ब्लॉक की दो संलग्न सतहें ठीक 90° समकोण पर हैं या नहीं, यह जाँचने के लिए किस वर्कशॉप औजार का उपयोग किया जाता है?",
+        "options": [
+          "स्टील रूल",
+          "ट्राई स्क्वायर (Try square)",
+          "डिवाइडर",
+          "हेक्सॉ"
+        ],
+        "solution_text": "ट्राई स्क्वायर का ब्लेड स्टॉक के ठीक 90° पर होता है और इसका उपयोग समकोणता (90°) व समतलता जाँचने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which workshop hand tool is primarily used to check whether two adjacent machined surfaces of a metal block are at an exact 90° right angle?",
+        "options": [
+          "Steel rule",
+          "Try square",
+          "Divider",
+          "Hacksaw"
+        ],
+        "solution_text": "A Try Square has a blade riveted at an exact 90° angle to its stock and is used to check squareness (90°) and surface flatness."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "धातु की छड़ों, पाइपों और स्टील बार को हाथ से काटने के लिए किस वर्कशॉप कटिंग टूल का उपयोग किया जाता है?",
+        "options": [
+          "हेक्सॉ (Hacksaw)",
+          "कोपिंग सॉ",
+          "मार्किंग नाइफ",
+          "छेनी"
+        ],
+        "solution_text": "हेक्सॉ का उपयोग धातु की छड़ों, पाइपों और पट्टियों को हाथ से काटने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which workshop cutting tool is used for sawing metal rods, pipes, and steel bars by hand?",
+        "options": [
+          "Hacksaw",
+          "Coping saw",
+          "Marking knife",
+          "Chisel"
+        ],
+        "solution_text": "A hacksaw (with a tensioned fine-toothed steel blade held in a frame by a wing nut) is used for cutting metals by hand."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "बॉल पेन हैमर का कौन-सा भाग अर्धगोलाकार होता है और विशेष रूप से रिवेट के सिरे फैलाने (peening) के लिए उपयोग किया जाता है?",
+        "options": [
+          "फेस (Face)",
+          "चीक (Cheek)",
+          "आई होल (Eye hole)",
+          "बॉल पेन (Ball pein)"
+        ],
+        "solution_text": "बॉल पेन हैमर का अर्धगोलाकार सिरा 'बॉल पेन' रिवेटिंग और धातु को आकार देने के लिए उपयोग होता है।"
+      },
+      "english": {
+        "question_text": "Which part of a Ball Pein Hammer is rounded (hemispherical) and used specifically for spreading rivet heads (peening)?",
+        "options": [
+          "Face",
+          "Cheek",
+          "Eye hole",
+          "Ball pein"
+        ],
+        "solution_text": "The flat Face is used for general striking, while the hemispherical Ball Pein on the opposite end is used for riveting and shaping metal."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "मैकेनिकल वर्कशॉप में 'स्टील रूल' (Steel rule) का मुख्य कार्य क्या होता है?",
+        "options": [
+          "आंतरिक थ्रेड पिच जाँचना",
+          "हेक्स नट कसना",
+          "लंबाई का प्रत्यक्ष रैखिक मापन और सीधी रेखाएँ खींचना",
+          "विद्युत वोल्टेज मापना"
+        ],
+        "solution_text": "स्टील रूल एक प्रत्यक्ष रैखिक मापक यंत्र है जिसका उपयोग लंबाई मापने और सीधी रेखाएँ खींचने में होता है।"
+      },
+      "english": {
+        "question_text": "What is the primary function of a 'Steel Rule' in a mechanical workshop?",
+        "options": [
+          "Checking internal thread pitch",
+          "Tightening hex nuts",
+          "Direct linear measurement of lengths and marking straight lines",
+          "Measuring electrical voltage"
+        ],
+        "solution_text": "A stainless steel rule is a basic direct-reading linear measuring tool graduated in millimetres/centimetres and inches."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "बेलनाकार धातु के पाइपों को बिना फिसले मजबूती से पकड़ने और घुमाने के लिए किस औजार का उपयोग किया जाता है?",
+        "options": [
+          "ओपन-एंड स्पैनर",
+          "स्टिल्सन पाइप रिंच (Stillson pipe wrench)",
+          "ट्राई स्क्वायर",
+          "नट ड्राइवर"
+        ],
+        "solution_text": "स्टिल्सन पाइप रिंच के दाँतेदार जबड़े गोल पाइपों को मजबूती से पकड़कर घुमाने के लिए बनाए जाते हैं।"
+      },
+      "english": {
+        "question_text": "Which tool is used to grip and turn cylindrical metallic pipes firmly without slipping?",
+        "options": [
+          "Open-end spanner",
+          "Stillson pipe wrench",
+          "Try square",
+          "Nut driver"
+        ],
+        "solution_text": "A Stillson pipe wrench has serrated inward- and outward-facing teeth with an adjusting nut that bite into round pipes for a firm grip."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "लकड़ी के जॉब को काटने से पहले उस पर स्पष्ट और सटीक लेआउट रेखाएँ खींचने के लिए किस औजार का उपयोग किया जाता है?",
+        "options": [
+          "मार्किंग नाइफ (Marking knife)",
+          "हेक्सॉ",
+          "मैलेट",
+          "छेनी"
+        ],
+        "solution_text": "मार्किंग नाइफ का उपयोग लकड़ी पर स्पष्ट व बारीक लेआउट रेखाएँ चिह्नित करने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which hand tool is used for scribing crisp, accurate layout lines on wooden workpieces before cutting?",
+        "options": [
+          "Marking knife",
+          "Hacksaw",
+          "Mallet",
+          "Chisel"
+        ],
+        "solution_text": "A marking knife cuts a fine, crisp groove along the layout line on wood, preventing tear-out when sawing or chiselling."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "सोल्डर मिश्रधातु को पिघलाकर इलेक्ट्रॉनिक घटकों के तारों को PCB पर जोड़ने के लिए किस विद्युत उपकरण का उपयोग किया जाता है?",
+        "options": [
+          "नियॉन टेस्टर",
+          "वायर स्ट्रिपर",
+          "क्लैंप मीटर",
+          "सोल्डरिंग आयरन (Soldering iron)"
+        ],
+        "solution_text": "सोल्डरिंग आयरन का उपयोग सोल्डर पिघलाकर इलेक्ट्रॉनिक परिपथों में स्थायी विद्युत जोड़ बनाने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which electrical tool is used to melt solder alloy and join electronic component leads onto a PCB?",
+        "options": [
+          "Neon tester",
+          "Wire stripper",
+          "Clamp meter",
+          "Soldering iron"
+        ],
+        "solution_text": "A soldering iron heats its metallic tip to melt lead-tin (or lead-free) solder for making permanent electrical and mechanical joints."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "छोटे नटों को तेजी से कसने के लिए स्क्रूड्राइवर जैसे हैंडल पर खोखले षट्भुजीय सॉकेट वाला कौन-सा औजार उपयोग होता है?",
+        "options": [
+          "छेनी",
+          "नट ड्राइवर (Nut driver)",
+          "हेक्सॉ",
+          "मार्किंग नाइफ"
+        ],
+        "solution_text": "नट ड्राइवर में स्क्रूड्राइवर जैसा हैंडल और षट्भुजीय सॉकेट सिरा होता है जिससे छोटे नट आसानी से कसे जाते हैं।"
+      },
+      "english": {
+        "question_text": "Which tool has interchangeable hollow hexagonal sockets mounted on a screwdriver-like handle for tightening small nuts?",
+        "options": [
+          "Chisel",
+          "Nut driver",
+          "Hacksaw",
+          "Marking knife"
+        ],
+        "solution_text": "Nut drivers have a screwdriver-style handle with a hollow hexagonal socket tip designed for fast tightening and loosening of small nuts and hex bolts."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "फ्लैट-टिप स्क्रूड्राइवर की तुलना में 'क्रॉस-टिप (फिलिप्स) स्क्रूड्राइवर' का मुख्य उपयोग क्या है?",
+        "options": [
+          "स्टील तार काटना",
+          "कोण मापना",
+          "क्रॉस (+) आकार के खाँचे वाले स्क्रू को बिना फिसले कसना और खोलना",
+          "लकड़ी में छेद करना"
+        ],
+        "solution_text": "क्रॉस-टिप स्क्रूड्राइवर क्रॉस (+) खाँचे वाले पेंचों को बिना फिसले सुरक्षित रूप से कसने व खोलने के लिए उपयोग होता है।"
+      },
+      "english": {
+        "question_text": "What is the primary use of a 'Cross-tip (Phillips) screwdriver' compared to a flat-tip screwdriver?",
+        "options": [
+          "Cutting steel wire",
+          "Measuring angles",
+          "Driving screws with cross-shaped (+) recessed heads without slipping",
+          "Boring holes in wood"
+        ],
+        "solution_text": "A cross-tip screwdriver matches cross-recessed screw heads, providing self-centering engagement and reducing slippage."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "संकीर्ण इलेक्ट्रॉनिक पैनलों के अंदर पहुँचकर छोटे तारों को पकड़ने के लिए लंबे और नुकीले जबड़ों वाला कौन-सा प्लायर उपयोग होता है?",
+        "options": [
+          "नीडल नोज़ (लॉन्ग नोज़) प्लायर",
+          "पाइप रिंच",
+          "बेंच वाइस",
+          "सी-क्लैंप"
+        ],
+        "solution_text": "नीडल नोज़ प्लायर के लंबे पतले जबड़े संकीर्ण स्थानों में छोटे तारों व पुर्जों को पकड़ने के लिए उपयुक्त होते हैं।"
+      },
+      "english": {
+        "question_text": "Which type of plier has long, slim, pointed jaws ideal for reaching into tight electronic assemblies and holding small wires?",
+        "options": [
+          "Needle nose (long nose) plier",
+          "Pipe wrench",
+          "Bench vice",
+          "C-clamp"
+        ],
+        "solution_text": "Needle nose pliers have long tapered jaws that reach into narrow spaces in electrical and electronic panels to grip or bend small wires."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किस प्रकार के प्लायर में लॉकिंग तंत्र होता है जो पोर्टेबल वाइस की तरह किसी जॉब को मजबूती से जकड़ लेता है?",
+        "options": [
+          "राउंड नोज़ प्लायर",
+          "वाइस-ग्रिप (लॉकिंग) प्लायर",
+          "वायर स्ट्रिपर",
+          "डायगोनल कटर"
+        ],
+        "solution_text": "वाइस-ग्रिप प्लायर लॉकिंग मैकेनिज्म के कारण बिना लगातार हाथ के दबाव के जॉब को मजबूती से जकड़े रखता है।"
+      },
+      "english": {
+        "question_text": "Which plier type features a locking mechanism that clamps tightly onto a workpiece like a portable vice?",
+        "options": [
+          "Round nose plier",
+          "Vise-grip (locking) plier",
+          "Wire stripper",
+          "Diagonal cutter"
+        ],
+        "solution_text": "Vise-grip (locking) pliers lock firmly onto nuts, bolts, or metal pieces, holding them securely without continuous hand pressure."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "चिपकाने, ड्रिलिंग या वेल्डिंग के दौरान दो लकड़ी या धातु के टुकड़ों को अस्थायी रूप से एक साथ दबाकर रखने के लिए किस औजार का उपयोग होता है?",
+        "options": [
+          "ट्राई स्क्वायर",
+          "स्टील रूल",
+          "चाँदा",
+          "सी-क्लैंप (C-clamp)"
+        ],
+        "solution_text": "सी-क्लैंप का उपयोग ड्रिलिंग, वेल्डिंग या चिपकाने के समय दो टुकड़ों को मजबूती से एक साथ पकड़ने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which tool is used to temporarily clamp two wooden or metal workpieces tightly together during gluing, drilling, or welding?",
+        "options": [
+          "Try square",
+          "Steel rule",
+          "Protractor",
+          "C-clamp"
+        ],
+        "solution_text": "A C-clamp (G-clamp) has a C-shaped frame, threaded screw, handle, and swivel pad to hold workpieces firmly together."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निर्माण स्थलों या सोलर पैनल लगाने वाली छतों पर कई मीटर की लंबी दूरियाँ मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": [
+          "स्टैंडर्ड वायर गेज",
+          "ट्राई स्क्वायर",
+          "मेज़रिंग टेप (इंची टेप / Measuring tape)",
+          "डिवाइडर"
+        ],
+        "solution_text": "मेज़रिंग टेप का उपयोग कई मीटर तक की लंबी दूरियाँ मापने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which instrument is used to measure long linear distances (several metres) on construction sites or solar array roofs?",
+        "options": [
+          "Standard wire gauge",
+          "Try square",
+          "Measuring tape",
+          "Divider"
+        ],
+        "solution_text": "A retractable measuring tape (steel or fibreglass) is used to measure longer distances up to several metres quickly."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "फिटिंग और धातु कार्य में 'कोल्ड चिज़ल' (छेनी) का मुख्य उपयोग क्या है?",
+        "options": [
+          "हथौड़े की चोट से ठंडी धातु को छीलना (chipping) और काटना",
+          "लकड़ी में गोल छेद करना",
+          "तार की मोटाई मापना",
+          "बोल्ट कसना"
+        ],
+        "solution_text": "छेनी (Chisel) का उपयोग हथौड़े की सहायता से ठंडी धातु को काटने और छीलने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "What is the primary purpose of a 'Cold Chisel' in fitting and metalworking?",
+        "options": [
+          "Chipping, cutting, and shearing cold metal when struck by a hammer",
+          "Drilling circular holes in wood",
+          "Measuring wire thickness",
+          "Tightening bolts"
+        ],
+        "solution_text": "A cold chisel is made of hardened tool steel and is struck with a hammer to chip away or cut cold metal sheets, rods, and rivets."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ताँबे और एल्युमीनियम के विद्युत तारों को साफ काटने के लिए नुकीले कोण वाले ब्लेड किस औजार में होते हैं?",
+        "options": [
+          "राउंड नोज़ प्लायर",
+          "वायर कटर (डायगोनल कटिंग प्लायर)",
+          "सी-क्लैंप",
+          "ओपन-एंड स्पैनर"
+        ],
+        "solution_text": "वायर कटर (साइड कटर) के कठोर धारदार जबड़ों से विद्युत तारों को आसानी से काटा जाता है।"
+      },
+      "english": {
+        "question_text": "Which cutting tool has sharp angled blades designed specifically for snipping copper and aluminium electrical wires cleanly?",
+        "options": [
+          "Round nose plier",
+          "Wire cutter (diagonal cutting plier)",
+          "C-clamp",
+          "Open-end spanner"
+        ],
+        "solution_text": "A wire cutter (side/diagonal cutter) has hardened sharp jaws designed for cleanly cutting electrical wires and component leads."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "बिना बिजली के छोटे छेद करने के लिए बेवेल गियर, घूमने वाले साइड हैंडल और चक वाला कौन-सा हस्त औजार उपयोग किया जाता है?",
+        "options": [
+          "इलेक्ट्रिक ड्रिलिंग मशीन",
+          "रॉल प्लग टूल",
+          "गिमलेट",
+          "हैंड ड्रिल (Hand drill)"
+        ],
+        "solution_text": "हैंड ड्रिल में फिक्स्ड हैंडल, रोटेटिंग क्रैंक हैंडल और चक होता है जिससे बिना बिजली के छोटे छेद किए जाते हैं।"
+      },
+      "english": {
+        "question_text": "Which manually cranked drilling tool uses a bevel gear wheel, a rotating side handle, and a three-jaw chuck for drilling small holes without electricity?",
+        "options": [
+          "Electric drilling machine",
+          "Rawl plug tool",
+          "Gimlet",
+          "Hand drill"
+        ],
+        "solution_text": "A hand drill has a fixed top handle, rotating side crank handle driving a bevel gear, and a chuck with jaws for drilling small holes manually."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "'इंस्ट्रूमेंट स्क्रूड्राइवर' (प्रिसिजन स्क्रूड्राइवर) का मुख्य उपयोग क्या है?",
+        "options": [
+          "घड़ियों, मीटरों और सूक्ष्म इलेक्ट्रॉनिक उपकरणों के छोटे पेंच कसना व खोलना",
+          "वाहन के पहिए के नट खोलना",
+          "मोटी स्टील केबल काटना",
+          "कीलें ठोंकना"
+        ],
+        "solution_text": "इंस्ट्रूमेंट स्क्रूड्राइवर का उपयोग घड़ियों, मापक यंत्रों और सूक्ष्म इलेक्ट्रॉनिक उपकरणों के बारीक पेंचों के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "What is the primary purpose of an 'Instrument Screwdriver' (precision screwdriver)?",
+        "options": [
+          "Tightening and loosening tiny screws in watches, meters, and delicate electronic instruments",
+          "Removing automobile wheel nuts",
+          "Cutting thick steel cables",
+          "Hammering nails"
+        ],
+        "solution_text": "Instrument screwdrivers have slim knurled shafts and rotating caps for delicate, precise control on miniature screws."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किस प्रकार के स्पैनर के सिरों पर U-आकार के खुले जबड़े होते हैं जो बगल से षट्भुजीय नट पर फिट हो जाते हैं?",
+        "options": [
+          "सॉकेट रिंच",
+          "एलन की",
+          "ओपन-एंड स्पैनर (Open-end spanner)",
+          "पाइप रिंच"
+        ],
+        "solution_text": "ओपन-एंड स्पैनर के सिरों पर U-आकार के खुले जबड़े होते हैं जिनसे नट-बोल्ट को बगल से पकड़कर घुमाया जाता है।"
+      },
+      "english": {
+        "question_text": "Which type of spanner has U-shaped open jaws at one or both ends to fit over hexagonal nuts from the side?",
+        "options": [
+          "Socket wrench",
+          "Allen key",
+          "Open-end spanner",
+          "Pipe wrench"
+        ],
+        "solution_text": "An open-end spanner (double-ended or single-ended) has open U-shaped jaws machined to standard metric or inch nut widths."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "अँधेरे इलेक्ट्रिकल पैनलों और वायरिंग शाफ्ट का सुरक्षित निरीक्षण करने के लिए कौन-सा पोर्टेबल उपकरण आवश्यक होता है?",
+        "options": [
+          "सोल्डरिंग आयरन",
+          "टॉर्च लाइट (Torch light)",
+          "पायरानोमीटर",
+          "हाइड्रोमीटर"
+        ],
+        "solution_text": "टॉर्च लाइट अँधेरे पैनलों व स्विचबोर्ड के सुरक्षित निरीक्षण में आवश्यक प्रकाश प्रदान करती है।"
+      },
+      "english": {
+        "question_text": "Which portable battery-operated tool is essential for inspecting dark electrical panels and wiring shafts safely?",
+        "options": [
+          "Soldering iron",
+          "Torch light (flashlight)",
+          "Pyranometer",
+          "Hydrometer"
+        ],
+        "solution_text": "A durable insulated torch light provides safe illumination inside dark switchboards, panels, and conduits during inspection and maintenance."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि दो कोण पूरक (complementary) हैं और एक कोण 28° है, तो दूसरा कोण कितना होगा?",
+        "options": [
+          "152°",
+          "72°",
+          "62°",
+          "52°"
+        ],
+        "solution_text": "पूरक कोणों का योग 90° होता है, अतः दूसरा कोण = 90° − 28° = 62°।"
+      },
+      "english": {
+        "question_text": "If two angles are complementary and one angle is 28°, what is the other angle?",
+        "options": [
+          "152°",
+          "72°",
+          "62°",
+          "52°"
+        ],
+        "solution_text": "Complementary angles sum to 90°. Therefore, the other angle = 90° − 28° = 62°."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "65° का संपूरक कोण (supplementary angle) कितना होगा?",
+        "options": [
+          "115°",
+          "25°",
+          "125°",
+          "105°"
+        ],
+        "solution_text": "संपूरक कोणों का योग 180° होता है, अतः 65° का संपूरक = 180° − 65° = 115°।"
+      },
+      "english": {
+        "question_text": "What is the supplementary angle of 65°?",
+        "options": [
+          "115°",
+          "25°",
+          "125°",
+          "105°"
+        ],
+        "solution_text": "Supplementary angles sum to 180°. Therefore, the supplement of 65° = 180° − 65° = 115°."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि दो रेखाओं के बीच का न्यून कोण 60° है, तो बाहर की ओर मापा जाने वाला संगत प्रतिवर्ती कोण (reflex angle) कितना होगा?",
+        "options": [
+          "120°",
+          "240°",
+          "180°",
+          "300°"
+        ],
+        "solution_text": "पूर्ण वृत्त 360° का होता है, अतः प्रतिवर्ती कोण = 360° − 60° = 300°।"
+      },
+      "english": {
+        "question_text": "If an acute angle between two lines is 60°, what is the corresponding reflex angle measured around the outside?",
+        "options": [
+          "120°",
+          "240°",
+          "180°",
+          "300°"
+        ],
+        "solution_text": "A complete circle equals 360°. Therefore, the reflex angle = 360° − 60° = 300°."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक समद्विबाहु त्रिभुज में दोनों बराबर भुजाओं के बीच का शीर्ष कोण 40° है। दोनों बराबर आधार कोणों में से प्रत्येक का मान कितना होगा?",
+        "options": [
+          "40°",
+          "70°",
+          "80°",
+          "60°"
+        ],
+        "solution_text": "तीनों कोणों का योग 180° है। शेष 180° − 40° = 140°, अतः प्रत्येक आधार कोण = 140° / 2 = 70°।"
+      },
+      "english": {
+        "question_text": "In an isosceles triangle, the vertex angle between the two equal sides is 40°. What is the measure of each of the two equal base angles?",
+        "options": [
+          "40°",
+          "70°",
+          "80°",
+          "60°"
+        ],
+        "solution_text": "Sum of angles = 180°. Remaining sum for the two equal base angles = 180° − 40° = 140°, so each base angle = 140° / 2 = 70°."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "क्या 30 मिमी, 40 मिमी और 80 मिमी लंबाई के तीन रेखाखंड मिलकर एक बंद त्रिभुज बना सकते हैं?",
+        "options": [
+          "नहीं, क्योंकि दो भुजाओं का योग (30 + 40 = 70 मिमी) तीसरी भुजा (80 मिमी) से कम है",
+          "हाँ, यह न्यून कोण त्रिभुज बनाएगा",
+          "हाँ, यह समकोण त्रिभुज बनाएगा",
+          "हाँ, यह समबाहु त्रिभुज बनाएगा"
+        ],
+        "solution_text": "किसी भी त्रिभुज में किन्हीं दो भुजाओं का योग तीसरी भुजा से अधिक होना चाहिए। यहाँ 30 + 40 = 70 < 80 है, अतः त्रिभुज नहीं बन सकता।"
+      },
+      "english": {
+        "question_text": "Can three straight line segments of lengths 30 mm, 40 mm, and 80 mm form a closed triangle?",
+        "options": [
+          "No, because the sum of two sides (30 + 40 = 70 mm) is less than the third side (80 mm)",
+          "Yes, it forms an acute triangle",
+          "Yes, it forms a right triangle",
+          "Yes, it forms an equilateral triangle"
+        ],
+        "solution_text": "In any valid triangle, the sum of any two sides must be strictly greater than the third side. Since 30 + 40 = 70 < 80, no triangle can be formed."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक समकोण त्रिभुज के आधार और लंब क्रमशः 60 मिमी और 80 मिमी हैं। इसके कर्ण (hypotenuse) की लंबाई कितनी होगी?",
+        "options": [
+          "90 मिमी",
+          "120 मिमी",
+          "100 मिमी",
+          "140 मिमी"
+        ],
+        "solution_text": "पाइथागोरस प्रमेय से: कर्ण = √(60² + 80²) = √(3600 + 6400) = √10000 = 100 मिमी।"
+      },
+      "english": {
+        "question_text": "A right-angled triangle has perpendicular sides (base and height) of 60 mm and 80 mm. What is the length of its hypotenuse?",
+        "options": [
+          "90 mm",
+          "120 mm",
+          "100 mm",
+          "140 mm"
+        ],
+        "solution_text": "By Pythagoras' theorem: Hypotenuse = √(60² + 80²) = √(3600 + 6400) = √10000 = 100 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "35 मिमी भुजा वाले एक समबाहु त्रिभुज का परिमाप कितना होगा?",
+        "options": [
+          "70 मिमी",
+          "105 मिमी",
+          "140 मिमी",
+          "95 मिमी"
+        ],
+        "solution_text": "समबाहु त्रिभुज की तीनों भुजाएँ बराबर होती हैं: परिमाप = 3 × 35 = 105 मिमी।"
+      },
+      "english": {
+        "question_text": "What is the perimeter of an equilateral triangle whose each side measures 35 mm?",
+        "options": [
+          "70 mm",
+          "105 mm",
+          "140 mm",
+          "95 mm"
+        ],
+        "solution_text": "An equilateral triangle has three equal sides: Perimeter = 3 × 35 mm = 105 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "70 मिमी व्यास वाले वृत्त की परिधि कितनी होगी? (π = 22/7 लें)",
+        "options": [
+          "220 मिमी",
+          "110 मिमी",
+          "440 मिमी",
+          "154 मिमी"
+        ],
+        "solution_text": "परिधि = πD = (22/7) × 70 = 220 मिमी।"
+      },
+      "english": {
+        "question_text": "What is the circumference of a circle having a diameter of 70 mm? (Take π = 22/7)",
+        "options": [
+          "220 mm",
+          "110 mm",
+          "440 mm",
+          "154 mm"
+        ],
+        "solution_text": "Circumference = πD = (22/7) × 70 = 22 × 10 = 220 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी वृत्त की परिधि पर स्थित एक ही बिंदु पर कितनी स्पर्श रेखाएँ (tangents) खींची जा सकती हैं?",
+        "options": [
+          "अनंत",
+          "दो",
+          "शून्य",
+          "केवल एक"
+        ],
+        "solution_text": "वृत्त की परिधि के किसी एक बिंदु पर त्रिज्या के लंबवत केवल एक ही स्पर्श रेखा खींची जा सकती है।"
+      },
+      "english": {
+        "question_text": "How many distinct tangents can be drawn to a circle at a SINGLE given point lying on its circumference?",
+        "options": [
+          "Infinite",
+          "Two",
+          "Zero",
+          "Only one"
+        ],
+        "solution_text": "At any single point on the circumference of a circle, only one unique straight tangent line (perpendicular to the radius at that point) can be drawn."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी चतुर्भुज के तीन आंतरिक कोण 80°, 90° और 100° हैं। चौथे आंतरिक कोण का मान कितना होगा?",
+        "options": [
+          "80°",
+          "90°",
+          "100°",
+          "110°"
+        ],
+        "solution_text": "चतुर्भुज के चारों कोणों का योग 360° होता है। चौथा कोण = 360° − 270° = 90°।"
+      },
+      "english": {
+        "question_text": "Three interior angles of a quadrilateral measure 80°, 90°, and 100°. What is the measure of the fourth interior angle?",
+        "options": [
+          "80°",
+          "90°",
+          "100°",
+          "110°"
+        ],
+        "solution_text": "The sum of all four interior angles of any quadrilateral is 360°. Fourth angle = 360° − (80° + 90° + 100°) = 360° − 270° = 90°."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "75 मिमी लंबाई और 45 मिमी चौड़ाई वाले आयत का परिमाप कितना होगा?",
+        "options": [
+          "120 मिमी",
+          "180 मिमी",
+          "240 मिमी",
+          "300 मिमी"
+        ],
+        "solution_text": "आयत का परिमाप = 2 × (लंबाई + चौड़ाई) = 2 × (75 + 45) = 240 मिमी।"
+      },
+      "english": {
+        "question_text": "What is the perimeter of a rectangle having length 75 mm and width 45 mm?",
+        "options": [
+          "120 mm",
+          "180 mm",
+          "240 mm",
+          "300 mm"
+        ],
+        "solution_text": "Perimeter of a rectangle = 2 × (length + width) = 2 × (75 + 45) = 2 × 120 = 240 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक समानांतर चतुर्भुज में यदि एक आंतरिक कोण 50° है, तो उसके आसन्न (adjacent) आंतरिक कोण का मान कितना होगा?",
+        "options": [
+          "130°",
+          "50°",
+          "40°",
+          "90°"
+        ],
+        "solution_text": "समानांतर चतुर्भुज में दो आसन्न कोणों का योग 180° होता है। अतः आसन्न कोण = 180° − 50° = 130°।"
+      },
+      "english": {
+        "question_text": "In a parallelogram, if one interior angle measures 50°, what is the measure of its adjacent interior angle?",
+        "options": [
+          "130°",
+          "50°",
+          "40°",
+          "90°"
+        ],
+        "solution_text": "In a parallelogram, opposite angles are equal and any two adjacent interior angles are supplementary (sum to 180°). Adjacent angle = 180° − 50° = 130°."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "60 मिमी भुजा वाले एक वर्ग के विकर्ण (diagonal) की लंबाई कितनी होगी?",
+        "options": [
+          "60 मिमी",
+          "60√2 मिमी (≈ 84.85 मिमी)",
+          "120 मिमी",
+          "30√2 मिमी"
+        ],
+        "solution_text": "वर्ग का विकर्ण d = भुजा × √2 = 60√2 मिमी (≈ 84.85 मिमी) होता है।"
+      },
+      "english": {
+        "question_text": "What is the length of the diagonal of a square whose each side is 60 mm?",
+        "options": [
+          "60 mm",
+          "60√2 mm (≈ 84.85 mm)",
+          "120 mm",
+          "30√2 mm"
+        ],
+        "solution_text": "For a square of side a, diagonal d = a√2 = 60√2 mm ≈ 84.85 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "वृत्त के एक चतुर्थांश (Quadrant) और एक अर्धवृत्त (Semi-circle) का केंद्रीय कोण क्रमशः कितना होता है?",
+        "options": [
+          "45° और 90°",
+          "60° और 120°",
+          "120° और 240°",
+          "90° और 180°"
+        ],
+        "solution_text": "चतुर्थांश वृत्त का चौथाई भाग (90°) और अर्धवृत्त आधा भाग (180°) होता है।"
+      },
+      "english": {
+        "question_text": "What is the central angle of a single Quadrant of a circle, and what is the central angle of a Semi-circle?",
+        "options": [
+          "45° and 90°",
+          "60° and 120°",
+          "120° and 240°",
+          "90° and 180°"
+        ],
+        "solution_text": "A quadrant is one-fourth of a circle (360°/4 = 90°), and a semi-circle is half of a circle (360°/2 = 180°)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "BIS सिंगल-स्ट्रोक अक्षरांकन में सभी बड़े अंग्रेजी अक्षरों में सबसे चौड़ा और सबसे पतला अक्षर क्रमशः कौन-सा होता है?",
+        "options": [
+          "सबसे चौड़ा: W; सबसे पतला: I",
+          "सबसे चौड़ा: M; सबसे पतला: J",
+          "सबसे चौड़ा: O; सबसे पतला: L",
+          "सबसे चौड़ा: Q; सबसे पतला: T"
+        ],
+        "solution_text": "BIS लेटरिंग में 'W' सबसे चौड़ा (9d या 12d) और 'I' सबसे पतला (1d) अक्षर होता है।"
+      },
+      "english": {
+        "question_text": "Among all capital English letters in BIS single-stroke lettering, which letter is the WIDEST and which is the NARROWEST?",
+        "options": [
+          "Widest: W; Narrowest: I",
+          "Widest: M; Narrowest: J",
+          "Widest: O; Narrowest: L",
+          "Widest: Q; Narrowest: T"
+        ],
+        "solution_text": "In both BIS Lettering A and B, 'W' has the greatest width (12d or 9d) and 'I' has the smallest width (1d)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि लेटरिंग A (d = h/14) में सिंगल-स्ट्रोक अक्षर की ऊँचाई 14 मिमी है, तो रेखा स्ट्रोक की मोटाई 'd' कितनी होगी?",
+        "options": [
+          "2 मिमी",
+          "0.5 मिमी",
+          "1 मिमी",
+          "1.4 मिमी"
+        ],
+        "solution_text": "लेटरिंग A में d = h / 14 = 14 / 14 = 1 मिमी होती है।"
+      },
+      "english": {
+        "question_text": "If the standard height of single-stroke lettering is 14 mm in Lettering A (where d = h/14), what is the line stroke thickness 'd'?",
+        "options": [
+          "2 mm",
+          "0.5 mm",
+          "1 mm",
+          "1.4 mm"
+        ],
+        "solution_text": "In Lettering A, d = h / 14 = 14 mm / 14 = 1 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "तिरछे सिंगल-स्ट्रोक अक्षरांकन में यदि अक्षर क्षैतिज से 75° पर झुके हों, तो वे ऊर्ध्वाधर (vertical) के साथ कितना कोण बनाते हैं?",
+        "options": [
+          "30°",
+          "15°",
+          "25°",
+          "45°"
+        ],
+        "solution_text": "क्षैतिज और ऊर्ध्वाधर के बीच 90° होता है, अतः ऊर्ध्वाधर से झुकाव = 90° − 75° = 15°।"
+      },
+      "english": {
+        "question_text": "In inclined single-stroke lettering, if the letters slope 75° to the horizontal, what angle do they make with the vertical?",
+        "options": [
+          "30°",
+          "15°",
+          "25°",
+          "45°"
+        ],
+        "solution_text": "Since horizontal and vertical are 90° apart, a 75° slope from the horizontal equals a 90° − 75° = 15° inclination from the vertical."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग पर अक्षरांकन से पहले पतली क्षैतिज ऊपरी और निचली गाइडलाइन क्यों खींची जाती हैं?",
+        "options": [
+          "सभी अक्षरों और अंकों की एकसमान ऊँचाई और सीधा क्षैतिज संरेखण सुनिश्चित करने के लिए",
+          "विमा रेखाओं के रूप में कार्य करने के लिए",
+          "छिपे हुए किनारों को दर्शाने के लिए",
+          "शीट को चार भागों में बाँटने के लिए"
+        ],
+        "solution_text": "गाइडलाइन खींचने से सभी अक्षर और अंक एकसमान ऊँचाई और सीधी पंक्ति में साफ-सुथरे लिखे जाते हैं।"
+      },
+      "english": {
+        "question_text": "Why are thin horizontal top and bottom guidelines drawn before lettering on an engineering drawing?",
+        "options": [
+          "To ensure uniform height and neat horizontal alignment of all letters and numerals",
+          "To act as dimension lines",
+          "To indicate hidden edges",
+          "To divide the sheet into four parts"
+        ],
+        "solution_text": "Light, sharp guidelines keep every character at an exact uniform height and neatly aligned in straight rows."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सी ऊँचाई मानक BIS अक्षरांकन ऊँचाई श्रृंखला (2.5, 3.5, 5, 7, 10, 14, 20 मिमी) में शामिल नहीं है?",
+        "options": [
+          "3.5 मिमी",
+          "7 मिमी",
+          "14 मिमी",
+          "12 मिमी"
+        ],
+        "solution_text": "मानक BIS ऊँचाइयाँ 2.5, 3.5, 5, 7, 10, 14 और 20 मिमी हैं; 12 मिमी इस मानक श्रृंखला में नहीं है।"
+      },
+      "english": {
+        "question_text": "Which of the following is NOT a standard BIS lettering height in the √2 progression series (2.5, 3.5, 5, 7, 10, 14, 20 mm)?",
+        "options": [
+          "3.5 mm",
+          "7 mm",
+          "14 mm",
+          "12 mm"
+        ],
+        "solution_text": "The standard BIS lettering heights are 2.5, 3.5, 5, 7, 10, 14, and 20 mm; 12 mm is not in this standard series."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग में किसी संख्यात्मक विमा के आगे लगा प्रतीक 'Ø' (जैसे Ø20) क्या दर्शाता है?",
+        "options": [
+          "त्रिज्या (Radius)",
+          "वर्ग की भुजा",
+          "व्यास (Diameter)",
+          "डिग्री में कोण"
+        ],
+        "solution_text": "प्रतीक 'Ø' व्यास (Diameter) को दर्शाता है, जबकि 'R' त्रिज्या (Radius) को दर्शाता है।"
+      },
+      "english": {
+        "question_text": "In engineering drawing, what does the prefix symbol 'Ø' placed before a numerical dimension (e.g., Ø20) indicate?",
+        "options": [
+          "Radius",
+          "Square side",
+          "Diameter",
+          "Angle in degrees"
+        ],
+        "solution_text": "The symbol 'Ø' denotes Diameter (e.g., Ø20 = 20 mm diameter), while 'R' denotes Radius and 'SQ' denotes Square."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी मैकेनिकल ड्रॉइंग पर लीडर लाइन से जुड़े नोट '4 × Ø3 RELIEF HOLES' का क्या अर्थ है?",
+        "options": [
+          "12 मिमी व्यास का एक छेद",
+          "चार एकसमान रिलीफ छेद, जिनमें से प्रत्येक का व्यास 3 मिमी है",
+          "4 मिमी त्रिज्या के तीन छेद",
+          "3 मिमी भुजा के चार वर्गाकार खाँचे"
+        ],
+        "solution_text": "'4 × Ø3' का अर्थ है 4 एकसमान वृत्ताकार छेद जिनमें से प्रत्येक का व्यास 3 मिमी है।"
+      },
+      "english": {
+        "question_text": "What does the callout '4 × Ø3 RELIEF HOLES' connected by a leader line mean on a mechanical drawing?",
+        "options": [
+          "One hole of 12 mm diameter",
+          "Four identical relief holes, each having a diameter of 3 mm",
+          "Three holes of 4 mm radius",
+          "Four square slots of 3 mm side"
+        ],
+        "solution_text": "'4 × Ø3' specifies a quantity of 4 identical circular holes, each of 3 mm diameter."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग विमांकन में संख्या के पहले लिखा अक्षर 'R' (जैसे R15) क्या दर्शाता है?",
+        "options": [
+          "चाप या फिलेट की 15 मिमी त्रिज्या (Radius)",
+          "15 मिमी व्यास",
+          "15 ओम प्रतिरोध",
+          "15 सेमी लंबाई"
+        ],
+        "solution_text": "विमांकन में 'R' किसी चाप या गोलाई की त्रिज्या (Radius) को दर्शाता है।"
+      },
+      "english": {
+        "question_text": "In engineering drawing dimensioning, what does the prefix 'R' (for example, R15) signify?",
+        "options": [
+          "Radius of an arc or fillet equal to 15 mm",
+          "Diameter equal to 15 mm",
+          "Resistance equal to 15 ohms",
+          "Length equal to 15 cm"
+        ],
+        "solution_text": "The prefix 'R' before a number indicates the radius of an arc, fillet, or rounded corner (e.g., R15 = 15 mm radius)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "वस्तु की बाहरी रेखाओं के विस्तार में खींची गई वे पतली सतत रेखाएँ कौन-सी हैं जो विमा रेखा के सिरों को सीमित करती हैं?",
+        "options": [
+          "केंद्र रेखाएँ",
+          "हैचिंग रेखाएँ",
+          "कटिंग प्लेन रेखाएँ",
+          "एक्सटेंशन (प्रक्षेप) रेखाएँ"
+        ],
+        "solution_text": "एक्सटेंशन (प्रक्षेप) रेखाएँ वस्तु की रूपरेखा से बाहर की ओर खींची जाती हैं जिन पर विमा रेखा के एरोहेड स्पर्श करते हैं।"
+      },
+      "english": {
+        "question_text": "Which thin continuous lines are drawn in continuation of object outlines to bound the ends of a dimension line?",
+        "options": [
+          "Centre lines",
+          "Hatching lines",
+          "Cutting plane lines",
+          "Extension (projection) lines"
+        ],
+        "solution_text": "Extension (or projection) lines are continuous thin lines drawn extending from the feature outlines so that dimension lines terminate cleanly against them."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि मानक 3:1 अनुपात में किसी एरोहेड की चौड़ाई 2 मिमी है, तो उसकी लंबाई कितनी होनी चाहिए?",
+        "options": [
+          "4 मिमी",
+          "6 मिमी",
+          "2 मिमी",
+          "8 मिमी"
+        ],
+        "solution_text": "मानक 3:1 (लंबाई : चौड़ाई) अनुपात के अनुसार लंबाई = 3 × 2 मिमी = 6 मिमी होगी।"
+      },
+      "english": {
+        "question_text": "If an arrowhead is drawn with a width of 2 mm using the standard 3:1 proportion, what should its length be?",
+        "options": [
+          "4 mm",
+          "6 mm",
+          "2 mm",
+          "8 mm"
+        ],
+        "solution_text": "Using the standard 3:1 length-to-width ratio, length = 3 × width = 3 × 2 mm = 6 mm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इंजीनियरिंग ड्रॉइंग पर सभी विमा संख्याएँ पर्याप्त आकार और स्पष्टता के साथ क्यों लिखी जानी चाहिए?",
+        "options": [
+          "शीट का खाली स्थान भरने के लिए",
+          "टाइटल ब्लॉक का स्थान लेने के लिए",
+          "मूल ड्रॉइंग और माइक्रो-फिल्म/कॉपी दोनों पर पूर्ण पठनीयता सुनिश्चित करने के लिए",
+          "ड्रॉइंग को कलात्मक दिखाने के लिए"
+        ],
+        "solution_text": "विमा के मान मूल ड्रॉइंग के साथ-साथ उनकी प्रतिलिपियों व माइक्रो-फिल्म पर भी स्पष्ट रूप से पढ़े जा सकें, इसलिए वे पर्याप्त बड़े और स्पष्ट होने चाहिए।"
+      },
+      "english": {
+        "question_text": "Why must all dimensional numbers on an engineering drawing be written in characters of sufficient size and clarity?",
+        "options": [
+          "To fill up empty space on the sheet",
+          "To replace the title block",
+          "To ensure complete legibility on both original drawings and micro-film/copied reproductions",
+          "To make the drawing look artistic"
+        ],
+        "solution_text": "Dimensional values must be clear and sufficiently large so they remain completely legible on both the original sheet and reduced copies/micro-film reproductions."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सीढ़ी के एक ही लैंप को दो अलग-अलग स्थानों से नियंत्रित करने के लिए किस प्रकार के स्विच का उपयोग किया जाता है?",
+        "options": [
+          "टू-वे स्विच (Two-way switch / SPDT)",
+          "वन-वे सिंगल-पोल स्विच (SPST)",
+          "पुश-बटन स्विच",
+          "रोटरी 5-वे स्विच"
+        ],
+        "solution_text": "दो टू-वे स्विच (SPDT) का उपयोग करके एक ही लैंप को दो अलग-अलग स्थानों से चालू या बंद किया जा सकता है।"
+      },
+      "english": {
+        "question_text": "Which type of electrical switch is used to control a single staircase lamp from TWO different locations?",
+        "options": [
+          "Two-way switch (SPDT)",
+          "One-way single-pole switch (SPST)",
+          "Push-button switch",
+          "Rotary 5-way switch"
+        ],
+        "solution_text": "Two two-way (SPDT) switches wired together allow a staircase or corridor lamp to be switched ON or OFF from two separate locations."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "जब एक ही लैंप को तीन या अधिक स्थानों से नियंत्रित करना हो, तो दो टू-वे स्विचों के बीच कौन-सा स्विच लगाया जाता है?",
+        "options": [
+          "पुश-बटन स्विच",
+          "इंटरमीडिएट स्विच (Intermediate switch)",
+          "SPST स्विच",
+          "फ्लोट स्विच"
+        ],
+        "solution_text": "दो टू-वे स्विचों के बीच इंटरमीडिएट स्विच लगाकर किसी लैंप को तीन या अधिक स्थानों से नियंत्रित किया जा सकता है।"
+      },
+      "english": {
+        "question_text": "Which switch is added between two two-way switches when a single lamp needs to be controlled from THREE or more locations?",
+        "options": [
+          "Push-button switch",
+          "Intermediate switch",
+          "SPST switch",
+          "Float switch"
+        ],
+        "solution_text": "An Intermediate switch (4-terminal crossover switch) placed between two two-way switches enables control of a lighting point from three or more places."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "कौन-सा विद्युत स्विच केवल दबाए रखने पर ही संपर्क बनाता है और छोड़ते ही वापस खुल जाता है (जैसे डोरबेल में)?",
+        "options": [
+          "टू-वे स्विच",
+          "DPDT स्विच",
+          "स्लाइड स्विच",
+          "पुश-बटन / बेल-पुश स्विच"
+        ],
+        "solution_text": "पुश-बटन (बेल-पुश) स्प्रिंग-लोडेड स्विच है जो दबाने पर परिपथ जोड़ता है और छोड़ने पर स्वतः खुल जाता है।"
+      },
+      "english": {
+        "question_text": "Which type of electrical switch makes contact only while it is pressed and springs back open as soon as released (commonly used for doorbells)?",
+        "options": [
+          "Two-way switch",
+          "DPDT switch",
+          "Slide switch",
+          "Push-button (bell-push) switch"
+        ],
+        "solution_text": "A push-button or bell-push switch is a spring-loaded momentary contact switch used for electric bells and buzzers."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "घरेलू विद्युत वितरण पैनल में MCB (मिनिएचर सर्किट ब्रेकर) का मुख्य कार्य क्या होता है?",
+        "options": [
+          "ओवरलोड या शॉर्ट सर्किट होने पर परिपथ को स्वतः ट्रिप कर देना और दोष दूर होने पर पुनः रीसेट हो जाना",
+          "AC को DC में बदलना",
+          "kWh में ऊर्जा मापना",
+          "लाइन वोल्टेज बढ़ाना"
+        ],
+        "solution_text": "MCB ओवरलोड या शॉर्ट सर्किट में स्वतः ट्रिप होकर सुरक्षा प्रदान करती है और फ्यूज के विपरीत इसे पुनः चालू (reset) किया जा सकता है।"
+      },
+      "english": {
+        "question_text": "What is the primary function of an MCB (Miniature Circuit Breaker) in a domestic electrical distribution panel?",
+        "options": [
+          "Automatically trips and disconnects the circuit during overload or short circuit, and can be reset without replacement",
+          "Converts AC to DC",
+          "Measures electrical energy in kWh",
+          "Increases line voltage"
+        ],
+        "solution_text": "An MCB provides automatic overcurrent and short-circuit protection and can simply be switched back ON after clearing the fault, unlike a one-time fuse."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "घरेलू विद्युत वायरिंग में 'सीलिंग रोज़' (Ceiling rose) का क्या कार्य होता है?",
+        "options": [
+          "तड़ित से सुरक्षा करना",
+          "विद्युत धारा मापना",
+          "छत पर पंखे या लटकने वाले लैंप को स्थायी वायरिंग से सुरक्षित जोड़ने का बिंदु प्रदान करना",
+          "AC वोल्टेज कम करना"
+        ],
+        "solution_text": "सीलिंग रोज़ छत पर लगा एक वायरिंग उपकरण है जिससे सीलिंग फैन या लैंप को स्थायी वायरिंग से सुरक्षित जोड़ा जाता है।"
+      },
+      "english": {
+        "question_text": "What is the function of a 'Ceiling Rose' in domestic electrical wiring?",
+        "options": [
+          "Protects against lightning",
+          "Measures current flow",
+          "Provides a neat ceiling termination point to connect a hanging pendant lamp or ceiling fan to fixed wiring",
+          "Steps down AC voltage"
+        ],
+        "solution_text": "A ceiling rose is a wiring accessory mounted on the ceiling to safely tap supply from concealed/surface wiring to a ceiling fan or hanging lamp."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "घरेलू वायरिंग में मानक 6 A सॉकेट और 16 A पावर सॉकेट के बीच क्या अंतर होता है?",
+        "options": [
+          "6 A DC के लिए और 16 A AC के लिए है",
+          "6 A हल्के लोड (चार्जर, लैंप, टीवी) के लिए और 16 A भारी लोड (गीजर, AC, हीटर) के लिए होता है",
+          "6 A में 5 पिन और 16 A में 2 पिन होते हैं",
+          "दोनों की धारा क्षमता समान होती है"
+        ],
+        "solution_text": "6 A सॉकेट हल्के उपकरणों के लिए तथा 16 A पावर सॉकेट हीटर, गीजर व AC जैसे भारी लोड के लिए उपयोग किए जाते हैं।"
+      },
+      "english": {
+        "question_text": "What is the difference between a standard 6 A domestic socket outlet and a 16 A power socket outlet?",
+        "options": [
+          "6 A is for DC and 16 A is for AC",
+          "6 A is for light loads (chargers, lamps, TV), while 16 A is for heavy power loads (geyser, AC, heater)",
+          "6 A has 5 pins and 16 A has 2 pins",
+          "There is no difference in current capacity"
+        ],
+        "solution_text": "In standard Indian domestic wiring, 6 A sockets serve low-power lighting/appliances, whereas heavier 16 A sockets serve high-wattage power appliances."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इलेक्ट्रॉनिक परिपथों में एक साधारण P-N जंक्शन डायोड की मुख्य भूमिका क्या होती है?",
+        "options": [
+          "विद्युत धारा को केवल एक ही दिशा में प्रवाहित होने देना (दिष्टकरण)",
+          "ऑडियो सिग्नल को प्रवर्धित करना",
+          "चुंबकीय ऊर्जा संचित करना",
+          "तापमान मापना"
+        ],
+        "solution_text": "साधारण डायोड धारा को केवल एक दिशा (अग्र अभिनति) में प्रवाहित होने देता है और विपरीत दिशा में रोकता है।"
+      },
+      "english": {
+        "question_text": "In electronic circuits, what is the primary role of an ordinary P-N Junction Diode?",
+        "options": [
+          "Allows electric current to flow easily in only one direction (rectification)",
+          "Amplifies audio signals",
+          "Stores magnetic energy",
+          "Measures temperature"
+        ],
+        "solution_text": "A diode conducts readily when forward biased and blocks current when reverse biased, making it essential for converting AC into DC."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "अत्यधिक शोर वाली वर्कशॉप या जनरेटर कक्ष में सुनने की क्षमता की सुरक्षा के लिए श्रमिक को कौन-सा PPE पहनना चाहिए?",
+        "options": [
+          "फेस शील्ड",
+          "रबर बूट्स",
+          "रिफ्लेक्टिव वेस्ट",
+          "ईयर प्लग या सुरक्षात्मक हेडफोन (Ear plugs / ear muffs)"
+        ],
+        "solution_text": "उच्च ध्वनि वाले कार्यस्थल में कानों की सुरक्षा के लिए ईयर प्लग या सुरक्षात्मक हेडफोन (ear muffs) पहनना आवश्यक है।"
+      },
+      "english": {
+        "question_text": "Which safety PPE item should a worker wear to protect their hearing in a high-noise workshop or generator room?",
+        "options": [
+          "Face shield",
+          "Rubber boots",
+          "Reflective vest",
+          "Ear plugs or protective headphones (ear muffs)"
+        ],
+        "solution_text": "Ear plugs and protective headphones (ear muffs) attenuate harmful high-decibel industrial noise to prevent hearing damage."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ऊँची छत पर सोलर PV पैनल लगाते समय गिरने से होने वाली चोट से बचने के लिए कौन-सा सुरक्षा उपकरण अनिवार्य है?",
+        "options": [
+          "गैस मास्क",
+          "फॉल प्रोटेक्शन सेफ्टी हार्नेस (Fall protection harness)",
+          "वेल्डिंग एप्रन",
+          "डिस्पोज़ल रेस्पिरेटर"
+        ],
+        "solution_text": "ऊँचाई पर कार्य करते समय गिरने से बचाव हेतु फॉल प्रोटेक्शन सेफ्टी हार्नेस पहनना अनिवार्य है।"
+      },
+      "english": {
+        "question_text": "Which personal protective equipment is mandatory when working at height on a rooftop solar PV installation to prevent injury from falling?",
+        "options": [
+          "Gas mask",
+          "Fall protection safety harness",
+          "Welding apron",
+          "Disposal respirator"
+        ],
+        "solution_text": "A full-body fall protection harness anchored securely prevents serious injury when installing solar panels on elevated roofs."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "सड़क किनारे या औद्योगिक यार्ड में काम करने वाले कर्मचारी 'रिफ्लेक्टिव वेस्ट' (Reflective vest) क्यों पहनते हैं?",
+        "options": [
+          "बिजली के झटके से बचने के लिए",
+          "आग बुझाने के लिए",
+          "कम रोशनी में भी वाहन चालकों और क्रेन ऑपरेटरों को स्पष्ट दिखाई देने (उच्च दृश्यता) के लिए",
+          "विकिरण मापने के लिए"
+        ],
+        "solution_text": "रिफ्लेक्टिव वेस्ट प्रकाश को परावर्तित कर कम रोशनी या यातायात क्षेत्रों में कर्मचारियों की स्पष्ट दृश्यता सुनिश्चित करती है।"
+      },
+      "english": {
+        "question_text": "Why do workers near roadsides or industrial yards wear a 'Reflective Vest'?",
+        "options": [
+          "To protect against electric shock",
+          "To extinguish fires",
+          "To ensure high visibility to vehicle drivers and crane operators, especially in low light",
+          "To measure radiation"
+        ],
+        "solution_text": "High-visibility reflective vests reflect vehicle headlights and ambient light, making workers clearly visible in traffic or industrial zones."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सोलर फोटोवोल्टाइक (SPV) पावर सिस्टम में आकार का सही बढ़ता क्रम क्या है?",
+        "options": [
+          "सोलर सेल → सोलर मॉड्यूल (पैनल) → सोलर एरे",
+          "सोलर एरे → सोलर मॉड्यूल → सोलर सेल",
+          "सोलर मॉड्यूल → सोलर सेल → सोलर एरे",
+          "सोलर सेल → सोलर एरे → सोलर मॉड्यूल"
+        ],
+        "solution_text": "अनेक सोलर सेल मिलकर एक सोलर मॉड्यूल (पैनल) बनाते हैं और अनेक मॉड्यूल मिलकर एक सोलर एरे बनाते हैं।"
+      },
+      "english": {
+        "question_text": "What is the correct ascending order of size in a Solar Photovoltaic (SPV) power system?",
+        "options": [
+          "Solar Cell → Solar Module (Panel) → Solar Array",
+          "Solar Array → Solar Module → Solar Cell",
+          "Solar Module → Solar Cell → Solar Array",
+          "Solar Cell → Solar Array → Solar Module"
+        ],
+        "solution_text": "Individual solar cells are wired together to make a solar module (panel), and multiple modules are interconnected to form a complete solar PV array."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "12 V बैटरी बैंक में कई 12 V, 100 Ah सोलर बैटरियों को समानांतर क्रम (parallel) में क्यों जोड़ा जाता है?",
+        "options": [
+          "सिस्टम वोल्टेज को 48 V तक बढ़ाने के लिए",
+          "वोल्टेज को 12 V रखते हुए कुल एम्पीयर-आवर (Ah) भंडारण क्षमता बढ़ाने के लिए",
+          "DC को AC में बदलने के लिए",
+          "बैकअप समय कम करने के लिए"
+        ],
+        "solution_text": "बैटरियों को समानांतर में जोड़ने से वोल्टेज 12 V ही रहता है जबकि कुल Ah क्षमता बढ़ जाती है।"
+      },
+      "english": {
+        "question_text": "Why are multiple 12 V, 100 Ah solar batteries connected in PARALLEL in a 12 V battery bank?",
+        "options": [
+          "To increase the system voltage to 48 V",
+          "To increase total Ampere-hour (Ah) storage capacity while keeping voltage at 12 V",
+          "To convert DC to AC",
+          "To reduce backup duration"
+        ],
+        "solution_text": "Connecting identical batteries in parallel keeps voltage constant (12 V) while adding their Ampere-hour capacities together for longer backup."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "जब दो एकसमान 12 V सोलर पैनलों को श्रेणीक्रम (series) में जोड़ा जाता है, तो आउटपुट वोल्टेज और धारा पर क्या प्रभाव पड़ता है?",
+        "options": [
+          "वोल्टेज 12 V रहता है और धारा दोगुनी हो जाती है",
+          "वोल्टेज और धारा दोनों आधे हो जाते हैं",
+          "वोल्टेज दोगुना होकर 24 V हो जाता है जबकि धारा एक पैनल के बराबर रहती है",
+          "दोनों शून्य हो जाते हैं"
+        ],
+        "solution_text": "सोलर पैनलों को श्रेणीक्रम में जोड़ने पर वोल्टेज जुड़ जाता है (24 V) जबकि धारा एक पैनल के समान रहती है।"
+      },
+      "english": {
+        "question_text": "When two identical 12 V solar panels are connected in SERIES, what happens to the output voltage and current?",
+        "options": [
+          "Voltage stays 12 V and current doubles",
+          "Both voltage and current halve",
+          "Voltage doubles to 24 V while current remains equal to one panel",
+          "Both voltage and current become zero"
+        ],
+        "solution_text": "In series connection of identical PV panels, output voltages add up (12 V + 12 V = 24 V) while the string current remains the same as a single panel."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "सोलर पैनल और स्टोरेज बैटरी के बीच लगे 'सोलर चार्ज कंट्रोलर' की मुख्य भूमिका क्या होती है?",
+        "options": [
+          "DC को AC में बदलना",
+          "वोल्टेज को 11 kV तक बढ़ाना",
+          "सूर्य के प्रकाश की तीव्रता मापना",
+          "बैटरी चार्जिंग को नियंत्रित करना, ओवरचार्जिंग रोकना और ओवरलोड होने पर लोड को अलग करना"
+        ],
+        "solution_text": "सोलर चार्ज कंट्रोलर बैटरी को सुरक्षित रूप से चार्ज करता है, ओवरचार्जिंग से बचाता है और ओवरलोड पर लोड को काट देता है।"
+      },
+      "english": {
+        "question_text": "What is the primary role of a 'Solar Charge Controller' placed between a solar panel and a storage battery?",
+        "options": [
+          "To convert DC to AC",
+          "To step up voltage to 11 kV",
+          "To measure sunlight intensity",
+          "To regulate battery charging, prevent overcharging/deep discharge, and disconnect load on overload"
+        ],
+        "solution_text": "A solar charge controller manages safe battery charging, indicates full charge, prevents reverse current at night, and protects against overload."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "छत पर लगे सोलर कॉम्बाइनर बॉक्स (AJB) में उचित अर्थिंग के साथ तड़ित चालक (Lightning arrestor) क्यों लगाया जाता है?",
+        "options": [
+          "उच्च-वोल्टेज तड़ित सर्ज को सुरक्षित रूप से पृथ्वी में भेजकर PV सिस्टम की रक्षा करने के लिए",
+          "रात में सोलर पैनल की दक्षता बढ़ाने के लिए",
+          "विद्युत ऊर्जा संचित करने के लिए",
+          "बैटरी इलेक्ट्रोलाइट का विशिष्ट गुरुत्व मापने के लिए"
+        ],
+        "solution_text": "तड़ित चालक आकाशीय बिजली के उच्च वोल्टेज सर्ज को सुरक्षित रूप से जमीन में भेजकर सोलर पैनल और इन्वर्टर की रक्षा करता है।"
+      },
+      "english": {
+        "question_text": "Why is a Lightning Arrestor installed along with proper earthing in a rooftop solar combiner box (AJB)?",
+        "options": [
+          "To divert high-voltage lightning surges safely into the ground and protect the PV system",
+          "To increase solar panel efficiency at night",
+          "To store electrical energy",
+          "To measure battery electrolyte gravity"
+        ],
+        "solution_text": "A lightning arrestor and ground strip channel dangerous lightning-induced surges safely to earth, preventing catastrophic damage to panels and inverters."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "आधुनिक माइक्रोकंट्रोलर आधारित इन्वर्टर और सोलर चार्ज कंट्रोलर में 'PWM' का पूर्ण रूप क्या है?",
+        "options": [
+          "पावर वाटेज मीटर",
+          "पल्स विड्थ मॉड्यूलेशन (Pulse Width Modulation)",
+          "फेज वायर मैनेजमेंट",
+          "पीक वेव मल्टीप्लायर"
+        ],
+        "solution_text": "PWM का पूर्ण रूप पल्स विड्थ मॉड्यूलेशन (Pulse Width Modulation) है जिसका उपयोग आउटपुट वोल्टेज व तरंगरूप नियंत्रण में होता है।"
+      },
+      "english": {
+        "question_text": "What does 'PWM' stand for in modern microcontroller-based pure sine wave inverters and solar charge controllers?",
+        "options": [
+          "Power Wattage Meter",
+          "Pulse Width Modulation",
+          "Phase Wire Management",
+          "Peak Wave Multiplier"
+        ],
+        "solution_text": "PWM stands for Pulse Width Modulation, a high-efficiency switching technique used in inverters and charge controllers to regulate output voltage and waveform."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पर्सनल कंप्यूटरों में प्रयुक्त SMPS (स्विचिंग मोड पावर सप्लाई) का मुख्य लाभ क्या है?",
+        "options": [
+          "यह बिना ट्रांसफॉर्मर के 0 Hz पर चलता है",
+          "यह केवल लेड-एसिड बैटरी का उपयोग करता है",
+          "उच्च आवृत्ति स्विचिंग (~20 kHz) के कारण छोटा, हल्का ट्रांसफॉर्मर और उच्च दक्षता प्राप्त होती है",
+          "इसमें AC के दिष्टकरण की आवश्यकता नहीं होती"
+        ],
+        "solution_text": "SMPS में ~20 kHz की उच्च आवृत्ति स्विचिंग से ट्रांसफॉर्मर का आकार छोटा और दक्षता बहुत अधिक हो जाती है।"
+      },
+      "english": {
+        "question_text": "What is the main advantage of an SMPS (Switching Mode Power Supply) used inside personal computers?",
+        "options": [
+          "It operates at 0 Hz with no transformer",
+          "It uses only lead-acid batteries",
+          "High-frequency switching (~20 kHz) allows a compact, lightweight transformer and high efficiency",
+          "It requires no rectification of AC mains"
+        ],
+        "solution_text": "In an SMPS, rectifying AC to DC and switching at ~20 kHz allows a much smaller, lighter high-frequency step-down transformer with high efficiency."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "घरेलू इन्वर्टर वायरिंग में एनर्जी मीटर के पास लगे 'DP स्विच' (डबल पोल स्विच) का क्या कार्य होता है?",
+        "options": [
+          "सुरक्षा के लिए मुख्य AC सप्लाई के फेज (लाइव) और न्यूट्रल दोनों तारों को एक साथ अलग (isolate) करना",
+          "केवल एक पंखे की गति नियंत्रित करना",
+          "12 V DC को 230 V AC में बदलना",
+          "ऊर्जा खपत मापना"
+        ],
+        "solution_text": "डबल पोल (DP) स्विच सप्लाई के फेज और न्यूट्रल दोनों तारों को एक साथ काटकर पूर्ण सुरक्षा प्रदान करता है।"
+      },
+      "english": {
+        "question_text": "What is the function of a 'DP Switch' (Double Pole Switch) installed near the energy meter in a domestic inverter wiring layout?",
+        "options": [
+          "Simultaneously isolates both Phase (Live) and Neutral lines of the main AC supply for safety",
+          "Controls only a single ceiling fan speed",
+          "Converts 12 V DC to 230 V AC",
+          "Measures energy consumption"
+        ],
+        "solution_text": "A Double Pole (DP) main switch disconnects both the Live and Neutral conductors simultaneously, ensuring complete isolation during maintenance."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "बैटरी बैकअप वाले सोलर PV सिस्टम में 'क्रिटिकल लोड सब-पैनल' (Critical Load Sub-Panel) का उपयोग क्यों किया जाता है?",
+        "options": [
+          "भारी वेल्डिंग मशीन को सीधे सोलर पैनल से जोड़ने के लिए",
+          "अतिरिक्त फ्यूज रखने के लिए",
+          "ग्रिड वोल्टेज को 765 kV बढ़ाने के लिए",
+          "ग्रिड आउटेज के दौरान केवल आवश्यक उपकरणों (लाइट, पंखे, कंप्यूटर) को बैकअप बिजली देने के लिए"
+        ],
+        "solution_text": "क्रिटिकल लोड सब-पैनल बिजली जाने पर बैटरी बैकअप को केवल आवश्यक प्राथमिकता वाले उपकरणों तक सीमित रखता है।"
+      },
+      "english": {
+        "question_text": "Why is a 'Critical Load Sub-Panel' used in a battery-backed Solar PV system?",
+        "options": [
+          "To connect heavy industrial welders directly to solar panels",
+          "To store spare fuses",
+          "To step up grid voltage to 765 kV",
+          "To supply backup battery power exclusively to essential appliances (lights, fans, computers) during a grid outage"
+        ],
+        "solution_text": "A critical load sub-panel isolates essential loads so that during a utility grid outage, the battery backup runs only priority circuits without draining rapidly."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "छत पर सोलर पैनल रैकिंग इंस्टॉलेशन में 'फ्लैशिंग्स' (Flashings) का क्या उद्देश्य है?",
+        "options": [
+          "पैनल के पीछे प्रकाश परावर्तित करना",
+          "माउंटिंग बोल्ट के आसपास छत के छेदों को सील कर वर्षा के पानी का रिसाव रोकना",
+          "पैनलों को श्रेणीक्रम में जोड़ना",
+          "छत का ढलान मापना"
+        ],
+        "solution_text": "फ्लैशिंग्स माउंटिंग बोल्ट के पास छत को वाटरप्रूफ बनाकर बारिश के पानी के रिसाव को रोकती हैं।"
+      },
+      "english": {
+        "question_text": "What is the purpose of 'Flashings' in rooftop solar panel racking installations?",
+        "options": [
+          "To reflect sunlight onto the panel back",
+          "To seal roof penetrations around mounting bolts and prevent rainwater leakage",
+          "To connect panels in series",
+          "To measure roof slope"
+        ],
+        "solution_text": "Flashings are weatherproof metal/rubber shields installed beneath roof tiles/shingles around mounting anchors to keep the roof watertight."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "सोलर वाटर पंपिंग सिस्टम में 'स्टैटिक वाटर लेवल' (Static water level) से क्या तात्पर्य है?",
+        "options": [
+          "सोलर पैनल फ्रेम की ऊँचाई",
+          "मोटर की RPM गति",
+          "पंप बंद होने की स्थिति में कुएँ/बोरवेल में भूजल का सामान्य स्थिर स्तर",
+          "पानी का क्वथनांक"
+        ],
+        "solution_text": "पंप बंद रहने की अवस्था में कुएँ या बोरवेल में पानी के प्राकृतिक स्थिर स्तर को स्टैटिक वाटर लेवल कहते हैं।"
+      },
+      "english": {
+        "question_text": "In a solar water pumping system, what does 'Static Water Level' refer to?",
+        "options": [
+          "The height of the solar panel frame",
+          "The speed of the motor in RPM",
+          "The natural resting level of groundwater in the well/borehole when the pump is NOT running",
+          "The boiling point of water"
+        ],
+        "solution_text": "Static water level is the resting depth of water in a well before pumping begins, and static head is the vertical lift from that water level to the discharge/storage tank."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सामान्य घरेलू इन्वर्टर को बाहरी सोलर चार्ज कंट्रोलर के बिना सीधे सोलर पैनल से बैटरी चार्ज करने के लिए क्यों उपयोग नहीं किया जाता?",
+        "options": [
+          "क्योंकि सामान्य इन्वर्टर में अंतर्निहित सोलर DC चार्ज रेगुलेशन नहीं होता, इसलिए इसे सोलर इन्वर्टर बनाने हेतु बाहरी चार्ज कंट्रोलर जोड़ा जाता है",
+          "क्योंकि सामान्य इन्वर्टर केवल थ्री-फेज पर चलते हैं",
+          "क्योंकि सोलर पैनल AC आउटपुट देते हैं",
+          "क्योंकि बैटरी सोलर DC संचित नहीं कर सकती"
+        ],
+        "solution_text": "सामान्य इन्वर्टर में सोलर चार्ज रेगुलेशन नहीं होता; पीवी एरे और बैटरी के बीच सोलर चार्ज कंट्रोलर जोड़कर इसे सोलर इन्वर्टर बनाया जाता है।"
+      },
+      "english": {
+        "question_text": "Why is a normal home inverter NOT directly able to charge a battery from solar panels without an external Solar Charge Controller?",
+        "options": [
+          "Because a normal inverter lacks built-in solar DC charge regulation, so an external charge controller is needed to convert it into a solar inverter",
+          "Because normal inverters work only on 3-phase power",
+          "Because solar panels output AC",
+          "Because batteries cannot store solar DC"
+        ],
+        "solution_text": "A normal home inverter can be converted into a solar inverter by adding a solar charge controller between the PV array, battery bank, and inverter."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ऑफिस के कंप्यूटरों के लिए सिंगल-फेज UPS (अनइंटरप्टिबल पावर सप्लाई) वायरिंग का मुख्य लाभ क्या है?",
+        "options": [
+          "यह कंप्यूटर स्क्रीन की चमक बढ़ाता है",
+          "मेन्स बिजली जाने पर यह बैटरी से तुरंत निर्बाध बैकअप प्रदान करता है जिससे कंप्यूटर बंद नहीं होते",
+          "यह एनर्जी मीटर की आवश्यकता समाप्त करता है",
+          "यह सभी फ्यूज हटा देता है"
+        ],
+        "solution_text": "UPS बिजली जाते ही तुरंत निर्बाध बैकअप सप्लाई देता है जिससे कंप्यूटर अचानक बंद नहीं होते और डेटा सुरक्षित रहता है।"
+      },
+      "english": {
+        "question_text": "In a Single-Phase UPS (Uninterruptible Power Supply) wiring system for computers in an office, what is its main advantage over a basic manual changeover?",
+        "options": [
+          "It increases computer screen brightness",
+          "It automatically provides instant seamless backup power from the battery during a mains failure so computers do not shut down",
+          "It replaces the need for an energy meter",
+          "It eliminates all circuit fuses"
+        ],
+        "solution_text": "A UPS automatically switches to battery-backed inverter output instantly upon AC mains failure, protecting computers from abrupt shutdowns and data loss."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "औद्योगिक स्वच्छता के ERAM प्रबंधन मॉडल में 'पुनर्मूल्यांकन' (Re-evaluation) फीडबैक लूप क्यों शामिल किया जाता है?",
+        "options": [
+          "सुरक्षा जाँच को स्थायी रूप से छोड़ने के लिए",
+          "श्रमिक प्रशिक्षण कम करने के लिए",
+          "नए रासायनिक खतरों को अनदेखा करने के लिए",
+          "यह समय-समय पर पुष्टि करने के लिए कि लागू किए गए सुरक्षा नियंत्रण प्रभावी हैं और आवश्यकतानुसार उन्हें अद्यतन करने के लिए"
+        ],
+        "solution_text": "पुनर्मूल्यांकन लूप यह सुनिश्चित करता है कि कार्यस्थल पर लागू किए गए जोखिम नियंत्रण लगातार प्रभावी बने रहें।"
+      },
+      "english": {
+        "question_text": "Why is a 'Re-evaluation' feedback loop included in the industrial hygiene ERAM management model?",
+        "options": [
+          "To skip safety checks permanently",
+          "To reduce worker training",
+          "To ignore new chemical hazards",
+          "To periodically confirm that implemented workplace controls remain effective and update them as needed"
+        ],
+        "solution_text": "In the ERAM model, the 'Confirm (Re-evaluate as needed)' loop continuously verifies that exposure controls stay effective as workplace processes change."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सोलर ट्रैफिक लाइट सिस्टम में 'सीक्वेंस कंट्रोलर' (Sequence Controller) की क्या भूमिका होती है?",
+        "options": [
+          "लाल, पीली और हरी ट्रैफिक सिग्नल लाइटों को निश्चित समय व सही क्रम में स्वचालित रूप से चालू-बंद करना",
+          "सूर्य के प्रकाश से सोलर बैटरी चार्ज करना",
+          "खंभे पर सोलर पैनल लगाना",
+          "AC मेन्स को DC में बदलना"
+        ],
+        "solution_text": "सीक्वेंस कंट्रोलर ट्रैफिक सिग्नल की लाल, पीली और हरी बत्तियों को निर्धारित समय व सही क्रम में नियंत्रित करता है।"
+      },
+      "english": {
+        "question_text": "In a solar traffic light system, what is the role of the 'Sequence Controller'?",
+        "options": [
+          "Automatically times and switches the Red, Yellow, and Green traffic signal lights in the proper order",
+          "Charges the solar battery from sunlight",
+          "Mounts the solar panel on the pole",
+          "Converts AC mains to DC"
+        ],
+        "solution_text": "The Sequence Controller receives regulated power from the solar charge controller/battery and switches the Red, Amber, and Green LED traffic lights in timed sequence."
+      },
+      "option_images": null
+    }
+  ]
+}
