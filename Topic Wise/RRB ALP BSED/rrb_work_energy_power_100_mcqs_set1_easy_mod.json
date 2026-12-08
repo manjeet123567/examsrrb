@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "RRB Work, Energy, Power & Simple Machines Easy-to-Moderate MCQs — Set 1",
+    "date": "2026-12-08",
+    "shift": "RRB PYQ Pattern Practice Set 1 (Easy-to-Moderate, Including Numericals)",
+    "time": "90 Minutes",
+    "subject": "Work, Energy, Power & Simple Machines",
+    "total_questions": 100,
+    "total_time_minutes": 90,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "भौतिक विज्ञान में कार्य (Work) और ऊर्जा (Energy) दोनों का SI मात्रक क्या होता है?",
+        "options": [
+          "न्यूटन",
+          "वाट",
+          "जूल",
+          "पास्कल"
+        ],
+        "solution_text": "कार्य और ऊर्जा दोनों का SI मात्रक जूल (J) है, जिसका नाम ब्रिटिश भौतिक विज्ञानी जेम्स प्रेस्कॉट जूल के सम्मान में रखा गया है।"
+      },
+      "english": {
+        "question_text": "In physics, what is the SI unit of both work and energy?",
+        "options": [
+          "Newton",
+          "Watt",
+          "Joule",
+          "Pascal"
+        ],
+        "solution_text": "Both work and energy share the SI unit joule (J), named after British physicist James Prescott Joule."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कार्य (Work) किस प्रकार की भौतिक राशि है और इसका विमीय सूत्र क्या होता है?",
+        "options": [
+          "अदिश राशि, [ML²T⁻²]",
+          "सदिश राशि, [ML²T⁻²]",
+          "अदिश राशि, [MLT⁻²]",
+          "सदिश राशि, [ML²T⁻³]"
+        ],
+        "solution_text": "कार्य बल और विस्थापन का अदिश गुणनफल (W = F·d) है, अतः यह एक अदिश राशि है और इसका विमीय सूत्र [ML²T⁻²] होता है।"
+      },
+      "english": {
+        "question_text": "What type of physical quantity is work, and what is its dimensional formula?",
+        "options": [
+          "Scalar quantity, [ML²T⁻²]",
+          "Vector quantity, [ML²T⁻²]",
+          "Scalar quantity, [MLT⁻²]",
+          "Vector quantity, [ML²T⁻³]"
+        ],
+        "solution_text": "Work is the scalar (dot) product of force and displacement (W = F·d), making it a scalar quantity with dimensions [ML²T⁻²]."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि किसी वस्तु पर 25 N का नियत बल लगाया जाए और वह बल की दिशा में 4 m विस्थापित हो जाए, तो किया गया कार्य कितना होगा?",
+        "options": [
+          "29 J",
+          "50 J",
+          "75 J",
+          "100 J"
+        ],
+        "solution_text": "किया गया कार्य W = F × s = 25 N × 4 m = 100 J।"
+      },
+      "english": {
+        "question_text": "If a constant force of 25 N displaces an object by 4 m in the direction of the force, how much work is done?",
+        "options": [
+          "29 J",
+          "50 J",
+          "75 J",
+          "100 J"
+        ],
+        "solution_text": "Work done W = F × s = 25 N × 4 m = 100 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी वस्तु पर 40 N का बल विस्थापन की दिशा से 60° के कोण पर कार्य करता है और विस्थापन 5 m है, तो किया गया कार्य कितना होगा?",
+        "options": [
+          "200 J",
+          "100 J",
+          "150 J",
+          "50 J"
+        ],
+        "solution_text": "W = F d cos θ = 40 × 5 × cos 60° = 200 × (1/2) = 100 J।"
+      },
+      "english": {
+        "question_text": "A force of 40 N acts at an angle of 60° to the direction of displacement and moves a body by 5 m. What is the work done?",
+        "options": [
+          "200 J",
+          "100 J",
+          "150 J",
+          "50 J"
+        ],
+        "solution_text": "W = F d cos θ = 40 × 5 × cos 60° = 200 × 0.5 = 100 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक भारोत्तोलक 150 kg द्रव्यमान को 30 सेकंड तक अपने कंधे पर स्थिर पकड़े रखता है। इस दौरान भार पर उसके द्वारा किया गया कार्य कितना होगा?",
+        "options": [
+          "4500 J",
+          "1500 J",
+          "0 J",
+          "3000 J"
+        ],
+        "solution_text": "चूँकि भार का कोई विस्थापन नहीं हो रहा (s = 0), इसलिए W = F × 0 = 0 J; भौतिकी में शून्य विस्थापन पर कोई कार्य नहीं होता।"
+      },
+      "english": {
+        "question_text": "A weightlifter holds a 150 kg mass steadily on his shoulder for 30 s. How much work does he do on the load during this time?",
+        "options": [
+          "4500 J",
+          "1500 J",
+          "0 J",
+          "3000 J"
+        ],
+        "solution_text": "Since the displacement of the load is zero (s = 0), the work done on the load is W = F × 0 = 0 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक लड़की अपने हाथों में एक भारी डिब्बा उठाकर समतल क्षैतिज सड़क पर सीधी चलती है। डिब्बे के भार को सँभालने वाले ऊर्ध्वाधर बल द्वारा किया गया कार्य क्या होगा?",
+        "options": [
+          "शून्य",
+          "धनात्मक",
+          "ऋणात्मक",
+          "अनंत"
+        ],
+        "solution_text": "ऊर्ध्वाधर बल और क्षैतिज विस्थापन के बीच का कोण 90° है; चूँकि cos 90° = 0 होता है, अतः किया गया कार्य शून्य (0 J) होगा।"
+      },
+      "english": {
+        "question_text": "A girl walks straight along a level horizontal road carrying a box in her hands. What is the work done by the upward holding force?",
+        "options": [
+          "Zero",
+          "Positive",
+          "Negative",
+          "Infinite"
+        ],
+        "solution_text": "The upward holding force is perpendicular (90°) to the horizontal displacement, and since cos 90° = 0, the work done is zero."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक साइकिल चालक ब्रेक लगाकर 10 m की दूरी में फिसलकर रुक जाता है। यदि सड़क द्वारा साइकिल पर 200 N का विरोधी बल लगे, तो सड़क द्वारा साइकिल पर किया गया कार्य कितना होगा?",
+        "options": [
+          "+2000 J",
+          "+200 J",
+          "0 J",
+          "–2000 J"
+        ],
+        "solution_text": "विरोधी घर्षण बल और विस्थापन के बीच कोण 180° है; W = 200 × 10 × cos 180° = 2000 × (–1) = –2000 J।"
+      },
+      "english": {
+        "question_text": "A cyclist skids to a stop over 10 m while the road exerts an opposing force of 200 N. How much work does the road do on the cycle?",
+        "options": [
+          "+2000 J",
+          "+200 J",
+          "0 J",
+          "–2000 J"
+        ],
+        "solution_text": "The stopping force opposes the displacement (θ = 180°), so W = 200 × 10 × cos 180° = –2000 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "जब कोई फुटबॉल गोलकीपर 200 N का विरोधी बल लगाकर गेंद को रोकते समय हाथ को 15 cm पीछे ले जाता है, तो गोलकीपर द्वारा गेंद पर किया गया कार्य कितना होगा?",
+        "options": [
+          "+30 J",
+          "–30 J",
+          "–300 J",
+          "+300 J"
+        ],
+        "solution_text": "विस्थापन s = 15 cm = 0.15 m बल के विपरीत दिशा में है; अतः W = 200 N × (–0.15 m) = –30 J।"
+      },
+      "english": {
+        "question_text": "While saving a goal, a goalkeeper applies 200 N opposite to the ball's motion as her hands move back by 15 cm. What work does she do on the ball?",
+        "options": [
+          "+30 J",
+          "–30 J",
+          "–300 J",
+          "+300 J"
+        ],
+        "solution_text": "Displacement s = 15 cm = 0.15 m opposite to the applied force, so W = 200 N × (–0.15 m) = –30 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "कार्य और ऊर्जा के वैकल्पिक मात्रकों के संदर्भ में 1 अर्ग (1 erg) कितने जूल (J) के बराबर होता है?",
+        "options": [
+          "10⁻⁵ J",
+          "10⁷ J",
+          "10⁻⁷ J",
+          "10⁻⁹ J"
+        ],
+        "solution_text": "CGS मात्रक अर्ग (erg) और SI मात्रक जूल (J) के बीच संबंध 1 erg = 10⁻⁷ J (या 1 J = 10⁷ erg) होता है।"
+      },
+      "english": {
+        "question_text": "Among alternative units of work and energy, 1 erg is equal to how many joules (J)?",
+        "options": [
+          "10⁻⁵ J",
+          "10⁷ J",
+          "10⁻⁷ J",
+          "10⁻⁹ J"
+        ],
+        "solution_text": "In terms of the SI unit joule, 1 erg = 10⁻⁷ J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ऊर्जा के मात्रक 1 इलेक्ट्रॉन वोल्ट (1 eV) का मान जूल में कितना होता है?",
+        "options": [
+          "1.6 × 10⁻¹⁹ J",
+          "4.186 × 10⁻¹⁹ J",
+          "3.6 × 10⁶ J",
+          "1.6 × 10⁻¹⁶ J"
+        ],
+        "solution_text": "1 इलेक्ट्रॉन वोल्ट (1 eV) = 1.6 × 10⁻¹⁹ J होता है, जबकि 1 कैलोरी = 4.186 J और 1 kWh = 3.6 × 10⁶ J होता है।"
+      },
+      "english": {
+        "question_text": "What is the value of 1 electron volt (1 eV) expressed in joules?",
+        "options": [
+          "1.6 × 10⁻¹⁹ J",
+          "4.186 × 10⁻¹⁹ J",
+          "3.6 × 10⁶ J",
+          "1.6 × 10⁻¹⁶ J"
+        ],
+        "solution_text": "One electron volt (1 eV) equals 1.6 × 10⁻¹⁹ J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "ऊर्जा के मात्रक 1 कैलोरी (1 cal) का मान जूल (J) में कितना होता है?",
+        "options": [
+          "3.600 J",
+          "1.600 J",
+          "7.460 J",
+          "4.186 J"
+        ],
+        "solution_text": "ऊष्मा और ऊर्जा के रूपांतरण के अनुसार 1 कैलोरी (1 cal) = 4.186 J होता है।"
+      },
+      "english": {
+        "question_text": "What is the equivalent value of 1 calorie (1 cal) in joules?",
+        "options": [
+          "3.600 J",
+          "1.600 J",
+          "7.460 J",
+          "4.186 J"
+        ],
+        "solution_text": "One calorie (1 cal) is equal to 4.186 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि बल और विस्थापन के बीच का कोण θ हो, तो निम्नलिखित में से किस स्थिति में बल द्वारा किया गया कार्य ऋणात्मक (negative) होगा?",
+        "options": [
+          "0° ≤ θ < 90°",
+          "90° < θ ≤ 180°",
+          "केवल θ = 90°",
+          "केवल θ = 0°"
+        ],
+        "solution_text": "W = F d cos θ; जब θ का मान 90° और 180° के बीच होता है तो cos θ ऋणात्मक होता है, जिससे किया गया कार्य ऋणात्मक प्राप्त होता है।"
+      },
+      "english": {
+        "question_text": "If θ is the angle between force and displacement, for which range of θ is the work done by the force negative?",
+        "options": [
+          "0° ≤ θ < 90°",
+          "90° < θ ≤ 180°",
+          "Only θ = 90°",
+          "Only θ = 0°"
+        ],
+        "solution_text": "Since W = F d cos θ and cos θ is negative when 90° < θ ≤ 180°, the work done is negative in this range."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "बल-विस्थापन (Force–Displacement) ग्राफ और विस्थापन अक्ष के बीच घिरा हुआ क्षेत्रफल किस भौतिक राशि को दर्शाता है?",
+        "options": [
+          "त्वरण",
+          "संवेग",
+          "कार्य",
+          "शक्ति"
+        ],
+        "solution_text": "चाहे बल नियत हो या परिवर्ती, बल-विस्थापन (F–x) ग्राफ के नीचे का क्षेत्रफल प्रारंभिक से अंतिम स्थिति तक किए गए कुल कार्य (W) को दर्शाता है।"
+      },
+      "english": {
+        "question_text": "What physical quantity is represented by the area enclosed under a Force–Displacement graph?",
+        "options": [
+          "Acceleration",
+          "Momentum",
+          "Work done",
+          "Power"
+        ],
+        "solution_text": "For both constant and variable forces, the area under the force–displacement curve gives the total work done."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "दो सदिशों A और B के अदिश गुणनफल (Dot Product) के संदर्भ में इकाई सदिशों के लिए कौन-सा संबंध सही है?",
+        "options": [
+          "î·î = 1 और î·ĵ = 0",
+          "î·î = 0 और î·ĵ = 1",
+          "î·î = 1 और î·ĵ = 1",
+          "î·î = 0 और î·ĵ = 0"
+        ],
+        "solution_text": "चूँकि समान इकाई सदिशों के बीच कोण 0° (cos 0° = 1) और लंबवत इकाई सदिशों के बीच कोण 90° (cos 90° = 0) होता है, अतः î·î = ĵ·ĵ = k̂·k̂ = 1 और î·ĵ = 0।"
+      },
+      "english": {
+        "question_text": "For unit vectors î, ĵ, and k̂ in scalar (dot) products, which relation is correct?",
+        "options": [
+          "î·î = 1 and î·ĵ = 0",
+          "î·î = 0 and î·ĵ = 1",
+          "î·î = 1 and î·ĵ = 1",
+          "î·î = 0 and î·ĵ = 0"
+        ],
+        "solution_text": "Because cos 0° = 1 and cos 90° = 0, parallel unit vectors satisfy î·î = ĵ·ĵ = k̂·k̂ = 1 while perpendicular ones give î·ĵ = ĵ·k̂ = k̂·î = 0."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि किसी पिंड पर बल F = (3î + 4ĵ – 5k̂) N लगाया जाए और उसका विस्थापन d = (5î + 4ĵ + 3k̂) m हो, तो किया गया कार्य कितना होगा?",
+        "options": [
+          "46 J",
+          "31 J",
+          "0 J",
+          "16 J"
+        ],
+        "solution_text": "W = F·d = (3)(5) + (4)(4) + (–5)(3) = 15 + 16 – 15 = 16 J।"
+      },
+      "english": {
+        "question_text": "A force F = (3î + 4ĵ – 5k̂) N produces a displacement d = (5î + 4ĵ + 3k̂) m. What is the work done?",
+        "options": [
+          "46 J",
+          "31 J",
+          "0 J",
+          "16 J"
+        ],
+        "solution_text": "W = F·d = (3)(5) + (4)(4) + (–5)(3) = 15 + 16 – 15 = 16 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी वस्तु पर नियत बल F = (–î + 2ĵ + 3k̂) N कार्य करता है और वस्तु केवल z-अक्ष के अनुदिश 4 m चलती है, तो किया गया कार्य कितना होगा?",
+        "options": [
+          "8 J",
+          "12 J",
+          "16 J",
+          "4 J"
+        ],
+        "solution_text": "विस्थापन d = 4k̂ m है; अतः W = F·d = (–1)(0) + (2)(0) + (3)(4) = 12 J।"
+      },
+      "english": {
+        "question_text": "A constant force F = (–î + 2ĵ + 3k̂) N moves a body 4 m strictly along the z-axis. How much work is done?",
+        "options": [
+          "8 J",
+          "12 J",
+          "16 J",
+          "4 J"
+        ],
+        "solution_text": "With displacement d = 4k̂ m, work done W = F·d = (3)(4) = 12 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि चंद्रमा को पृथ्वी के चारों ओर पूर्णतः वृत्ताकार कक्षा में घूमता हुआ माना जाए, तो पृथ्वी के गुरुत्वाकर्षण बल द्वारा चंद्रमा पर किया गया कार्य क्या होगा?",
+        "options": [
+          "सदैव धनात्मक",
+          "सदैव ऋणात्मक",
+          "सदैव शून्य",
+          "वेग के समानुपाती"
+        ],
+        "solution_text": "वृत्ताकार कक्षा में चंद्रमा का तात्क्षणिक विस्थापन स्पर्शरेखीय और पृथ्वी का गुरुत्वाकर्षण बल त्रिज्यतः अंदर की ओर (θ = 90°) होता है, अतः किया गया कार्य शून्य होता है।"
+      },
+      "english": {
+        "question_text": "Assuming the Moon's orbit around Earth is perfectly circular, what is the work done on the Moon by Earth's gravity?",
+        "options": [
+          "Always positive",
+          "Always negative",
+          "Always zero",
+          "Proportional to speed"
+        ],
+        "solution_text": "The Moon's instantaneous displacement is tangential while Earth's gravitational pull is radially inward (θ = 90°), so work done is zero."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "SI मूल मात्रकों के पदों में 1 जूल (1 J) निम्नलिखित में से किसके बराबर होता है?",
+        "options": [
+          "1 kg m² s⁻²",
+          "1 kg m s⁻²",
+          "1 kg m² s⁻³",
+          "1 kg m⁻¹ s⁻²"
+        ],
+        "solution_text": "1 J = 1 N × 1 m = (1 kg m s⁻²) × 1 m = 1 kg m² s⁻²।"
+      },
+      "english": {
+        "question_text": "Expressed in SI base units, 1 joule (1 J) is equivalent to which of the following?",
+        "options": [
+          "1 kg m² s⁻²",
+          "1 kg m s⁻²",
+          "1 kg m² s⁻³",
+          "1 kg m⁻¹ s⁻²"
+        ],
+        "solution_text": "Since 1 N = 1 kg m s⁻², 1 J = 1 N × 1 m = 1 kg m² s⁻²."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "जब कोई व्यक्ति रस्सी से कुएँ से पानी से भरी बाल्टी को ऊपर खींचता है, तो व्यक्ति द्वारा और गुरुत्वाकर्षण द्वारा किए गए कार्य का चिह्न क्रमशः क्या होगा?",
+        "options": [
+          "दोनों धनात्मक",
+          "दोनों ऋणात्मक",
+          "ऋणात्मक और धनात्मक",
+          "धनात्मक और ऋणात्मक"
+        ],
+        "solution_text": "व्यक्ति ऊपर की ओर बल लगाता है और बाल्टी ऊपर जाती है (धनात्मक कार्य), जबकि गुरुत्वाकर्षण नीचे की ओर लगता है (ऋणात्मक कार्य)।"
+      },
+      "english": {
+        "question_text": "When a person lifts a bucket of water out of a well using a rope, what are the respective signs of work done by the person and by gravity?",
+        "options": [
+          "Both positive",
+          "Both negative",
+          "Negative and positive",
+          "Positive and negative"
+        ],
+        "solution_text": "The person's upward force aligns with upward displacement (positive work), while downward gravity opposes displacement (negative work)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी चिकनी घर्षणरहित क्षैतिज मेज पर एक गुटका बिना किसी क्षैतिज बल के एकसमान वेग से फिसलता हुआ 5 m आगे बढ़ जाए, तो क्षैतिज दिशा में किया गया कार्य कितना होगा?",
+        "options": [
+          "5 J",
+          "0 J",
+          "10 J",
+          "25 J"
+        ],
+        "solution_text": "चूँकि क्षैतिज दिशा में कोई बल कार्य नहीं कर रहा (F = 0), अतः बड़ा विस्थापन होने पर भी W = 0 × 5 = 0 J होगा।"
+      },
+      "english": {
+        "question_text": "A block slides 5 m at constant speed on a smooth frictionless horizontal table with zero horizontal force acting on it. What is the work done?",
+        "options": [
+          "5 J",
+          "0 J",
+          "10 J",
+          "25 J"
+        ],
+        "solution_text": "Because the net horizontal force is zero (F = 0), no work is done even though the block undergoes displacement."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "जब आप किसी कठोर ईंट की दीवार को पूरी ताकत से धक्का देते हैं और वह बिल्कुल नहीं हिलती, तो आप थक जाते हैं पर दीवार पर किया गया कार्य शून्य क्यों होता है?",
+        "options": [
+          "क्योंकि लगाया गया बल शून्य होता है",
+          "क्योंकि गुरुत्वाकर्षण बल शून्य होता है",
+          "क्योंकि दीवार का विस्थापन शून्य होता है",
+          "क्योंकि दीवार का द्रव्यमान शून्य होता है"
+        ],
+        "solution_text": "दीवार को धक्का देने में मांसपेशियाँ आंतरिक ऊर्जा खर्च करती हैं जिससे थकान होती है, लेकिन दीवार का विस्थापन शून्य (s = 0) होने से भौतिक कार्य शून्य रहता है।"
+      },
+      "english": {
+        "question_text": "When you push hard against a rigid brick wall that does not move, why is the scientific work done on the wall equal to zero?",
+        "options": [
+          "Because the applied force is zero",
+          "Because gravity on the wall is zero",
+          "Because wall displacement is zero",
+          "Because the wall has zero mass"
+        ],
+        "solution_text": "Although muscles expend internal energy causing fatigue, zero displacement (s = 0) means zero mechanical work is done on the wall."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सदिशों के अदिश गुणनफल (Dot Product) के बारे में निम्नलिखित में से कौन-सा नियम सत्य है?",
+        "options": [
+          "यह क्रमविनिमेय व बंटन नियम मानता है",
+          "यह सदैव एक नई सदिश राशि देता है",
+          "दो लंबवत सदिशों का गुणनफल अधिकतम है",
+          "इसका मान कभी ऋणात्मक नहीं हो सकता"
+        ],
+        "solution_text": "अदिश गुणनफल क्रमविनिमेय नियम (A·B = B·A) और बंटन नियम [A·(B+C) = A·B + A·C] दोनों का पालन करता है तथा एक अदिश राशि देता है।"
+      },
+      "english": {
+        "question_text": "Which property is TRUE for the scalar (dot) product of two vectors?",
+        "options": [
+          "It obeys commutative and distributive laws",
+          "It always produces a new vector quantity",
+          "Perpendicular vectors give maximum value",
+          "Its value can never be negative or zero"
+        ],
+        "solution_text": "The scalar product obeys both commutative (A·B = B·A) and distributive laws and yields a scalar quantity."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक महिला रेलवे प्लेटफॉर्म पर 100 N के नियत बल से एक संदूक को 10 m तक धकेलती है, जबकि 50 N का घर्षण बल गति का विरोध करता है। 10 m में महिला द्वारा किया गया कार्य कितना होगा?",
+        "options": [
+          "500 J",
+          "–500 J",
+          "1500 J",
+          "1000 J"
+        ],
+        "solution_text": "महिला द्वारा लगाया गया बल F = 100 N और विस्थापन s = 10 m एक ही दिशा में हैं; अतः महिला द्वारा किया गया कार्य = 100 × 10 = 1000 J।"
+      },
+      "english": {
+        "question_text": "A woman pushes a trunk on a platform with a constant force of 100 N over 10 m against 50 N friction. How much work does the woman do?",
+        "options": [
+          "500 J",
+          "–500 J",
+          "1500 J",
+          "1000 J"
+        ],
+        "solution_text": "Work done by the woman's applied force is W = F × s = 100 N × 10 m = 1000 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि 5 kg के गेहूँ के एक बोरे को फर्श से 3 m की ऊँचाई तक धीरे-धीरे उठाया जाए (g = 10 m s⁻²), तो उठाने वाले बल द्वारा किया गया कार्य कितना होगा?",
+        "options": [
+          "50 J",
+          "150 J",
+          "100 J",
+          "300 J"
+        ],
+        "solution_text": "बोरे को उठाने हेतु बल F = mg = 5 × 10 = 50 N; अतः कार्य W = F × h = 50 × 3 = 150 J।"
+      },
+      "english": {
+        "question_text": "A 5 kg bag of wheat is slowly lifted vertically to a height of 3 m (g = 10 m s⁻²). How much work is done by the lifting force?",
+        "options": [
+          "50 J",
+          "150 J",
+          "100 J",
+          "300 J"
+        ],
+        "solution_text": "Work done against gravity W = mgh = 5 × 10 × 3 = 150 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "यदि किसी गतिशील कण पर लगने वाला कुल (नेट) बल W कार्य करता है, तो 'कार्य-ऊर्जा प्रमेय' (Work-Energy Theorem) के अनुसार यह कार्य किसके बराबर होता है?",
+        "options": [
+          "संवेग में परिवर्तन के",
+          "त्वरण में परिवर्तन के",
+          "गतिज ऊर्जा में परिवर्तन के",
+          "द्रव्यमान में परिवर्तन के"
+        ],
+        "solution_text": "कार्य-ऊर्जा प्रमेय के अनुसार किसी कण पर नेट बल द्वारा किया गया कार्य उसकी गतिज ऊर्जा में परिवर्तन (Kf – Ki = W) के बराबर होता है।"
+      },
+      "english": {
+        "question_text": "According to the Work-Energy Theorem, the work done by the net force on a particle equals the change in its ______.",
+        "options": [
+          "Linear momentum",
+          "Acceleration rate",
+          "Kinetic energy",
+          "Total inertia"
+        ],
+        "solution_text": "The Work-Energy Theorem states that work done by the net force equals the change in kinetic energy (Kf – Ki = W)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "10 kg द्रव्यमान की एक वस्तु 6 m s⁻¹ के एकसमान वेग से गतिमान है। इस वस्तु की गतिज ऊर्जा (Kinetic Energy) कितनी होगी?",
+        "options": [
+          "180 J",
+          "60 J",
+          "360 J",
+          "90 J"
+        ],
+        "solution_text": "गतिज ऊर्जा K = (1/2) m v² = (1/2) × 10 × 6² = 5 × 36 = 180 J।"
+      },
+      "english": {
+        "question_text": "An object of mass 10 kg is moving with a uniform speed of 6 m s⁻¹. What is its kinetic energy?",
+        "options": [
+          "180 J",
+          "60 J",
+          "360 J",
+          "90 J"
+        ],
+        "solution_text": "Kinetic energy K = (1/2) m v² = (1/2) × 10 × 36 = 180 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि किसी गतिशील वाहन का वेग दोगुना (2v) कर दिया जाए जबकि द्रव्यमान समान रहे, तो उसकी गतिज ऊर्जा प्रारंभिक मान की कितनी गुनी हो जाएगी?",
+        "options": [
+          "2 गुनी",
+          "8 गुनी",
+          "आधी",
+          "4 गुनी"
+        ],
+        "solution_text": "चूँकि K = (1/2) m v² ∝ v², इसलिए वेग दोगुना (2v) करने पर K' = (1/2) m (2v)² = 4 K हो जाती है।"
+      },
+      "english": {
+        "question_text": "If the velocity of a moving vehicle is doubled while its mass stays constant, its kinetic energy becomes how many times its original value?",
+        "options": [
+          "2 times",
+          "8 times",
+          "Half",
+          "4 times"
+        ],
+        "solution_text": "Since K = (1/2) m v² is proportional to v², doubling v increases kinetic energy by 2² = 4 times."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "4 kg द्रव्यमान की एक वस्तु 5 m s⁻¹ की चाल से चल रही है। इसकी गतिज ऊर्जा कितनी होगी?",
+        "options": [
+          "20 J",
+          "50 J",
+          "100 J",
+          "25 J"
+        ],
+        "solution_text": "K = (1/2) m v² = (1/2) × 4 × 5² = 2 × 25 = 50 J।"
+      },
+      "english": {
+        "question_text": "A 4 kg block moves at a speed of 5 m s⁻¹. Calculate its kinetic energy.",
+        "options": [
+          "20 J",
+          "50 J",
+          "100 J",
+          "25 J"
+        ],
+        "solution_text": "K = (1/2) × 4 × 5² = 2 × 25 = 50 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "50 g द्रव्यमान की एक गोली 200 m s⁻¹ की चाल से दागी जाती है। गोली की प्रारंभिक गतिज ऊर्जा कितनी होगी?",
+        "options": [
+          "100 J",
+          "500 J",
+          "1000 J",
+          "2000 J"
+        ],
+        "solution_text": "द्रव्यमान m = 50 g = 0.05 kg; गतिज ऊर्जा K = (1/2) × 0.05 × (200)² = 0.025 × 40000 = 1000 J।"
+      },
+      "english": {
+        "question_text": "A bullet of mass 50 g is fired at a speed of 200 m s⁻¹. What is its initial kinetic energy?",
+        "options": [
+          "100 J",
+          "500 J",
+          "1000 J",
+          "2000 J"
+        ],
+        "solution_text": "Converting m = 50 g = 0.05 kg, K = (1/2) × 0.05 × 200² = 0.025 × 40000 = 1000 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "दो वस्तुओं A और B के द्रव्यमान क्रमशः m और 4m हैं। यदि दोनों की गतिज ऊर्जा समान हो, तो उनके वेगों के परिमाण का अनुपात (vA : vB) क्या होगा?",
+        "options": [
+          "2 : 1",
+          "1 : 2",
+          "4 : 1",
+          "1 : 4"
+        ],
+        "solution_text": "(1/2) m vA² = (1/2) (4m) vB² ⇒ vA² / vB² = 4 / 1 ⇒ vA : vB = 2 : 1।"
+      },
+      "english": {
+        "question_text": "Two objects A and B of masses m and 4m have equal kinetic energies. What is the ratio of their speeds (vA : vB)?",
+        "options": [
+          "2 : 1",
+          "1 : 2",
+          "4 : 1",
+          "1 : 4"
+        ],
+        "solution_text": "Equating (1/2) m vA² = (1/2) (4m) vB² gives vA² / vB² = 4, so vA : vB = 2 : 1."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "1000 kg द्रव्यमान की एक कार 18 km h⁻¹ की चाल से चल रही है। इस कार की गतिज ऊर्जा कितनी होगी?",
+        "options": [
+          "25000 J",
+          "5000 J",
+          "18000 J",
+          "12500 J"
+        ],
+        "solution_text": "चाल v = 18 km h⁻¹ = 18 × (5/18) = 5 m s⁻¹; गतिज ऊर्जा K = (1/2) × 1000 × 5² = 500 × 25 = 12500 J।"
+      },
+      "english": {
+        "question_text": "A 1000 kg car travels at a speed of 18 km h⁻¹. What is its kinetic energy?",
+        "options": [
+          "25000 J",
+          "5000 J",
+          "18000 J",
+          "12500 J"
+        ],
+        "solution_text": "Converting 18 km h⁻¹ to 5 m s⁻¹, K = (1/2) × 1000 × 5² = 12500 J (1.25 × 10⁴ J)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी वस्तु में उसकी स्थिति या आकृति में परिवर्तन (विरूपण) के कारण संचित ऊर्जा क्या कहलाती है?",
+        "options": [
+          "गतिज ऊर्जा",
+          "स्थितिज ऊर्जा",
+          "तापीय ऊर्जा",
+          "ध्वनि ऊर्जा"
+        ],
+        "solution_text": "किसी वस्तु की स्थिति या विन्यास (जैसे तना हुआ धनुष, दबी स्प्रिंग या ऊँचाई पर रखा पत्थर) के कारण उसमें संचित ऊर्जा स्थितिज ऊर्जा (Potential Energy) कहलाती है।"
+      },
+      "english": {
+        "question_text": "What is the energy stored in an object due to its position, configuration, or deformation called?",
+        "options": [
+          "Kinetic energy",
+          "Potential energy",
+          "Thermal energy",
+          "Sound energy"
+        ],
+        "solution_text": "Potential energy is stored energy possessed by a body or system due to its position or deformation."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "200 g द्रव्यमान की एक क्रिकेट गेंद को पृथ्वी की सतह से 10 m की ऊँचाई तक ऊपर उछाला जाता है। अधिकतम ऊँचाई पर इसकी गुरुत्वीय स्थितिज ऊर्जा कितनी होगी? (g = 10 m s⁻²)",
+        "options": [
+          "2 J",
+          "200 J",
+          "20 J",
+          "100 J"
+        ],
+        "solution_text": "m = 200 g = 0.2 kg; स्थितिज ऊर्जा U = mgh = 0.2 × 10 × 10 = 20 J।"
+      },
+      "english": {
+        "question_text": "A cricket ball of mass 200 g is thrown up to a maximum height of 10 m above the ground. What is its potential energy at the top? (g = 10 m s⁻²)",
+        "options": [
+          "2 J",
+          "200 J",
+          "20 J",
+          "100 J"
+        ],
+        "solution_text": "Converting m = 200 g = 0.2 kg, gravitational potential energy U = mgh = 0.2 × 10 × 10 = 20 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "जब किसी गेंद को ऊर्ध्वाधर ऊपर की ओर फेंका जाता है और वह अपने उच्चतम बिंदु पर पहुँचती है, तो वहाँ उसकी ऊर्जा की स्थिति क्या होती है?",
+        "options": [
+          "गतिज ऊर्जा शून्य और स्थितिज ऊर्जा अधिकतम",
+          "गतिज ऊर्जा अधिकतम और स्थितिज ऊर्जा शून्य",
+          "दोनों गतिज व स्थितिज ऊर्जा शून्य होती हैं",
+          "गुरुत्वाकर्षण बल व त्वरण दोनों शून्य होते हैं"
+        ],
+        "solution_text": "उच्चतम बिंदु पर गेंद का वेग क्षणभर के लिए शून्य हो जाता है, इसलिए गतिज ऊर्जा शून्य और गुरुत्वीय स्थितिज ऊर्जा अधिकतम होती है।"
+      },
+      "english": {
+        "question_text": "When a ball thrown vertically upward reaches its highest point, what is true about its energy?",
+        "options": [
+          "Kinetic is zero and potential is maximum",
+          "Kinetic is maximum and potential is zero",
+          "Both kinetic and potential are zero",
+          "Gravity and acceleration both become zero"
+        ],
+        "solution_text": "At the highest point, velocity momentarily becomes zero, making kinetic energy zero and gravitational potential energy maximum."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि 2 kg द्रव्यमान के एक पत्थर को 20 m की ऊँचाई से स्वतंत्र रूप से गिराया जाए (g = 10 m s⁻²), तो जमीन से टकराने से ठीक पहले उसकी चाल कितनी होगी?",
+        "options": [
+          "10 m s⁻¹",
+          "40 m s⁻¹",
+          "15 m s⁻¹",
+          "20 m s⁻¹"
+        ],
+        "solution_text": "यांत्रिक ऊर्जा संरक्षण से v = √(2gh) = √(2 × 10 × 20) = √400 = 20 m s⁻¹।"
+      },
+      "english": {
+        "question_text": "A 2 kg stone is dropped freely from a height of 20 m (g = 10 m s⁻²). What is its speed just before hitting the ground?",
+        "options": [
+          "10 m s⁻¹",
+          "40 m s⁻¹",
+          "15 m s⁻¹",
+          "20 m s⁻¹"
+        ],
+        "solution_text": "By conservation of mechanical energy, v = √(2gh) = √(2 × 10 × 20) = √400 = 20 m s⁻¹."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक घर्षणरहित फिसलपट्टी (slide) की ऊँचाई h है। शीर्ष से फिसलकर नीचे पहुँचने पर बच्चे के वेग का परिमाण v = √(2gh) किस पर निर्भर करता है?",
+        "options": [
+          "केवल बच्चे के द्रव्यमान पर",
+          "केवल ऊँचाई h और g पर",
+          "केवल फिसलपट्टी के आकार पर",
+          "केवल फिसलपट्टी की लंबाई पर"
+        ],
+        "solution_text": "यांत्रिक ऊर्जा संरक्षण से (1/2)mv² = mgh ⇒ v = √(2gh), जो केवल ऊँचाई h और गुरुत्वीय त्वरण g पर निर्भर करता है, द्रव्यमान या पथ के आकार पर नहीं।"
+      },
+      "english": {
+        "question_text": "A child slides down a frictionless slide of height h. The speed at the bottom, v = √(2gh), depends on which factor?",
+        "options": [
+          "Only the child's mass",
+          "Only height h and g",
+          "Only shape of the slide",
+          "Only width of the slide"
+        ],
+        "solution_text": "Because m cancels in (1/2)mv² = mgh, the speed v = √(2gh) depends only on vertical height h and gravity g, independent of mass or slide shape."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "हिमालयी क्षेत्रों में अनाज पीसने के लिए प्रयुक्त पारंपरिक जल-चक्की 'घराट' या 'पनचक्की' में ऊर्जा का कौन-सा रूपांतरण होता है?",
+        "options": [
+          "विद्युत ऊर्जा से रासायनिक ऊर्जा",
+          "ध्वनि ऊर्जा से प्रकाश ऊर्जा",
+          "स्थितिज ऊर्जा से गतिज ऊर्जा",
+          "नाभिकीय ऊर्जा से ऊष्मा ऊर्जा"
+        ],
+        "solution_text": "ऊँचाई से नीचे बहता पानी अपनी स्थितिज ऊर्जा को गतिज ऊर्जा में बदलता है, जो पहिए और चक्की के पाट को घुमाकर अनाज पीसती है।"
+      },
+      "english": {
+        "question_text": "In a traditional Himalayan watermill (gharat or panchakki) used to grind grain, what primary energy transformation occurs?",
+        "options": [
+          "Electrical to chemical energy",
+          "Sound energy to light energy",
+          "Potential to kinetic energy",
+          "Nuclear energy to heat energy"
+        ],
+        "solution_text": "Water flowing downhill converts its gravitational potential energy into kinetic energy, driving the wheel and grinding stone."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "ऊर्जा रूपांतरण के संदर्भ में निम्नलिखित में से कौन-सा युग्म सही सुमेलित है?",
+        "options": [
+          "विद्युत हीटर — विद्युत से तापीय ऊर्जा",
+          "बजती घंटी — ध्वनि से यांत्रिक ऊर्जा",
+          "विद्युत बल्ब — प्रकाश से रासायनिक ऊर्जा",
+          "सौर पैनल — यांत्रिक से ध्वनि ऊर्जा"
+        ],
+        "solution_text": "विद्युत जल हीटर विद्युत ऊर्जा को तापीय (ऊष्मा) ऊर्जा में बदलता है, बल्ब विद्युत को प्रकाश में और घंटी यांत्रिक ऊर्जा को ध्वनि में बदलती है।"
+      },
+      "english": {
+        "question_text": "Which pairing of a device and its energy transformation is correctly matched?",
+        "options": [
+          "Electric heater — Electrical to thermal",
+          "Ringing bell — Sound to mechanical",
+          "Electric bulb — Light to chemical",
+          "Solar panel — Mechanical to sound"
+        ],
+        "solution_text": "An electric water heater converts electrical energy into thermal energy; a bell converts mechanical energy to sound, and a bulb converts electrical energy to light."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक साधारण लोलक (Simple Pendulum) के दोलन के दौरान उसके सबसे निचले मध्य बिंदु (mean position) पर ऊर्जा की स्थिति क्या होती है?",
+        "options": [
+          "केवल स्थितिज ऊर्जा, गतिज शून्य",
+          "गतिज व स्थितिज दोनों शून्य",
+          "केवल ऊष्मा ऊर्जा, यांत्रिक शून्य",
+          "केवल गतिज ऊर्जा, स्थितिज शून्य"
+        ],
+        "solution_text": "लोलक के चरम बिंदुओं पर केवल स्थितिज ऊर्जा (गतिज शून्य) होती है, जबकि सबसे निचले मध्य बिंदु पर स्थितिज ऊर्जा शून्य और गतिज ऊर्जा अधिकतम होती है।"
+      },
+      "english": {
+        "question_text": "During oscillation of a simple pendulum, what is the energy state at its lowest mean position?",
+        "options": [
+          "Only potential, zero kinetic",
+          "Both kinetic and potential zero",
+          "Only heat, zero mechanical",
+          "Only kinetic, zero potential"
+        ],
+        "solution_text": "At the lowest mean position of a pendulum, potential energy is zero and mechanical energy is entirely kinetic."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "भोजन और ईंधन में परमाणुओं के रासायनिक बंधों के रूप में संचित ऊर्जा क्या कहलाती है?",
+        "options": [
+          "नाभिकीय ऊर्जा",
+          "रासायनिक ऊर्जा",
+          "ध्वनि ऊर्जा",
+          "चुंबकीय ऊर्जा"
+        ],
+        "solution_text": "भोजन और ईंधन में परमाणुओं के बीच रासायनिक बंधों में संचित ऊर्जा रासायनिक ऊर्जा (Chemical Energy) कहलाती है।"
+      },
+      "english": {
+        "question_text": "What is the energy stored in fuels and food within the chemical bonds between atoms called?",
+        "options": [
+          "Nuclear energy",
+          "Chemical energy",
+          "Sound energy",
+          "Magnetic energy"
+        ],
+        "solution_text": "Energy stored in chemical bonds of food and fuels is chemical energy."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "पृथ्वी की भूपर्पटी (crust) में स्थित भ्रंश रेखाओं (fault lines) के समायोजित होने से भूकंप आता है क्योंकि वे किसके समान बड़ी मात्रा में स्थितिज ऊर्जा संचित रखती हैं?",
+        "options": [
+          "गिरते जलप्रपात के समान",
+          "जलते बल्ब के समान",
+          "दबी हुई स्प्रिंग के समान",
+          "बजती घंटी के समान"
+        ],
+        "solution_text": "पृथ्वी की भूपर्पटी की भ्रंश रेखाएँ (fault lines) दबी हुई स्प्रिंग (compressed springs) की तरह विशाल स्थितिज ऊर्जा रखती हैं, जिसके मुक्त होने से भूकंप आता है।"
+      },
+      "english": {
+        "question_text": "Fault lines in the Earth's crust trigger earthquakes when they readjust because they store huge potential energy like ______.",
+        "options": [
+          "Falling waterfalls",
+          "Glowing light bulbs",
+          "Compressed springs",
+          "Ringing metal bells"
+        ],
+        "solution_text": "Discontinuities called fault lines in Earth's crust store elastic potential energy like compressed springs, releasing it during earthquakes."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि 50 kg द्रव्यमान का एक छात्र लिफ्ट से सीधे 10 m ऊपर जाता है और दूसरी बार सीढ़ियों से घूमकर उसी 10 m ऊँचाई पर जाता है (g = 10 m s⁻²), तो दोनों स्थितियों में स्थितिज ऊर्जा में वृद्धि क्या होगी?",
+        "options": [
+          "दोनों में समान, 5000 J",
+          "लिफ्ट में 5000 J, सीढ़ियों में अधिक",
+          "सीढ़ियों में 5000 J, लिफ्ट में शून्य",
+          "लिफ्ट में 2500 J, सीढ़ियों में 5000 J"
+        ],
+        "solution_text": "गुरुत्वीय स्थितिज ऊर्जा केवल ऊर्ध्वाधर ऊँचाई पर निर्भर करती है, पथ पर नहीं; अतः दोनों स्थितियों में U = mgh = 50 × 10 × 10 = 5000 J होगी।"
+      },
+      "english": {
+        "question_text": "A 50 kg student reaches a height of 10 m once by elevator and once by stairs (g = 10 m s⁻²). What is the gain in potential energy in both cases?",
+        "options": [
+          "Same in both, 5000 J",
+          "5000 J lift, more by stairs",
+          "5000 J stairs, zero in lift",
+          "2500 J lift, 5000 J stairs"
+        ],
+        "solution_text": "Gravitational potential energy depends only on initial and final heights (path-independent), so U = mgh = 50 × 10 × 10 = 5000 J in both cases."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी वस्तु की गतिज ऊर्जा (K) और स्थितिज ऊर्जा (U) के योग को क्या कहा जाता है?",
+        "options": [
+          "रासायनिक ऊर्जा",
+          "तापीय ऊर्जा",
+          "नाभिकीय ऊर्जा",
+          "यांत्रिक ऊर्जा"
+        ],
+        "solution_text": "किसी निकाय की गतिज ऊर्जा और स्थितिज ऊर्जा का योग (E = K + U) उसकी कुल यांत्रिक ऊर्जा (Mechanical Energy) कहलाता है।"
+      },
+      "english": {
+        "question_text": "What is the sum of an object's kinetic energy (K) and potential energy (U) called?",
+        "options": [
+          "Chemical energy",
+          "Thermal energy",
+          "Nuclear energy",
+          "Mechanical energy"
+        ],
+        "solution_text": "The sum of kinetic energy and potential energy (E = K + U) is defined as total mechanical energy."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "1 g द्रव्यमान की एक वर्षा की बूँद 1 km ऊँचाई से गिरकर 50 m s⁻¹ के वेग से जमीन से टकराती है (g = 10 m s⁻²)। गुरुत्वाकर्षण बल द्वारा किया गया कार्य कितना होगा?",
+        "options": [
+          "1.25 J",
+          "10.0 J",
+          "8.75 J",
+          "5.0 J"
+        ],
+        "solution_text": "m = 1 g = 10⁻³ kg और h = 1 km = 10³ m; अतः गुरुत्वाकर्षण द्वारा कार्य Wg = mgh = 10⁻³ × 10 × 10³ = 10.0 J।"
+      },
+      "english": {
+        "question_text": "A 1 g raindrop falls from a height of 1 km and hits the ground at 50 m s⁻¹ (g = 10 m s⁻²). What is the work done by gravity?",
+        "options": [
+          "1.25 J",
+          "10.0 J",
+          "8.75 J",
+          "5.0 J"
+        ],
+        "solution_text": "With m = 10⁻³ kg and h = 10³ m, work done by gravity is Wg = mgh = 10⁻³ × 10 × 10³ = 10.0 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक गुलेल (slingshot) के खिंचे हुए रबर बैंड और धनुष की तनी हुई डोरी में किस प्रकार की ऊर्जा संचित रहती है?",
+        "options": [
+          "तापीय ऊर्जा",
+          "गतिज ऊर्जा",
+          "स्थितिज ऊर्जा",
+          "प्रकाश ऊर्जा"
+        ],
+        "solution_text": "खींचे गए रबर बैंड और मुड़े हुए धनुष में आकृति के विरूपण के कारण प्रत्यास्थ स्थितिज ऊर्जा (Potential Energy) संचित रहती है।"
+      },
+      "english": {
+        "question_text": "What form of energy is stored in the stretched rubber band of a slingshot or the bent arms of an archery bow?",
+        "options": [
+          "Thermal energy",
+          "Kinetic energy",
+          "Potential energy",
+          "Light energy"
+        ],
+        "solution_text": "Deforming a rubber band or bow stores elastic potential energy, which converts to kinetic energy upon release."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "गतिज ऊर्जा (Kinetic Energy) के संदर्भ में निम्नलिखित में से कौन-सा कथन सत्य है?",
+        "options": [
+          "यह एक धनात्मक अदिश राशि है",
+          "यह एक ऋणात्मक सदिश राशि है",
+          "यह वेग के सीधे समानुपाती होती है",
+          "यह वस्तु के द्रव्यमान से स्वतंत्र है"
+        ],
+        "solution_text": "गतिज ऊर्जा K = (1/2)mv² सदैव धनात्मक या शून्य होती है (क्योंकि m > 0 और v² ≥ 0) तथा इसकी कोई दिशा नहीं होती, अतः यह धनात्मक अदिश राशि है।"
+      },
+      "english": {
+        "question_text": "Which statement is TRUE regarding the kinetic energy of a moving body?",
+        "options": [
+          "It is a positive scalar quantity",
+          "It is a negative vector quantity",
+          "It is directly proportional to v",
+          "It is independent of body mass"
+        ],
+        "solution_text": "Because mass is positive and v² ≥ 0, kinetic energy K = (1/2)mv² is always a non-negative scalar quantity."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "चंद्रमा की सतह पर गुरुत्वाकर्षण पृथ्वी का लगभग 1/6 है। यदि कोई अंतरिक्ष यात्री पृथ्वी पर एक गेंद को 8 m ऊँचाई तक फेंक सकता है, तो उसी वेग से चंद्रमा पर वह गेंद कितनी ऊँचाई तक जाएगी?",
+        "options": [
+          "8 m",
+          "16 m",
+          "24 m",
+          "48 m"
+        ],
+        "solution_text": "समान प्रारंभिक वेग u पर अधिकतम ऊँचाई h = u²/(2g) ∝ 1/g; चूँकि चंद्रमा पर g पृथ्वी का 1/6 है, इसलिए ऊँचाई 6 गुनी = 6 × 8 = 48 m होगी।"
+      },
+      "english": {
+        "question_text": "Gravity on the Moon is 1/6th that on Earth. If an astronaut throws a ball 8 m high on Earth, how high will it rise on the Moon at the same launch speed?",
+        "options": [
+          "8 m",
+          "16 m",
+          "24 m",
+          "48 m"
+        ],
+        "solution_text": "Since maximum height h = u²/(2g) is inversely proportional to g, reducing g to 1/6 increases height 6 times: 6 × 8 = 48 m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी वस्तु पर किया गया नेट कार्य धनात्मक (W > 0) हो, तो उसकी गतिज ऊर्जा और चाल पर क्या प्रभाव पड़ेगा?",
+        "options": [
+          "दोनों घट जाएँगी",
+          "दोनों बढ़ जाएँगी",
+          "दोनों शून्य हो जाएँगी",
+          "दोनों अपरिवर्तित रहेंगी"
+        ],
+        "solution_text": "कार्य-ऊर्जा प्रमेय (Kf – Ki = W) के अनुसार धनात्मक कार्य होने पर गतिज ऊर्जा और चाल दोनों में वृद्धि होती है।"
+      },
+      "english": {
+        "question_text": "When positive net work (W > 0) is done on a moving object, what happens to its kinetic energy and speed?",
+        "options": [
+          "Both decrease",
+          "Both increase",
+          "Both become zero",
+          "Both stay same"
+        ],
+        "solution_text": "By the work-energy theorem (Kf – Ki = W), positive net work increases both kinetic energy and speed."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "1.5 kg द्रव्यमान का एक नारियल 10 m ऊँचे पेड़ से गिरता है (g = 10 m s⁻²)। जमीन पर गिरने से ठीक पहले इसकी गतिज ऊर्जा कितनी होगी?",
+        "options": [
+          "15 J",
+          "75 J",
+          "150 J",
+          "300 J"
+        ],
+        "solution_text": "ऊर्जा संरक्षण से प्रारंभिक स्थितिज ऊर्जा पूरी तरह गतिज ऊर्जा में बदल जाती है: K = mgh = 1.5 × 10 × 10 = 150 J।"
+      },
+      "english": {
+        "question_text": "A 1.5 kg coconut falls from a 10 m tall tree (g = 10 m s⁻²). Ignoring air drag, what is its kinetic energy just before hitting the ground?",
+        "options": [
+          "15 J",
+          "75 J",
+          "150 J",
+          "300 J"
+        ],
+        "solution_text": "By conservation of mechanical energy, all initial potential energy converts to kinetic energy: K = mgh = 1.5 × 10 × 10 = 150 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि किसी गतिमान वस्तु की चाल को आधा (v/2) कर दिया जाए, तो उसकी गतिज ऊर्जा प्रारंभिक मान की कितनी रह जाएगी?",
+        "options": [
+          "एक-चौथाई (1/4)",
+          "आधी (1/2)",
+          "दोगुनी (2 गुना)",
+          "समान (1 गुना)"
+        ],
+        "solution_text": "K = (1/2) m v²; वेग v/2 करने पर K' = (1/2) m (v/2)² = (1/4) K, अर्थात् प्रारंभिक मान की एक-चौथाई रह जाएगी।"
+      },
+      "english": {
+        "question_text": "If the speed of a moving body is halved (v/2) while its mass remains unchanged, its kinetic energy becomes what fraction of the original?",
+        "options": [
+          "One-fourth (1/4)",
+          "One-half (1/2)",
+          "Double (2 times)",
+          "Unchanged (1 time)"
+        ],
+        "solution_text": "Since K ∝ v², halving speed changes kinetic energy by (1/2)² = 1/4 of its original value."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "शक्ति (Power) का SI मात्रक क्या होता है और इसका विमीय सूत्र क्या है?",
+        "options": [
+          "जूल, [ML²T⁻²]",
+          "वाट, [ML²T⁻³]",
+          "न्यूटन, [MLT⁻²]",
+          "अर्ग, [ML²T⁻³]"
+        ],
+        "solution_text": "शक्ति कार्य करने की दर (P = W/t) है; इसका SI मात्रक वाट (1 W = 1 J s⁻¹) और विमीय सूत्र [ML²T⁻³] होता है।"
+      },
+      "english": {
+        "question_text": "What is the SI unit of power and its dimensional formula?",
+        "options": [
+          "Joule, [ML²T⁻²]",
+          "Watt, [ML²T⁻³]",
+          "Newton, [MLT⁻²]",
+          "Erg, [ML²T⁻³]"
+        ],
+        "solution_text": "Power is the rate of doing work (P = W/t), with SI unit watt (1 W = 1 J s⁻¹) and dimensions [ML²T⁻³]."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इंजनों और पंपों की शक्ति मापने में प्रयुक्त मात्रक 1 अश्वशक्ति (1 horse-power, hp) कितने वाट के बराबर होती है?",
+        "options": [
+          "1000 W",
+          "500 W",
+          "360 W",
+          "746 W"
+        ],
+        "solution_text": "अश्वशक्ति (hp) शक्ति का एक प्रचलित मात्रक है और 1 hp = 746 W होता है।"
+      },
+      "english": {
+        "question_text": "Used to rate automobile engines and water pumps, 1 horsepower (1 hp) is equal to how many watts?",
+        "options": [
+          "1000 W",
+          "500 W",
+          "360 W",
+          "746 W"
+        ],
+        "solution_text": "One horsepower (1 hp) equals 746 watts (W)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "घरेलू बिजली के बिलों में प्रयुक्त मात्रक 'किलोवाट-घंटा' (kWh) किस भौतिक राशि का मात्रक है और 1 kWh कितने जूल के बराबर होता है?",
+        "options": [
+          "ऊर्जा, 3.6 × 10⁶ J",
+          "शक्ति, 3.6 × 10⁶ J",
+          "ऊर्जा, 3.6 × 10³ J",
+          "शक्ति, 1.0 × 10⁶ J"
+        ],
+        "solution_text": "किलोवाट-घंटा (kWh) शक्ति का नहीं बल्कि ऊर्जा का मात्रक है; 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J।"
+      },
+      "english": {
+        "question_text": "The electricity bill unit 'kilowatt-hour' (kWh) measures which physical quantity, and how many joules equal 1 kWh?",
+        "options": [
+          "Energy, 3.6 × 10⁶ J",
+          "Power, 3.6 × 10⁶ J",
+          "Energy, 3.6 × 10³ J",
+          "Power, 1.0 × 10⁶ J"
+        ],
+        "solution_text": "kWh is a unit of energy (not power), and 1 kWh = 1000 W × 3600 s = 3.6 × 10⁶ J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक भारोत्तोलक 75 kg के भार को 5 सेकंड में 2 m की ऊँचाई तक उठाती है (g = 10 m s⁻²)। इस कार्य के लिए आवश्यक शक्ति कितनी होगी?",
+        "options": [
+          "150 W",
+          "750 W",
+          "300 W",
+          "1500 W"
+        ],
+        "solution_text": "कार्य W = mgh = 75 × 10 × 2 = 1500 J; आवश्यक शक्ति P = W / t = 1500 / 5 = 300 W।"
+      },
+      "english": {
+        "question_text": "A weightlifter lifts a 75 kg mass vertically by 2 m in 5 seconds (g = 10 m s⁻²). How much power is required?",
+        "options": [
+          "150 W",
+          "750 W",
+          "300 W",
+          "1500 W"
+        ],
+        "solution_text": "Work done W = mgh = 75 × 10 × 2 = 1500 J; Power P = W / t = 1500 / 5 = 300 W."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "100 वाट का एक विद्युत बल्ब यदि 10 घंटे तक लगातार जलता रहे, तो उसके द्वारा व्यय की गई विद्युत ऊर्जा कितनी होगी?",
+        "options": [
+          "0.1 kWh",
+          "1 kWh",
+          "10 kWh",
+          "100 kWh"
+        ],
+        "solution_text": "ऊर्जा E = P × t = 100 W × 10 h = 1000 Wh = 1 kWh (अर्थात् 3.6 × 10⁶ J)।"
+      },
+      "english": {
+        "question_text": "If a 100 W electric bulb stays switched on continuously for 10 hours, how much electrical energy does it consume?",
+        "options": [
+          "0.1 kWh",
+          "1 kWh",
+          "10 kWh",
+          "100 kWh"
+        ],
+        "solution_text": "Energy consumed E = 100 W × 10 h = 1000 Wh = 1 kWh."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "तात्क्षणिक शक्ति (Instantaneous Power) को बल F और तात्क्षणिक वेग v के पदों में कैसे व्यक्त किया जाता है?",
+        "options": [
+          "P = F / v",
+          "P = v / F",
+          "P = F + v",
+          "P = F · v"
+        ],
+        "solution_text": "चूँकि dW = F·dr, अतः तात्क्षणिक शक्ति P = dW/dt = F·(dr/dt) = F·v होती है।"
+      },
+      "english": {
+        "question_text": "How is instantaneous power expressed in terms of force F and instantaneous velocity v?",
+        "options": [
+          "P = F / v",
+          "P = v / F",
+          "P = F + v",
+          "P = F · v"
+        ],
+        "solution_text": "Since dW = F·dr, instantaneous power P = dW/dt = F·(dr/dt) = F·v."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "1000 kg की एक कार विराम से चलकर 10 सेकंड में 72 km h⁻¹ की चाल प्राप्त करती है। इंजन द्वारा दी गई औसत शक्ति कितनी होगी?",
+        "options": [
+          "20000 W",
+          "10000 W",
+          "40000 W",
+          "2000 W"
+        ],
+        "solution_text": "v = 72 km h⁻¹ = 20 m s⁻¹; कार्य W = (1/2)mv² = (1/2) × 1000 × 400 = 200000 J; शक्ति P = 200000 / 10 = 20000 W।"
+      },
+      "english": {
+        "question_text": "A 1000 kg car accelerates from rest to 72 km h⁻¹ in 10 seconds. What average power is supplied by the engine?",
+        "options": [
+          "20000 W",
+          "10000 W",
+          "40000 W",
+          "2000 W"
+        ],
+        "solution_text": "Converting 72 km h⁻¹ = 20 m s⁻¹, W = (1/2)(1000)(20²) = 200000 J; Power P = 200000 / 10 = 20000 W."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक लिफ्ट (कुल भार 1800 kg) 4000 N के घर्षण बल के विरुद्ध 2 m s⁻¹ की नियत चाल से ऊपर जा रही है (g = 10 m s⁻²)। मोटर द्वारा दी गई न्यूनतम शक्ति कितनी होगी?",
+        "options": [
+          "22000 W",
+          "36000 W",
+          "44000 W",
+          "18000 W"
+        ],
+        "solution_text": "कुल नीचे की ओर बल F = mg + Ff = (1800 × 10) + 4000 = 22000 N; न्यूनतम शक्ति P = F × v = 22000 × 2 = 44000 W (लगभग 59 hp)।"
+      },
+      "english": {
+        "question_text": "An elevator of total load 1800 kg moves upward at a steady 2 m s⁻¹ against 4000 N friction (g = 10 m s⁻²). What minimum power must the motor supply?",
+        "options": [
+          "22000 W",
+          "36000 W",
+          "44000 W",
+          "18000 W"
+        ],
+        "solution_text": "Total downward force F = (1800 × 10) + 4000 = 22000 N; Power P = Fv = 22000 × 2 = 44000 W (≈ 59 hp)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक मशीन 4 सेकंड में 600 J कार्य करती है। इस मशीन की औसत शक्ति कितनी होगी?",
+        "options": [
+          "2400 W",
+          "150 W",
+          "300 W",
+          "600 W"
+        ],
+        "solution_text": "औसत शक्ति P = W / t = 600 J / 4 s = 150 W।"
+      },
+      "english": {
+        "question_text": "A machine performs 600 J of work in 4 seconds. What is its average power output?",
+        "options": [
+          "2400 W",
+          "150 W",
+          "300 W",
+          "600 W"
+        ],
+        "solution_text": "Average power P = W / t = 600 J / 4 s = 150 W."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "संरक्षी बल (Conservative Force) के संदर्भ में निम्नलिखित में से कौन-सा गुण सत्य है?",
+        "options": [
+          "यह केवल गति की दिशा पर निर्भर है",
+          "बंद पथ में इसका कार्य अधिकतम होता है",
+          "घर्षण इसका सबसे प्रमुख उदाहरण है",
+          "बंद पथ में इसका किया गया कार्य शून्य है"
+        ],
+        "solution_text": "संरक्षी बल (जैसे गुरुत्वाकर्षण या स्प्रिंग बल) द्वारा किया गया कार्य पथ से स्वतंत्र होता है और किसी भी बंद पथ (closed path) में शून्य होता है।"
+      },
+      "english": {
+        "question_text": "Which property is TRUE for a conservative force?",
+        "options": [
+          "It depends only on path length",
+          "Closed-loop work is always max",
+          "Friction is its best example",
+          "Work done in a closed path is zero"
+        ],
+        "solution_text": "Work done by a conservative force (such as gravity or spring force) is path-independent and equals zero over any closed loop."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा एक असंरक्षी बल (Non-conservative Force) है जिसके साथ कोई स्थितिज ऊर्जा संबद्ध नहीं की जा सकती?",
+        "options": [
+          "गतिज घर्षण बल",
+          "गुरुत्वाकर्षण बल",
+          "आदर्श स्प्रिंग बल",
+          "स्थिरवैद्युत बल"
+        ],
+        "solution_text": "घर्षण बल एक असंरक्षी बल है क्योंकि बंद पथ में इसके द्वारा किया गया कार्य शून्य नहीं होता और इसके लिए स्थितिज ऊर्जा परिभाषित नहीं की जा सकती।"
+      },
+      "english": {
+        "question_text": "Which of the following is a non-conservative force with which no potential energy can be associated?",
+        "options": [
+          "Frictional force",
+          "Gravitational force",
+          "Ideal spring force",
+          "Electrostatic force"
+        ],
+        "solution_text": "Friction is a non-conservative force; work done by friction around a closed loop is non-zero, so it has no potential energy function."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक आदर्श स्प्रिंग के लिए हुक के नियम (Hooke's Law) के अनुसार स्प्रिंग बल Fs = –kx होता है। यहाँ स्प्रिंग नियतांक k का SI मात्रक और विमीय सूत्र क्या है?",
+        "options": [
+          "N m, [ML²T⁻²]",
+          "N s⁻¹, [MLT⁻³]",
+          "N m⁻¹, [MT⁻²]",
+          "N m⁻², [ML⁻¹T⁻²]"
+        ],
+        "solution_text": "k = |Fs / x|, इसलिए इसका SI मात्रक N m⁻¹ और विमीय सूत्र [MLT⁻²] / [L] = [MT⁻²] होता है।"
+      },
+      "english": {
+        "question_text": "In Hooke's law for an ideal spring (Fs = –kx), what are the SI unit and dimensions of the spring constant k?",
+        "options": [
+          "N m, [ML²T⁻²]",
+          "N s⁻¹, [MLT⁻³]",
+          "N m⁻¹, [MT⁻²]",
+          "N m⁻², [ML⁻¹T⁻²]"
+        ],
+        "solution_text": "Since k = |Fs/x|, its SI unit is N m⁻¹ and its dimensional formula is [MT⁻²]."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि 400 N m⁻¹ स्प्रिंग नियतांक वाली एक स्प्रिंग को साम्यावस्था से 0.1 m खींचा जाए, तो उसमें संचित प्रत्यास्थ स्थितिज ऊर्जा कितनी होगी?",
+        "options": [
+          "4 J",
+          "2 J",
+          "20 J",
+          "40 J"
+        ],
+        "solution_text": "स्प्रिंग की स्थितिज ऊर्जा V(x) = (1/2) k x² = (1/2) × 400 × (0.1)² = 200 × 0.01 = 2 J।"
+      },
+      "english": {
+        "question_text": "A spring of spring constant 400 N m⁻¹ is stretched by 0.1 m from equilibrium. How much elastic potential energy is stored in it?",
+        "options": [
+          "4 J",
+          "2 J",
+          "20 J",
+          "40 J"
+        ],
+        "solution_text": "Elastic potential energy V = (1/2) k x² = (1/2) × 400 × (0.1)² = 200 × 0.01 = 2 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक स्प्रिंग से जुड़े दोलन करते गुटके की चाल और गतिज ऊर्जा किस स्थिति में अधिकतम होती है?",
+        "options": [
+          "अधिकतम प्रसार +xm पर",
+          "अधिकतम संपीड़न –xm पर",
+          "आधे आयाम xm/2 पर",
+          "साम्यावस्था x = 0 पर"
+        ],
+        "solution_text": "साम्यावस्था (x = 0) पर स्प्रिंग की स्थितिज ऊर्जा शून्य होती है, इसलिए संपूर्ण यांत्रिक ऊर्जा गतिज ऊर्जा के रूप में अधिकतम होती है।"
+      },
+      "english": {
+        "question_text": "For a block oscillating on an ideal horizontal spring, at which position are its speed and kinetic energy maximum?",
+        "options": [
+          "At max stretch +xm",
+          "At max compression –xm",
+          "At half amplitude xm/2",
+          "At equilibrium x = 0"
+        ],
+        "solution_text": "At equilibrium (x = 0), spring potential energy is zero, so kinetic energy and speed reach their maximum values."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी भी प्रकार की टक्कर (प्रत्यास्थ या अप्रत्यास्थ) में निम्नलिखित में से कौन-सी भौतिक राशि सदैव संरक्षित रहती है?",
+        "options": [
+          "कुल रेखीय संवेग",
+          "कुल गतिज ऊर्जा",
+          "प्रत्येक पिंड का वेग",
+          "प्रत्येक पिंड का त्वरण"
+        ],
+        "solution_text": "न्यूटन के तृतीय नियम के कारण सभी टक्करों (प्रत्यास्थ, अप्रत्यास्थ या पूर्णतः अप्रत्यास्थ) में निकाय का कुल रेखीय संवेग सदैव संरक्षित रहता है।"
+      },
+      "english": {
+        "question_text": "In ALL types of collisions (elastic, inelastic, and completely inelastic), which quantity is always conserved?",
+        "options": [
+          "Total linear momentum",
+          "Total kinetic energy",
+          "Each body's velocity",
+          "Each body's acceleration"
+        ],
+        "solution_text": "By Newton's third law, total linear momentum of the colliding system is conserved at every instant in all collisions."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "उस टक्कर को क्या कहा जाता है जिसमें टक्कर के बाद दोनों कण आपस में चिपककर एक साथ गति करते हैं?",
+        "options": [
+          "प्रत्यास्थ टक्कर",
+          "तिर्यक गोल टक्कर",
+          "पूर्ण अप्रत्यास्थ टक्कर",
+          "प्रकीर्णन टक्कर"
+        ],
+        "solution_text": "जब टक्कर के बाद दोनों पिंड एक साथ जुड़कर समान अंतिम वेग से गति करते हैं, तो उसे पूर्णतः अप्रत्यास्थ टक्कर (Completely Inelastic Collision) कहते हैं।"
+      },
+      "english": {
+        "question_text": "What is a collision in which the two colliding bodies stick and move together after impact called?",
+        "options": [
+          "Elastic collision",
+          "Glancing collision",
+          "Completely inelastic",
+          "Scattering event"
+        ],
+        "solution_text": "A collision in which the two particles move together as one body after colliding is called a completely inelastic collision."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि समान द्रव्यमान के दो पिंडों के बीच एक-विमीय सीधी प्रत्यास्थ (head-on elastic) टक्कर हो और दूसरा पिंड प्रारंभ में विराम में हो, तो टक्कर के बाद क्या होगा?",
+        "options": [
+          "दोनों पिंड एक साथ चिपककर रुक जाएँगे",
+          "पहला रुक जाएगा और दूसरा पहले के वेग से चलेगा",
+          "पहला दोगुने वेग से वापस लौट आएगा",
+          "दूसरा पिंड टक्कर के बाद भी स्थिर रहेगा"
+        ],
+        "solution_text": "समान द्रव्यमान (m₁ = m₂) की एक-विमीय प्रत्यास्थ टक्कर में वेगों का विनिमय हो जाता है: v₁f = 0 और v₂f = v₁i।"
+      },
+      "english": {
+        "question_text": "In a one-dimensional head-on elastic collision between two equal masses where the second mass is initially at rest, what happens afterward?",
+        "options": [
+          "Both stick and stop together",
+          "First stops; second takes its speed",
+          "First rebounds at double speed",
+          "Second mass remains at rest"
+        ],
+        "solution_text": "When m₁ = m₂ in a 1D elastic collision, the first mass comes to rest (v₁f = 0) and the second moves off with v₂f = v₁i."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "नाभिकीय रिएक्टर में तीव्र गति के न्यूट्रॉनों को प्रत्यास्थ टक्कर द्वारा धीमा करने के लिए प्रयुक्त भारी जल (D₂O) या ग्रेफाइट को क्या कहा जाता है?",
+        "options": [
+          "उत्प्रेरक",
+          "शीतलक",
+          "अवशोषक",
+          "मंदक"
+        ],
+        "solution_text": "नाभिकीय रिएक्टर में न्यूट्रॉनों की गति 10⁷ m s⁻¹ से 10³ m s⁻¹ तक कम करने वाले हल्के नाभिक पदार्थ (जैसे भारी जल D₂O या ग्रेफाइट) मंदक (Moderator) कहलाते हैं।"
+      },
+      "english": {
+        "question_text": "In a nuclear reactor, what is the material such as heavy water (D₂O) or graphite used to slow down fast neutrons via elastic collisions called?",
+        "options": [
+          "Catalyst",
+          "Insulator",
+          "Absorber",
+          "Moderator"
+        ],
+        "solution_text": "A moderator (typically heavy water D₂O or graphite) slows fast neutrons down through elastic collisions with light nuclei."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि समान द्रव्यमान की दो बिलियर्ड गेंदें (जिनमें एक विराम में है) द्वि-विमीय तिर्यक प्रत्यास्थ टक्कर करती हैं, तो टक्कर के बाद उनके वेगों के बीच का कोण कितना होगा?",
+        "options": [
+          "90°",
+          "45°",
+          "60°",
+          "180°"
+        ],
+        "solution_text": "समान द्रव्यमान के दो पिंडों की द्वि-विमीय तिर्यक प्रत्यास्थ टक्कर (एक विराम में) के बाद दोनों पिंड सदैव एक-दूसरे के लंबवत (θ₁ + θ₂ = 90°) गति करते हैं।"
+      },
+      "english": {
+        "question_text": "When two equal-mass billiard balls undergo a 2D glancing elastic collision with one initially at rest, what is the angle between their paths afterward?",
+        "options": [
+          "90°",
+          "45°",
+          "60°",
+          "180°"
+        ],
+        "solution_text": "After a glancing elastic collision between equal masses (one at rest), they always move at right angles to each other (θ₁ + θ₂ = 90°)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "2 kg का एक गुटका 6 m s⁻¹ की चाल से चलकर 1 kg के स्थिर गुटके से पूर्णतः अप्रत्यास्थ रूप से टकराकर चिपक जाता है। संयुक्त गुटके का अंतिम वेग कितना होगा?",
+        "options": [
+          "2 m s⁻¹",
+          "3 m s⁻¹",
+          "4 m s⁻¹",
+          "6 m s⁻¹"
+        ],
+        "solution_text": "संवेग संरक्षण से vf = (m₁ v₁i) / (m₁ + m₂) = (2 × 6) / (2 + 1) = 12 / 3 = 4 m s⁻¹।"
+      },
+      "english": {
+        "question_text": "A 2 kg block moving at 6 m s⁻¹ collides completely inelastically with a stationary 1 kg block and sticks to it. What is their combined speed?",
+        "options": [
+          "2 m s⁻¹",
+          "3 m s⁻¹",
+          "4 m s⁻¹",
+          "6 m s⁻¹"
+        ],
+        "solution_text": "By momentum conservation, vf = m₁v₁i / (m₁ + m₂) = (2 × 6) / (2 + 1) = 4 m s⁻¹."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक विराम में स्थित पिंड नियत त्वरण से एक-विमीय गति करता है। समय t पर पिंड को दी जा रही शक्ति (Power) किसके समानुपाती होगी?",
+        "options": [
+          "t¹/² के",
+          "t के",
+          "t³/² के",
+          "t² के"
+        ],
+        "solution_text": "नियत त्वरण a के लिए बल F = ma नियत है और वेग v = at ∝ t; अतः शक्ति P = Fv = ma²t ∝ t।"
+      },
+      "english": {
+        "question_text": "A body starts from rest and moves in one dimension with constant acceleration. The power delivered to it at time t is proportional to ______.",
+        "options": [
+          "t¹/²",
+          "t",
+          "t³/²",
+          "t²"
+        ],
+        "solution_text": "With constant acceleration a, F = ma is constant and v = at, so power P = Fv = ma²t ∝ t."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "2 hp की एक विद्युत मोटर 3 सेकंड में लगभग कितना कार्य करेगी? (1 hp = 746 W)",
+        "options": [
+          "1492 J",
+          "2238 J",
+          "3730 J",
+          "4476 J"
+        ],
+        "solution_text": "शक्ति P = 2 × 746 = 1492 W; कार्य W = P × t = 1492 × 3 = 4476 J (लगभग 4.48 kJ)।"
+      },
+      "english": {
+        "question_text": "How much work does a 2 hp electric motor perform in 3 seconds? (Take 1 hp = 746 W)",
+        "options": [
+          "1492 J",
+          "2238 J",
+          "3730 J",
+          "4476 J"
+        ],
+        "solution_text": "Power P = 2 × 746 = 1492 W; Work W = P × t = 1492 × 3 = 4476 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी निकाय की कुल यांत्रिक ऊर्जा (K + V) कब संरक्षित (नियत) रहती है?",
+        "options": [
+          "जब कार्य करने वाले बल संरक्षी हों",
+          "जब घर्षण बल अत्यधिक प्रभावी हो",
+          "जब वस्तु का द्रव्यमान शून्य हो",
+          "जब वस्तु पर कोई बल न लग रहा हो"
+        ],
+        "solution_text": "यांत्रिक ऊर्जा संरक्षण के सिद्धांत के अनुसार किसी निकाय की कुल यांत्रिक ऊर्जा तभी संरक्षित रहती है जब उस पर कार्य करने वाले बल संरक्षी (conservative) हों।"
+      },
+      "english": {
+        "question_text": "Under what condition is the total mechanical energy (K + V) of a system conserved?",
+        "options": [
+          "When forces doing work are conservative",
+          "When frictional forces are very strong",
+          "When the body has zero total mass",
+          "When time of motion equals zero"
+        ],
+        "solution_text": "Total mechanical energy of a system remains constant if the forces doing work on it are conservative."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "जब कोई संरक्षी बल किसी वस्तु पर धनात्मक कार्य करता है, तो उस वस्तु की स्थितिज ऊर्जा पर क्या प्रभाव पड़ता है?",
+        "options": [
+          "सदैव बढ़ जाती है",
+          "सदैव समान रहती है",
+          "सदैव घट जाती है",
+          "सदैव अनंत होती है"
+        ],
+        "solution_text": "संरक्षी बल के लिए ∆V = –W होता है; अतः जब संरक्षी बल धनात्मक कार्य (W > 0) करता है, तो स्थितिज ऊर्जा घटती है (∆V < 0)।"
+      },
+      "english": {
+        "question_text": "When a conservative force does positive work on a body, what happens to the potential energy of the body?",
+        "options": [
+          "It increases",
+          "It stays same",
+          "It decreases",
+          "It doubles"
+        ],
+        "solution_text": "For a conservative force, ∆V = –W; therefore positive work by the force causes potential energy to decrease."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक पंप 10 सेकंड में 500 kg पानी को 6 m ऊँचाई पर बनी टंकी में चढ़ाता है (g = 10 m s⁻²)। पंप की उपयोगी शक्ति कितनी होगी?",
+        "options": [
+          "300 W",
+          "3000 W",
+          "5000 W",
+          "1500 W"
+        ],
+        "solution_text": "कार्य W = mgh = 500 × 10 × 6 = 30000 J; शक्ति P = W / t = 30000 / 10 = 3000 W (3 kW)।"
+      },
+      "english": {
+        "question_text": "A water pump lifts 500 kg of water to a height of 6 m in 10 seconds (g = 10 m s⁻²). What is the useful power of the pump?",
+        "options": [
+          "300 W",
+          "3000 W",
+          "5000 W",
+          "1500 W"
+        ],
+        "solution_text": "Work W = mgh = 500 × 10 × 6 = 30000 J; Power P = 30000 / 10 = 3000 W."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "सरल मशीनों में 'यांत्रिक लाभ' (Mechanical Advantage) किस अनुपात के रूप में परिभाषित किया जाता है?",
+        "options": [
+          "प्रयास / भार",
+          "भार × प्रयास",
+          "कार्य / समय",
+          "भार / प्रयास"
+        ],
+        "solution_text": "किसी सरल मशीन का यांत्रिक लाभ (MA) उठाए जाने वाले भार (Load) और लगाए गए प्रयास (Effort) का अनुपात होता है: MA = Load / Effort।"
+      },
+      "english": {
+        "question_text": "In simple machines, how is 'Mechanical Advantage' (MA) defined?",
+        "options": [
+          "Effort / Load",
+          "Load × Effort",
+          "Work / Time",
+          "Load / Effort"
+        ],
+        "solution_text": "Mechanical advantage is defined as the ratio of the load overcome to the effort applied: MA = Load / Effort."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "एक सरल मशीन (जैसे उत्तोलक, घिरनी या आनत तल) के बारे में निम्नलिखित में से कौन-सा कथन सत्य है?",
+        "options": [
+          "यह बल की दिशा या परिमाण बदलती है, कुल कार्य नहीं घटाती",
+          "यह बिना ऊर्जा खर्च किए अतिरिक्त ऊर्जा उत्पन्न करती है",
+          "यह सदैव किए जाने वाले कुल कार्य को आधा कर देती है",
+          "यह केवल विद्युत धारा से ही संचालित हो सकती है"
+        ],
+        "solution_text": "सरल मशीनें ऊर्जा का निर्माण नहीं करतीं और न ही कुल कार्य घटाती हैं; वे केवल बल का परिमाण या दिशा बदलकर कार्य को सुगम बनाती हैं।"
+      },
+      "english": {
+        "question_text": "Which statement is TRUE about a simple machine such as a lever, pulley, or inclined plane?",
+        "options": [
+          "It alters force size or direction, not total work",
+          "It creates brand-new energy out of nothing",
+          "It always cuts total required work in half",
+          "It can operate strictly on electric power"
+        ],
+        "solution_text": "Simple machines do not reduce total work or create energy; they make work easier by changing the magnitude or direction of the applied force."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एकल स्थिर घिरनी (Single Fixed Pulley) का यांत्रिक लाभ कितना होता है और इसका मुख्य लाभ क्या है?",
+        "options": [
+          "2, यह बल को आधा कर देती है",
+          "0.5, यह दूरी को दोगुना करती है",
+          "1, यह प्रयास की दिशा बदलती है",
+          "4, यह कार्य को एक-चौथाई करती है"
+        ],
+        "solution_text": "एकल स्थिर घिरनी में भार और प्रयास बराबर होते हैं, इसलिए इसका यांत्रिक लाभ 1 होता है; यह नीचे की ओर खींचकर भार ऊपर उठाने की सुविधा देती है।"
+      },
+      "english": {
+        "question_text": "What is the mechanical advantage of a single fixed pulley, and what is its main advantage?",
+        "options": [
+          "2, it cuts effort in half",
+          "0.5, it doubles distance",
+          "1, it changes effort direction",
+          "4, it reduces total work"
+        ],
+        "solution_text": "A single fixed pulley has a mechanical advantage of 1 because effort equals load; its benefit is convenience by changing the direction of force."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "यदि किसी सरल मशीन से 600 N के भार को केवल 150 N के प्रयास से उठाया जाता है, तो मशीन का यांत्रिक लाभ कितना होगा?",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "0.25"
+        ],
+        "solution_text": "यांत्रिक लाभ MA = भार / प्रयास = 600 N / 150 N = 4।"
+      },
+      "english": {
+        "question_text": "If a simple machine lifts a load of 600 N using an effort of 150 N, what is its mechanical advantage?",
+        "options": [
+          "2",
+          "4",
+          "6",
+          "0.25"
+        ],
+        "solution_text": "Mechanical advantage MA = Load / Effort = 600 N / 150 N = 4."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक चल घिरनी (Movable Pulley) या घिरनी तंत्र का यांत्रिक लाभ कितना होता है?",
+        "options": [
+          "सदैव शून्य",
+          "सदैव 1 से कम",
+          "सदैव ठीक 1",
+          "1 से अधिक"
+        ],
+        "solution_text": "चल घिरनी या घिरनी तंत्र का यांत्रिक लाभ 1 से अधिक होता है, जिससे कम प्रयास लगाकर भारी वस्तुएँ उठाई जा सकती हैं (जैसे क्रेन और लिफ्ट में)।"
+      },
+      "english": {
+        "question_text": "What is the mechanical advantage of a movable pulley or a compound pulley system?",
+        "options": [
+          "Always zero",
+          "Always less than 1",
+          "Always exactly 1",
+          "Greater than 1"
+        ],
+        "solution_text": "Movable pulleys and pulley systems have a mechanical advantage greater than 1, allowing heavier loads to be lifted with smaller effort."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "घर्षण को नगण्य मानते हुए लंबाई L और ऊर्ध्वाधर ऊँचाई h वाले आनत तल (Inclined Plane) का यांत्रिक लाभ क्या होता है?",
+        "options": [
+          "L / h",
+          "h / L",
+          "L × h",
+          "L – h"
+        ],
+        "solution_text": "आनत तल पर कार्य संरक्षण से F' × L = mgh ⇒ यांत्रिक लाभ = mg / F' = L / h होता है, जो सदैव 1 से अधिक होता है क्योंकि L > h।"
+      },
+      "english": {
+        "question_text": "Neglecting friction, what is the mechanical advantage of an inclined plane of length L and vertical height h?",
+        "options": [
+          "L / h",
+          "h / L",
+          "L × h",
+          "L – h"
+        ],
+        "solution_text": "Since F' × L = mgh, mechanical advantage = Load / Effort = mg / F' = L / h, which is always greater than 1."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक व्यक्ति 30 cm ऊँची सीढ़ी पर सामान चढ़ाने के लिए 40 cm क्षैतिज आधार वाला आनत रैंप बनाता है (रैंप की लंबाई 50 cm)। इस रैंप का यांत्रिक लाभ कितना होगा?",
+        "options": [
+          "0.75",
+          "1.25",
+          "1.67",
+          "2.50"
+        ],
+        "solution_text": "आनत रैंप का यांत्रिक लाभ MA = L / h = 50 cm / 30 cm = 5/3 ≈ 1.67।"
+      },
+      "english": {
+        "question_text": "A person uses a 50 cm long ramp to raise a box over a 30 cm high step (horizontal base 40 cm). What is the ramp's mechanical advantage?",
+        "options": [
+          "0.75",
+          "1.25",
+          "1.67",
+          "2.50"
+        ],
+        "solution_text": "Mechanical advantage of the inclined ramp is MA = L / h = 50 cm / 30 cm = 1.67."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "पहाड़ी क्षेत्रों में सड़कें सीधे ऊपर जाने के बजाय धीमी ढलान के साथ घुमावदार क्यों बनाई जाती हैं?",
+        "options": [
+          "कुल ऊँचाई बढ़ाने के लिए",
+          "लंबाई L बढ़ाकर आवश्यक बल घटाने हेतु",
+          "गुरुत्वाकर्षण बल शून्य करने हेतु",
+          "वाहन का द्रव्यमान आधा करने हेतु"
+        ],
+        "solution_text": "घुमावदार सड़क एक लंबे आनत तल की तरह कार्य करती है; लंबाई L बढ़ने से यांत्रिक लाभ L/h बढ़ता है और वाहन को चढ़ने हेतु कम बल लगाना पड़ता है।"
+      },
+      "english": {
+        "question_text": "Why are hill roads built winding around in gentle slopes rather than going straight up vertically?",
+        "options": [
+          "To increase vertical height",
+          "To increase L and reduce force",
+          "To make gravity equal zero",
+          "To halve vehicle mass"
+        ],
+        "solution_text": "A gentler, longer slope increases length L, raising mechanical advantage (L/h) and reducing the effort force needed to climb."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "उत्तोलक (Lever) एक दृढ़ छड़ है जो जिस स्थिर बिंदु के परितः घूमती है, उसे क्या कहा जाता है?",
+        "options": [
+          "भार (Load)",
+          "प्रयास (Effort)",
+          "भार भुजा (Load arm)",
+          "आलंब (Fulcrum)"
+        ],
+        "solution_text": "उत्तोलक के तीन मुख्य भाग होते हैं—आलंब (Fulcrum: स्थिर घूर्णन बिंदु), भार (Load) और प्रयास (Effort)।"
+      },
+      "english": {
+        "question_text": "What is the fixed pivot point about which the rigid bar of a lever rotates called?",
+        "options": [
+          "Load",
+          "Effort",
+          "Load arm",
+          "Fulcrum"
+        ],
+        "solution_text": "A lever has three main parts: the Fulcrum (fixed pivot point), the Load, and the Effort."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "उत्तोलक के संतुलन सिद्धांत के अनुसार निम्नलिखित में से कौन-सा समीकरण सही है?",
+        "options": [
+          "प्रयास × प्रयास भुजा = भार × भार भुजा",
+          "प्रयास × भार भुजा = भार × प्रयास भुजा",
+          "प्रयास + प्रयास भुजा = भार + भार भुजा",
+          "प्रयास / प्रयास भुजा = भार / भार भुजा"
+        ],
+        "solution_text": "उत्तोलक तभी संतुलित होता है जब प्रयास × प्रयास भुजा = भार × भार भुजा (F₁ × d₁ = F₂ × d₂) हो।"
+      },
+      "english": {
+        "question_text": "According to the principle of a balanced lever, which equation holds true?",
+        "options": [
+          "Effort × effort arm = Load × load arm",
+          "Effort × load arm = Load × effort arm",
+          "Effort + effort arm = Load + load arm",
+          "Effort / effort arm = Load / load arm"
+        ],
+        "solution_text": "A lever balances when Effort × effort arm = Load × load arm, giving MA = Load/Effort = effort arm / load arm."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक सी-सॉ (seesaw) पर आलंब से 2 m की दूरी पर 15 kg का बच्चा बैठा है। दूसरी ओर 30 kg के बच्चे को आलंब से कितनी दूरी पर बैठना चाहिए ताकि सी-सॉ संतुलित रहे?",
+        "options": [
+          "2.0 m",
+          "1.5 m",
+          "1.0 m",
+          "0.5 m"
+        ],
+        "solution_text": "संतुलन के लिए 15 kg × 2 m = 30 kg × L ⇒ L = 30 / 30 = 1.0 m।"
+      },
+      "english": {
+        "question_text": "On a seesaw, a 15 kg child sits 2 m from the fulcrum. At what distance from the fulcrum must a 30 kg child sit on the opposite side to balance it?",
+        "options": [
+          "2.0 m",
+          "1.5 m",
+          "1.0 m",
+          "0.5 m"
+        ],
+        "solution_text": "Using Effort × effort arm = Load × load arm: 15 × 2 = 30 × L ⇒ L = 1.0 m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "प्रथम श्रेणी (Class I) के उत्तोलक में भार, आलंब और प्रयास में से कौन-सा बीच में स्थित होता है?",
+        "options": [
+          "भार बीच में",
+          "आलंब बीच में",
+          "प्रयास बीच में",
+          "तीनों एक ही सिरे पर"
+        ],
+        "solution_text": "प्रथम श्रेणी (Class I) के उत्तोलक में आलंब (Fulcrum) भार और प्रयास के बीच में स्थित होता है, जैसे कैंची, प्लास, सी-सॉ और तराजू।"
+      },
+      "english": {
+        "question_text": "In a Class I (first-class) lever, which part lies between the other two?",
+        "options": [
+          "Load in between",
+          "Fulcrum in between",
+          "Effort in between",
+          "All at one end"
+        ],
+        "solution_text": "In a Class I lever, the Fulcrum lies between the Load and the Effort (e.g., scissors, seesaw, crowbar, pliers, balance scale)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "द्वितीय श्रेणी (Class II) के उत्तोलक में आलंब और प्रयास के बीच क्या स्थित होता है?",
+        "options": [
+          "आलंब",
+          "प्रयास",
+          "घिरनी",
+          "भार"
+        ],
+        "solution_text": "द्वितीय श्रेणी (Class II) के उत्तोलक में भार (Load) आलंब और प्रयास के बीच होता है, जैसे नींबू निचोड़ने की मशीन, पहिएदार ठेला और बोतल ओपनर।"
+      },
+      "english": {
+        "question_text": "Which component sits in the middle of a second-class (Class II) lever?",
+        "options": [
+          "Fulcrum",
+          "Effort",
+          "Pulley",
+          "Load"
+        ],
+        "solution_text": "In a Class II lever, the Load lies between the Fulcrum and the Effort (e.g., lemon squeezer, wheelbarrow, bottle opener)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "तृतीय श्रेणी (Class III) के उत्तोलक में आलंब और भार के बीच क्या स्थित होता है?",
+        "options": [
+          "प्रयास",
+          "भार",
+          "आलंब",
+          "रस्सी"
+        ],
+        "solution_text": "तृतीय श्रेणी (Class III) के उत्तोलक में प्रयास (Effort) आलंब और भार के बीच स्थित होता है, जैसे चिमटी, झाड़ू, हथौड़ा और चप्पू।"
+      },
+      "english": {
+        "question_text": "For a third-class (Class III) lever, identify the element positioned between the fulcrum and load.",
+        "options": [
+          "Effort",
+          "Load",
+          "Fulcrum",
+          "Rope"
+        ],
+        "solution_text": "In a Class III lever, the Effort lies between the Fulcrum and the Load (e.g., tweezers, broom, hammer, oar)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा उपकरण 'द्वितीय श्रेणी (Class II) के उत्तोलक' का सही समूह है?",
+        "options": [
+          "कैंची, प्लास और सी-सॉ",
+          "झाड़ू, चिमटी और चप्पू",
+          "नींबू निचोड़क, ठेला और बोतल ओपनर",
+          "तराजू, क्रोबार और कैंची"
+        ],
+        "solution_text": "नींबू निचोड़ने की मशीन (lemon squeezer), पहिएदार ठेला (wheelbarrow) और बोतल ओपनर द्वितीय श्रेणी (Class II) के उत्तोलक हैं जिनमें भार बीच में होता है।"
+      },
+      "english": {
+        "question_text": "Which group consists entirely of Class II (second-class) levers?",
+        "options": [
+          "Scissors, pliers, and seesaw",
+          "Broom, tweezers, and oar",
+          "Lemon squeezer, wheelbarrow, bottle opener",
+          "Balance scale, crowbar, scissors"
+        ],
+        "solution_text": "Lemon squeezer, wheelbarrow, and bottle opener all have the Load between the Fulcrum and Effort, making them Class II levers."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा उदाहरण 'प्रथम श्रेणी (Class I) के उत्तोलक' को दर्शाता है?",
+        "options": [
+          "पहिएदार ठेला",
+          "कैंची और क्रोबार",
+          "नींबू निचोड़क",
+          "बोतल ओपनर"
+        ],
+        "solution_text": "कैंची, क्रोबार, प्लास, तराजू और सी-सॉ प्रथम श्रेणी (Class I) के उत्तोलक हैं जिनमें आलंब (Fulcrum) बीच में होता है।"
+      },
+      "english": {
+        "question_text": "Which of the following is an example of a Class I (first-class) lever?",
+        "options": [
+          "Wheelbarrow",
+          "Scissors and crowbar",
+          "Lemon squeezer",
+          "Bottle opener"
+        ],
+        "solution_text": "Scissors and crowbar have the fulcrum between the load and effort, making them Class I levers."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा उपकरण 'तृतीय श्रेणी (Class III) के उत्तोलक' का उदाहरण है?",
+        "options": [
+          "सी-सॉ और प्लास",
+          "बोतल ओपनर",
+          "पहिएदार ठेला",
+          "चिमटी और झाड़ू"
+        ],
+        "solution_text": "चिमटी (tweezers), झाड़ू (broom), हथौड़ा और चप्पू (oar) तृतीय श्रेणी के उत्तोलक हैं जिनमें प्रयास (Effort) बीच में होता है।"
+      },
+      "english": {
+        "question_text": "Identify the everyday tools below that operate as third-class (Class III) levers.",
+        "options": [
+          "Seesaw and pliers",
+          "Bottle opener",
+          "Wheelbarrow",
+          "Tweezers and broom"
+        ],
+        "solution_text": "Tweezers and broom have the effort positioned between the fulcrum and the load, making them Class III levers."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि किसी उत्तोलक की प्रयास भुजा (effort arm) 1.2 m और भार भुजा (load arm) 0.3 m हो, तो उस उत्तोलक का यांत्रिक लाभ कितना होगा?",
+        "options": [
+          "4",
+          "3",
+          "0.25",
+          "1.5"
+        ],
+        "solution_text": "उत्तोलक का यांत्रिक लाभ MA = प्रयास भुजा / भार भुजा = 1.2 m / 0.3 m = 4।"
+      },
+      "english": {
+        "question_text": "A lever has an effort arm of 1.2 m and a load arm of 0.3 m. What is its mechanical advantage?",
+        "options": [
+          "4",
+          "3",
+          "0.25",
+          "1.5"
+        ],
+        "solution_text": "For a lever, MA = effort arm / load arm = 1.2 m / 0.3 m = 4."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "कैंची से किसी कठोर वस्तु को काटते समय हम उसे कैंची के आलंब (पेंच) के अधिक निकट क्यों रखते हैं?",
+        "options": [
+          "प्रयास भुजा को छोटा करने हेतु",
+          "कुल कार्य को शून्य करने हेतु",
+          "भार भुजा घटाकर यांत्रिक लाभ बढ़ाने हेतु",
+          "कैंची का द्रव्यमान बढ़ाने हेतु"
+        ],
+        "solution_text": "वस्तु को आलंब के पास रखने से भार भुजा (load arm) छोटी हो जाती है, जिससे यांत्रिक लाभ (प्रयास भुजा / भार भुजा) बढ़ता है और कम प्रयास में अधिक बल लगता है।"
+      },
+      "english": {
+        "question_text": "Why do we place a hard object closer to the pivot (fulcrum) of scissors when cutting it?",
+        "options": [
+          "To shorten the effort arm",
+          "To make total work zero",
+          "To shrink load arm and boost MA",
+          "To increase scissor weight"
+        ],
+        "solution_text": "Moving the object closer to the fulcrum shortens the load arm, increasing mechanical advantage (effort arm / load arm) so greater cutting force is applied."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक उत्तोलक में 80 cm की प्रयास भुजा पर 50 N का प्रयास लगाकर 20 cm की भार भुजा पर रखा कितना अधिकतम भार उठाया जा सकता है?",
+        "options": [
+          "100 N",
+          "200 N",
+          "400 N",
+          "150 N"
+        ],
+        "solution_text": "भार × भार भुजा = प्रयास × प्रयास भुजा ⇒ भार × 20 = 50 × 80 ⇒ भार = 4000 / 20 = 200 N।"
+      },
+      "english": {
+        "question_text": "In a lever with an effort arm of 80 cm and a load arm of 20 cm, what maximum load can be lifted by an effort of 50 N?",
+        "options": [
+          "100 N",
+          "200 N",
+          "400 N",
+          "150 N"
+        ],
+        "solution_text": "Load × 20 = 50 × 80 ⇒ Load = 4000 / 20 = 200 N."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक 4 m लंबे चिकने आनत तल का उपयोग करके 200 N के बक्से को 1 m ऊँचे प्लेटफॉर्म पर चढ़ाने के लिए कितना न्यूनतम प्रयास बल चाहिए?",
+        "options": [
+          "200 N",
+          "100 N",
+          "25 N",
+          "50 N"
+        ],
+        "solution_text": "आनत तल का यांत्रिक लाभ MA = L / h = 4 / 1 = 4; अतः प्रयास = भार / MA = 200 / 4 = 50 N।"
+      },
+      "english": {
+        "question_text": "What minimum effort force is required to push a 200 N box up a smooth 4 m long inclined plane onto a 1 m high platform?",
+        "options": [
+          "200 N",
+          "100 N",
+          "25 N",
+          "50 N"
+        ],
+        "solution_text": "MA = L / h = 4 / 1 = 4, so Effort = Load / MA = 200 / 4 = 50 N."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी भी वास्तविक मशीन या पेंडुलम की गति अंततः धीमी पड़कर रुक क्यों जाती है, जिससे सतत गति मशीन (perpetual motion machine) असंभव है?",
+        "options": [
+          "घर्षण और वायु प्रतिरोध से ऊर्जा क्षय के कारण",
+          "क्योंकि सरल मशीनें ऊर्जा को नष्ट कर देती हैं",
+          "क्योंकि गुरुत्वाकर्षण बल समय के साथ समाप्त होता है",
+          "क्योंकि द्रव्यमान लगातार शून्य की ओर घटता है"
+        ],
+        "solution_text": "वास्तविक मशीनों में घर्षण और वायु प्रतिरोध के विरुद्ध कार्य करने से यांत्रिक ऊर्जा ऊष्मा आदि के रूप में क्षय होती रहती है, इसलिए वे बिना बाहरी ऊर्जा के सदा नहीं चल सकतीं।"
+      },
+      "english": {
+        "question_text": "Why do all real machines and pendulums eventually slow down and stop, making perpetual motion machines impossible?",
+        "options": [
+          "Energy loss via friction and air drag",
+          "Simple machines destroy total energy",
+          "Gravity fades away over time",
+          "Object mass gradually becomes zero"
+        ],
+        "solution_text": "Friction and air resistance continuously dissipate mechanical energy as heat, so no real machine can run forever without energy input."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक क्रेन किसी द्रव्यमान m को पहले 10वीं मंजिल तक t समय में उठाती है और फिर उसी द्रव्यमान को 20वीं मंजिल तक 2t समय में उठाती है। दूसरी स्थिति में आवश्यक ऊर्जा और शक्ति पहली स्थिति की तुलना में क्या होगी?",
+        "options": [
+          "ऊर्जा समान, शक्ति दोगुनी",
+          "ऊर्जा दोगुनी, शक्ति दोगुनी",
+          "ऊर्जा दोगुनी, शक्ति समान",
+          "ऊर्जा आधी, शक्ति समान"
+        ],
+        "solution_text": "ऊँचाई दोगुनी होने से ऊर्जा (mgh) दोगुनी (2W) होगी, पर समय भी दोगुना (2t) होने से शक्ति P' = 2W / 2t = W / t समान रहेगी।"
+      },
+      "english": {
+        "question_text": "A crane lifts mass m to the 10th floor in time t, and later lifts the same mass to the 20th floor in time 2t. Compared to the first lift, the required energy and power are ______.",
+        "options": [
+          "Same energy, double power",
+          "Double energy, double power",
+          "Double energy, same power",
+          "Half energy, same power"
+        ],
+        "solution_text": "Doubling height doubles work/energy (2W), while doubling time keeps power P' = (2W)/(2t) = W/t unchanged."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "द्वितीय श्रेणी (Class II) के उत्तोलक का यांत्रिक लाभ सदैव कितना होता है?",
+        "options": [
+          "सदैव 1 से कम",
+          "सदैव 1 से अधिक",
+          "सदैव शून्य के बराबर",
+          "सदैव ठीक 1 के बराबर"
+        ],
+        "solution_text": "द्वितीय श्रेणी के उत्तोलक में भार बीच में होने के कारण प्रयास भुजा सदैव भार भुजा से बड़ी होती है, अतः यांत्रिक लाभ (प्रयास भुजा / भार भुजा) सदैव 1 से अधिक होता है।"
+      },
+      "english": {
+        "question_text": "What is always true about the mechanical advantage of a Class II (second-class) lever?",
+        "options": [
+          "Always less than 1",
+          "Always greater than 1",
+          "Always equal to zero",
+          "Always equal to 1"
+        ],
+        "solution_text": "Because the load lies between the fulcrum and effort, the effort arm is always longer than the load arm, so MA > 1 always."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "तृतीय श्रेणी (Class III) के उत्तोलक में प्रयास भुजा और भार भुजा की लंबाई की तुलना में क्या संबंध सदैव सत्य होता है?",
+        "options": [
+          "प्रयास भुजा > भार भुजा",
+          "प्रयास भुजा = भार भुजा",
+          "भार भुजा = शून्य",
+          "प्रयास भुजा < भार भुजा"
+        ],
+        "solution_text": "तृतीय श्रेणी के उत्तोलक में प्रयास आलंब और भार के बीच होता है, इसलिए प्रयास भुजा सदैव भार भुजा से छोटी होती है और इसका यांत्रिक लाभ 1 से कम होता है।"
+      },
+      "english": {
+        "question_text": "In a Class III (third-class) lever, which comparison between effort arm and load arm is always true?",
+        "options": [
+          "Effort arm > Load arm",
+          "Effort arm = Load arm",
+          "Load arm = Zero",
+          "Effort arm < Load arm"
+        ],
+        "solution_text": "Because the effort sits between the fulcrum and load in a Class III lever, the effort arm is always shorter than the load arm (MA < 1)."
+      },
+      "option_images": null
+    }
+  ]
+}
