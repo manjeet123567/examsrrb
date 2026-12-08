@@ -1,0 +1,2815 @@
+{
+  "exam_info": {
+    "exam_name": "RRB Upcoming Exams — Basic Electricity Easy-to-Moderate MCQs (Set 5 of 5 — Including 30 Numericals)",
+    "date": "2026-12-08",
+    "shift": "Easy-to-Moderate Series — Set 5 (70 Theory + 30 Numericals)",
+    "time": "120 Minutes",
+    "subject": "Basic Electricity (RRB ALP / Technician / JE)",
+    "total_questions": 100,
+    "total_time_minutes": 120,
+    "marks_per_correct": 1.0,
+    "negative_marking": 0.33
+  },
+  "questions": [
+    {
+      "q_no": 1,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत आवेश के योज्यता गुण (additive property) के अनुसार +3 C, −5 C और +4 C आवेश वाले निकाय का कुल आवेश कैसे ज्ञात किया जाता है?",
+        "options": [
+          "सदिश त्रिभुज नियम से",
+          "साधारण बीजगणितीय योग से (+3 − 5 + 4 = +2 C)",
+          "सभी आवेशों का गुणा करके",
+          "उनके योग का वर्गमूल लेकर"
+        ],
+        "solution_text": "विद्युत आवेश एक अदिश राशि है और इसका कुल मान साधारण बीजगणितीय योग से निकाला जाता है: +3 − 5 + 4 = +2 C।"
+      },
+      "english": {
+        "question_text": "According to the additive property of electric charge, how is the total charge of a system containing charges +3 C, −5 C, and +4 C calculated?",
+        "options": [
+          "By vector triangle law",
+          "By simple algebraic addition (+3 − 5 + 4 = +2 C)",
+          "By multiplying all charges",
+          "By taking the square root of their sum"
+        ],
+        "solution_text": "Electric charge is a scalar additive quantity; total charge is found by simple algebraic addition: +3 − 5 + 4 = +2 C."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 2,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "जब उच्च-ऊर्जा गामा किरणें प्लैटिनम जैसे भारी धातु नाभिक से टकराकर इलेक्ट्रॉन–पॉज़िट्रॉन युग्म (e⁻ + e⁺) बनाती हैं, तो इस प्रक्रिया को क्या कहते हैं?",
+        "options": [
+          "युग्म उत्पादन (Pair production)",
+          "युग्म विनाश (Pair annihilation)",
+          "विद्युत अपघटन",
+          "तापीय उत्सर्जन"
+        ],
+        "solution_text": "युग्म उत्पादन (Pair production) में गामा विकिरण से इलेक्ट्रॉन (e⁻) और पॉज़िट्रॉन (e⁺) का निर्माण होता है तथा कुल आवेश संरक्षित रहता है।"
+      },
+      "english": {
+        "question_text": "Which physical process creates an electron–positron pair (e⁻ + e⁺) when high-energy gamma rays interact with a heavy metal nucleus like Platinum?",
+        "options": [
+          "Pair production",
+          "Pair annihilation",
+          "Electrolysis",
+          "Thermal emission"
+        ],
+        "solution_text": "In Pair Production (Pt + 2γ → e⁻ + e⁺), high-energy gamma rays convert into an electron and a positron, conserving total electric charge (0 → −e + e = 0)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 3,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "स्थिरवैद्युतिकी में अध्यारोपण के सिद्धांत (Superposition principle) के अनुसार अनेक आवेशों के कारण किसी एक आवेश पर कुल बल कैसे प्राप्त होता है?",
+        "options": [
+          "केवल सबसे नजदीकी आवेश का बल लेकर",
+          "सभी बलों के परिमाण का औसत लेकर",
+          "प्रत्येक आवेश द्वारा स्वतंत्र रूप से लगाए गए बलों का सदिश योग लेकर",
+          "सभी बलों का गुणनफल लेकर"
+        ],
+        "solution_text": "अध्यारोपण के सिद्धांत के अनुसार किसी आवेश पर कुल बल अन्य सभी आवेशों द्वारा लगाए गए व्यक्तिगत बलों के सदिश योग के बराबर होता है।"
+      },
+      "english": {
+        "question_text": "According to the Superposition Principle in electrostatics, how is the net electrostatic force on a charge due to multiple other charges obtained?",
+        "options": [
+          "By taking only the force of the nearest charge",
+          "By averaging the magnitudes of all forces",
+          "By taking the vector sum of individual forces exerted by each charge independently",
+          "By multiplying all individual forces"
+        ],
+        "solution_text": "The principle of superposition states that the total force on a given charge is the vector sum of the individual forces exerted on it by all other charges."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 4,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "विद्युत क्षेत्र रेखाएँ पार्श्व दिशा में (sideways) एक-दूसरे को प्रतिकर्षित करती हुई क्यों प्रतीत होती हैं?",
+        "options": [
+          "क्योंकि गुरुत्वाकर्षण उन्हें दूर धकेलता है",
+          "चुंबकीय क्षेत्र के कारण",
+          "क्योंकि वे समान आवेशों को आकर्षित करती हैं",
+          "यह पार्श्व प्रतिकर्षण समान आवेशों के बीच प्रतिकर्षण बल को स्पष्ट करता है"
+        ],
+        "solution_text": "विद्युत क्षेत्र रेखाओं का लंबाई में सिकुड़ना विपरीत आवेशों के आकर्षण को और पार्श्व में प्रतिकर्षण समान आवेशों के प्रतिकर्षण को दर्शाता है।"
+      },
+      "english": {
+        "question_text": "Why do electric field lines behave as if they repel each other laterally (sideways)?",
+        "options": [
+          "Because gravity pushes them apart",
+          "Because of magnetic fields",
+          "Because they attract like charges",
+          "This lateral repulsion explains the electrostatic force of repulsion between like charges"
+        ],
+        "solution_text": "Electric field lines tend to contract lengthwise (explaining attraction between unlike charges) and repel each other laterally (explaining repulsion between like charges)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 5,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "क्या किसी बंद पृष्ठ से गुजरने वाला कुल विद्युत फ्लक्स उस बंद पृष्ठ के आकार और आकृति पर निर्भर करता है?",
+        "options": [
+          "हाँ, बड़े पृष्ठ से हमेशा अधिक फ्लक्स गुजरता है",
+          "नहीं, गॉस के नियम के अनुसार यह केवल पृष्ठ के भीतर परिबद्ध कुल आवेश पर निर्भर करता है",
+          "हाँ, केवल गोलाकार पृष्ठ में फ्लक्स होता है",
+          "हाँ, फ्लक्स पृष्ठ की मोटाई के समानुपाती होता है"
+        ],
+        "solution_text": "गॉस के नियम (φ = q/ε₀) के अनुसार बंद पृष्ठ से गुजरने वाला कुल फ्लक्स उसके आकार व आकृति से स्वतंत्र होता है और केवल भीतर बंद आवेश पर निर्भर करता है।"
+      },
+      "english": {
+        "question_text": "Does the net electric flux through a closed surface depend on the shape and size of the closed surface?",
+        "options": [
+          "Yes, larger surfaces always have larger flux",
+          "No, by Gauss's law it depends only on the net charge enclosed inside the surface",
+          "Yes, only spherical surfaces have non-zero flux",
+          "Yes, flux is proportional to surface thickness"
+        ],
+        "solution_text": "By Gauss's law (φ = q_enclosed / ε₀), the total electric flux through a closed surface is independent of its shape, size, and any charges located outside it."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 6,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "खोखले आवेशित चालक गोले के भीतर विद्युत विभव उसकी बाहरी सतह के विभव की तुलना में कैसा होता है?",
+        "options": [
+          "अंदर सर्वत्र नियत और सतह के विभव के बराबर होता है",
+          "अंदर सर्वत्र शून्य होता है",
+          "सतह के विभव का आधा होता है",
+          "केंद्र पर अनंत होता है"
+        ],
+        "solution_text": "आवेशित चालक गोले के भीतर E = 0 होने के कारण विभव सर्वत्र नियत तथा सतह के विभव के बराबर रहता है।"
+      },
+      "english": {
+        "question_text": "What is the electric potential inside a hollow charged conducting sphere compared to the potential on its outer surface?",
+        "options": [
+          "Constant everywhere inside and equal to the potential on its surface",
+          "Zero everywhere inside",
+          "Half of the surface potential",
+          "Infinite at the centre"
+        ],
+        "solution_text": "Inside a charged conducting sphere/shell, E = 0, which means dV/dr = 0—so the electrostatic potential is constant throughout its volume and equal to its surface potential."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 7,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "जब कोई विद्युत आवेश पूर्णतः स्थिर (विरामावस्था में) होता है, तो वह अपने चारों ओर किस प्रकार का क्षेत्र उत्पन्न करता है?",
+        "options": [
+          "केवल चुंबकीय क्षेत्र",
+          "विद्युत और चुंबकीय दोनों क्षेत्र",
+          "केवल विद्युत क्षेत्र (Electric field only)",
+          "केवल गुरुत्वाकर्षण क्षेत्र"
+        ],
+        "solution_text": "स्थिर विद्युत आवेश केवल विद्युत क्षेत्र उत्पन्न करता है; चुंबकीय क्षेत्र केवल गतिमान आवेश द्वारा उत्पन्न होता है।"
+      },
+      "english": {
+        "question_text": "When an electric charge is completely stationary (at rest), what type of field does it produce around itself?",
+        "options": [
+          "Magnetic field only",
+          "Both electric and magnetic fields",
+          "Electric field only",
+          "Gravitational field only"
+        ],
+        "solution_text": "A stationary electric charge produces only an electric field; a magnetic field is produced only when the electric charge is in motion."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 8,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत रूप से आवेशित परमाणु, अणु या अणुओं के समूह को क्या कहा जाता है?",
+        "options": [
+          "न्यूट्रॉन",
+          "आयन (Ion)",
+          "फोटॉन",
+          "समस्थानिक"
+        ],
+        "solution_text": "जब कोई उदासीन परमाणु या अणु इलेक्ट्रॉन ग्रहण करता या त्यागता है, तो वह आवेशित होकर आयन (Ion) कहलाता है।"
+      },
+      "english": {
+        "question_text": "What is an electrically charged atom, molecule, or group of molecules called?",
+        "options": [
+          "Neutron",
+          "Ion",
+          "Photon",
+          "Isotope"
+        ],
+        "solution_text": "When a neutral atom or molecule gains or loses electrons, it acquires a net electrical charge and is called an Ion (cation if positive, anion if negative)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 9,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि किसी वस्तु को पृथ्वी से जोड़ने पर पारंपरिक विद्युत धारा वस्तु से पृथ्वी की ओर प्रवाहित होती है, तो उस वस्तु का विभव कैसा है?",
+        "options": [
+          "शून्य",
+          "ऋणात्मक",
+          "उदासीन",
+          "धनात्मक (Positive)"
+        ],
+        "solution_text": "विद्युत धारा उच्च विभव से निम्न विभव (पृथ्वी = शून्य विभव) की ओर बहती है, अतः वस्तु का विभव धनात्मक है।"
+      },
+      "english": {
+        "question_text": "If an object is connected to Earth and conventional electric current flows FROM the object TOWARDS the Earth, what is the polarity of the object's potential?",
+        "options": [
+          "Zero",
+          "Negative",
+          "Neutral",
+          "Positive"
+        ],
+        "solution_text": "Conventional current always flows from higher potential to lower potential; since Earth is at zero potential, current flowing to Earth means the object is at positive potential."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 10,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि समानांतर-प्लेट संधारित्र की दो प्लेटों का क्षेत्रफल असमान हो, तो उसकी धारिता किस क्षेत्रफल से निर्धारित होती है?",
+        "options": [
+          "दोनों प्लेटों के प्रभावी अतिव्यापी (overlapping) क्षेत्रफल से",
+          "केवल बड़ी प्लेट के क्षेत्रफल से",
+          "दोनों प्लेटों के क्षेत्रफल के योग से",
+          "शून्य क्षेत्रफल से"
+        ],
+        "solution_text": "असमान क्षेत्रफल वाली प्लेटों के संधारित्र की धारिता उनके उभयनिष्ठ (overlapping) क्षेत्रफल पर निर्भर करती है।"
+      },
+      "english": {
+        "question_text": "In a parallel-plate capacitor made of two plates of UNEQUAL area, which area determines its capacitance?",
+        "options": [
+          "The effective overlapping area between the two plates",
+          "The area of the larger plate only",
+          "The sum of both plate areas",
+          "Zero area"
+        ],
+        "solution_text": "Two plates of unequal area can still form a capacitor, and the capacitance is determined by their effective overlapping area."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 11,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किस प्रकार के संधारित्र की धारिता को हाथ से या यांत्रिक रूप से (जैसे रेडियो ट्यूनिंग में) बदला जा सकता है?",
+        "options": [
+          "फिक्स्ड पेपर संधारित्र",
+          "इलेक्ट्रोलाइटिक संधारित्र",
+          "परिवर्ती संधारित्र (Variable capacitor)",
+          "सुपरकैपेसिटर"
+        ],
+        "solution_text": "परिवर्ती संधारित्र (Variable capacitor) की धारिता को मैन्युअल या यांत्रिक बल द्वारा बदला जा सकता है।"
+      },
+      "english": {
+        "question_text": "Which type of capacitor has capacitance that can be adjusted manually or mechanically (e.g., for radio tuning)?",
+        "options": [
+          "Fixed paper capacitor",
+          "Electrolytic capacitor",
+          "Variable capacitor",
+          "Supercapacitor"
+        ],
+        "solution_text": "A variable capacitor is one whose capacitance can be changed manually or mechanically (such as by rotating interleaved plates or adjusting spacing)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 12,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी पदार्थ का वह स्वाभाविक गुण जो उसमें से विद्युत धारा को आसानी से प्रवाहित होने देता है, क्या कहलाता है?",
+        "options": [
+          "प्रतिष्टंभ (Reluctance)",
+          "चालकता (Conductivity)",
+          "प्रतिबाधा (Impedance)",
+          "धारणशीलता (Retentivity)"
+        ],
+        "solution_text": "चालकता (Conductivity) पदार्थ का वह गुण है जो उसमें से विद्युत धारा के सुगम प्रवाह की अनुमति देता है।"
+      },
+      "english": {
+        "question_text": "What is the natural property of a substance that allows electric current to pass easily through it called?",
+        "options": [
+          "Reluctance",
+          "Conductivity (or Conductance)",
+          "Impedance",
+          "Retentivity"
+        ],
+        "solution_text": "Conductivity (σ = 1/ρ) is the natural material property that allows electric current to flow through a substance easily."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 13,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि किसी पदार्थ में प्रति एकांक आयतन मुक्त इलेक्ट्रॉनों की संख्या बढ़ जाए, तो उसके प्रतिरोध पर क्या प्रभाव पड़ेगा?",
+        "options": [
+          "प्रतिरोध घटता है",
+          "प्रतिरोध बढ़ता है",
+          "प्रतिरोध अनंत हो जाता है",
+          "प्रतिरोध अप्रभावित रहता है"
+        ],
+        "solution_text": "R = ml/(ne²τA) के अनुसार मुक्त इलेक्ट्रॉनों की संख्या (n) बढ़ने पर प्रतिरोध घटता है।"
+      },
+      "english": {
+        "question_text": "What happens to the resistance of a conductor if the number of free electrons per unit volume increases?",
+        "options": [
+          "Resistance decreases",
+          "Resistance increases",
+          "Resistance becomes infinite",
+          "Resistance stays unaffected"
+        ],
+        "solution_text": "Since R = ml / (ne²τA), resistance is inversely proportional to free electron density n; more free electrons lower the resistance."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 14,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "उच्च प्रकाश तीव्रता वाले डिस्चार्ज बल्बों में विद्युत धारा के किस प्रभाव का उपयोग किया जाता है?",
+        "options": [
+          "रासायनिक प्रभाव",
+          "चुंबकीय प्रभाव",
+          "सीबेक प्रभाव",
+          "गैस आयनीकरण प्रभाव (Gas ionization effect)"
+        ],
+        "solution_text": "उच्च प्रकाश तीव्रता वाले बल्बों में विद्युत धारा के गैस आयनीकरण प्रभाव (Gas ionization effect) का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which effect of electric current is utilized in high-luminous-intensity discharge bulbs (such as neon or mercury lamps)?",
+        "options": [
+          "Chemical effect",
+          "Magnetic effect",
+          "Seebeck effect",
+          "Gas ionization effect"
+        ],
+        "solution_text": "High-luminous-intensity discharge lamps work on the gas ionization effect of electric current (page 226)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 15,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "निम्नलिखित में से किस युक्ति में विद्युत धारा के तापीय प्रभाव (heating effect) का उपयोग कार्य सिद्धांत के रूप में नहीं किया जाता?",
+        "options": [
+          "विद्युत इस्त्री",
+          "इलेक्ट्रिक टोस्टर",
+          "विद्युत सेल (Electric cell)",
+          "विद्युत हीटर"
+        ],
+        "solution_text": "विद्युत सेल रासायनिक ऊर्जा को विद्युत ऊर्जा में बदलता है; इसमें तापीय प्रभाव का उपयोग नहीं किया जाता।"
+      },
+      "english": {
+        "question_text": "In which of the following devices is the HEATING effect of electric current NOT deliberately used as its working principle?",
+        "options": [
+          "Electric iron",
+          "Electric toaster",
+          "Electric cell",
+          "Electric room heater"
+        ],
+        "solution_text": "Electric irons, toasters, and heaters rely on the heating effect of current, whereas an electric cell converts chemical energy into electrical energy (heating is an undesirable loss)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 16,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत धारा द्वारा उत्पन्न होने वाले तीन मुख्य प्रभाव कौन-से हैं?",
+        "options": [
+          "नाभिकीय, गुरुत्वीय और प्रकाशीय",
+          "तापीय (ऊष्मीय), चुंबकीय और रासायनिक",
+          "प्रत्यास्थ, ध्वनिक और यांत्रिक",
+          "विकिरण, स्थैतिक और घर्षण"
+        ],
+        "solution_text": "विद्युत धारा के तीन मुख्य प्रभाव तापीय (Thermal), चुंबकीय (Magnetic) और रासायनिक (Chemical) प्रभाव हैं।"
+      },
+      "english": {
+        "question_text": "What are the three main effects produced by electric current?",
+        "options": [
+          "Nuclear, gravitational, and optical",
+          "Thermal (heating), magnetic, and chemical",
+          "Elastic, acoustic, and mechanical",
+          "Radiative, static, and frictional"
+        ],
+        "solution_text": "The three primary effects of electric current are: (1) Thermal/heating effect, (2) Magnetic effect, and (3) Chemical effect."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 17,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किसी प्रतिरोधक लोड में विद्युत शक्ति क्षय (P = I²R) किसके सीधे समानुपाती होता है?",
+        "options": [
+          "धारा के वर्ग के (I²)",
+          "धारा के वर्गमूल के (√I)",
+          "धारा के व्युत्क्रम के (1/I)",
+          "धारा के घन के (I³)"
+        ],
+        "solution_text": "नियत प्रतिरोध R के लिए शक्ति क्षय P = I²R धारा के वर्ग (Current²) के सीधे समानुपाती होता है।"
+      },
+      "english": {
+        "question_text": "In a resistive load, electrical power dissipation (P = I²R) is directly proportional to:",
+        "options": [
+          "Square of the current (I²)",
+          "Square root of the current (√I)",
+          "Inverse of the current (1/I)",
+          "Cube of the current (I³)"
+        ],
+        "solution_text": "For a fixed resistance R, power dissipation P = I²R is directly proportional to the square of the current."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 18,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "जब किसी चालक तार में प्रवाहित विद्युत धारा का मान शून्य होता है, तो उसके सिरों के बीच विभवांतर कितना होता है?",
+        "options": [
+          "अधिकतम",
+          "अनंत",
+          "शून्य (Zero)",
+          "1 वोल्ट"
+        ],
+        "solution_text": "ओम के नियम V = IR के अनुसार जब धारा I = 0 हो, तो तार के सिरों पर विभवांतर भी शून्य हो जाता है।"
+      },
+      "english": {
+        "question_text": "When the value of electric current flowing in a closed conducting wire is zero, what is the potential difference across its ends?",
+        "options": [
+          "Maximum",
+          "Infinite",
+          "Zero",
+          "1 Volt"
+        ],
+        "solution_text": "By Ohm's law V = IR; when current I = 0 through a resistor, the potential difference across its ends is V = 0."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 19,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किसी व्यावहारिक बैटरी का लोड वोल्टेज (टर्मिनल वोल्टेज) उसके स्रोत EMF की तुलना में कैसा होता है?",
+        "options": [
+          "स्रोत EMF से सदैव अधिक",
+          "स्रोत EMF का सदैव दोगुना",
+          "सदैव शून्य",
+          "स्रोत EMF से सदैव कम (आंतरिक Ir ड्रॉप के कारण)"
+        ],
+        "solution_text": "लोड जुड़े होने पर आंतरिक प्रतिरोध में Ir वोल्टेज ड्रॉप होने के कारण लोड वोल्टेज (V = E − Ir) सदैव स्रोत EMF से कम होता है।"
+      },
+      "english": {
+        "question_text": "How does the load terminal EMF (voltage under load) of a practical battery compare to its open-circuit source EMF?",
+        "options": [
+          "Always greater than source EMF",
+          "Always double the source EMF",
+          "Always zero",
+          "Always less than source EMF (due to internal Ir drop)"
+        ],
+        "solution_text": "Under load, internal resistance r causes a voltage drop Ir inside the cell, so terminal voltage V = E − Ir is always less than the source EMF E."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 20,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किसी धात्विक चालक का प्रतिरोध निम्नलिखित में से किस पर निर्भर नहीं करता है?",
+        "options": [
+          "चालक की लंबाई पर",
+          "आर्द्रता (humidity) और विद्युत वाहक बल (EMF) पर",
+          "अनुप्रस्थ काट क्षेत्रफल पर",
+          "तापमान पर"
+        ],
+        "solution_text": "चालक का प्रतिरोध लंबाई, क्षेत्रफल, पदार्थ की प्रकृति व ताप पर निर्भर करता है, न कि आर्द्रता या EMF पर।"
+      },
+      "english": {
+        "question_text": "On what does the resistance of a metallic conductor NOT depend?",
+        "options": [
+          "Length of the conductor",
+          "Humidity and electromotive force (EMF)",
+          "Cross-sectional area",
+          "Temperature"
+        ],
+        "solution_text": "The resistance of a metallic conductor depends on length, cross-sectional area, nature of material, and temperature—NOT on humidity or EMF (page 231)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 21,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "सामान्य शुष्क सेल (dry cell) के भीतर किस इलेक्ट्रोलाइट का उपयोग किया जाता है?",
+        "options": [
+          "अमोनियम क्लोराइड और जिंक क्लोराइड का पेस्ट",
+          "तनु सल्फ्यूरिक अम्ल",
+          "सोडियम हाइड्रॉक्साइड विलयन",
+          "शुद्ध आसुत जल"
+        ],
+        "solution_text": "शुष्क सेल में अमोनियम क्लोराइड (NH₄Cl) और जिंक क्लोराइड (ZnCl₂) का पेस्ट इलेक्ट्रोलाइट के रूप में उपयोग होता है।"
+      },
+      "english": {
+        "question_text": "Which electrolyte is used inside a common dry cell?",
+        "options": [
+          "Ammonium chloride and zinc chloride paste",
+          "Dilute sulphuric acid",
+          "Sodium hydroxide solution",
+          "Pure distilled water"
+        ],
+        "solution_text": "A common zinc-carbon dry cell uses a moist paste of Ammonium chloride (NH₄Cl) and Zinc chloride (ZnCl₂) as its electrolyte."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 22,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "परिपथ से जोड़ने से पहले शुष्क सेल या स्टोरेज बैटरी में ऊर्जा किस रूप में संचित रहती है?",
+        "options": [
+          "यांत्रिक ऊर्जा",
+          "नाभिकीय ऊर्जा",
+          "रासायनिक ऊर्जा (Chemical energy)",
+          "प्रकाश ऊर्जा"
+        ],
+        "solution_text": "सेल और बैटरी में ऊर्जा रासायनिक ऊर्जा (Chemical energy) के रूप में संचित होती है।"
+      },
+      "english": {
+        "question_text": "What form of energy is stored inside a dry cell or storage battery before it is connected to a circuit?",
+        "options": [
+          "Mechanical energy",
+          "Nuclear energy",
+          "Chemical energy",
+          "Light energy"
+        ],
+        "solution_text": "Electric cells and batteries store energy in the form of Chemical energy and convert it into electrical energy when connected to a closed circuit."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 23,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "तार के पदार्थ या गेज को बदले बिना किसी कॉइल के वाइंडिंग प्रतिरोध को कैसे बढ़ाया जा सकता है?",
+        "options": [
+          "फेरों की संख्या घटाकर",
+          "फेरों की संख्या बढ़ाकर (तार की कुल लंबाई बढ़ाकर)",
+          "कॉइल को ठंडा करके",
+          "पास में चुंबक रखकर"
+        ],
+        "solution_text": "फेरों की संख्या बढ़ाने से तार की कुल लंबाई बढ़ती है, जिससे वाइंडिंग प्रतिरोध बढ़ जाता है।"
+      },
+      "english": {
+        "question_text": "How can the winding resistance of a copper coil be increased without changing the wire material or gauge?",
+        "options": [
+          "By decreasing the number of turns",
+          "By increasing the number of turns (increasing total wire length)",
+          "By cooling the coil",
+          "By placing a magnet near it"
+        ],
+        "solution_text": "Increasing the number of turns increases the total length of the wire, and since R ∝ l, the winding resistance increases."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 24,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निम्नलिखित में से किन तीन राशियों को विद्युत परिपथ के तीन मूलभूत निष्क्रिय (passive) पैरामीटर माना जाता है?",
+        "options": [
+          "बल, द्रव्यमान और त्वरण",
+          "ऊष्मा, प्रकाश और ध्वनि",
+          "लंबाई, समय और तापमान",
+          "प्रतिरोध (R), धारिता (C) और प्रेरकत्व (L)"
+        ],
+        "solution_text": "प्रतिरोध (R), धारिता (C) और प्रेरकत्व (L) विद्युत परिपथ की तीन मूलभूत राशियाँ हैं।"
+      },
+      "english": {
+        "question_text": "Which three quantities are considered the three basic passive electrical circuit parameters?",
+        "options": [
+          "Force, mass, and acceleration",
+          "Heat, light, and sound",
+          "Length, time, and temperature",
+          "Resistance (R), Capacitance (C), and Inductance (L)"
+        ],
+        "solution_text": "Resistance (R), Capacitance (C), and Inductance (L) are the three fundamental passive parameters of electrical circuits."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 25,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कौन-सा परिपथ घटक वोल्टेज में अचानक परिवर्तन का विरोध करता है और कौन-सा धारा में अचानक परिवर्तन का विरोध करता है?",
+        "options": [
+          "संधारित्र वोल्टेज परिवर्तन का विरोध करता है; प्रेरक (Inductor) धारा परिवर्तन का विरोध करता है",
+          "प्रतिरोधक दोनों का विरोध करता है",
+          "प्रेरक वोल्टेज परिवर्तन का और संधारित्र धारा परिवर्तन का विरोध करता है",
+          "डायोड दोनों का विरोध करता है"
+        ],
+        "solution_text": "संधारित्र (Capacitor) वोल्टेज में अचानक परिवर्तन का और प्रेरक (Inductor) धारा में अचानक परिवर्तन का विरोध करता है।"
+      },
+      "english": {
+        "question_text": "Which circuit element opposes a sudden change in VOLTAGE across it, and which element opposes a sudden change in CURRENT through it?",
+        "options": [
+          "Capacitor opposes sudden voltage change; Inductor opposes sudden current change",
+          "Resistor opposes both",
+          "Inductor opposes sudden voltage change; Capacitor opposes sudden current change",
+          "Diode opposes both"
+        ],
+        "solution_text": "A capacitor opposes abrupt changes in voltage (I = C dV/dt), whereas an inductor opposes abrupt changes in current (V = L dI/dt). (RRB ALP 05.01.2003)"
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 26,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "विद्युत वितरण प्रणाली में बैकअप फ्यूज (backup fuse) का मुख्य उद्देश्य क्या होता है?",
+        "options": [
+          "बिजली की खपत मापना",
+          "वोल्टेज को नियंत्रित करना",
+          "शॉर्ट सर्किट धाराओं से सुरक्षा प्रदान करना",
+          "पावर फैक्टर सुधारना"
+        ],
+        "solution_text": "बैकअप फ्यूज का मुख्य उद्देश्य शॉर्ट सर्किट (short circuit) की स्थिति में परिपथ को सुरक्षा प्रदान करना है।"
+      },
+      "english": {
+        "question_text": "What is the primary purpose of a backup fuse in an electrical power distribution system?",
+        "options": [
+          "To measure power consumption",
+          "To regulate voltage",
+          "To provide fast protection against short-circuit currents",
+          "To improve power factor"
+        ],
+        "solution_text": "A backup fuse is specifically installed to provide high-rupturing-capacity protection against severe short-circuit currents."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 27,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "फ्यूज तार की फ्यूजिंग धारा (fuse current) किन भौतिक कारकों पर निर्भर करती है?",
+        "options": [
+          "केवल सप्लाई वोल्टेज पर",
+          "फ्यूज तार के पदार्थ, लंबाई और व्यास (diameter) पर",
+          "केवल कमरे के प्रकाश पर",
+          "केवल आवृत्ति पर"
+        ],
+        "solution_text": "फ्यूज तार की फ्यूजिंग धारा उसके पदार्थ, लंबाई और व्यास (diameter) पर निर्भर करती है।"
+      },
+      "english": {
+        "question_text": "What is the role of the fuse current rating, and on which physical parameters of the fuse wire does it depend?",
+        "options": [
+          "Depends only on supply voltage",
+          "Depends on material, length, and diameter of the fuse wire",
+          "Depends only on room lighting",
+          "Depends only on frequency"
+        ],
+        "solution_text": "The fusing current of a fuse wire depends on its material (resistivity & melting point), diameter (cross-section), and length (page 229)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 28,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "विद्युत मापक यंत्रों की प्लेटें और पॉइंटर बनाने के लिए एल्युमीनियम का उपयोग क्यों किया जाता है?",
+        "options": [
+          "क्योंकि एल्युमीनियम वजन में हल्का और अचुंबकीय होता है",
+          "क्योंकि एल्युमीनियम लौहचुंबकीय है",
+          "क्योंकि एल्युमीनियम का घनत्व सर्वाधिक है",
+          "क्योंकि एल्युमीनियम कुचालक है"
+        ],
+        "solution_text": "वजन में हल्का और अचुंबकीय होने के कारण मापक यंत्रों के भाग बनाने में एल्युमीनियम सबसे उपयुक्त होता है।"
+      },
+      "english": {
+        "question_text": "Why is Aluminium widely used for making the pointer and scale plates of electrical measuring instruments?",
+        "options": [
+          "Because aluminium is light in weight and non-magnetic",
+          "Because aluminium is ferromagnetic",
+          "Because aluminium has the highest density",
+          "Because aluminium is an insulator"
+        ],
+        "solution_text": "Aluminium is light in weight (reducing inertia of moving parts) and non-magnetic, making it ideal for measuring instrument parts."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 29,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "यदि कई लैंप एक वोल्टेज स्रोत के साथ समानांतर क्रम में जुड़े हों और उनमें से एक लैंप फ्यूज हो जाए, तो शेष लैंपों पर क्या प्रभाव पड़ेगा?",
+        "options": [
+          "अन्य सभी लैंप तुरंत बुझ जाएँगे",
+          "अन्य सभी लैंप मंद हो जाएँगे",
+          "अन्य सभी लैंप भी फ्यूज हो जाएँगे",
+          "अन्य लैंप अप्रभावित रहेंगे और सामान्य रूप से जलते रहेंगे"
+        ],
+        "solution_text": "समानांतर संयोजन में प्रत्येक लैंप को स्वतंत्र रूप से पूर्ण वोल्टेज मिलता है, इसलिए एक लैंप खराब होने पर अन्य लैंप अप्रभावित रहते हैं।"
+      },
+      "english": {
+        "question_text": "What happens to the brightness of the remaining lamps if several lamps are connected in PARALLEL across a voltage source and one lamp burns out?",
+        "options": [
+          "All other lamps immediately go out",
+          "All other lamps become dimmer",
+          "All other lamps burn out",
+          "Other lamps remain unaffected and continue glowing normally"
+        ],
+        "solution_text": "In a parallel circuit, every lamp has an independent path directly across the supply voltage, so if one lamp fails, the remaining lamps are completely unaffected."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 30,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "अनेक लूप और संधियों वाले जटिल विद्युत नेटवर्क का विश्लेषण करने के लिए किन नियमों का उपयोग किया जाता है?",
+        "options": [
+          "पास्कल का नियम",
+          "किरचॉफ के नियम (KCL और KVL)",
+          "बॉयल का नियम",
+          "हुक का नियम"
+        ],
+        "solution_text": "जटिल विद्युत परिपथों में धारा और वोल्टेज ज्ञात करने के लिए किरचॉफ के नियमों (KCL और KVL) का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which law is used to analyze complex electrical networks containing multiple loops and junctions where simple Ohm's law alone is insufficient?",
+        "options": [
+          "Pascal's law",
+          "Kirchhoff's laws (KCL and KVL)",
+          "Boyle's law",
+          "Hooke's law"
+        ],
+        "solution_text": "Gustav Kirchhoff formulated KCL (junction rule) and KVL (loop rule) in 1842/1845 to solve complicated multi-loop electrical networks."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 31,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक आदर्श ट्रांसफॉर्मर (ideal transformer) में कोर हानि (core loss) कितनी होती है?",
+        "options": [
+          "इनपुट शक्ति का 10%",
+          "इनपुट शक्ति का 50%",
+          "शून्य (कोर में कोई हानि नहीं)",
+          "आउटपुट शक्ति के बराबर"
+        ],
+        "solution_text": "आदर्श ट्रांसफॉर्मर में कोर हानि और ताम्र हानि दोनों शून्य मानी जाती हैं (100% दक्षता)।"
+      },
+      "english": {
+        "question_text": "In an ideal transformer, how much core (iron) loss occurs?",
+        "options": [
+          "10% of input power",
+          "50% of input power",
+          "Zero (no loss in the core)",
+          "Equal to output power"
+        ],
+        "solution_text": "An ideal transformer is assumed to have zero winding resistance, zero flux leakage, and zero core (hysteresis + eddy current) losses, giving 100% efficiency."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 32,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निम्नलिखित में से कौन-सा ट्रांसफॉर्मर इंस्टॉलेशन का भाग नहीं है?",
+        "options": [
+          "एक्साइटर (Exciter)",
+          "कंज़र्वेटर टैंक",
+          "बुकहोल्ज़ रिले",
+          "ब्रीदर"
+        ],
+        "solution_text": "एक्साइटर (Exciter) अल्टरनेटर/जनरेटर के फील्ड उत्तेजन में उपयोग होता है, यह ट्रांसफॉर्मर का भाग नहीं है।"
+      },
+      "english": {
+        "question_text": "Which of the following is NOT a part of a power transformer installation?",
+        "options": [
+          "Exciter",
+          "Conservator tank",
+          "Buchholz relay",
+          "Breather"
+        ],
+        "solution_text": "An Exciter is used to supply DC field current to an alternator/synchronous generator; it is NOT a part of a static transformer installation (page 230)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 33,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "बाह्य लोड को आपूर्ति करते समय DC जनरेटर की आर्मेचर वाइंडिंग में कौन-सी धारा प्रवाहित होती है?",
+        "options": [
+          "शून्य धारा",
+          "केवल चुंबकन धारा",
+          "केवल भँवर धारा",
+          "लोड धारा (Load current)"
+        ],
+        "solution_text": "DC मशीन की आर्मेचर वाइंडिंग में लोड धारा (Load current) प्रवाहित होती है।"
+      },
+      "english": {
+        "question_text": "Which type of current flows through the armature winding of a DC generator when supplying an external load?",
+        "options": [
+          "Zero current",
+          "Only magnetizing current",
+          "Only eddy current",
+          "Load current (armature current)"
+        ],
+        "solution_text": "In a DC machine, the armature winding carries the load current (page 231)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 34,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "पावर स्टेशनों और इलेक्ट्रॉनिक प्रयोगशालाओं में प्रत्यावर्ती EMF (AC) क्रमशः किन युक्तियों द्वारा उत्पन्न किया जाता है?",
+        "options": [
+          "शुष्क सेल और संधारित्र",
+          "AC डायनेमो (अल्टरनेटर) और इलेक्ट्रॉनिक ऑसिलेटर",
+          "रेक्टिफायर और फ्यूज",
+          "रियोस्टैट और एमीटर"
+        ],
+        "solution_text": "प्रत्यावर्ती EMF का उत्पादन AC डायनेमो (अल्टरनेटर) या इलेक्ट्रॉनिक ऑसिलेटर द्वारा किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which device produces an alternating EMF in power stations and electronic labs respectively?",
+        "options": [
+          "Dry cell and capacitor",
+          "AC dynamo (alternator) and electronic oscillator",
+          "Rectifier and fuse",
+          "Rheostat and ammeter"
+        ],
+        "solution_text": "An alternating EMF is produced mechanically by an AC dynamo/alternator or electronically by an electronic oscillator (page 206)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 35,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "जब कोई कुंडली चुंबकीय क्षेत्र की दिशा के लंबवत (90°) गति करती है, तो उसमें प्रेरित धारा का मान कैसा होता है?",
+        "options": [
+          "शून्य",
+          "न्यूनतम",
+          "अधिकतम (Maximum)",
+          "धारा DC में बदल जाती है"
+        ],
+        "solution_text": "प्रेरित EMF sin θ के समानुपाती होता है; लंबवत गति (θ = 90°) होने पर sin 90° = 1 होता है, अतः प्रेरित धारा अधिकतम होती है।"
+      },
+      "english": {
+        "question_text": "In an AC circuit, what is the direction of the induced current in a coil when it moves perpendicular to a magnetic field?",
+        "options": [
+          "Zero induced current",
+          "Minimum induced current",
+          "Maximum induced current",
+          "Current reverses to DC"
+        ],
+        "solution_text": "Since motional/induced EMF is proportional to sin θ (E = Bvℓ sin θ), when motion is perpendicular to the magnetic field (θ = 90°, sin 90° = 1), the induced EMF and current are MAXIMUM."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 36,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "19वीं शताब्दी के उत्तरार्ध में बाएँ हाथ का नियम और दाएँ हाथ का नियम दोनों किस वैज्ञानिक ने प्रस्तुत किए थे?",
+        "options": [
+          "जॉन एम्ब्रोस फ्लेमिंग (John Ambrose Fleming)",
+          "माइकल फैराडे",
+          "जेम्स क्लर्क मैक्सवेल",
+          "निकोला टेस्ला"
+        ],
+        "solution_text": "जॉन एम्ब्रोस फ्लेमिंग ने मोटर के लिए बाएँ हाथ का नियम और जनरेटर के लिए दाएँ हाथ का नियम प्रस्तुत किया था।"
+      },
+      "english": {
+        "question_text": "Who introduced both the Left-Hand Rule (for motors) and the Right-Hand Rule (for generators) in the late 19th century?",
+        "options": [
+          "John Ambrose Fleming",
+          "Michael Faraday",
+          "James Clerk Maxwell",
+          "Nikola Tesla"
+        ],
+        "solution_text": "John Ambrose Fleming introduced both Fleming's Left-Hand Rule and Fleming's Right-Hand Rule in the late 19th century (page 213)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 37,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "DC मोटर में कार्बन ब्रश (Brushes) का क्या कार्य होता है?",
+        "options": [
+          "चुंबकीय फ्लक्स बढ़ाना",
+          "स्थिर बाह्य तारों और घूमते हुए कम्यूटेटर/शाफ्ट के बीच विद्युत धारा का चालन करना",
+          "मोटर फ्रेम को ठंडा करना",
+          "आर्मेचर कोर को इंसुलेट करना"
+        ],
+        "solution_text": "ब्रश स्थिर बाह्य परिपथ और घूमते कम्यूटेटर के बीच फिसलन संपर्क बनाकर विद्युत धारा का प्रवाह सुनिश्चित करते हैं।"
+      },
+      "english": {
+        "question_text": "In a DC motor, what is the function of the carbon Brushes?",
+        "options": [
+          "To increase magnetic flux",
+          "To conduct electric current between stationary external wires and the rotating commutator/shaft",
+          "To cool the motor frame",
+          "To insulate the armature core"
+        ],
+        "solution_text": "Brushes maintain sliding electrical contact to conduct current between the stationary external power source and the rotating commutator."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 38,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इलेक्ट्रिक जनरेटर सेट में लोड बदलने पर भी आउटपुट वोल्टेज को स्थिर बनाए रखने का कार्य कौन-सा घटक करता है?",
+        "options": [
+          "स्नेहन प्रणाली",
+          "निकास प्रणाली",
+          "शीतलन रेडिएटर",
+          "वोल्टेज रेगुलेटर (Voltage regulator)"
+        ],
+        "solution_text": "जनरेटर में वोल्टेज रेगुलेटर आउटपुट वोल्टेज को स्थिर एवं नियंत्रित रखता है।"
+      },
+      "english": {
+        "question_text": "In an electric generator set, which component is responsible for maintaining a steady output voltage despite load variations?",
+        "options": [
+          "Lubrication system",
+          "Exhaust system",
+          "Cooling radiator",
+          "Voltage regulator"
+        ],
+        "solution_text": "The Voltage Regulator in a generator automatically regulates the field excitation to keep the output voltage steady (page 212)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 39,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "कौन-सा नियम कहता है कि किसी बंद लूप के चारों ओर चुंबकीय क्षेत्र B का रेखीय समाकलन लूप से परिबद्ध कुल धारा I के μ₀ गुना (∮ B · dl = μ₀I) होता है?",
+        "options": [
+          "एम्पीयर का परिपथीय नियम (Ampere's Circuital Law)",
+          "फैराडे का नियम",
+          "स्थिरवैद्युतिकी का गॉस नियम",
+          "कूलॉम का नियम"
+        ],
+        "solution_text": "एम्पीयर का परिपथीय नियम: ∮ B · dl = μ₀I।"
+      },
+      "english": {
+        "question_text": "Which law states that the line integral of the magnetic field B around any closed loop equals μ₀ times the total current I enclosed by the loop (∮ B · dl = μ₀I)?",
+        "options": [
+          "Ampere's Circuital Law",
+          "Faraday's Law",
+          "Gauss's Law of Electrostatics",
+          "Coulomb's Law"
+        ],
+        "solution_text": "Ampere's Circuital Law relates the integrated magnetic field around a closed path to the enclosed electric current: ∮ B · dl = μ₀I."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 40,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "विद्युत चुंबकत्व में परिनालिका (Solenoid) को संरचनात्मक रूप से कैसे परिभाषित किया जाता है?",
+        "options": [
+          "एक चपटी वृत्ताकार धातु चकती",
+          "एक सीधी नंगी लोहे की छड़",
+          "रोधित ताँबे के तार की पास-पास लिपटी हुई बेलनाकार कुंडली (closely wound helix)",
+          "समानांतर-प्लेट काँच का पात्र"
+        ],
+        "solution_text": "रोधित ताँबे के तार को पास-पास बेलनाकार कुंडली के रूप में लपेटने से परिनालिका (Solenoid) बनती है।"
+      },
+      "english": {
+        "question_text": "How is a Solenoid structurally defined in electromagnetism?",
+        "options": [
+          "A single flat circular metal disc",
+          "A straight bare iron rod",
+          "A closely wound helix (spiral coil) of insulated copper wire",
+          "A parallel-plate glass container"
+        ],
+        "solution_text": "A solenoid is a closely wound cylindrical helix of insulated copper wire that produces a uniform magnetic field inside when current flows through it."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 41,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "ज्यामितीय रूप से टोरॉइड (Toroid) मूलतः किसके समतुल्य होता है?",
+        "options": [
+          "एक सीधे छड़ चुंबक के",
+          "एक बंद छल्ले (ring) के रूप में मुड़ी हुई अनंत/सिरारहित परिनालिका के",
+          "एक समानांतर-प्लेट संधारित्र के",
+          "एक सीधे तार के"
+        ],
+        "solution_text": "टोरॉइड एक बंद छल्ले (anchor ring) के आकार में मुड़ी हुई सिरारहित परिनालिका (endless solenoid) होती है।"
+      },
+      "english": {
+        "question_text": "What is a Toroid essentially equivalent to in geometry?",
+        "options": [
+          "A straight bar magnet",
+          "An endless solenoid bent into the form of a closed ring",
+          "A parallel-plate capacitor",
+          "A single straight wire"
+        ],
+        "solution_text": "A toroid (toroidal solenoid) is an endless solenoid wrapped around an anchor ring, confining the magnetic field B = μ₀nI strictly within its core."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 42,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "आवेशित कण पर लगने वाले विद्युत बल और चुंबकीय बल के बीच कौन-सा अंतर सही है?",
+        "options": [
+          "विद्युत बल स्थिर आवेश पर भी लगता है, जबकि चुंबकीय बल केवल गतिमान आवेश पर लगता है",
+          "चुंबकीय बल स्थिर आवेश पर लगता है",
+          "विद्युत बल सदैव विद्युत क्षेत्र के लंबवत होता है",
+          "चुंबकीय बल आवेश पर धनात्मक कार्य करता है"
+        ],
+        "solution_text": "विद्युत बल (F = qE) आवेश के वेग से स्वतंत्र होता है, जबकि चुंबकीय बल (F = qvB sin θ) केवल गतिमान आवेश पर ही लगता है।"
+      },
+      "english": {
+        "question_text": "Which of the following is a difference between Electric Force and Magnetic Force on a charged particle?",
+        "options": [
+          "Electric force acts even on a stationary charge, whereas magnetic force acts ONLY on a moving charge",
+          "Magnetic force acts on stationary charges",
+          "Electric force is always perpendicular to the electric field",
+          "Magnetic force does positive work on the charge"
+        ],
+        "solution_text": "Electric force (F = qE) acts independently of velocity (even at rest), whereas magnetic force (F = qv × B) acts only when the charged particle is in motion."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 43,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "जब किसी अनुचुंबकीय (paramagnetic) पदार्थ को असमान (non-uniform) चुंबकीय क्षेत्र में रखा जाता है, तो वह किस ओर गति करने की प्रवृत्ति रखता है?",
+        "options": [
+          "प्रबल से दुर्बल चुंबकीय क्षेत्र की ओर",
+          "बिल्कुल गति नहीं करता",
+          "अपना द्रव्यमान खो देता है",
+          "दुर्बल से प्रबल चुंबकीय क्षेत्र की ओर"
+        ],
+        "solution_text": "अनुचुंबकीय और लौहचुंबकीय पदार्थ दुर्बल से प्रबल चुंबकीय क्षेत्र की ओर, जबकि प्रतिचुंबकीय पदार्थ प्रबल से दुर्बल क्षेत्र की ओर जाते हैं।"
+      },
+      "english": {
+        "question_text": "What happens to a paramagnetic material when placed in a NON-UNIFORM magnetic field?",
+        "options": [
+          "It moves from stronger to weaker magnetic field",
+          "It does not move at all",
+          "It loses all its mass",
+          "It tends to move from weaker to stronger magnetic field"
+        ],
+        "solution_text": "Both paramagnetic and ferromagnetic materials move from weaker to stronger regions of a non-uniform magnetic field, whereas diamagnetic materials move from stronger to weaker regions."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 44,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "पृथ्वी के भौगोलिक उत्तरी और दक्षिणी ध्रुवों को मिलाने वाली रेखा से गुजरने वाले ऊर्ध्वाधर तल को क्या कहते हैं?",
+        "options": [
+          "चुंबकीय याम्योत्तर",
+          "भौगोलिक याम्योत्तर (Geographical meridian)",
+          "निरक्षीय तल",
+          "क्षैतिज तल"
+        ],
+        "solution_text": "भौगोलिक उत्तर और दक्षिण ध्रुवों को मिलाने वाली रेखा से गुजरने वाला ऊर्ध्वाधर तल भौगोलिक याम्योत्तर (Geographical meridian) कहलाता है।"
+      },
+      "english": {
+        "question_text": "What is the vertical plane passing through the line joining the geographical North and South poles of the Earth called?",
+        "options": [
+          "Magnetic meridian",
+          "Geographical meridian",
+          "Equatorial plane",
+          "Horizontal plane"
+        ],
+        "solution_text": "The vertical plane passing through the geographical North and South poles is the Geographical Meridian, while the one through a freely suspended magnetic needle's axis is the Magnetic Meridian."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 45,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किस क्रिस्टल तंत्र में जालक नियतांक a = b ≠ c तथा कोण α = β = 90°, γ = 120° होते हैं (उदाहरण: ग्रेफाइट, जस्ता, कैडमियम)?",
+        "options": [
+          "घनीय (Cubic)",
+          "चतुष्कोणीय (Tetragonal)",
+          "षट्कोणीय (Hexagonal)",
+          "त्रिनताक्ष (Triclinic)"
+        ],
+        "solution_text": "षट्कोणीय (Hexagonal) क्रिस्टल तंत्र में a = b ≠ c और α = β = 90°, γ = 120° होता है।"
+      },
+      "english": {
+        "question_text": "Which crystal system has lattice constants a = b ≠ c and angles α = β = 90°, γ = 120° (examples: Graphite, Zinc, Cadmium)?",
+        "options": [
+          "Cubic",
+          "Tetragonal",
+          "Hexagonal",
+          "Triclinic"
+        ],
+        "solution_text": "In the Hexagonal crystal system, a = b ≠ c with α = β = 90° and γ = 120° (examples: Zn, Cd, Graphite, ZnO)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 46,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "किस क्रिस्टल तंत्र की तीनों भुजाएँ असमान (a ≠ b ≠ c) और तीनों कोण असमान व 90° के बराबर नहीं (α ≠ β ≠ γ ≠ 90°) होते हैं?",
+        "options": [
+          "त्रिनताक्ष (Triclinic)",
+          "घनीय (Cubic)",
+          "ऑर्थोरोम्बिक",
+          "चतुष्कोणीय"
+        ],
+        "solution_text": "ट्राइक्लिनिक (Triclinic) सबसे असममित क्रिस्टल तंत्र है जिसमें a ≠ b ≠ c और α ≠ β ≠ γ ≠ 90° होता है।"
+      },
+      "english": {
+        "question_text": "Which crystal system has ALL THREE lattice edges unequal (a ≠ b ≠ c) and ALL THREE angles unequal and not equal to 90° (α ≠ β ≠ γ ≠ 90°)?",
+        "options": [
+          "Triclinic",
+          "Cubic",
+          "Orthorhombic",
+          "Tetragonal"
+        ],
+        "solution_text": "Triclinic is the most unsymmetrical crystal system with a ≠ b ≠ c and α ≠ β ≠ γ ≠ 90° (examples: K₂Cr₂O₇, CuSO₄·5H₂O, H₃BO₃)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 47,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "क्रिस्टलीय ठोसों (जैसे क्वार्ट्ज, हीरा) को अक्रिस्टलीय ठोसों (जैसे काँच, प्लास्टिक) से कौन-सा गुण अलग करता है?",
+        "options": [
+          "क्रिस्टलीय ठोसों का निश्चित गलनांक नहीं होता",
+          "क्रिस्टलीय ठोसों की निश्चित ज्यामितीय आकृति, दीर्घ-परासी व्यवस्था और तीक्ष्ण गलनांक (sharp melting point) होता है",
+          "अक्रिस्टलीय ठोस वास्तविक ठोस होते हैं",
+          "क्रिस्टलीय ठोसों में कोई सममिति नहीं होती"
+        ],
+        "solution_text": "क्रिस्टलीय ठोस वास्तविक ठोस हैं जिनमें दीर्घ-परासी व्यवस्था, सममिति और तीक्ष्ण गलनांक होता है, जबकि अक्रिस्टलीय ठोस छद्म-ठोस होते हैं।"
+      },
+      "english": {
+        "question_text": "Which property distinguishes Crystalline solids (like Quartz, Diamond) from Amorphous solids (like Glass, Plastic)?",
+        "options": [
+          "Crystalline solids have no sharp melting point",
+          "Crystalline solids have a definite geometrical form, long-range order, and a sharp melting point",
+          "Amorphous solids are considered true solids",
+          "Crystalline solids have zero symmetry"
+        ],
+        "solution_text": "Crystalline solids are true solids with long-range 3D atomic order, definite facets/symmetry, and a sharp melting point; amorphous solids are pseudo-solids/supercooled liquids with short-range order."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 48,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "शुद्ध (नैज / intrinsic) अर्धचालक में चालन बैंड में मुक्त इलेक्ट्रॉनों के घनत्व (n_e) और संयोजी बैंड में होल घनत्व (n_h) के बीच क्या संबंध होता है?",
+        "options": [
+          "n_e >> n_h",
+          "n_h >> n_e",
+          "n_e = 0",
+          "n_e = n_h = n_i (बराबर)"
+        ],
+        "solution_text": "शुद्ध अर्धचालक में इलेक्ट्रॉन और होल सदैव युग्म में उत्पन्न होते हैं, इसलिए n_e = n_h = n_i होता है।"
+      },
+      "english": {
+        "question_text": "In a pure (intrinsic) semiconductor, how is the density of free electrons in the conduction band (n_e) related to the density of holes in the valence band (n_h)?",
+        "options": [
+          "n_e >> n_h",
+          "n_h >> n_e",
+          "n_e = 0",
+          "n_e = n_h = n_i (equal)"
+        ],
+        "solution_text": "In an intrinsic (pure) semiconductor, thermal excitation creates electrons and holes strictly in pairs, so n_e = n_h = n_i."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 49,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "P-N जंक्शन डायोड के किस क्षेत्र में कोई भी गतिशील (mobile) आवेश वाहक उपस्थित नहीं होते?",
+        "options": [
+          "अवक्षय क्षेत्र (Depletion region)",
+          "P-प्रकार का उदासीन क्षेत्र",
+          "N-प्रकार का उदासीन क्षेत्र",
+          "बाहरी ताँबे के तार"
+        ],
+        "solution_text": "अवक्षय परत (Depletion region) में कोई गतिशील इलेक्ट्रॉन या होल नहीं होते; वहाँ केवल स्थिर आयन रहते हैं।"
+      },
+      "english": {
+        "question_text": "In which region of a P-N junction diode are NO mobile charge carriers present?",
+        "options": [
+          "Depletion region (depletion layer)",
+          "P-type neutral region",
+          "N-type neutral region",
+          "External copper leads"
+        ],
+        "solution_text": "The depletion region around the P-N junction is depleted of mobile electrons and holes, containing only immobile ionized donor and acceptor cores."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 50,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "कौन-सा विशेष P-N जंक्शन डायोड प्रकाश-विद्युत (फोटोवोल्टाइक) प्रभाव द्वारा सूर्य के प्रकाश को सीधे विद्युत ऊर्जा में परिवर्तित करता है?",
+        "options": [
+          "जेनर डायोड",
+          "लाइट एमिटिंग डायोड (LED)",
+          "सोलर सेल (फोटोवोल्टाइक सेल)",
+          "टनल डायोड"
+        ],
+        "solution_text": "सोलर सेल फोटोवोल्टाइक प्रभाव के माध्यम से सौर ऊर्जा को सीधे विद्युत ऊर्जा में परिवर्तित करता है।"
+      },
+      "english": {
+        "question_text": "Which special-purpose P-N junction diode directly converts sunlight (solar energy) into electrical energy via the photovoltaic effect?",
+        "options": [
+          "Zener diode",
+          "Light Emitting Diode (LED)",
+          "Solar cell (Photovoltaic cell)",
+          "Tunnel diode"
+        ],
+        "solution_text": "A Solar cell has a very thin upper semiconductor layer allowing incident sunlight to reach the P-N junction and generate electrical power via the photovoltaic effect."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 51,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "सिंगल-फेज पूर्ण-तरंग दिष्टकारी (Full-wave rectifier) में आउटपुट वोल्टेज का RMS मान (शिखर वोल्टेज V_m के लिए) कितना होता है?",
+        "options": [
+          "V_m / 2",
+          "V_m / √2",
+          "2V_m / π",
+          "V_m / π"
+        ],
+        "solution_text": "पूर्ण-तरंग दिष्टकारी में V_rms = V_m / √2 होता है, जबकि अर्ध-तरंग दिष्टकारी में V_rms = V_m / 2 होता है।"
+      },
+      "english": {
+        "question_text": "In a single-phase full-wave rectifier, what is the RMS value of the output voltage (for peak AC voltage V_m)?",
+        "options": [
+          "V_m / 2",
+          "V_m / √2",
+          "2V_m / π",
+          "V_m / π"
+        ],
+        "solution_text": "For a full-wave (center-tap or bridge) rectifier, V_rms = V_m / √2, whereas for a half-wave rectifier V_rms = V_m / 2."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 52,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "अर्ध-तरंग दिष्टकारी और पूर्ण-तरंग दिष्टकारी का क्रेस्ट फैक्टर (Crest Factor - C.F.) क्रमशः कितना होता है?",
+        "options": [
+          "अर्ध-तरंग: 2; पूर्ण-तरंग: √2",
+          "अर्ध-तरंग: √2; पूर्ण-तरंग: 2",
+          "दोनों 1",
+          "अर्ध-तरंग: 4; पूर्ण-तरंग: 2"
+        ],
+        "solution_text": "क्रेस्ट फैक्टर (शिखर मान / RMS मान) अर्ध-तरंग दिष्टकारी के लिए 2 और पूर्ण-तरंग दिष्टकारी के लिए √2 होता है।"
+      },
+      "english": {
+        "question_text": "What is the Crest Factor (C.F.) of a Half-Wave Rectifier and a Full-Wave Rectifier respectively?",
+        "options": [
+          "Half-wave: 2; Full-wave: √2",
+          "Half-wave: √2; Full-wave: 2",
+          "Both are 1",
+          "Half-wave: 4; Full-wave: 2"
+        ],
+        "solution_text": "As listed in the Rectifier comparison table (page 224), Crest Factor (peak/RMS) is 2 for a half-wave rectifier and √2 (1.414) for a full-wave rectifier."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 53,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "किस ट्रांजिस्टर बायसिंग मोड में एमीटर और कलेक्टर टर्मिनल आपस में बदल दिए जाते हैं?",
+        "options": [
+          "सक्रिय मोड",
+          "संतृप्ति मोड",
+          "कट-ऑफ मोड",
+          "व्युत्क्रम मोड (Inverse mode)"
+        ],
+        "solution_text": "व्युत्क्रम मोड (Inverse mode) में ट्रांजिस्टर के एमीटर और कलेक्टर की भूमिका आपस में बदल जाती है।"
+      },
+      "english": {
+        "question_text": "In which transistor biasing mode are the Emitter and Collector terminals interchanged?",
+        "options": [
+          "Active mode",
+          "Saturation mode",
+          "Cut-off mode",
+          "Inverse (reverse active) mode"
+        ],
+        "solution_text": "The four transistor biasing modes are: Active (linear), Saturation (closed switch), Cut-off (open switch), and Inverse mode (emitter and collector interchanged)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 54,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किस ट्रांजिस्टर एम्पलीफायर विन्यास में धारा लाभ (Current Gain) लगभग इकाई (≈ 1) और इनपुट प्रतिबाधा निम्न (Low) होती है?",
+        "options": [
+          "कॉमन एमीटर (CE)",
+          "कॉमन कलेक्टर (CC)",
+          "कॉमन बेस (CB)",
+          "पुश-पुल"
+        ],
+        "solution_text": "कॉमन बेस (CB) विन्यास में धारा लाभ लगभग 1, इनपुट प्रतिबाधा कम और आउटपुट प्रतिबाधा बहुत अधिक होती है।"
+      },
+      "english": {
+        "question_text": "In which transistor amplifier configuration is the Current Gain nearly unity (≈ 1) and the Input Impedance LOW?",
+        "options": [
+          "Common Emitter (CE)",
+          "Common Collector (CC)",
+          "Common Base (CB)",
+          "Push-Pull"
+        ],
+        "solution_text": "In Common Base (CB) configuration: Current gain ≈ 1, Voltage gain = High, Input impedance = Low, Output impedance = Very High, Phase reversal = No."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 55,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "डिजिटल इलेक्ट्रॉनिक्स में किन तीन गेट्स को प्राथमिक (मूल / Primary) लॉजिक गेट कहा जाता है?",
+        "options": [
+          "NAND, NOR और XOR",
+          "OR, AND और NOT",
+          "XOR, XNOR और NAND",
+          "बफर, NOR और XNOR"
+        ],
+        "solution_text": "OR, AND और NOT तीन मूलभूत (प्राथमिक) लॉजिक गेट हैं।"
+      },
+      "english": {
+        "question_text": "Which three gates are called the PRIMARY (basic) logic gates in digital electronics?",
+        "options": [
+          "NAND, NOR, and XOR",
+          "OR, AND, and NOT",
+          "XOR, XNOR, and NAND",
+          "Buffer, NOR, and XNOR"
+        ],
+        "solution_text": "The three primary (basic) logic gates are OR, AND, and NOT. NAND and NOR are Universal gates."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 56,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "वह सारणी जो किसी लॉजिक गेट के सभी संभावित बाइनरी इनपुट संयोजनों और उनके संगत आउटपुट को दर्शाती है, क्या कहलाती है?",
+        "options": [
+          "सत्यता सारणी (Truth table)",
+          "आवर्त सारणी",
+          "लॉग सारणी",
+          "स्टीम सारणी"
+        ],
+        "solution_text": "लॉजिक गेट के सभी इनपुट और आउटपुट संयोजनों को दर्शाने वाली सारणी को सत्यता सारणी (Truth table) कहते हैं।"
+      },
+      "english": {
+        "question_text": "What is the table that lists all possible binary input combinations of a logic gate along with its corresponding output called?",
+        "options": [
+          "Truth table",
+          "Periodic table",
+          "Log table",
+          "Steam table"
+        ],
+        "solution_text": "A Truth Table represents the complete logical operation of a gate or digital circuit using binary digits 0 and 1."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 57,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "इलेक्ट्रोप्लेटिंग विलयन में कैथोड की ओर आकर्षित होने वाले धनावेशित आयन और एनोड की ओर आकर्षित होने वाले ऋणावेशित आयन क्रमशः क्या कहलाते हैं?",
+        "options": [
+          "ऋणायन और धनायन",
+          "फोटॉन और न्यूट्रॉन",
+          "धनायन (Cations) और ऋणायन (Anions)",
+          "प्रोटॉन और पॉज़िट्रॉन"
+        ],
+        "solution_text": "धनावेशित आयनों को धनायन (Cations) और ऋणावेशित आयनों को ऋणायन (Anions) कहते हैं।"
+      },
+      "english": {
+        "question_text": "In an electroplating bath, what are the positively charged ions attracted to the cathode and negatively charged ions attracted to the anode called respectively?",
+        "options": [
+          "Anions and Cations",
+          "Photons and Neutrons",
+          "Cations and Anions",
+          "Protons and Positrons"
+        ],
+        "solution_text": "Cations are positively charged ions migrating toward the negative cathode, while Anions are negatively charged ions migrating toward the positive anode."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 58,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किस प्रकार का तार अपने चारों ओर चुंबकीय/विद्युत चुंबकीय क्षेत्र उत्पन्न करता है?",
+        "options": [
+          "केवल खुला और असंबद्ध तार",
+          "विद्युत धारा ले जाने वाला कोई भी चालक (current-carrying conductor)",
+          "केवल प्लास्टिक का कुचालक",
+          "केवल स्थिर अनावेशित तार"
+        ],
+        "solution_text": "प्रत्येक धारावाही चालक अपने चारों ओर सदैव एक चुंबकीय/विद्युत चुंबकीय क्षेत्र उत्पन्न करता है।"
+      },
+      "english": {
+        "question_text": "Which type of current-carrying wire produces an electromagnetic field around itself?",
+        "options": [
+          "Only an open disconnected wire",
+          "Any conductor carrying an electric current",
+          "Only a plastic insulator",
+          "Only a stationary uncharged wire"
+        ],
+        "solution_text": "Every current-carrying conductor is always surrounded by an electromagnetic/magnetic field."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 59,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "पारंपरिक तापदीप्त बल्बों की तुलना में फ्लोरोसेंट ट्यूबलाइट को प्राथमिकता क्यों दी जाती है?",
+        "options": [
+          "फ्लोरोसेंट ट्यूब विद्युत ऊर्जा के बहुत अधिक भाग (60–70%) को प्रकाश में बदलती हैं और ऊष्मा हानि कम होती है",
+          "ये बिना बिजली के चलती हैं",
+          "इनमें 3500°C पर टंगस्टन जलता है",
+          "ये अधिक बिजली खर्च करती हैं"
+        ],
+        "solution_text": "फ्लोरोसेंट ट्यूब में लगभग 60–70% विद्युत ऊर्जा प्रकाश में परिवर्तित होती है, जिससे ये अधिक ऊर्जा-कुशल होती हैं।"
+      },
+      "english": {
+        "question_text": "What is the main reason fluorescent tubes are preferred over traditional incandescent filament bulbs?",
+        "options": [
+          "Fluorescent tubes convert a much higher fraction (60–70%) of electrical energy into light with less heat waste",
+          "Fluorescent tubes work without electricity",
+          "Fluorescent tubes use tungsten at 3500°C",
+          "Fluorescent tubes have higher power consumption"
+        ],
+        "solution_text": "Fluorescent tubes convert about 60–70% of electrical energy into light rather than wasting most of it as heat like incandescent bulbs."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 60,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "इलेक्ट्रॉनिक्स प्रयोगशाला में 'सिग्नल जनरेटर' (Signal Generator) का क्या उपयोग होता है?",
+        "options": [
+          "प्रतिरोध मापना",
+          "लेड-एसिड बैटरी चार्ज करना",
+          "मेन्स AC की आवृत्ति मापना",
+          "परिपथों के परीक्षण के लिए मानक परीक्षण सिग्नल उत्पन्न करना"
+        ],
+        "solution_text": "सिग्नल जनरेटर का उपयोग इलेक्ट्रॉनिक परिपथों के परीक्षण हेतु विभिन्न आवृत्ति व तरंगरूप के सिग्नल उत्पन्न करने में किया जाता है।"
+      },
+      "english": {
+        "question_text": "What is the purpose of a 'Signal Generator' in an electronics laboratory?",
+        "options": [
+          "To measure resistance",
+          "To charge lead-acid batteries",
+          "To measure frequency of AC mains",
+          "To produce standardized test signals (sine, square, triangle waves) for testing circuits"
+        ],
+        "solution_text": "A signal generator produces controlled electrical signals of desired frequency and amplitude for testing and troubleshooting electronic circuits."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 61,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "ऑडियो-आवृत्ति (AF) सिग्नल के स्तर को वॉल्यूम यूनिट्स में मापने के लिए किस यंत्र का उपयोग किया जाता है?",
+        "options": [
+          "ESR मीटर",
+          "मेगर",
+          "VU / UV मीटर",
+          "टैकोमीटर"
+        ],
+        "solution_text": "VU / UV मीटर का उपयोग ऑडियो-आवृत्ति (AF) सिग्नल के स्तर को वॉल्यूम यूनिट में मापने के लिए किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which instrument is used to measure the level of audio-frequency (AF) signals in volume units?",
+        "options": [
+          "ESR meter",
+          "Megger",
+          "VU / UV meter",
+          "Tachometer"
+        ],
+        "solution_text": "A VU (Volume Unit) meter measures the level of audio-frequency (AF) signals in volume units (page 199)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 62,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "जब एक मोटे चालक और एक पतले चालक से समान विद्युत धारा प्रवाहित होती है, तो मोटे चालक का धारा घनत्व (J) पतले चालक की तुलना में कैसा होता है?",
+        "options": [
+          "मोटे चालक में अधिक होता है",
+          "मोटे चालक में कम (Less) होता है",
+          "दोनों में समान होता है",
+          "मोटे चालक में शून्य होता है"
+        ],
+        "solution_text": "J = I / A के अनुसार समान धारा के लिए अधिक अनुप्रस्थ काट क्षेत्रफल (मोटे चालक) में धारा घनत्व कम होता है।"
+      },
+      "english": {
+        "question_text": "What is the relation between the Current Density (J) in a thick conductor versus a thin conductor when the SAME electric current flows through both?",
+        "options": [
+          "Current density is higher in the thick conductor",
+          "Current density is LESS in the thick (large cross-section) conductor",
+          "Current density is identical in both",
+          "Current density is zero in the thick conductor"
+        ],
+        "solution_text": "Since J = I / A, for the same current I, a larger cross-sectional area A results in a smaller current density J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 63,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "चुंबकीय B–H हिस्टैरिसीस वक्र में क्षैतिज अक्ष पर अक्षर 'H' क्या दर्शाता है?",
+        "options": [
+          "चुंबकन क्षेत्र की तीव्रता / चुंबकीय क्षेत्र की प्रबलता (H)",
+          "चुंबक की ऊँचाई",
+          "जूल में उत्पन्न ऊष्मा",
+          "हेनरी (प्रेरकत्व)"
+        ],
+        "solution_text": "B–H वक्र में H चुंबकीय क्षेत्र की तीव्रता (magnetizing force) और B चुंबकीय फ्लक्स घनत्व को दर्शाता है।"
+      },
+      "english": {
+        "question_text": "What does the letter 'H' represent on the horizontal axis of a magnetic B–H hysteresis curve?",
+        "options": [
+          "Magnetizing force / strength of the magnetic field (H)",
+          "Height of the magnet",
+          "Heat produced in Joules",
+          "Henry (inductance)"
+        ],
+        "solution_text": "In a B–H curve, the horizontal axis H represents the magnetizing force (magnetic field intensity) and the vertical axis B represents magnetic flux density."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 64,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "तापमान बढ़ाने पर शुद्ध अर्धचालक की चालकता क्यों बढ़ जाती है?",
+        "options": [
+          "क्योंकि इसके परमाणु धातु बन जाते हैं",
+          "क्योंकि वर्जित अंतराल अनंत हो जाता है",
+          "क्योंकि यह अतिचालक बन जाता है",
+          "क्योंकि ऊष्मीय ऊर्जा अधिक सहसंयोजक बंध तोड़कर अधिक मुक्त इलेक्ट्रॉन–होल युग्म उत्पन्न करती है"
+        ],
+        "solution_text": "ताप बढ़ने से अर्धचालक के सहसंयोजक बंध टूटते हैं और मुक्त इलेक्ट्रॉनों व होलों की संख्या तेजी से बढ़ती है, जिससे चालकता बढ़ जाती है।"
+      },
+      "english": {
+        "question_text": "Why does a pure semiconductor's conductivity INCREASE when its temperature is raised?",
+        "options": [
+          "Because its atoms expand into metals",
+          "Because its forbidden gap becomes infinite",
+          "Because it becomes a superconductor",
+          "Because thermal energy breaks more covalent bonds, generating more free electron–hole pairs"
+        ],
+        "solution_text": "In semiconductors, rising temperature supplies thermal energy that breaks covalent bonds and exponentially increases the number of charge carriers (electrons and holes), raising conductivity."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 65,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी चालक पदार्थ का कौन-सा गुण प्रति एकांक लंबाई और प्रति एकांक अनुप्रस्थ काट क्षेत्रफल में धारा के विरोध को दर्शाता है?",
+        "options": [
+          "धारिता",
+          "प्रेरकत्व",
+          "प्रतिरोधकता / विशिष्ट प्रतिरोध (Resistivity, ρ)",
+          "चुंबकशीलता"
+        ],
+        "solution_text": "प्रतिरोधकता (विशिष्ट प्रतिरोध, ρ) एकांक लंबाई और एकांक अनुप्रस्थ काट क्षेत्रफल वाले तार के प्रतिरोध के बराबर होती है।"
+      },
+      "english": {
+        "question_text": "Which property of a conductor's material determines how strongly it opposes current flow per unit length and unit cross-sectional area?",
+        "options": [
+          "Capacitance",
+          "Inductance",
+          "Resistivity (Specific resistance, ρ)",
+          "Permeability"
+        ],
+        "solution_text": "Specific resistance (resistivity ρ = RA/l) equals the resistance offered by a wire of unit length and unit cross-sectional area."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 66,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "किस क्रिस्टल संरचना में प्रति एकक कोष्ठिका 6 परमाणु, समन्वय संख्या 12 और परमाणु संकुलन गुणांक 0.74 होता है (उदाहरण: मैग्नीशियम, जस्ता, कैडमियम)?",
+        "options": [
+          "सरल घनीय (SC)",
+          "षट्कोणीय निबिड़ संकुलित (HCP)",
+          "अंतः-केंद्रित घनीय (BCC)",
+          "डायमंड क्यूबिक (DC)"
+        ],
+        "solution_text": "HCP संरचना (Mg, Zn, Cd) में प्रति एकक कोष्ठिका 6 परमाणु, समन्वय संख्या 12 और APF = 0.74 होता है।"
+      },
+      "english": {
+        "question_text": "Which crystal structure has 6 atoms per unit cell, coordination number 12, and atomic packing factor 0.74 (examples: Magnesium, Zinc, Cadmium)?",
+        "options": [
+          "Simple Cubic (SC)",
+          "Hexagonal Close Packed (HCP)",
+          "Body-Centered Cubic (BCC)",
+          "Diamond Cubic (DC)"
+        ],
+        "solution_text": "Hexagonal Close Packed (HCP) structure (Mg, Zn, Cd) has 6 atoms per unit cell, coordination number 12, and APF = 0.74."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 67,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "इलेक्ट्रिक जनरेटर सेट में फ्रेम (Frame) और अल्टरनेटर (Alternator) का मुख्य कार्य क्रमशः क्या होता है?",
+        "options": [
+          "फ्रेम संरचनात्मक सहारा देता है; अल्टरनेटर यांत्रिक इनपुट से विद्युत आउटपुट उत्पन्न करता है",
+          "फ्रेम वोल्टेज बनाता है; अल्टरनेटर ईंधन संचित करता है",
+          "दोनों केवल शीतलन के लिए हैं",
+          "फ्रेम आवृत्ति नियंत्रित करता है; अल्टरनेटर फ्यूज है"
+        ],
+        "solution_text": "जनरेटर में फ्रेम यांत्रिक ढाँचा प्रदान करता है और अल्टरनेटर यांत्रिक ऊर्जा से विद्युत आउटपुट उत्पन्न करता है।"
+      },
+      "english": {
+        "question_text": "What is the main function of the Frame and Alternator in an electric generator set respectively?",
+        "options": [
+          "Frame provides structural support; Alternator produces electrical output from mechanical input",
+          "Frame produces voltage; Alternator stores fuel",
+          "Both are used only for cooling",
+          "Frame regulates frequency; Alternator acts as a fuse"
+        ],
+        "solution_text": "In an electric generator, the Frame provides mechanical structure, the Engine supplies mechanical energy, and the Alternator converts that mechanical input into electrical output."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 68,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "निर्वात में विद्युत चुंबकीय तरंग के लिए प्रकाश की चाल (c), विद्युत क्षेत्र आयाम (E) और चुंबकीय क्षेत्र आयाम (B) के बीच क्या संबंध है?",
+        "options": [
+          "E × B = c",
+          "B / E = c",
+          "E + B = c",
+          "E / B = c"
+        ],
+        "solution_text": "निर्वात में विद्युत चुंबकीय तरंग के लिए E / B = c = 3 × 10⁸ m/s होता है।"
+      },
+      "english": {
+        "question_text": "What is the relation between the speed of light (c), Electric field amplitude (E), and Magnetic field amplitude (B) in an electromagnetic wave in vacuum?",
+        "options": [
+          "E × B = c",
+          "B / E = c",
+          "E + B = c",
+          "E / B = c"
+        ],
+        "solution_text": "In an electromagnetic wave propagating in vacuum, the instantaneous ratio of electric field to magnetic field is constant: E / B = c = 3 × 10⁸ m/s."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 69,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "विद्युत घंटी (electric bell) को सुरक्षित निम्न वोल्टेज (जैसे 6 V–12 V) देने के लिए 230 V मेन्स के साथ किस ट्रांसफॉर्मर का उपयोग किया जाता है?",
+        "options": [
+          "केवल ऑटो-ट्रांसफॉर्मर",
+          "स्टेप-डाउन (अपचायी) ट्रांसफॉर्मर",
+          "आइसोलेशन बूस्टर",
+          "करंट ट्रांसफॉर्मर"
+        ],
+        "solution_text": "विद्युत घंटी के लिए 230 V मेन्स को सुरक्षित निम्न वोल्टेज में घटाने हेतु स्टेप-डाउन ट्रांसफॉर्मर का उपयोग किया जाता है।"
+      },
+      "english": {
+        "question_text": "Which type of transformer is used in an electric door bell to step down 230 V mains to a safe low voltage (e.g., 6 V–12 V)?",
+        "options": [
+          "Auto-transformer only",
+          "Step-down transformer",
+          "Isolation booster",
+          "Current transformer"
+        ],
+        "solution_text": "A small step-down bell transformer reduces 230 V AC mains down to a safe low AC voltage (such as 6 V, 8 V, or 12 V) for operating an electric bell."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 70,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "किसी परमाणु की सबसे बाहरी कक्षा (outermost orbit) में स्थित इलेक्ट्रॉनों को क्या कहा जाता है?",
+        "options": [
+          "कोर इलेक्ट्रॉन",
+          "बद्ध नाभिकीय इलेक्ट्रॉन",
+          "संयोजी / मुक्त इलेक्ट्रॉन (Valence / Free electrons)",
+          "पॉज़िट्रॉन"
+        ],
+        "solution_text": "परमाणु की सबसे बाहरी कक्षा के इलेक्ट्रॉनों को संयोजी इलेक्ट्रॉन (और धातुओं में मुक्त इलेक्ट्रॉन) कहा जाता है।"
+      },
+      "english": {
+        "question_text": "What are the electrons located in the outermost shell (orbit) of an atom called?",
+        "options": [
+          "Core electrons",
+          "Bound nuclear electrons",
+          "Valence / Free electrons",
+          "Positrons"
+        ],
+        "solution_text": "Electrons in the outermost orbit of an atom are called valence electrons, and in metals they detach easily to become free electrons responsible for conduction."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 71,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "निर्वात में 3 मीटर की दूरी पर स्थित 2 μC और 3 μC के दो बिंदु आवेशों के बीच स्थिरवैद्युत बल की गणना कीजिए। (K = 9 × 10⁹ N·m²/C²)",
+        "options": [
+          "6 × 10⁻³ N (6 mN)",
+          "18 × 10⁻³ N",
+          "2 × 10⁻³ N",
+          "9 × 10⁻³ N"
+        ],
+        "solution_text": "F = K q₁q₂ / r² = (9 × 10⁹ × 2×10⁻⁶ × 3×10⁻⁶) / 9 = 6 × 10⁻³ N (6 mN)।"
+      },
+      "english": {
+        "question_text": "Two point charges of 2 μC and 3 μC are separated by a distance of 3 m in vacuum. Calculate the electrostatic force between them. (K = 9 × 10⁹ N·m²/C²)",
+        "options": [
+          "6 × 10⁻³ N (6 mN)",
+          "18 × 10⁻³ N",
+          "2 × 10⁻³ N",
+          "9 × 10⁻³ N"
+        ],
+        "solution_text": "F = K q₁q₂ / r² = (9 × 10⁹ × 2×10⁻⁶ × 3×10⁻⁶) / 3² = (54 × 10⁻³) / 9 = 6 × 10⁻³ N (6 mN)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 72,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "कुल 3.2 C विद्युत आवेश में कितने इलेक्ट्रॉन होते हैं? (e = 1.6 × 10⁻¹⁹ C)",
+        "options": [
+          "1 × 10¹⁹",
+          "5 × 10¹⁸",
+          "2 × 10¹⁹",
+          "3.2 × 10¹⁹"
+        ],
+        "solution_text": "Q = ne से n = 3.2 / (1.6 × 10⁻¹⁹) = 2 × 10¹⁹ इलेक्ट्रॉन।"
+      },
+      "english": {
+        "question_text": "How many electrons constitute a total electric charge of 3.2 C? (Charge of one electron e = 1.6 × 10⁻¹⁹ C)",
+        "options": [
+          "1 × 10¹⁹",
+          "5 × 10¹⁸",
+          "2 × 10¹⁹",
+          "3.2 × 10¹⁹"
+        ],
+        "solution_text": "Using Q = ne ⇒ n = Q / e = 3.2 / (1.6 × 10⁻¹⁹) = 2 × 10¹⁹ electrons."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 73,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "निर्वात में 4 μC बिंदु आवेश से 2 मीटर की दूरी पर विद्युत क्षेत्र की तीव्रता ज्ञात कीजिए। (K = 9 × 10⁹ N·m²/C²)",
+        "options": [
+          "4500 N/C",
+          "9000 N/C",
+          "18000 N/C",
+          "3600 N/C"
+        ],
+        "solution_text": "E = Kq / r² = (9 × 10⁹ × 4 × 10⁻⁶) / 4 = 9000 N/C।"
+      },
+      "english": {
+        "question_text": "Calculate the electric field intensity at a distance of 2 m from a point charge of 4 μC in vacuum. (K = 9 × 10⁹ N·m²/C²)",
+        "options": [
+          "4500 N/C",
+          "9000 N/C",
+          "18000 N/C",
+          "3600 N/C"
+        ],
+        "solution_text": "E = Kq / r² = (9 × 10⁹ × 4 × 10⁻⁶) / 2² = (36 × 10³) / 4 = 9000 N/C."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 74,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "0.5 m² क्षेत्रफल का एक समतल पृष्ठ 100 N/C के एकसमान विद्युत क्षेत्र में इस प्रकार रखा है कि इसका अभिलंब क्षेत्र से 60° का कोण बनाता है। विद्युत फ्लक्स ज्ञात कीजिए।",
+        "options": [
+          "50 N·m²/C",
+          "100 N·m²/C",
+          "43.3 N·m²/C",
+          "25 N·m²/C"
+        ],
+        "solution_text": "φ_E = EA cos 60° = 100 × 0.5 × 0.5 = 25 N·m²/C।"
+      },
+      "english": {
+        "question_text": "A flat surface of area 0.5 m² is placed in a uniform electric field of 100 N/C such that its normal makes an angle of 60° with the field. Find the electric flux linked with the surface.",
+        "options": [
+          "50 N·m²/C",
+          "100 N·m²/C",
+          "43.3 N·m²/C",
+          "25 N·m²/C"
+        ],
+        "solution_text": "φ_E = EA cos θ = 100 × 0.5 × cos 60° = 50 × 0.5 = 25 N·m²/C."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 75,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "+5 μC और −5 μC के दो आवेश 4 सेमी की दूरी पर रखकर एक विद्युत द्विध्रुव बनाते हैं। इसका द्विध्रुव आघूर्ण ज्ञात कीजिए।",
+        "options": [
+          "2 × 10⁻⁷ C·m",
+          "20 × 10⁻⁶ C·m",
+          "1.25 × 10⁻⁴ C·m",
+          "4 × 10⁻⁷ C·m"
+        ],
+        "solution_text": "P = q × 2l = (5 × 10⁻⁶) × (4 × 10⁻²) = 2 × 10⁻⁷ C·m।"
+      },
+      "english": {
+        "question_text": "An electric dipole consists of two charges +5 μC and −5 μC separated by a distance of 4 cm. Calculate its electric dipole moment.",
+        "options": [
+          "2 × 10⁻⁷ C·m",
+          "20 × 10⁻⁶ C·m",
+          "1.25 × 10⁻⁴ C·m",
+          "4 × 10⁻⁷ C·m"
+        ],
+        "solution_text": "P = q × 2l = (5 × 10⁻⁶ C) × (4 × 10⁻² m) = 20 × 10⁻⁸ = 2 × 10⁻⁷ C·m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 76,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "P = 4 × 10⁻⁶ C·m आघूर्ण का एक विद्युत द्विध्रुव E = 5 × 10⁴ N/C के एकसमान विद्युत क्षेत्र से 30° कोण पर रखा है। द्विध्रुव पर बलाघूर्ण ज्ञात कीजिए।",
+        "options": [
+          "0.2 N·m",
+          "0.1 N·m",
+          "0.05 N·m",
+          "0.4 N·m"
+        ],
+        "solution_text": "τ = PE sin 30° = (4 × 10⁻⁶) × (5 × 10⁴) × 0.5 = 0.1 N·m।"
+      },
+      "english": {
+        "question_text": "An electric dipole of moment P = 4 × 10⁻⁶ C·m is placed at 30° to a uniform electric field E = 5 × 10⁴ N/C. Find the torque acting on the dipole.",
+        "options": [
+          "0.2 N·m",
+          "0.1 N·m",
+          "0.05 N·m",
+          "0.4 N·m"
+        ],
+        "solution_text": "Torque τ = PE sin θ = (4 × 10⁻⁶) × (5 × 10⁴) × sin 30° = 0.2 × 0.5 = 0.1 N·m."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 77,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "120 V विभवांतर वाले दो बिंदुओं के बीच 0.5 C आवेश को ले जाने में किया गया कार्य ज्ञात कीजिए।",
+        "options": [
+          "240 J",
+          "120 J",
+          "60 J",
+          "30 J"
+        ],
+        "solution_text": "कार्य W = q × V = 0.5 × 120 = 60 J।"
+      },
+      "english": {
+        "question_text": "Calculate the work done in moving a charge of 0.5 C between two points having a potential difference of 120 V.",
+        "options": [
+          "240 J",
+          "120 J",
+          "60 J",
+          "30 J"
+        ],
+        "solution_text": "Work done W = q × V = 0.5 × 120 = 60 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 78,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक वायु समानांतर-प्लेट संधारित्र की धारिता C है। यदि प्लेट का क्षेत्रफल दोगुना (2A) और प्लेटों के बीच की दूरी आधी (d/2) कर दी जाए, तो नई धारिता क्या होगी?",
+        "options": [
+          "C",
+          "2C",
+          "C / 4",
+          "4C"
+        ],
+        "solution_text": "C' = ε₀(2A) / (d/2) = 4 × (ε₀A / d) = 4C।"
+      },
+      "english": {
+        "question_text": "A parallel-plate air capacitor has capacitance C. If the plate area is doubled (2A) and the distance between plates is halved (d/2), what becomes the new capacitance?",
+        "options": [
+          "C",
+          "2C",
+          "C / 4",
+          "4C"
+        ],
+        "solution_text": "C = ε₀A / d. New capacitance C' = ε₀(2A) / (d/2) = 4 (ε₀A / d) = 4C."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 79,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "12 μF और 4 μF के दो संधारित्र श्रेणीक्रम (series) में जुड़े हैं। इनकी तुल्य धारिता ज्ञात कीजिए।",
+        "options": [
+          "3 μF",
+          "16 μF",
+          "8 μF",
+          "4.8 μF"
+        ],
+        "solution_text": "श्रेणीक्रम में C_eq = (12 × 4) / (12 + 4) = 48 / 16 = 3 μF।"
+      },
+      "english": {
+        "question_text": "Two capacitors of 12 μF and 4 μF are connected in SERIES. Calculate their equivalent capacitance.",
+        "options": [
+          "3 μF",
+          "16 μF",
+          "8 μF",
+          "4.8 μF"
+        ],
+        "solution_text": "In series: C_eq = (12 × 4) / (12 + 4) = 48 / 16 = 3 μF."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 80,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "25 μF का एक संधारित्र 40 V DC सप्लाई से जुड़ा है। संधारित्र में संचित आवेश ज्ञात कीजिए।",
+        "options": [
+          "0.625 mC",
+          "1 mC (1000 μC)",
+          "1.6 mC",
+          "2 mC"
+        ],
+        "solution_text": "आवेश Q = C × V = 25 μF × 40 V = 1000 μC = 1 mC।"
+      },
+      "english": {
+        "question_text": "A 25 μF capacitor is connected across a 40 V DC supply. Find the charge stored in the capacitor.",
+        "options": [
+          "0.625 mC",
+          "1 mC (1000 μC)",
+          "1.6 mC",
+          "2 mC"
+        ],
+        "solution_text": "Charge Q = C × V = 25 × 10⁻⁶ × 40 = 1000 × 10⁻⁶ C = 1 mC."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 81,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "20 V विभवांतर तक आवेशित 10 μF संधारित्र में संचित स्थिरवैद्युत ऊर्जा ज्ञात कीजिए।",
+        "options": [
+          "4 mJ",
+          "1 mJ",
+          "2 mJ",
+          "0.2 mJ"
+        ],
+        "solution_text": "ऊर्जा U = ½ CV² = ½ × 10×10⁻⁶ × 400 = 2 × 10⁻³ J = 2 mJ।"
+      },
+      "english": {
+        "question_text": "Find the electrostatic energy stored in a 10 μF capacitor charged to a potential difference of 20 V.",
+        "options": [
+          "4 mJ",
+          "1 mJ",
+          "2 mJ",
+          "0.2 mJ"
+        ],
+        "solution_text": "Energy U = ½ CV² = ½ × (10 × 10⁻⁶) × (20)² = 5 × 10⁻⁶ × 400 = 2000 × 10⁻⁶ J = 2 mJ."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 82,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि किसी चालक से 30 सेकंड में 150 C विद्युत आवेश प्रवाहित होता है, तो स्थिर विद्युत धारा की गणना कीजिए।",
+        "options": [
+          "5 A",
+          "4.5 A",
+          "0.2 A",
+          "45 A"
+        ],
+        "solution_text": "धारा I = Q / t = 150 / 30 = 5 A।"
+      },
+      "english": {
+        "question_text": "If 150 C of electric charge flows through a conductor in 30 seconds, calculate the steady electric current.",
+        "options": [
+          "5 A",
+          "4.5 A",
+          "0.2 A",
+          "45 A"
+        ],
+        "solution_text": "Current I = Q / t = 150 / 30 = 5 A."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 83,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "जब किसी प्रतिरोधक के सिरों पर 120 V विभवांतर लगाया जाता है, तो उसमें 0.4 A की धारा बहती है। प्रतिरोध कितना होगा?",
+        "options": [
+          "48 Ω",
+          "120 Ω",
+          "240 Ω",
+          "300 Ω"
+        ],
+        "solution_text": "ओम के नियम से R = V / I = 120 / 0.4 = 300 Ω।"
+      },
+      "english": {
+        "question_text": "When a potential difference of 120 V is applied across a resistor, a current of 0.4 A flows through it. What is the resistance?",
+        "options": [
+          "48 Ω",
+          "120 Ω",
+          "240 Ω",
+          "300 Ω"
+        ],
+        "solution_text": "By Ohm's law: R = V / I = 120 / 0.4 = 300 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 84,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "2 मीटर लंबे तार का प्रतिरोध ज्ञात कीजिए जिसका अनुप्रस्थ काट क्षेत्रफल 0.5 mm² और प्रतिरोधकता ρ = 1.5 × 10⁻⁸ Ω·m है।",
+        "options": [
+          "0.03 Ω",
+          "0.06 Ω",
+          "0.6 Ω",
+          "0.015 Ω"
+        ],
+        "solution_text": "A = 0.5 × 10⁻⁶ m²। R = (1.5 × 10⁻⁸ × 2) / (0.5 × 10⁻⁶) = 0.06 Ω।"
+      },
+      "english": {
+        "question_text": "Calculate the resistance of a 2 m long wire having cross-sectional area 0.5 mm² and resistivity ρ = 1.5 × 10⁻⁸ Ω·m.",
+        "options": [
+          "0.03 Ω",
+          "0.06 Ω",
+          "0.6 Ω",
+          "0.015 Ω"
+        ],
+        "solution_text": "Area A = 0.5 mm² = 0.5 × 10⁻⁶ m². Resistance R = ρL / A = (1.5 × 10⁻⁸ × 2) / (0.5 × 10⁻⁶) = (3 × 10⁻⁸) / (0.5 × 10⁻⁶) = 0.06 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 85,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "6 Ω और 3 Ω के दो प्रतिरोधक समानांतर क्रम में जुड़े हैं और यह संयोजन 8 Ω के साथ श्रेणीक्रम में जुड़ा है। कुल तुल्य प्रतिरोध ज्ञात कीजिए।",
+        "options": [
+          "17 Ω",
+          "12 Ω",
+          "10 Ω",
+          "5 Ω"
+        ],
+        "solution_text": "6 Ω और 3 Ω का समानांतर तुल्य = 18/9 = 2 Ω। 8 Ω के साथ श्रेणीक्रम में R_total = 2 + 8 = 10 Ω।"
+      },
+      "english": {
+        "question_text": "Two resistors of 6 Ω and 3 Ω are connected in parallel, and this combination is connected in series with an 8 Ω resistor. Find the total equivalent resistance.",
+        "options": [
+          "17 Ω",
+          "12 Ω",
+          "10 Ω",
+          "5 Ω"
+        ],
+        "solution_text": "Parallel of 6 Ω and 3 Ω: R_p = (6 × 3) / (6 + 3) = 18 / 9 = 2 Ω. In series with 8 Ω: R_total = 2 + 8 = 10 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 86,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "40 Ω और 60 Ω के दो प्रतिरोधक 100 V DC सप्लाई के साथ श्रेणीक्रम में जुड़े हैं। 40 Ω प्रतिरोधक पर वोल्टेज ड्रॉप ज्ञात कीजिए।",
+        "options": [
+          "40 V",
+          "60 V",
+          "50 V",
+          "25 V"
+        ],
+        "solution_text": "कुल प्रतिरोध = 100 Ω, धारा = 1 A। 40 Ω प्रतिरोधक पर वोल्टेज ड्रॉप = 1 × 40 = 40 V।"
+      },
+      "english": {
+        "question_text": "Two resistors of 40 Ω and 60 Ω are connected in series across a 100 V DC supply. Find the voltage drop across the 40 Ω resistor.",
+        "options": [
+          "40 V",
+          "60 V",
+          "50 V",
+          "25 V"
+        ],
+        "solution_text": "Total R = 40 + 60 = 100 Ω. Current I = 100 / 100 = 1 A. Voltage drop across 40 Ω = I × 40 = 40 V."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 87,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "10 Ω और 15 Ω के दो प्रतिरोधक 30 V बैटरी के साथ समानांतर क्रम में जुड़े हैं। केवल 15 Ω प्रतिरोधक से कितनी धारा प्रवाहित होगी?",
+        "options": [
+          "3 A",
+          "2 A",
+          "5 A",
+          "1.5 A"
+        ],
+        "solution_text": "समानांतर क्रम में दोनों पर 30 V मिलेगा। 15 Ω में धारा I = 30 / 15 = 2 A।"
+      },
+      "english": {
+        "question_text": "Two resistors of 10 Ω and 15 Ω are connected in parallel across a 30 V battery. What is the current flowing specifically through the 15 Ω resistor?",
+        "options": [
+          "3 A",
+          "2 A",
+          "5 A",
+          "1.5 A"
+        ],
+        "solution_text": "In parallel, each resistor receives the full 30 V. Current through 15 Ω = V / R = 30 / 15 = 2 A."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 88,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "50 Ω के एक प्रतिरोधक को 100 V सप्लाई से जोड़ा जाता है। प्रतिरोधक में व्यय विद्युत शक्ति ज्ञात कीजिए।",
+        "options": [
+          "50 W",
+          "100 W",
+          "200 W",
+          "500 W"
+        ],
+        "solution_text": "शक्ति P = V² / R = 100² / 50 = 200 W।"
+      },
+      "english": {
+        "question_text": "A 50 Ω resistor is connected across a 100 V power supply. Calculate the electrical power dissipated in the resistor.",
+        "options": [
+          "50 W",
+          "100 W",
+          "200 W",
+          "500 W"
+        ],
+        "solution_text": "Power P = V² / R = (100)² / 50 = 10000 / 50 = 200 W."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 89,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "10 Ω के प्रतिरोधक में 4 A की धारा 15 सेकंड तक प्रवाहित होने पर उत्पन्न ऊष्मा ज्ञात कीजिए।",
+        "options": [
+          "600 J",
+          "1200 J",
+          "1600 J",
+          "2400 J"
+        ],
+        "solution_text": "ऊष्मा H = I²Rt = 16 × 10 × 15 = 2400 J।"
+      },
+      "english": {
+        "question_text": "Calculate the heat generated in a 10 Ω resistor when a current of 4 A flows through it for 15 seconds.",
+        "options": [
+          "600 J",
+          "1200 J",
+          "1600 J",
+          "2400 J"
+        ],
+        "solution_text": "Heat H = I²Rt = (4)² × 10 × 15 = 16 × 150 = 2400 J."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 90,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "60 W के पाँच बल्ब प्रतिदिन 4 घंटे के लिए 30 दिनों तक जलाए जाते हैं। ₹5 प्रति यूनिट (kWh) की दर से कुल बिजली बिल कितना होगा?",
+        "options": [
+          "₹180",
+          "₹120",
+          "₹360",
+          "₹90"
+        ],
+        "solution_text": "कुल शक्ति = 5 × 60 = 300 W = 0.3 kW। 30 दिनों में ऊर्जा = 0.3 × 4 × 30 = 36 यूनिट। कुल बिल = 36 × ₹5 = ₹180।"
+      },
+      "english": {
+        "question_text": "Five 60 W bulbs are used for 4 hours every day for 30 days. At ₹5 per unit (kWh), what will be the total electricity bill?",
+        "options": [
+          "₹180",
+          "₹120",
+          "₹360",
+          "₹90"
+        ],
+        "solution_text": "Total power = 5 × 60 W = 300 W = 0.3 kW. Energy in 30 days = 0.3 kW × 4 h × 30 = 36 kWh (units). Total cost = 36 × ₹5 = ₹180."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 91,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "12 V EMF और 0.5 Ω आंतरिक प्रतिरोध वाली एक बैटरी बाह्य लोड को 4 A की धारा देती है। इसका टर्मिनल वोल्टेज कितना होगा?",
+        "options": [
+          "14 V",
+          "10 V",
+          "11.5 V",
+          "8 V"
+        ],
+        "solution_text": "टर्मिनल वोल्टेज V = E − Ir = 12 − (4 × 0.5) = 10 V।"
+      },
+      "english": {
+        "question_text": "A battery of EMF 12 V and internal resistance 0.5 Ω delivers a current of 4 A to an external load. What is its terminal voltage?",
+        "options": [
+          "14 V",
+          "10 V",
+          "11.5 V",
+          "8 V"
+        ],
+        "solution_text": "Terminal voltage V = E − Ir = 12 − (4 × 0.5) = 12 − 2 = 10 V."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 92,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "2 V EMF और 0.5 Ω आंतरिक प्रतिरोध वाले तीन समान सेल 4.5 Ω बाह्य प्रतिरोध के साथ श्रेणीक्रम में जुड़े हैं। परिपथ में धारा ज्ञात कीजिए।",
+        "options": [
+          "1 A",
+          "2 A",
+          "1.5 A",
+          "0.5 A"
+        ],
+        "solution_text": "कुल EMF = 6 V, कुल प्रतिरोध = 4.5 + 1.5 = 6 Ω। धारा I = 6 / 6 = 1 A।"
+      },
+      "english": {
+        "question_text": "Three identical cells, each of EMF 2 V and internal resistance 0.5 Ω, are connected in series across an external resistor of 4.5 Ω. Find the current in the circuit.",
+        "options": [
+          "1 A",
+          "2 A",
+          "1.5 A",
+          "0.5 A"
+        ],
+        "solution_text": "Total EMF = 3 × 2 = 6 V. Total resistance = R + nr = 4.5 + (3 × 0.5) = 4.5 + 1.5 = 6 Ω. Current I = 6 / 6 = 1 A."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 93,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "संतुलित व्हीटस्टोन ब्रिज में P = 5 Ω, Q = 15 Ω और R = 8 Ω है। अज्ञात प्रतिरोध S की गणना कीजिए।",
+        "options": [
+          "12 Ω",
+          "16 Ω",
+          "24 Ω",
+          "32 Ω"
+        ],
+        "solution_text": "संतुलन पर P / Q = R / S ⇒ 5 / 15 = 8 / S ⇒ S = 24 Ω।"
+      },
+      "english": {
+        "question_text": "In a balanced Wheatstone bridge, the ratio arms are P = 5 Ω and Q = 15 Ω, and the known resistance is R = 8 Ω. Calculate the unknown resistance S.",
+        "options": [
+          "12 Ω",
+          "16 Ω",
+          "24 Ω",
+          "32 Ω"
+        ],
+        "solution_text": "At balance, P / Q = R / S ⇒ 5 / 15 = 8 / S ⇒ S = (8 × 15) / 5 = 24 Ω."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 94,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "2 μC आवेश का एक कण 5 × 10⁵ m/s की चाल से 0.4 T के एकसमान चुंबकीय क्षेत्र में लंबवत प्रवेश करता है। उस पर लगने वाला चुंबकीय बल ज्ञात कीजिए।",
+        "options": [
+          "0.2 N",
+          "0.4 N",
+          "0.8 N",
+          "4 N"
+        ],
+        "solution_text": "F = qvB sin 90° = (2 × 10⁻⁶) × (5 × 10⁵) × 0.4 = 0.4 N।"
+      },
+      "english": {
+        "question_text": "A particle of charge 2 μC enters a uniform magnetic field of 0.4 T perpendicularly (θ = 90°) with a speed of 5 × 10⁵ m/s. Find the magnetic force on it.",
+        "options": [
+          "0.2 N",
+          "0.4 N",
+          "0.8 N",
+          "4 N"
+        ],
+        "solution_text": "F = qvB sin 90° = (2 × 10⁻⁶) × (5 × 10⁵) × 0.4 × 1 = 1 × 0.4 = 0.4 N."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 95,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 3,
+      "hindi": {
+        "question_text": "एक लंबी परिनालिका में प्रति मीटर 1000 फेरे हैं और इसमें 5 A की धारा प्रवाहित हो रही है। परिनालिका के अंदर चुंबकीय क्षेत्र (B) कितना होगा? (μ₀ = 4π × 10⁻⁷ T·m/A)",
+        "options": [
+          "π × 10⁻³ T",
+          "4π × 10⁻³ T",
+          "5π × 10⁻³ T",
+          "2π × 10⁻³ T"
+        ],
+        "solution_text": "B = μ₀ n I = (4π × 10⁻⁷) × 1000 × 5 = 2π × 10⁻³ T।"
+      },
+      "english": {
+        "question_text": "A long solenoid has 1000 turns per meter and carries a current of 5 A. What is the magnetic field (B) well inside the solenoid? (μ₀ = 4π × 10⁻⁷ T·m/A)",
+        "options": [
+          "π × 10⁻³ T",
+          "4π × 10⁻³ T",
+          "5π × 10⁻³ T",
+          "2π × 10⁻³ T"
+        ],
+        "solution_text": "B = μ₀ n I = (4π × 10⁻⁷) × 1000 × 5 = 20π × 10⁻⁴ = 2π × 10⁻³ T (≈ 6.28 mT)."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 96,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "100 फेरों वाली कुंडली से संबद्ध चुंबकीय फ्लक्स 0.2 सेकंड में 0.05 Wb से घटकर 0.01 Wb हो जाता है। प्रेरित EMF का परिमाण ज्ञात कीजिए।",
+        "options": [
+          "20 V",
+          "4 V",
+          "10 V",
+          "25 V"
+        ],
+        "solution_text": "|E| = N × (Δφ / Δt) = 100 × (0.04 / 0.2) = 20 V।"
+      },
+      "english": {
+        "question_text": "The magnetic flux linked with a 100-turn coil decreases uniformly from 0.05 Wb to 0.01 Wb in 0.2 seconds. Find the magnitude of the induced EMF.",
+        "options": [
+          "20 V",
+          "4 V",
+          "10 V",
+          "25 V"
+        ],
+        "solution_text": "|E| = N × (Δφ / Δt) = 100 × [(0.05 − 0.01) / 0.2] = 100 × (0.04 / 0.2) = 100 × 0.2 = 20 V."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 97,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक स्टेप-डाउन ट्रांसफॉर्मर में प्राथमिक फेरे 500 और द्वितीयक फेरे 100 हैं। यदि प्राथमिक को 250 V AC से जोड़ा जाए, तो द्वितीयक वोल्टेज कितना होगा?",
+        "options": [
+          "1250 V",
+          "100 V",
+          "50 V",
+          "25 V"
+        ],
+        "solution_text": "V_s = V_p × (N_s / N_p) = 250 × (100 / 500) = 50 V।"
+      },
+      "english": {
+        "question_text": "A step-down transformer has 500 primary turns and 100 secondary turns. If the primary is connected to 250 V AC, what is the secondary voltage?",
+        "options": [
+          "1250 V",
+          "100 V",
+          "50 V",
+          "25 V"
+        ],
+        "solution_text": "V_s = V_p × (N_s / N_p) = 250 × (100 / 500) = 250 / 5 = 50 V."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 98,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 1,
+      "hindi": {
+        "question_text": "एक आदर्श ट्रांसफॉर्मर प्राथमिक सिरे पर 200 V पर 2 A धारा लेता है और द्वितीयक सिरे पर 40 V आउटपुट देता है। द्वितीयक धारा ज्ञात कीजिए।",
+        "options": [
+          "0.4 A",
+          "10 A",
+          "5 A",
+          "20 A"
+        ],
+        "solution_text": "आदर्श ट्रांसफॉर्मर में V_p I_p = V_s I_s ⇒ 200 × 2 = 40 × I_s ⇒ I_s = 10 A।"
+      },
+      "english": {
+        "question_text": "An ideal transformer draws 2 A at 200 V on its primary side and delivers power at 40 V on its secondary side. Calculate the secondary current.",
+        "options": [
+          "0.4 A",
+          "10 A",
+          "5 A",
+          "20 A"
+        ],
+        "solution_text": "For an ideal transformer, V_p I_p = V_s I_s ⇒ 200 × 2 = 40 × I_s ⇒ I_s = 400 / 40 = 10 A."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 99,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 0,
+      "hindi": {
+        "question_text": "यदि भारत की घरेलू AC सप्लाई का RMS वोल्टेज 220 V है, तो इसका लगभग शिखर (अधिकतम) वोल्टेज V₀ कितना होगा?",
+        "options": [
+          "311 V",
+          "220 V",
+          "156 V",
+          "440 V"
+        ],
+        "solution_text": "शिखर वोल्टेज V₀ = V_rms × √2 = 220 × 1.414 ≈ 311 V।"
+      },
+      "english": {
+        "question_text": "If the RMS voltage of India's domestic AC supply is 220 V, what is its approximate Peak (maximum) voltage V₀?",
+        "options": [
+          "311 V",
+          "220 V",
+          "156 V",
+          "440 V"
+        ],
+        "solution_text": "Peak voltage V₀ = V_rms × √2 = 220 × 1.414 ≈ 311 V."
+      },
+      "option_images": null
+    },
+    {
+      "q_no": 100,
+      "has_image_options": false,
+      "question_image_url": null,
+      "solution_image_url": null,
+      "correct_option_index": 2,
+      "hindi": {
+        "question_text": "एक श्रेणी RC AC परिपथ में प्रतिरोध R = 6 Ω और धारितीय प्रतिघात X_C = 8 Ω है। परिपथ की कुल प्रतिबाधा (Z) ज्ञात कीजिए।",
+        "options": [
+          "14 Ω",
+          "2 Ω",
+          "10 Ω",
+          "48 Ω"
+        ],
+        "solution_text": "प्रतिबाधा Z = √(6² + 8²) = √100 = 10 Ω।"
+      },
+      "english": {
+        "question_text": "A series RC AC circuit has a resistance R = 6 Ω and capacitive reactance X_C = 8 Ω. Calculate the total impedance (Z) of the circuit.",
+        "options": [
+          "14 Ω",
+          "2 Ω",
+          "10 Ω",
+          "48 Ω"
+        ],
+        "solution_text": "Impedance Z = √(R² + X_C²) = √(6² + 8²) = √(36 + 64) = √100 = 10 Ω."
+      },
+      "option_images": null
+    }
+  ]
+}
